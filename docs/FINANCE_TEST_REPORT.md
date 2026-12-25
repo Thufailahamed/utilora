@@ -90,3 +90,18 @@ Loan Comparison (two full amortizations) is the slowest single calculator at 12.
 - Market prices, exchange rates, inflation and cost-of-living data are user supplied or absent; no live feed is used.
 - Retirement projections are deterministic constant-return paths, not Monte Carlo success probabilities.
 - Marketing videos are not recorded; the 100 demonstration metadata entries are ready for production.
+
+## Decision calculators (2026-12-25)
+
+Added group I: `freelance_tax`, `solar_panel_roi`, `car_insurance_comparison`, `saas_pricing_comparison` (104 Finance capabilities). Added the `us-federal-2026` jurisdiction from IRS Rev. Proc. 2025-32; the 2026 wage base and self-employment rules come from irs.gov pages (the SSA page refused the request).
+
+Passed: 1,944 Vitest tests, tool matrix 935/935, typecheck, boundaries, web and admin builds, `verify:workers`. The four new pages ran in Chrome, Firefox and WebKit at 1280 and 390 px with no horizontal overflow and no serious or critical axe findings.
+
+Not clean:
+
+- `e2e/phase10.spec.ts` (Chrome): 6 passed, 6 failed. The hub test expects the previous Finance hub, which a concurrent redesign replaced. The compound-interest chart and slider tests do not find `.finance-chart`; the redesign's files were changing during this run.
+- `pnpm lint`: one error in `scripts/tech/examples.mjs`, not touched here.
+- `pnpm format:check`: four documents not touched here.
+- Not run: all-tool layout sweep, mobile export, physical devices, screen-reader pass, deployment.
+
+Later the same day: the income tax and gross-to-net calculators now default to `us-federal-2026`. Rerun passed 1,944 Vitest tests, tool matrix 935/935, typecheck, boundaries and the web build. `e2e/phase10.spec.ts` (Chrome): 10 passed, 2 failed (the hub test still expects the previous Finance hub). The earlier chart and slider failures no longer occur.

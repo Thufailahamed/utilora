@@ -22,7 +22,7 @@ import {
 describe("Phase 1 information architecture", () => {
   it("validates the expanded canonical registry", () => {
     expect(() => validateRegistry()).not.toThrow();
-    expect(registry).toHaveLength(931);
+    expect(registry).toHaveLength(935);
   });
 
   it("defines the 20 product categories across the six public groups", () => {

@@ -5,6 +5,7 @@ import {
   HOME_CATEGORIES,
   type HomeCategory,
 } from "@utilora/tool-registry/home";
+import { AdSlot } from "@/components/ads/ad-slot";
 import { HomeBrowser } from "@/components/home/browser";
 import { Breadcrumbs, PageHeader } from "@/components/ui/primitives";
 import { homeCollections } from "@/lib/home-data";
@@ -67,6 +68,7 @@ export default async function Page(props: Props) {
           </span>
         ))}
       </p>
+      <AdSlot placement="category_below_content" pageType="collection" />
     </div>
   );
 }

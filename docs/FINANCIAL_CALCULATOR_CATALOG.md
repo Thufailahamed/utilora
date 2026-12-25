@@ -1,22 +1,23 @@
 # Financial Calculator Catalog
 
-Generated from the canonical Finance catalog by `scripts/generate-finance-docs.mjs`. **100 capabilities** across **8 groups**, each published as a working calculator page.
+Generated from the canonical Finance catalog by `scripts/generate-finance-docs.mjs`. **104 capabilities** across **9 groups**, each published as a working calculator page.
 
 The catalog is the source of truth for the website, REST API, MCP servers, SDKs and CLI. A capability is a mode or preset only when it reuses another calculator's engine function; the table reports every published page so nothing is double-counted silently.
 
 ## Groups
 
-| Group | Name                                | Capabilities |
-| ----- | ----------------------------------- | -----------: |
-| A     | Investment and wealth               |           15 |
-| B     | Loans and debt                      |           15 |
-| C     | Mortgages and real estate           |           15 |
-| D     | Savings and retirement              |           10 |
-| E     | Stocks and portfolio analysis       |           10 |
-| F     | Salary, income and tax              |           10 |
-| G     | Business and profitability          |           15 |
-| H     | Personal finance and everyday money |           10 |
-|       | **Total**                           |      **100** |
+| Group | Name                                     | Capabilities |
+| ----- | ---------------------------------------- | -----------: |
+| A     | Investment and wealth                    |           15 |
+| B     | Loans and debt                           |           15 |
+| C     | Mortgages and real estate                |           15 |
+| D     | Savings and retirement                   |           10 |
+| E     | Stocks and portfolio analysis            |           10 |
+| F     | Salary, income and tax                   |           10 |
+| G     | Business and profitability               |           15 |
+| H     | Personal finance and everyday money      |           10 |
+| I     | Freelance, solar, insurance and software |            4 |
+|       | **Total**                                |      **104** |
 
 ## A. Investment and wealth (15)
 
@@ -173,3 +174,14 @@ Budgeting, discounts, tips, inflation, net worth and cost comparisons.
 | H8  | Net Worth Calculator                 | `/finance/net-worth`                 | budgeting   | Currency, Assets, Liabilities                                                                                    | Net worth, Total assets, Total liabilities, Liabilities as a share of assets, Asset labels, Asset values, Liability labels, Liability values |
 | H9  | Debt-to-Income Ratio Calculator      | `/finance/debt-to-income-ratio`      | budgeting   | Currency, Monthly debt payments, Gross monthly income                                                            | Debt-to-income, Range, Income remaining before other expenses                                                                                |
 | H10 | Cost of Living Comparison Calculator | `/finance/cost-of-living-comparison` | budgeting   | Currency, Current salary, Current location index, New location index                                             | Equivalent salary, Salary difference, Cost difference, Index ratio                                                                           |
+
+## I. Freelance, solar, insurance and software (4)
+
+Freelance tax, solar return, insurance quote and software plan comparisons.
+
+| #   | Calculator                                | Route                               | Topic      | Inputs                                                                                                                                                                                                                                                                                                                                                                                                                       | Outputs                                                                                                                                                                                                                                                                       |
+| --- | ----------------------------------------- | ----------------------------------- | ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| I1  | Freelance Tax Calculator                  | `/finance/freelance-tax`            | income-tax | Currency, Tax year, Filing status, Freelance income per year, Business expenses per year, W-2 wages from a job, Retirement and health adjustments, Itemized deductions (if higher), State tax rate (%), Estimated tax already paid                                                                                                                                                                                           | Each quarterly payment, Net profit, Self-employment tax, Extra federal income tax, State tax, Total tax on freelance profit, Still to pay this year, Profit after tax, Set aside from profit, Marginal income tax rate, Deductible half of SE tax, Taxable income, Rules used |
+| I2  | Solar Panel ROI Calculator                | `/finance/solar-panel-roi`          | investing  | Currency, Installed system cost, Rebates and tax credits, Output in year one (kWh), Share you use yourself (%), Electricity price per kWh, Export price per kWh, Yearly price rise (%), Yearly panel degradation (%), Maintenance per year, Years to analyse, Discount rate (%)                                                                                                                                              | Payback time, Return on investment, Net gain, Net present value, Net cost, First-year saving, Total savings, Cumulative cash position, Year                                                                                                                                   |
+| I3  | Car Insurance Quote Comparison Calculator | `/finance/car-insurance-comparison` | budgeting  | Currency, Quote A yearly premium, Quote A deductible, Quote A yearly fees, Quote B yearly premium, Quote B deductible, Quote B yearly fees, Quote C yearly premium, Quote C deductible, Quote C yearly fees, Chance of a claim each year (%), Typical claim cost                                                                                                                                                             | Lowest expected cost, Saving over the next best, Break-even claim chance, Quote by quote, Expected yearly cost, Quote                                                                                                                                                         |
+| I4  | SaaS Pricing Comparison Calculator        | `/finance/saas-pricing-comparison`  | business   | Currency, Team size (seats), Term (months), Plan A monthly base price, Plan A price per extra seat, Plan A seats included, Plan A discount (%), Plan A setup fee, Plan B monthly base price, Plan B price per extra seat, Plan B seats included, Plan B discount (%), Plan B setup fee, Include plan C, Plan C monthly base price, Plan C price per extra seat, Plan C seats included, Plan C discount (%), Plan C setup fee | Cheapest plan, Saving against the most expensive, Plan by plan, Cheapest plan by team size (up to 500 seats), Total cost, Plan                                                                                                                                                |

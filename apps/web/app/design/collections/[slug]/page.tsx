@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import type { ListedBrief } from "@utilora/tool-registry/design";
+import { AdSlot } from "@/components/ads/ad-slot";
 import { ListedBrowser } from "@/components/design/listed-browser";
 import { Breadcrumbs, PageHeader } from "@/components/ui/primitives";
 import { DESIGN_COLLECTIONS } from "@/lib/design-collections";
@@ -47,6 +48,7 @@ export default async function Page({ params }: Props) {
         total={items.length}
         collection={slug}
       />
+      <AdSlot placement="category_below_content" pageType="collection" />
     </div>
   );
 }

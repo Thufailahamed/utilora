@@ -203,7 +203,11 @@ export default async function GamePage({ params }: Props) {
           </details>
         ))}
       </section>
-      <AdSlot placement="tool_below_result" />
+      <AdSlot
+        placement="tool_below_result"
+        pageType="tool"
+        contentLength={1200}
+      />
       <section className="pl-section">
         <div className="pl-section-head">
           <h2>More like this</h2>

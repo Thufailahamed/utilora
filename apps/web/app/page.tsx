@@ -1,29 +1,40 @@
 import "@/components/home/home.css";
-import "@/components/home/tour.css";
+import "@/components/home/worlds.css";
 import type { Metadata } from "next";
 import { registry } from "@utilora/tool-registry";
 import { execute } from "@utilora/tool-runtime";
+import { games } from "@/lib/play/games";
 import { AdSlot } from "@/components/ads/ad-slot";
 import { Bench, type Counts } from "@/components/home/bench";
 import { BENCH_START } from "@/components/home/bench-start";
-import { boardSets, stripCategories } from "@/components/home/board-data";
-import { Features } from "@/components/home/features";
+import { boardSets } from "@/components/home/board-data";
+import { DealRail } from "@/components/home/deal-rail";
+import { DesignLab } from "@/components/home/design-lab";
 import { FileRoute } from "@/components/home/file-route";
-import { Film } from "@/components/home/film";
 import { HeroStage } from "@/components/home/hero-stage";
 import { HomeCursor } from "@/components/home/home-cursor";
 import { homeCategories } from "@/components/home/home-data";
-import { Keyboard } from "@/components/home/keyboard";
-import { Reels } from "@/components/home/reels";
-import { homeReels } from "@/components/home/reels-data";
+import { HomeRoom } from "@/components/home/home-room";
+import { PlayTable } from "@/components/home/play-table";
+import { Sections } from "@/components/home/sections";
+import { homeSections, sectionTotals } from "@/components/home/sections-data";
+import { Shelves } from "@/components/home/shelves";
+import { TechDuel } from "@/components/home/tech-duel";
 import { ToolWheel } from "@/components/home/tool-wheel";
+import {
+  duelPhones,
+  labGradients,
+  shelfSheets,
+  shelfSites,
+  tableGames,
+} from "@/components/home/worlds-data";
 import { JsonLd } from "@/components/seo/json-ld";
 import { websiteJsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "Everyday tools. One place.",
+  title: "Tools, games, design and more. One place.",
   description:
-    "Use practical browser tools for text, images, files, calculations and code. Guest-first, local where possible, and connected to the API, MCP, SDKs and CLI.",
+    "Free browser tools, games, design resources, templates, home ideas, tech comparisons and deals, with an API and MCP for developers. No account needed.",
   alternates: { canonical: "/" },
 };
 
@@ -41,10 +52,14 @@ async function answer<T>(id: string, input: object): Promise<T> {
 
 export default async function Home() {
   const wheel = homeCategories().filter((category) => category.art.length);
+  const sections = homeSections();
+  const count = (id: string) =>
+    sections.find((section) => section.id === id)?.count ?? "";
   const on = (platform: string) =>
     registry.filter((tool) => tool.platforms.some((name) => name === platform))
       .length;
-  const [counts, converted, percent] = await Promise.all([
+  const [phones, counts, converted, percent] = await Promise.all([
+    duelPhones(),
     answer<Counts>("word_counter", { text: BENCH_START.text }),
     answer<{ display: string }>("convert_units", {
       query: BENCH_START.query,
@@ -67,12 +82,12 @@ export default async function Home() {
         <HeroStage
           toolCount={registry.length}
           sets={boardSets()}
-          categories={stripCategories()}
+          gameCount={games.length}
+          sections={sections}
         />
-        <Reels reels={homeReels()} />
-        <Features />
-        <Film />
       </div>
+      <Sections sections={sections} />
+      <PlayTable suits={tableGames()} gameCount={games.length} />
       <Bench
         counts={counts}
         converted={converted.display}
@@ -84,8 +99,19 @@ export default async function Home() {
         pageType="home"
         contentLength={4000}
       />
+      <DesignLab gradients={labGradients()} total={sectionTotals.design} />
+      {phones.length > 1 && (
+        <TechDuel phones={phones} total={sectionTotals.tech} />
+      )}
       <ToolWheel toolCount={registry.length} categories={wheel} />
-      <Keyboard toolCount={registry.length} />
+      <HomeRoom total={sectionTotals.home} />
+      <Shelves
+        sheets={shelfSheets()}
+        sites={shelfSites()}
+        templateCount={count("templates")}
+        siteCount={count("discover")}
+      />
+      <DealRail />
       <AdSlot
         placement="homepage_between_sections"
         index={0}

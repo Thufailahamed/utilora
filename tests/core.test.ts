@@ -10,7 +10,7 @@ import { randomUUID } from "node:crypto";
 const options = { environment: "node" as const, randomUUID };
 describe("canonical registry", () => {
   it("has 678 valid entries", () => {
-    expect(registry).toHaveLength(931);
+    expect(registry).toHaveLength(935);
     expect(() => validateRegistry()).not.toThrow();
   });
   it("finds a matching tool", () =>

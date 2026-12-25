@@ -22,6 +22,13 @@ const geist = localFont({
 });
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+const initialAdConfig = initialWebMonetizationConfig();
+const adsenseMeta =
+  initialAdConfig.enabled &&
+  initialAdConfig.provider.enabled &&
+  initialAdConfig.provider.publisherId
+    ? { "google-adsense-account": initialAdConfig.provider.publisherId }
+    : undefined;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -57,6 +64,7 @@ export const metadata: Metadata = {
       ? { "msvalidate.01": process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION }
       : undefined,
   },
+  other: adsenseMeta,
   icons: { icon: "/icon.png", apple: "/icon-192.png" },
   appleWebApp: {
     capable: true,

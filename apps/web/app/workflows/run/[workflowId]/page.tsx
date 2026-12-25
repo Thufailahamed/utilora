@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, Clock3, ShieldCheck } from "lucide-react";
 import { Badge, Breadcrumbs } from "@/components/ui/primitives";
+import { AdSlot } from "@/components/ads/ad-slot";
 import { WorkflowTabs } from "@/components/workflows/workflow-tabs";
 import { ImageWorkflowRunner } from "@/components/workflows/image-workflow-runner";
 import { GeneratorWorkflowRunner } from "@/components/workflows/generator-workflow-runner";
@@ -158,6 +159,11 @@ export default async function ImageWorkflowRunPage({
           </div>
         </div>
       </div>
+      <AdSlot
+        placement="tool_below_result"
+        pageType="tool"
+        contentLength={1000}
+      />
     </div>
   );
 }

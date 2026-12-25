@@ -26,7 +26,7 @@ export default function Templates() {
       <Library formCount={officialForms.length} />
       <DesignSky control={false} />
       <DesignTiles />
-      <AdSlot placement="category_infeed" pageType="directory" />
+      <AdSlot placement="category_below_content" pageType="directory" />
     </div>
   );
 }

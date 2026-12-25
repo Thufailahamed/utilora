@@ -23,6 +23,8 @@ export type FinanceOutputMeta = {
 };
 
 type FinanceInsightsProps = {
+  /** The opening example. It is not added to the recent calculations. */
+  sample?: boolean;
   toolId: string;
   toolName: string;
   inputs: Record<string, unknown>;
@@ -55,7 +57,9 @@ const SERIES_COLORS = [
   "#da4b7d",
   "#8656f5",
   "#c17d00",
-  "#242424",
+  "#ff6937",
+  "#06a8dc",
+  "#8b8d98",
 ];
 
 function downloadBlob(name: string, data: BlobPart, mime: string) {
@@ -143,6 +147,11 @@ function seriesRows(
     .filter(
       (meta) =>
         meta.chart &&
+        // Amounts per category have their own chart; they are not a timeline.
+        !(
+          meta.key.endsWith("Values") &&
+          Array.isArray(output[meta.key.replace(/Values$/, "Labels")])
+        ) &&
         Array.isArray(output[meta.key]) &&
         (output[meta.key] as unknown[]).every(
           (item) => typeof item === "number" && Number.isFinite(item),
@@ -344,8 +353,10 @@ function LineChart({
             </text>
           </g>
         ))}
-        {visible.map((item, index) => {
-          const color = SERIES_COLORS[index % SERIES_COLORS.length]!;
+        {visible.map((item) => {
+          // The colour belongs to the series, also when others are hidden.
+          const color =
+            SERIES_COLORS[series.indexOf(item) % SERIES_COLORS.length]!;
           const path = item.values
             .map(
               (value, valueIndex) =>
@@ -641,6 +652,7 @@ export function FinanceInsights({
   formula,
   assumptions = [],
   currency,
+  sample = false,
   onLoadInputs,
 }: FinanceInsightsProps) {
   const { notify } = useToast();
@@ -678,7 +690,7 @@ export function FinanceInsights({
   }, [hydrated, scenarioKey, scenarios]);
 
   useEffect(() => {
-    if (!hydrated) return;
+    if (!hydrated || sample) return;
     const id = JSON.stringify({ inputs, metrics });
     setHistory((current) => {
       if (current[0]?.id === id) return current;
@@ -695,7 +707,7 @@ export function FinanceInsights({
       return next;
     });
     // Inputs and metrics are the identity of one calculation.
-  }, [hydrated, inputs, output]);
+  }, [hydrated, sample, inputs, output]);
 
   function saveScenario() {
     const label = scenarioName.trim() || `Scenario ${scenarios.length + 1}`;

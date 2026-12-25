@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { AdSlot } from "@/components/ads/ad-slot";
 import { Planner } from "@/components/home/planner/planner";
 import { Breadcrumbs, PageHeader } from "@/components/ui/primitives";
 import "../../gradients/gradients.css";
@@ -46,6 +47,7 @@ export default function Page() {
           </p>
         </div>
       </section>
+      <AdSlot placement="tool_below_result" pageType="tool" />
     </div>
   );
 }

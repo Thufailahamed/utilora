@@ -1,0 +1,337 @@
+/* What Calculators adds to the shared look in components/finance/finance.css:
+   the keypad, the graph and the wall of formulas. */
+
+/* ---------- Keypad ---------- */
+.calc-home .fin-hero {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 480px);
+}
+.fin-live.calc-pad {
+  --tone: #6a9a00;
+}
+.calc-screen {
+  display: grid;
+  overflow: hidden;
+  padding: 10px 20px 16px;
+  border-radius: 24px;
+  background:
+    radial-gradient(80% 140% at 100% 0, rgb(211 250 114 / 0.28), transparent),
+    #17171a;
+  color: #f6f6f2;
+}
+.calc-screen > div {
+  display: flex;
+  justify-content: space-between;
+  margin-inline: -8px;
+}
+.calc-screen button {
+  min-height: 44px;
+  padding: 0 8px;
+  color: rgb(246 246 242 / 0.8);
+  font-size: 0.875rem;
+}
+.calc-screen button:hover {
+  color: #d3fa72;
+}
+.fin .calc-screen input {
+  width: 100%;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  box-shadow: none;
+  caret-color: #d3fa72;
+  color: rgb(246 246 242 / 0.85);
+  font-size: 1.25rem;
+  text-align: right;
+}
+.calc-screen output {
+  overflow: hidden;
+  min-height: 60px;
+  color: #d3fa72;
+  font-size: clamp(2.25rem, 4vw, 3rem);
+  font-weight: 540;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.045em;
+  line-height: 60px;
+  text-align: right;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.calc-screen output[data-error] {
+  color: rgb(246 246 242 / 0.8);
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.calc-keys {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+}
+.calc-keys button {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 54px;
+  border-radius: 18px;
+  background: var(--soft);
+  font-size: 1.125rem;
+  font-weight: 520;
+  transition:
+    scale 0.35s var(--out),
+    background 0.2s;
+}
+.calc-keys [data-kind="number"] {
+  background: var(--surface);
+  box-shadow:
+    inset 0 0 0 1px var(--line),
+    0 3px 0 var(--line);
+  font-size: 1.375rem;
+}
+.calc-keys [data-kind="equals"] {
+  background: #d3fa72;
+  color: #181818;
+  font-size: 1.625rem;
+}
+.calc-keys button:hover {
+  background: color-mix(in srgb, #d3fa72 38%, var(--surface));
+}
+.calc-keys [data-kind="equals"]:hover {
+  background: #c3ef55;
+}
+.calc-keys button:active {
+  scale: 0.9;
+  transition-duration: 0.05s;
+}
+/* Keys near the pointer light up at the edge. */
+.calc-keys button::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 2px;
+  border-radius: inherit;
+  background: radial-gradient(
+    130px circle at var(--mx, -999px) var(--my, -999px),
+    var(--tone),
+    transparent
+  );
+  mask:
+    linear-gradient(#000 0 0) content-box exclude,
+    linear-gradient(#000 0 0);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s;
+}
+.calc-keys[data-lit] button::before {
+  opacity: 1;
+}
+
+/* ---------- Graph ---------- */
+.calc-formula {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding-left: 20px;
+  border: 1px solid var(--line-strong);
+  border-radius: 20px;
+  font-size: 1.375rem;
+  font-weight: 520;
+}
+.calc-formula span {
+  flex: none;
+}
+.fin .calc-formula input {
+  flex: 1;
+  min-width: 0;
+  min-height: 60px;
+  padding: 0 16px 0 0;
+  border: 0;
+  border-radius: 20px;
+  background: none;
+  box-shadow: none;
+  color: var(--text);
+  font-size: inherit;
+  font-weight: inherit;
+}
+/* The whole box shows the focus, not only its right part. */
+.calc-formula:focus-within {
+  outline: 3px solid var(--tone);
+  outline-offset: 2px;
+}
+.fin .calc-formula input:focus-visible {
+  outline: 0;
+}
+.calc-curves {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.calc-curves button {
+  min-height: 44px;
+  padding: 0 14px;
+  border-radius: 999px;
+  background: var(--soft);
+  font-size: 0.9375rem;
+}
+.calc-curves button[aria-pressed="true"] {
+  background: var(--control);
+  color: var(--control-text);
+}
+.calc-graph {
+  position: relative;
+  overflow: hidden;
+  border-radius: 24px;
+  background:
+    radial-gradient(80% 120% at 100% 0, rgb(211 250 114 / 0.22), transparent),
+    #17171a;
+  cursor: crosshair;
+  touch-action: pan-y;
+}
+.calc-graph svg {
+  display: block;
+  width: 100%;
+  height: 270px;
+}
+.calc-graph path {
+  fill: none;
+  vector-effect: non-scaling-stroke;
+}
+.calc-graph .is-grid {
+  stroke: rgb(255 255 255 / 0.07);
+}
+.calc-graph .is-axis {
+  stroke: rgb(255 255 255 / 0.32);
+}
+.calc-graph .is-curve {
+  stroke: #d3fa72;
+  stroke-linejoin: round;
+  stroke-width: 3.5;
+}
+.calc-graph i {
+  position: absolute;
+  top: var(--y);
+  left: var(--x);
+  width: 18px;
+  height: 18px;
+  border: 4px solid #d3fa72;
+  border-radius: 50%;
+  background: #17171a;
+  box-shadow: 0 0 0 8px rgb(211 250 114 / 0.22);
+  pointer-events: none;
+  translate: -50% -50%;
+}
+.fin-home .fin-hero .calc-point {
+  color: var(--text);
+  font-size: 1rem;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+
+/* ---------- Seven subjects ---------- */
+.calc-home .fin-topics:not(.is-even) > li:last-child {
+  grid-column: span 3;
+}
+
+/* ---------- Formulas ---------- */
+.calc-formulas {
+  display: grid;
+  grid-auto-flow: dense;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.calc-formulas > li:is(:nth-child(1), :nth-child(5), :nth-child(n + 7)) {
+  grid-column: span 2;
+}
+.calc-formulas a {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  justify-content: space-between;
+  height: 100%;
+  min-height: 210px;
+  padding: 26px;
+  border-radius: 30px;
+  background: color-mix(in srgb, var(--tone) 12%, var(--surface));
+  transform: perspective(1100px) rotateX(var(--rx, 0deg))
+    rotateY(var(--ry, 0deg));
+  transition:
+    transform 0.5s var(--out),
+    background 0.3s,
+    color 0.3s;
+}
+.calc-formulas span {
+  color: var(--tone-text);
+  font-size: clamp(1.625rem, 2.7vw, 2.5rem);
+  font-weight: 520;
+  letter-spacing: -0.035em;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+.calc-formulas strong {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: 540;
+}
+.calc-formulas svg {
+  flex: none;
+  transition: translate 0.3s var(--out);
+}
+.calc-formulas a:hover svg {
+  translate: 4px 0;
+}
+.calc-formulas a::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(
+    260px circle at var(--mx, -999px) var(--my, -999px),
+    color-mix(in srgb, var(--tone) 30%, transparent),
+    transparent
+  );
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s;
+}
+.calc-formulas[data-lit] a::before {
+  opacity: 1;
+}
+
+@media (max-width: 1080px) {
+  .calc-home .fin-hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .calc-pad {
+    width: min(100%, 520px);
+  }
+  .calc-formulas {
+    grid-template-columns: 1fr 1fr;
+  }
+  .calc-home .fin-topics:not(.is-even) > li:last-child {
+    grid-column: 1 / -1;
+  }
+}
+@media (max-width: 760px) {
+  .calc-formulas {
+    gap: 10px;
+  }
+  .calc-formulas a {
+    gap: 22px;
+    min-height: 150px;
+    padding: 18px;
+    border-radius: 24px;
+  }
+  .calc-formulas span {
+    font-size: 1.5rem;
+  }
+  .calc-graph svg {
+    height: 230px;
+  }
+}

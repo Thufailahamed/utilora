@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { hexToRgb, similar } from "@utilora/tool-registry/gradients";
 import { Breadcrumbs, PageHeader } from "@/components/ui/primitives";
 import { JsonLd } from "@/components/seo/json-ld";
+import { AdSlot } from "@/components/ads/ad-slot";
 import { GradientArt } from "@/components/gradients/art";
 import { GradientActions } from "@/components/gradients/detail";
 import { gradients } from "@/lib/gradient-data";
@@ -137,6 +138,7 @@ export default async function Page({ params }: Props) {
           </li>
         ))}
       </ul>
+      <AdSlot placement="category_below_content" pageType="directory" />
     </div>
   );
 }

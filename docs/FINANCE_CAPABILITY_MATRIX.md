@@ -1,6 +1,6 @@
 # Finance Capability Matrix
 
-Generated from the catalog (100 capabilities). Every Finance calculator is pure and deterministic: no file input, no network, no clock, no randomness and no storage.
+Generated from the catalog (104 capabilities). Every Finance calculator is pure and deterministic: no file input, no network, no clock, no randomness and no storage.
 
 ## Platforms and environments
 
@@ -17,7 +17,7 @@ Generated from the catalog (100 capabilities). Every Finance calculator is pure 
 | Worker compatible          | yes                                                                                                           |
 | Remote MCP / API           | yes, all eight groups are pure JavaScript                                                                     |
 | Currencies                 | USD, EUR, GBP, AED, SAR, LKR, INR, SGD, AUD, CAD, MYR, JPY (labels and rounding; no exchange rate is applied) |
-| Built-in tax jurisdictions | United States 2025 plus user-supplied custom brackets                                                         |
+| Built-in tax jurisdictions | United States 2025, United States 2026 plus user-supplied custom brackets                                     |
 
 ## Per-capability contract
 
@@ -123,6 +123,10 @@ Generated from the catalog (100 capabilities). Every Finance calculator is pure 
 | H8  | Net Worth Calculator                       | budgeting   |      3 |       8 | currency, percent | assetLabels, assetValues, liabilityLabels, liabilityValues |
 | H9  | Debt-to-Income Ratio Calculator            | budgeting   |      3 |       3 | percent, currency | —                                                          |
 | H10 | Cost of Living Comparison Calculator       | budgeting   |      4 |       4 | currency, percent | —                                                          |
+| I1  | Freelance Tax Calculator                   | income-tax  |     10 |      13 | currency, percent | —                                                          |
+| I2  | Solar Panel ROI Calculator                 | investing   |     12 |       9 | percent, currency | cumulativeSeries, labels                                   |
+| I3  | Car Insurance Quote Comparison Calculator  | budgeting   |     12 |       6 | currency          | expectedCosts, labels                                      |
+| I4  | SaaS Pricing Comparison Calculator         | business    |     19 |       6 | currency          | totals, labels                                             |
 
 ## Supported currencies
 
@@ -144,6 +148,7 @@ Generated from the catalog (100 capabilities). Every Finance calculator is pure 
 | Jurisdiction                         | Tax year    | Effective  | Verified       | Source                                                                                                                                                                                 |
 | ------------------------------------ | ----------- | ---------- | -------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | United States federal, tax year 2025 | 2025        | 2025-01-01 | 2026-12-22     | IRS Revenue Procedure 2024-40 (brackets); IRS Publication 17 (2025) and Internal Revenue Bulletin 2025-45 (standard deduction after OBBBA); SSA 2025 COLA fact sheet (FICA wage base). |
+| United States federal, tax year 2026 | 2026        | 2026-01-01 | 2026-12-25     | IRS Revenue Procedure 2025-32 (brackets and standard deduction); IRS self-employment tax guidance (2026 Social Security wage base and Medicare thresholds).                            |
 | Custom brackets (user supplied)      | User chosen | Immediate  | Not applicable | The user's own brackets and rates; never presented as official.                                                                                                                        |
 
 ## Known boundaries

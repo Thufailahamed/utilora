@@ -9,6 +9,11 @@ import {
   type SubcategoryRoute,
 } from "@utilora/tool-registry";
 import { Badge, Breadcrumbs, SectionHeading } from "@/components/ui/primitives";
+import { FinanceTopicHead } from "@/components/finance/topic-head";
+import { TopicTiles } from "@/components/finance/look";
+import { ToolRows } from "@/components/finance/rows";
+import { financeTool } from "@/lib/finance/examples";
+import { calculatorTool } from "@/lib/calculators/examples";
 import { AdSlot } from "@/components/ads/ad-slot";
 import { ToolCard } from "@/components/cards";
 import { JsonLd } from "@/components/seo/json-ld";
@@ -58,8 +63,28 @@ export function SubcategoryPage({
       .map((route) => [route.subcategory.id, route]),
   );
 
+  const calculators = category.id === "calculators";
+  // Finance and Calculators share their look.
+  const finance = category.id === "finance" || calculators;
+  const rows = finance
+    ? tools.map((tool) => ({
+        ...(calculators ? calculatorTool : financeTool)(tool, category),
+        topic: subcategory.id,
+      }))
+    : [];
+  const groups = calculators
+    ? [...new Set(rows.map((row) => row.group ?? ""))].map((name) => ({
+        name,
+        id: `set-${name.toLowerCase().replaceAll(" ", "-")}`,
+        rows: rows.filter((row) => row.group === name),
+      }))
+    : [];
+
   return (
-    <div className="category-page" style={toneStyle}>
+    <div
+      className={finance ? "category-page fin fin-topic" : "category-page"}
+      style={toneStyle}
+    >
       <JsonLd
         data={[
           breadcrumbJsonLd(breadcrumbs),
@@ -73,34 +98,44 @@ export function SubcategoryPage({
       />
       <Breadcrumbs items={breadcrumbs} />
 
-      <section className="category-hero">
-        <div className="category-hero-main">
-          <span className="tool-icon" aria-hidden="true">
-            <Icon size={29} />
-          </span>
-          <div>
-            <p className="eyebrow">
-              {group} · {category.name} subcategory
-            </p>
-            <h1>{subcategory.name}</h1>
-            <p>{description}</p>
+      {finance ? (
+        <FinanceTopicHead
+          topic={subcategory.id}
+          name={subcategory.name}
+          description={description}
+          count={tools.length}
+          category={category}
+        />
+      ) : (
+        <section className="category-hero">
+          <div className="category-hero-main">
+            <span className="tool-icon" aria-hidden="true">
+              <Icon size={29} />
+            </span>
+            <div>
+              <p className="eyebrow">
+                {group} · {category.name} subcategory
+              </p>
+              <h1>{subcategory.name}</h1>
+              <p>{description}</p>
+            </div>
           </div>
-        </div>
-        <div className="category-hero-side">
-          <Badge tone="success">Live</Badge>
-          <div className="category-hero-count">
-            <strong>{tools.length}</strong> published{" "}
-            {tools.length === 1 ? "tool" : "tools"}
+          <div className="category-hero-side">
+            <Badge tone="success">Live</Badge>
+            <div className="category-hero-count">
+              <strong>{tools.length}</strong> published{" "}
+              {tools.length === 1 ? "tool" : "tools"}
+            </div>
+            <Link
+              href={`/${category.slug}`}
+              className="button button-secondary button-small"
+            >
+              All {category.name} tools
+              <ArrowRight size={15} aria-hidden="true" />
+            </Link>
           </div>
-          <Link
-            href={`/${category.slug}`}
-            className="button button-secondary button-small"
-          >
-            All {category.name} tools
-            <ArrowRight size={15} aria-hidden="true" />
-          </Link>
-        </div>
-      </section>
+        </section>
+      )}
 
       <section
         className="category-section"
@@ -109,14 +144,51 @@ export function SubcategoryPage({
         <SectionHeading
           id="subcategory-tools-heading"
           eyebrow={`${subcategory.name} tools`}
-          title={`Use ${subcategory.name.toLowerCase()} tools for ${category.name.toLowerCase()}`}
-          description={`Published tools tagged ${subcategory.name} in ${category.name}. Every tool listed here is validated and runs in your browser.`}
+          title={
+            finance
+              ? tools.length === 1
+                ? "1 calculator"
+                : `${tools.length} calculators`
+              : `Use ${subcategory.name.toLowerCase()} tools for ${category.name.toLowerCase()}`
+          }
+          description={
+            finance
+              ? "The figure on each card is the answer to the example that the calculator opens with."
+              : `Published tools tagged ${subcategory.name} in ${category.name}. Every tool listed here is validated and runs in your browser.`
+          }
         />
-        <div className="tool-grid">
-          {tools.map((tool) => (
-            <ToolCard key={tool.id} tool={tool} />
-          ))}
-        </div>
+        {finance ? (
+          groups.length > 1 ? (
+            <>
+              <nav className="fin-jump" aria-label="Groups on this page">
+                {groups.map((g) => (
+                  <a key={g.id} href={`#${g.id}`}>
+                    {g.name} <small>{g.rows.length}</small>
+                  </a>
+                ))}
+              </nav>
+              {groups.map((g) => (
+                <section
+                  key={g.id}
+                  id={g.id}
+                  className="fin-set"
+                  aria-labelledby={`${g.id}-name`}
+                >
+                  <h3 id={`${g.id}-name`}>{g.name}</h3>
+                  <ToolRows tools={g.rows} />
+                </section>
+              ))}
+            </>
+          ) : (
+            <ToolRows described tools={rows} />
+          )
+        ) : (
+          <div className="tool-grid">
+            {tools.map((tool) => (
+              <ToolCard key={tool.id} tool={tool} />
+            ))}
+          </div>
+        )}
       </section>
 
       {siblingSubcategories.length > 0 && (
@@ -127,8 +199,16 @@ export function SubcategoryPage({
           <SectionHeading
             id="sibling-subcategories-heading"
             eyebrow="Keep browsing"
-            title={`Other ${category.name} subcategories`}
-            description={`Related tasks in ${category.name}, each backed by published tools.`}
+            title={
+              finance
+                ? `Other ${category.name} topics`
+                : `Other ${category.name} subcategories`
+            }
+            description={
+              finance
+                ? "Each drawing is the example result of a calculator inside."
+                : `Related tasks in ${category.name}, each backed by published tools.`
+            }
             action={
               <Link
                 href={`/${category.slug}`}
@@ -139,33 +219,50 @@ export function SubcategoryPage({
               </Link>
             }
           />
-          <div className="task-grid">
-            {siblingSubcategories.map(
-              ({ subcategory: item, tools: matches }) => {
-                const route = siblingRoutes.get(item.id);
-                return (
-                  <Link
-                    key={item.id}
-                    href={subcategoryHref(category, item.id)}
-                    className="task-card"
-                  >
-                    <div className="task-card-top">
-                      <strong>{item.name}</strong>
-                      <Badge tone="success">{matches.length}</Badge>
-                    </div>
-                    <p>{item.description ?? route?.subcategory.description}</p>
-                    <span className="task-card-action">
-                      Open{" "}
-                      {matches.length === 1
-                        ? "tool"
-                        : `${matches.length} tools`}
-                      <ArrowRight size={13} aria-hidden="true" />
-                    </span>
-                  </Link>
-                );
-              },
-            )}
-          </div>
+          {finance ? (
+            <TopicTiles
+              even
+              category={category.slug}
+              topics={siblingSubcategories.map(
+                ({ subcategory: item, tools }) => ({
+                  id: item.id,
+                  name: item.name,
+                  description: item.description,
+                  count: tools.length,
+                }),
+              )}
+            />
+          ) : (
+            <div className="task-grid">
+              {siblingSubcategories.map(
+                ({ subcategory: item, tools: matches }) => {
+                  const route = siblingRoutes.get(item.id);
+                  return (
+                    <Link
+                      key={item.id}
+                      href={subcategoryHref(category, item.id)}
+                      className="task-card"
+                    >
+                      <div className="task-card-top">
+                        <strong>{item.name}</strong>
+                        <Badge tone="success">{matches.length}</Badge>
+                      </div>
+                      <p>
+                        {item.description ?? route?.subcategory.description}
+                      </p>
+                      <span className="task-card-action">
+                        Open{" "}
+                        {matches.length === 1
+                          ? "tool"
+                          : `${matches.length} tools`}
+                        <ArrowRight size={13} aria-hidden="true" />
+                      </span>
+                    </Link>
+                  );
+                },
+              )}
+            </div>
+          )}
         </section>
       )}
 

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/ui/primitives";
+import { AdSlot } from "@/components/ads/ad-slot";
 import { WorkflowTabs } from "@/components/workflows/workflow-tabs";
 import { WorkflowDetail } from "@/components/workflows/workflow-local";
 import { BUILT_IN_WORKFLOW_ID } from "@/lib/local-store";
@@ -38,6 +39,7 @@ export default async function WorkflowDetailPage({
       />
       <WorkflowTabs />
       <WorkflowDetail id={id} />
+      <AdSlot placement="tool_below_result" pageType="tool" />
     </div>
   );
 }

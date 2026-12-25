@@ -7,6 +7,7 @@ import {
   Hourglass,
   Smartphone,
 } from "lucide-react";
+import { AdSlot } from "@/components/ads/ad-slot";
 import {
   Badge,
   Breadcrumbs,
@@ -173,6 +174,7 @@ export default function RoadmapPage() {
           delivery date or a commercial promise.
         </Callout>
       </div>
+      <AdSlot placement="article_end" pageType="article" contentLength={1500} />
     </div>
   );
 }

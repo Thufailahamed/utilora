@@ -11,7 +11,7 @@ it("initializes local MCP, lists and executes registry tools", async () => {
   try {
     await client.connect(transport);
     const list = await client.listTools();
-    expect(list.tools).toHaveLength(952);
+    expect(list.tools).toHaveLength(956);
     const website = await client.callTool({
       name: "search_websites",
       arguments: { q: "free alternatives to Photoshop" },

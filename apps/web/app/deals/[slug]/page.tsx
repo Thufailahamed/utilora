@@ -3,7 +3,6 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { cache } from "react";
 import { DISCLOSURE } from "@utilora/deals-engine/catalog";
-import { AdSlot } from "@/components/ads/ad-slot";
 import {
   Coupons,
   Estimate,
@@ -393,7 +392,6 @@ export default async function DealView({ params }: Props) {
       />
       <More title={`More from ${d.merchant}`} deals={page.store} />
       <More title={`Also in ${d.category}`} deals={page.related} />
-      <AdSlot placement="article_end" pageType="article" />
     </>
   );
 }

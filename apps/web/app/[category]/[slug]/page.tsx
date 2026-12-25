@@ -25,6 +25,7 @@ import {
   Breadcrumbs,
   Callout,
   SectionHeading,
+  cx,
 } from "@/components/ui/primitives";
 import { AdSlot } from "@/components/ads/ad-slot";
 import { CodeBlock } from "@/components/ui/code-block";
@@ -38,6 +39,12 @@ import { ConverterWorkspace } from "@/components/tool/converter-workspace";
 import { DeveloperWorkspace } from "@/components/tool/developer-workspace";
 import { GeneratorWorkspace } from "@/components/tool/generator-workspace";
 import dynamic from "next/dynamic";
+
+const FinanceLight = dynamic(() =>
+  import("@/components/finance/tool-look").then(
+    (module) => module.FinanceToolLight,
+  ),
+);
 
 const DailyWorkspace = dynamic(() =>
   import("@/components/daily/daily-workspace").then(
@@ -54,6 +61,10 @@ const MediaWorkspace = dynamic(() =>
     (module) => module.MediaWorkspace,
   ),
 );
+import { ToolRows } from "@/components/finance/rows";
+import { financeTool } from "@/lib/finance/examples";
+import { calculatorTool, groupOf } from "@/lib/calculators/examples";
+import { topicLook, topicOf } from "@/lib/finance/topics";
 import { JsonLd } from "@/components/seo/json-ld";
 import { ImageIcon } from "@/components/image/image-icon";
 import { getToolIcon } from "@/lib/tool-icons";
@@ -156,8 +167,24 @@ export default async function ToolPage({
     }),
   ) as ClientTool;
   const meta = toolMetadata(tool);
-  const Icon = getToolIcon(tool.id);
-  const related = getRelatedTools(tool, 4);
+  const calculators = tool.category === "calculators";
+  // Finance and Calculators share their look.
+  const finance = tool.category === "finance" || calculators;
+  const topic = finance ? topicOf(tool.topics, tool.category) : "";
+  const group = calculators ? groupOf(tool) : "";
+  const Icon = finance ? topicLook(topic).Icon : getToolIcon(tool.id);
+  const nearby = getRelatedTools(tool, finance ? registry.length : 4);
+  // These two have many topics, so suggestions stay in the topic of the page.
+  const related = (
+    finance
+      ? nearby.filter(
+          (item) =>
+            item.topics.includes(topic) &&
+            (!calculators ||
+              (item.category === tool.category && groupOf(item) === group)),
+        )
+      : nearby
+  ).slice(0, 4);
   const landingLinks = getLandingPagesForTool(tool.id);
   const inputFields = schemaPropertyNames(meta.inputSchema);
   const outputFields = schemaPropertyNames(meta.outputSchema);
@@ -253,9 +280,14 @@ UTILORA_API_URL=${apiBase} UTILORA_API_KEY=... \\
 
   return (
     <div
-      className="content-page tool-page"
-      style={{ "--tone": category.color } as CSSProperties}
+      className={cx("content-page tool-page", finance && "fin is-calc")}
+      style={
+        {
+          "--tone": finance ? topicLook(topic).tone : category.color,
+        } as CSSProperties
+      }
     >
+      {finance && <FinanceLight />}
       <JsonLd
         data={[
           breadcrumbJsonLd(breadcrumbItems),
@@ -582,11 +614,23 @@ UTILORA_API_URL=${apiBase} UTILORA_API_KEY=... \\
                   </Link>
                 ))}
               </div>
-              <div className="quick-tools-grid">
-                {related.slice(0, 4).map((item) => (
-                  <ToolCard key={item.id} tool={item} />
-                ))}
-              </div>
+              {finance ? (
+                <ToolRows
+                  described
+                  tools={related.map((item) =>
+                    (calculators ? calculatorTool : financeTool)(
+                      item,
+                      category,
+                    ),
+                  )}
+                />
+              ) : (
+                <div className="quick-tools-grid">
+                  {related.slice(0, 4).map((item) => (
+                    <ToolCard key={item.id} tool={item} />
+                  ))}
+                </div>
+              )}
             </section>
 
             <details className="dev-access">

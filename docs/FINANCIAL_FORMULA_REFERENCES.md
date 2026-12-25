@@ -1,6 +1,6 @@
 # Financial Formula References
 
-Generated from 100 Finance calculator specs. Each entry records the expression, variables, assumptions and source used by the engine.
+Generated from 104 Finance calculator specs. Each entry records the expression, variables, assumptions and source used by the engine.
 
 ## A. Investment and wealth
 
@@ -638,7 +638,7 @@ Generated from 100 Finance calculator specs. Each entry records the expression, 
 - **Formula id:** `finance.gross_to_net`
 - **Expression:** `net = gross − pre-tax deductions − income tax − statutory contributions`
 - **Assumptions:** Federal income tax and employee FICA are modeled for the built-in US jurisdiction. State and local taxes, credits and personal circumstances are not included. Tax results are estimates for the selected jurisdiction and tax year only. They are not tax advice and omit credits, state or local taxes and personal circumstances.
-- **Source:** IRS Rev. Proc. 2024-40, IRS Publication 17 (2025), IRB 2025-45 and SSA 2025 COLA data
+- **Source:** IRS Rev. Proc. 2025-32 and IRS self-employment tax guidance (2026); IRS Rev. Proc. 2024-40, Publication 17, IRB 2025-45 and SSA 2025 COLA data (2025)
 - **Route:** `/finance/gross-to-net-salary`
 
 ### F5 Overtime Pay Calculator
@@ -674,7 +674,7 @@ Generated from 100 Finance calculator specs. Each entry records the expression, 
 - **Formula id:** `finance.income_tax`
 - **Expression:** `tax = Σ(rate × income in each bracket)`
 - **Assumptions:** Only the selected jurisdiction's documented rules are applied. Credits, dependents and state or local taxes are excluded. Tax results are estimates for the selected jurisdiction and tax year only. They are not tax advice and omit credits, state or local taxes and personal circumstances.
-- **Source:** IRS Rev. Proc. 2024-40, IRS Publication 17 (2025), IRB 2025-45 and SSA 2025 COLA data
+- **Source:** IRS Rev. Proc. 2025-32 and IRS self-employment tax guidance (2026); IRS Rev. Proc. 2024-40, Publication 17, IRB 2025-45 and SSA 2025 COLA data (2025)
 - **Route:** `/finance/income-tax`
 
 ### F9 VAT Calculator
@@ -923,3 +923,41 @@ Generated from 100 Finance calculator specs. Each entry records the expression, 
 - **Assumptions:** Indices must come from the same source and base year. No index data is bundled or invented; enter the figures you trust.
 - **Source:** Index ratio arithmetic
 - **Route:** `/finance/cost-of-living-comparison`
+
+## I. Freelance, solar, insurance and software
+
+### I1 Freelance Tax Calculator
+
+- **Calculator id:** `freelance_tax`
+- **Formula id:** `finance.freelance_tax`
+- **Expression:** `SE tax = 12.4% × min(92.35% × profit, wage base − W-2 wages) + 2.9% × 92.35% × profit + 0.9% above the Medicare threshold; quarterly = total / 4`
+- **Assumptions:** US federal rules only, for a sole proprietor or single-member LLC. No qualified business income (QBI) deduction or tax credits, so income tax can be overstated. State tax is a flat rate that you enter, applied to net profit. Income tax shown is only the extra tax caused by the freelance profit on top of W-2 wages. Four equal payments are shown; uneven income and safe-harbor rules are not modelled. Tax results are estimates for the selected jurisdiction and tax year only. They are not tax advice and omit credits, state or local taxes and personal circumstances.
+- **Source:** IRS Tax Topic 554, Rev. Proc. 2025-32 (2026) and Rev. Proc. 2024-40 with IRB 2025-45 (2025)
+- **Route:** `/finance/freelance-tax`
+
+### I2 Solar Panel ROI Calculator
+
+- **Calculator id:** `solar_panel_roi`
+- **Formula id:** `finance.solar_panel_roi`
+- **Expression:** `yearly saving = output × (self-use × price + export share × export price) − maintenance; ROI = (total savings − net cost) / net cost`
+- **Assumptions:** Use the yearly output and cost from your installer's quote. Output falls by the degradation rate each year; the export price stays fixed. Enter only incentives you qualify for. No tax credit is assumed. Loan interest, inverter replacement and resale value are not modelled unless included in your costs. This calculator is educational and does not provide personalized financial advice.
+- **Source:** Discounted cash flow of avoided and exported electricity
+- **Route:** `/finance/solar-panel-roi`
+
+### I3 Car Insurance Quote Comparison Calculator
+
+- **Calculator id:** `car_insurance_comparison`
+- **Formula id:** `finance.car_insurance_comparison`
+- **Expression:** `expected yearly cost = premium + fees + claim chance × min(deductible, claim amount)`
+- **Assumptions:** This compares quotes you enter. It does not produce or estimate an insurance quote. Quotes must have the same coverage limits and exclusions for the comparison to be fair. At most one claim a year, and premium changes after a claim are not modelled. Set the third premium to 0 to compare two quotes. This calculator is educational and does not provide personalized financial advice.
+- **Source:** Expected value of premium and deductible
+- **Route:** `/finance/car-insurance-comparison`
+
+### I4 SaaS Pricing Comparison Calculator
+
+- **Calculator id:** `saas_pricing_comparison`
+- **Formula id:** `finance.saas_pricing_comparison`
+- **Expression:** `total = setup + months × (base + max(0, seats − included) × seat price) × (1 − discount)`
+- **Assumptions:** Enter prices from each vendor's current price list. No vendor data is built in. Seat count and prices stay the same for the whole term. Usage fees, taxes and price rises are not included. Untick the third plan to compare two. This calculator is educational and does not provide personalized financial advice.
+- **Source:** Total cost of ownership arithmetic
+- **Route:** `/finance/saas-pricing-comparison`

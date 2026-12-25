@@ -7,6 +7,7 @@ import {
   Callout,
   PageHeader,
 } from "@/components/ui/primitives";
+import { AdSlot } from "@/components/ads/ad-slot";
 import { blogPosts } from "@/lib/site-content";
 
 export const metadata: Metadata = {
@@ -61,6 +62,7 @@ export default function BlogPage() {
           exist and are approved for publication, they can be added here.
         </Callout>
       </div>
+      <AdSlot placement="article_end" pageType="blog" contentLength={1200} />
     </div>
   );
 }

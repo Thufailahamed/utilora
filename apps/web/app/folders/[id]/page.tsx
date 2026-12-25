@@ -12,6 +12,7 @@ import {
 } from "@utilora/tool-registry/folders";
 import { Breadcrumbs } from "@/components/ui/primitives";
 import { JsonLd } from "@/components/seo/json-ld";
+import { AdSlot } from "@/components/ads/ad-slot";
 import { FolderStudio } from "@/components/folders/studio";
 import { ApplyGuide } from "@/components/folders/guide";
 import "../folders.css";
@@ -99,6 +100,7 @@ export default async function Page({ params }: Props) {
         <Grid folders={similarFolders(folder)} />
       </section>
       <ApplyGuide />
+      <AdSlot placement="category_below_content" pageType="directory" />
     </div>
   );
 }

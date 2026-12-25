@@ -1,3 +1,4 @@
+import { AdSlot } from "@/components/ads/ad-slot";
 import { Breadcrumbs, PageHeader } from "@/components/ui/primitives";
 import { gradientReport as report } from "@/lib/gradient-data";
 import "../gradients.css";
@@ -72,6 +73,7 @@ export default function Page() {
           </li>
         ))}
       </ul>
+      <AdSlot placement="category_below_content" pageType="directory" />
     </div>
   );
 }

@@ -152,7 +152,7 @@ describe("Discover", () => {
 describe("API authorization and quotas", () => {
   it("publishes health and discovery", async () => {
     expect((await request("/health")).status).toBe(200);
-    expect(await (await request("/api/v1/tools")).json()).toHaveLength(843);
+    expect(await (await request("/api/v1/tools")).json()).toHaveLength(847);
   });
   it("rejects unauthenticated execution and operator access", async () => {
     expect(

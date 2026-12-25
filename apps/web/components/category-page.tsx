@@ -32,7 +32,8 @@ import { ConverterActivity } from "@/components/converters/converter-activity";
 import { ConverterWorkspace } from "@/components/tool/converter-workspace";
 import { DeveloperToolbox } from "@/components/converters/developer-toolbox";
 import { GeneratorToolbox } from "@/components/generators/generator-toolbox";
-import { FinanceHub } from "@/components/finance/finance-hub";
+import { FinanceHome } from "@/components/finance/home";
+import { CalculatorsHome } from "@/components/calculators/home";
 import { DailyHub } from "@/components/daily/daily-hub";
 import {
   DEVELOPER_CAPABILITIES,
@@ -439,33 +440,6 @@ export function CategoryPage({ category }: { category: CategoryDefinition }) {
           ];
         })
       : [];
-  const financeGroups =
-    category.id === "finance"
-      ? category.subcategories.map((subcategory) => ({
-          id: subcategory.id,
-          name: subcategory.name,
-          description: subcategory.description ?? "",
-          count: tools.filter((tool) => tool.topics.includes(subcategory.id))
-            .length,
-        }))
-      : [];
-  const financeTools =
-    category.id === "finance"
-      ? tools.map((tool) => {
-          const topic =
-            category.subcategories.find((subcategory) =>
-              tool.topics.includes(subcategory.id),
-            ) ?? category.subcategories[0];
-          return {
-            id: tool.id,
-            name: tool.name,
-            slug: tool.slug,
-            description: tool.description,
-            topic: topic?.id ?? "budgeting",
-            topicName: topic?.name ?? "Finance",
-          };
-        })
-      : [];
   const dailyGroups =
     category.id === "daily"
       ? category.subcategories.map((subcategory) => ({
@@ -505,7 +479,7 @@ export function CategoryPage({ category }: { category: CategoryDefinition }) {
           href: capability.href,
         }))
       : [];
-  const hasCustomHub = category.id === "finance" || category.id === "daily";
+  const hasCustomHub = category.id === "daily";
   const jsonLd = category.published
     ? [
         breadcrumbJsonLd(breadcrumbItems),
@@ -593,6 +567,31 @@ export function CategoryPage({ category }: { category: CategoryDefinition }) {
     );
   }
 
+  if (category.id === "finance" || category.id === "calculators") {
+    const Home = category.id === "finance" ? FinanceHome : CalculatorsHome;
+    return (
+      <>
+        <JsonLd data={jsonLd} />
+        <Home category={category} tools={tools} breadcrumbs={breadcrumbItems}>
+          <AdSlot
+            placement="category_infeed"
+            pageType="category"
+            categoryId={category.id}
+            contentLength={tools.length * 140}
+          />
+          <CategoryExplainer category={category} />
+          <RelatedCategories category={category} />
+          <AdSlot
+            placement="category_below_content"
+            pageType="category"
+            categoryId={category.id}
+            contentLength={tools.length * 140}
+          />
+        </Home>
+      </>
+    );
+  }
+
   const initialFilters: DirectoryFilters = {
     q: "",
     category: category.id,
@@ -649,10 +648,6 @@ export function CategoryPage({ category }: { category: CategoryDefinition }) {
           )}
         </div>
       </section>
-
-      {category.id === "finance" && financeTools.length > 0 && (
-        <FinanceHub tools={financeTools} groups={financeGroups} />
-      )}
 
       {category.id === "converters" && (
         <>

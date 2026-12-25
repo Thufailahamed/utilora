@@ -74,7 +74,7 @@ export default async function Page({ params }: Props) {
       <p className="dsn-note">
         <Link href="/home/sources">Sources and licences</Link>
       </p>
-      <AdSlot placement="category_infeed" pageType="directory" />
+      <AdSlot placement="category_below_content" pageType="category" />
     </div>
   );
 }

@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { parseProject, issue } from "@utilora/text-engine/templates";
 import { project, designs } from "@utilora/tool-registry/templates";
 import { Breadcrumbs, PageHeader } from "@/components/ui/primitives";
+import { AdSlot } from "@/components/ads/ad-slot";
 import { Art } from "@/components/templates/art";
 import { Launch } from "@/components/templates/launch";
 import "../templates.css";
@@ -206,6 +207,7 @@ export default async function Detail(props: Props) {
           ))}
         </div>
       </div>
+      <AdSlot placement="category_below_content" pageType="directory" />
     </div>
   );
 }

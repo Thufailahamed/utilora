@@ -20,6 +20,7 @@ import {
   Callout,
   SectionHeading,
 } from "@/components/ui/primitives";
+import { AdSlot } from "@/components/ads/ad-slot";
 import { CodeBlock } from "@/components/ui/code-block";
 
 export const metadata: Metadata = {
@@ -342,6 +343,7 @@ export default function AgentsPage() {
           </Link>
         </div>
       </section>
+      <AdSlot placement="article_end" pageType="docs" contentLength={1500} />
     </div>
   );
 }

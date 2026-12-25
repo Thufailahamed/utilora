@@ -178,8 +178,8 @@ describe("Consent-aware AdSense configuration", () => {
 describe("Admin registry audits", () => {
   it("marks every published tool ready against publication invariants", () => {
     const audit = buildPublicationAudit();
-    expect(audit.toolCount).toBe(931);
-    expect(audit.readyCount).toBe(931);
+    expect(audit.toolCount).toBe(935);
+    expect(audit.readyCount).toBe(935);
     expect(audit.allReady).toBe(true);
     expect(audit.liveCategories).toBe(12);
     expect(audit.plannedCategories).toBe(8);
@@ -193,12 +193,12 @@ describe("Admin registry audits", () => {
   it("audits real registry-driven SEO metadata without errors", () => {
     const audit = buildSeoAudit();
     expect(audit.totals).toEqual({
-      tool: 931,
+      tool: 935,
       category: 12,
       subcategory: 112,
       collection: 8,
     });
-    expect(audit.entries).toHaveLength(1063);
+    expect(audit.entries).toHaveLength(1067);
     expect(audit.errorCount).toBe(0);
     expect(audit.errors).toEqual([]);
     const titles = new Set(audit.entries.map((entry) => entry.title));

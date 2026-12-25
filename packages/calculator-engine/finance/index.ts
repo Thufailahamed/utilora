@@ -9,3 +9,6 @@ export * from "./stocks.ts";
 export * from "./tax.ts";
 export * from "./business.ts";
 export * from "./personal.ts";
+export * from "./freelance.ts";
+export * from "./solar.ts";
+export * from "./comparisons.ts";

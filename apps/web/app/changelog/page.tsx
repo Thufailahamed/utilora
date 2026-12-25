@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import { AdSlot } from "@/components/ads/ad-slot";
 import {
   Badge,
   Breadcrumbs,
@@ -118,6 +119,7 @@ export default function ChangelogPage() {
           has been performed.
         </Callout>
       </div>
+      <AdSlot placement="article_end" pageType="article" contentLength={1500} />
     </div>
   );
 }

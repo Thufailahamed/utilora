@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { HOME_CATEGORIES, HOME_LICENSES } from "@utilora/tool-registry/home";
+import { AdSlot } from "@/components/ads/ad-slot";
 import { Breadcrumbs, PageHeader } from "@/components/ui/primitives";
 import { externalTotal, homeSummary, hostedTotal } from "@/lib/home-data";
 import "../../gradients/gradients.css";
@@ -107,6 +108,7 @@ export default function Page() {
           </p>
         </div>
       </section>
+      <AdSlot placement="category_below_content" pageType="directory" />
     </div>
   );
 }

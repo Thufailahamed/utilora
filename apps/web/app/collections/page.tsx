@@ -6,6 +6,7 @@ import {
   getToolsForCollection,
 } from "@utilora/tool-registry";
 import { Breadcrumbs, Callout, PageHeader } from "@/components/ui/primitives";
+import { AdSlot } from "@/components/ads/ad-slot";
 import { CollectionCard } from "@/components/cards";
 
 export const metadata: Metadata = {
@@ -49,6 +50,7 @@ export default function CollectionsPage() {
           tools.
         </Callout>
       </div>
+      <AdSlot placement="category_below_content" pageType="collection" />
     </div>
   );
 }

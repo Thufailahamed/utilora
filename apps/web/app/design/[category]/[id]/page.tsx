@@ -102,7 +102,7 @@ export default async function Page(props: Props) {
           · version {set.version.slice(0, 12)} ·{" "}
           <Link href="/design/sources">report a problem</Link>
         </p>
-        <AdSlot placement="category_infeed" pageType="directory" />
+        <AdSlot placement="category_below_content" pageType="directory" />
       </div>
     );
   }
@@ -215,7 +215,7 @@ export default async function Page(props: Props) {
           </ul>
         </>
       )}
-      <AdSlot placement="category_infeed" pageType="directory" />
+      <AdSlot placement="category_below_content" pageType="directory" />
     </div>
   );
 }

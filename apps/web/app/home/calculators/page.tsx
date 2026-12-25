@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { AdSlot } from "@/components/ads/ad-slot";
 import { Breadcrumbs, PageHeader } from "@/components/ui/primitives";
 import { registry } from "@utilora/tool-registry";
 import { toolHref } from "@/lib/catalog";
@@ -70,6 +71,7 @@ export default function Page() {
           </p>
         </div>
       </section>
+      <AdSlot placement="category_below_content" pageType="directory" />
     </div>
   );
 }

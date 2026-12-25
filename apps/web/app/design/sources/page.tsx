@@ -4,6 +4,7 @@ import {
   DESIGN_LICENSES,
 } from "@utilora/tool-registry/design";
 import { TRANSITIONS_REPO } from "@utilora/tool-registry/effects";
+import { AdSlot } from "@/components/ads/ad-slot";
 import { Breadcrumbs, PageHeader } from "@/components/ui/primitives";
 import { designSummary } from "@/lib/design-data";
 import { effectCredits, effects, effectSources } from "@/lib/effect-data";
@@ -166,6 +167,7 @@ export default function Page() {
         it is on through the <Link href="/contact">contact form</Link>. We
         remove the file first and check afterwards.
       </p>
+      <AdSlot placement="category_below_content" pageType="directory" />
     </div>
   );
 }

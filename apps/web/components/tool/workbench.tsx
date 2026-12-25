@@ -5,6 +5,7 @@ import {
   useRef,
   useState,
   type ChangeEvent,
+  type CSSProperties,
   type DragEvent,
   type ReactNode,
 } from "react";
@@ -21,6 +22,7 @@ import {
   CircleAlert,
   Download,
   Bookmark,
+  Calculator,
   Trash2,
   X,
 } from "lucide-react";
@@ -408,6 +410,10 @@ export function ToolWorkbench({
     output: unknown;
     durationMs: number;
     at: number;
+    /** The inputs this output belongs to. */
+    inputs: Record<string, unknown>;
+    /** The opening example, worked out without the visitor asking. */
+    sample: boolean;
   } | null>(null);
   const [error, setError] = useState("");
   const [fieldErrors, setFieldErrors] = useState<Record<string, string>>({});
@@ -418,7 +424,11 @@ export function ToolWorkbench({
   const [saveMessage, setSaveMessage] = useState("");
   const abortRef = useRef<AbortController | null>(null);
   const resultChunkRef = useRef(false);
+  const finance = Boolean(config.calculator?.finance);
+  // Calculators open with their example worked out.
+  const live = finance || tool.category === "calculators";
   const sliderRunRef = useRef(false);
+  const sampleRunRef = useRef(live);
   function warmResultChunk() {
     if (resultChunkRef.current) return;
     resultChunkRef.current = true;
@@ -426,10 +436,11 @@ export function ToolWorkbench({
     if (workerEligible) warmWorkerPool();
   }
   const resultPanel = useRef<HTMLElement>(null);
-  const ToolIcon = getToolIcon(tool.id);
+  const ToolIcon = live ? Calculator : getToolIcon(tool.id);
   useEffect(() => {
     const panel = resultPanel.current;
-    if (!result || !panel || config.calculator?.finance) return;
+    if (!result || result.sample || !panel || config.calculator?.finance)
+      return;
     const top = panel.getBoundingClientRect().top;
     if (top < 68 || top > window.innerHeight - 180) {
       panel.focus({ preventScroll: true });
@@ -571,7 +582,9 @@ export function ToolWorkbench({
 
   function update(key: string, value: unknown) {
     clean();
-    setResult(null);
+    sampleRunRef.current = false;
+    // A slider keeps the last result in place until the next one is ready.
+    if (!sliderRunRef.current) setResult(null);
     setResultFiles({});
     setSaveMessage("");
     if (tool.id === "sha256_checksum") {
@@ -614,6 +627,7 @@ export function ToolWorkbench({
       setInputs(fresh.inputs);
       setPickedFiles(fresh.files);
     } else {
+      sampleRunRef.current = live;
       setInputs({ ...(tool.example as Record<string, unknown>) });
       setPickedFiles([]);
     }
@@ -634,6 +648,7 @@ export function ToolWorkbench({
       return;
     }
     abortRef.current?.abort();
+    sliderRunRef.current = live;
     setInputs({ ...exampleInputs });
     setFileInfo(null);
     setLocalFileSaved(false);
@@ -979,16 +994,17 @@ export function ToolWorkbench({
     return files;
   }
 
-  async function run(options: { quiet?: boolean } = {}) {
+  async function run(options: { quiet?: boolean; sample?: boolean } = {}) {
     if (busy) return;
     clean();
-    setResult(null);
+    if (!options.quiet) setResult(null);
     setResultFiles({});
     setSaveMessage("");
     setProgressValue(null);
     setUsedWorker(false);
     const errors = validate();
     if (Object.keys(errors).length > 0) {
+      setResult(null);
       setFieldErrors(errors);
       setError("Check the highlighted fields before running the tool.");
       const firstKey = Object.keys(errors)[0];
@@ -1009,6 +1025,7 @@ export function ToolWorkbench({
       tool.id !== "image_inspector" &&
       !tool.fields.some((field) => field.kind === "file");
     let workerUsed = false;
+    let finished = false;
     if (canUseWorker && typeof Worker !== "undefined") setUsedWorker(true);
     try {
       setStage("processing");
@@ -1060,19 +1077,23 @@ export function ToolWorkbench({
             : null,
         );
         setResultFiles(resolved);
+        finished = true;
         setResult({
           output: outcome.output,
           durationMs: outcome.durationMs,
           at: Date.now(),
+          inputs,
+          sample: options.sample ?? false,
         });
         setStatusMessage(
           workerUsed ? "Completed in a local Web Worker." : "Completed.",
         );
-        window.dispatchEvent(
-          new CustomEvent("utilora:tool-complete", {
-            detail: { toolId: tool.id, categoryId: tool.category },
-          }),
-        );
+        if (!options.sample)
+          window.dispatchEvent(
+            new CustomEvent("utilora:tool-complete", {
+              detail: { toolId: tool.id, categoryId: tool.category },
+            }),
+          );
       } else if (outcome.state === "cancelled") {
         setStatusMessage("Execution cancelled. Your inputs are still here.");
       } else {
@@ -1104,6 +1125,7 @@ export function ToolWorkbench({
         );
       }
     } finally {
+      if (!finished) setResult(null);
       setBusy(false);
       abortRef.current = null;
       window.dispatchEvent(
@@ -1113,14 +1135,20 @@ export function ToolWorkbench({
   }
 
   useEffect(() => {
-    if (!sliderRunRef.current || !config.calculator?.finance) return;
-    sliderRunRef.current = false;
-    const timer = window.setTimeout(() => {
-      void run({ quiet: true });
-    }, 300);
+    if (!live || !hydrated || busy) return;
+    if (!sliderRunRef.current && !sampleRunRef.current) return;
+    const timer = window.setTimeout(
+      () => {
+        const sample = sampleRunRef.current;
+        sliderRunRef.current = sampleRunRef.current = false;
+        void run({ quiet: true, sample });
+      },
+      sampleRunRef.current ? 0 : 160,
+    );
     return () => window.clearTimeout(timer);
-    // A slider change is the only automatic run; typing stays explicit.
-  }, [inputs, config.calculator?.finance]);
+    // Runs by itself for the opening example, a slider and a loaded example.
+    // Typing stays explicit.
+  }, [inputs, live, hydrated, busy]);
 
   function downloadResult() {
     if (!result) return;
@@ -1723,6 +1751,11 @@ export function ToolWorkbench({
                 update(field.key, event.target.valueAsNumber);
               }}
               aria-label={`${field.label} slider`}
+              style={
+                {
+                  "--fill": `${Math.min(100, Math.max(0, ((Number(inputs[field.key]) - ui.min) / (ui.max - ui.min)) * 100 || 0))}%`,
+                } as CSSProperties
+              }
             />
           ) : null}
           {renderError(field.key)}
@@ -2092,6 +2125,9 @@ export function ToolWorkbench({
         <div className="tool-panel-head">
           <div>
             <h2 id={`${tool.id}-result-heading`}>{config.resultTitle}</h2>
+            {result?.sample && (
+              <p>This is the example. Change a value to see yours.</p>
+            )}
           </div>
           <span className="badge badge-accent">
             <ShieldCheck size={14} aria-hidden="true" />
@@ -2104,7 +2140,7 @@ export function ToolWorkbench({
               toolId={tool.id}
               category={tool.category}
               output={result.output}
-              inputs={inputs}
+              inputs={result.inputs}
               files={resultFiles}
               calculator={config.calculator}
             />
@@ -2112,14 +2148,17 @@ export function ToolWorkbench({
               <FinanceInsights
                 toolId={tool.id}
                 toolName={tool.name}
-                inputs={inputs}
+                sample={result.sample}
+                inputs={result.inputs}
                 output={asOutputRecord(result.output)}
                 outputs={config.calculator.outputs}
                 formula={config.calculator.formula}
                 assumptions={config.calculator.assumptions}
                 currency={
                   config.calculator.currencyField
-                    ? String(inputs[config.calculator.currencyField] ?? "USD")
+                    ? String(
+                        result.inputs[config.calculator.currencyField] ?? "USD",
+                      )
                     : "USD"
                 }
                 onLoadInputs={loadExample}

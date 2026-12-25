@@ -174,7 +174,7 @@ try {
   const list = await rpc("tools/list", {}, 2);
   // Remote MCP entries (tools + discovery); keep in sync with
   // apps/mcp-server/remote.test.ts when the registry grows.
-  assert.equal((await list.json()).result.tools.length, 861);
+  assert.equal((await list.json()).result.tools.length, 868);
   const result = await rpc(
     "tools/call",
     { name: "percentage_calculator", arguments: body },

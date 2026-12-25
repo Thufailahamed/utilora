@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight, BookOpen } from "lucide-react";
 import { Breadcrumbs, Callout, PageHeader } from "@/components/ui/primitives";
+import { AdSlot } from "@/components/ads/ad-slot";
 import { helpArticles } from "@/lib/site-content";
 
 export const metadata: Metadata = {
@@ -87,6 +88,7 @@ export default function HelpPage() {
           .
         </Callout>
       </div>
+      <AdSlot placement="article_end" pageType="docs" contentLength={1200} />
     </div>
   );
 }

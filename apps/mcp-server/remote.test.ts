@@ -44,7 +44,7 @@ it("initializes Streamable HTTP and delegates authorized execution to API", asyn
   const client = new Client({ name: "remote-test", version: "1.0.0" });
   try {
     await client.connect(transport);
-    expect((await client.listTools()).tools.length).toBe(864);
+    expect((await client.listTools()).tools.length).toBe(868);
     const discovery = await client.callTool({
       name: "search_templates",
       arguments: { query: "invoice" },

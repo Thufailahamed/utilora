@@ -12,6 +12,7 @@ import {
   PageHeader,
   SectionHeading,
 } from "@/components/ui/primitives";
+import { AdSlot } from "@/components/ads/ad-slot";
 import { WorkflowTabs } from "@/components/workflows/workflow-tabs";
 import { BUILT_IN_WORKFLOW_ID } from "@/lib/local-store";
 import { IMAGE_WORKFLOW_UI } from "@/lib/image-workflow-ui";
@@ -426,6 +427,7 @@ export default function WorkflowTemplatesPage() {
           </p>
         </div>
       </section>
+      <AdSlot placement="category_below_content" pageType="directory" />
     </div>
   );
 }

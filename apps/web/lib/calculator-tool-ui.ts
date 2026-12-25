@@ -23,6 +23,7 @@ const OPTION_LABELS: Record<string, Record<string, string>> = {
   },
   jurisdiction: {
     "us-federal-2025": "United States federal (2025)",
+    "us-federal-2026": "United States federal (2026)",
     custom: "Custom brackets",
   },
   compounding: {

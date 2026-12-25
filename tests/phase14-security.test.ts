@@ -164,7 +164,7 @@ describe("Phase 14 security regressions", () => {
 
   it("never advertises local-only tools on the remote API surface", () => {
     const remote = registry.filter((tool) => tool.platforms.includes("api"));
-    expect(remote).toHaveLength(843);
+    expect(remote).toHaveLength(847);
     for (const tool of remote) {
       expect(tool.platforms).toContain("remote-mcp");
       expect(tool.environments).toContain("worker");

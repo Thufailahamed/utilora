@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { AdSlot } from "@/components/ads/ad-slot";
 import { HomeArt } from "@/components/home/art";
 import { Breadcrumbs, PageHeader } from "@/components/ui/primitives";
 import { homeCollections } from "@/lib/home-data";
@@ -44,6 +45,7 @@ export default function Page() {
           </li>
         ))}
       </ul>
+      <AdSlot placement="category_below_content" pageType="collection" />
     </div>
   );
 }

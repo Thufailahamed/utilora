@@ -742,6 +742,89 @@ describe("Phase 13 rule-based placement engine", () => {
     expect(inferPageTypeFromPath("/settings")).toEqual({
       pageType: "settings",
     });
+    expect(inferPageTypeFromPath("/design")).toEqual({ pageType: "directory" });
+    expect(inferPageTypeFromPath("/design/icons")).toEqual({
+      pageType: "category",
+    });
+    expect(inferPageTypeFromPath("/design/collections/variable-fonts")).toEqual(
+      { pageType: "collection" },
+    );
+    expect(inferPageTypeFromPath("/home/calculators")).toEqual({
+      pageType: "calculator",
+    });
+    expect(inferPageTypeFromPath("/tech/gpus")).toEqual({
+      pageType: "category",
+    });
+    expect(inferPageTypeFromPath("/tech/guides/best-gpu")).toEqual({
+      pageType: "article",
+    });
+    expect(inferPageTypeFromPath("/tech/products/rtx-4090")).toEqual({
+      pageType: "directory",
+    });
+    expect(inferPageTypeFromPath("/deals")).toEqual({ pageType: "directory" });
+    expect(inferPageTypeFromPath("/deals/category/electronics")).toEqual({
+      pageType: "category",
+    });
+    expect(inferPageTypeFromPath("/deals/some-offer")).toEqual({
+      pageType: "article",
+    });
+    expect(inferPageTypeFromPath("/play")).toEqual({ pageType: "directory" });
+    expect(inferPageTypeFromPath("/play/chess")).toEqual({ pageType: "tool" });
+    expect(inferPageTypeFromPath("/gradients")).toEqual({
+      pageType: "directory",
+    });
+    expect(inferPageTypeFromPath("/templates/resume-basic")).toEqual({
+      pageType: "directory",
+    });
+    expect(inferPageTypeFromPath("/folders/studio")).toEqual({
+      pageType: "directory",
+    });
+    expect(inferPageTypeFromPath("/discover")).toEqual({
+      pageType: "directory",
+    });
+    expect(inferPageTypeFromPath("/opensource")).toEqual({
+      pageType: "directory",
+    });
+    expect(inferPageTypeFromPath("/agents/tools")).toEqual({
+      pageType: "docs",
+    });
+    expect(inferPageTypeFromPath("/workflows/run/image-web")).toEqual({
+      pageType: "tool",
+    });
+    expect(inferPageTypeFromPath("/converters/pairs/km-to-mi")).toEqual({
+      pageType: "converter",
+      categoryId: "converters",
+    });
+    expect(inferPageTypeFromPath("/about")).toEqual({ pageType: "article" });
+    expect(inferPageTypeFromPath("/faq")).toEqual({ pageType: "help" });
+    for (const excludedPath of [
+      "/design/favorites",
+      "/design/search",
+      "/home/search",
+      "/home/compare",
+      "/home/projects",
+      "/tech/saved",
+      "/tech/search",
+      "/tech/embed/rtx-4090",
+      "/deals/saved",
+      "/deals/search",
+      "/deals/profile",
+      "/deals/alerts",
+      "/deals/desk",
+      "/deals/submit",
+      "/deals/merchant",
+      "/play/favorites",
+      "/play/profile",
+      "/play/recent",
+      "/privacy",
+      "/privacy-choices",
+      "/cookies",
+      "/terms",
+    ]) {
+      expect(decideAdSlot(context({ pathname: excludedPath })).reason).toBe(
+        "page_excluded",
+      );
+    }
     const unit = createDefaultMonetizationConfig().units.tool_below_result!;
     expect(adsenseUnitAttributes(unit)["data-ad-slot"]).toBe("");
     expect(

@@ -11,6 +11,7 @@ import {
   Terminal,
 } from "lucide-react";
 import { registry } from "@utilora/tool-registry";
+import { AdSlot } from "@/components/ads/ad-slot";
 import { CodeBlock } from "@/components/ui/code-block";
 import {
   Badge,
@@ -370,6 +371,7 @@ export default function DevelopersPage() {
           ))}
         </div>
       </section>
+      <AdSlot placement="article_end" pageType="docs" contentLength={2000} />
     </div>
   );
 }

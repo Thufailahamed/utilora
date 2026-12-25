@@ -35,9 +35,9 @@ function taxFields(grossDefault: number): CalculatorField[] {
       key: "jurisdiction",
       label: "Tax jurisdiction",
       kind: "select",
-      default: "us-federal-2025",
+      default: "us-federal-2026",
       options: [...TAX_JURISDICTIONS.map((item) => item.id), "custom"],
-      hint: "US federal 2025 is sourced and versioned; Custom uses your brackets.",
+      hint: "US federal 2025 and 2026 are sourced and versioned; Custom uses your brackets.",
     },
     {
       key: "filingStatus",
@@ -327,7 +327,7 @@ export const financeSalarySpecs = [
         TAX_DISCLAIMER,
       ],
       source:
-        "IRS Rev. Proc. 2024-40, IRS Publication 17 (2025), IRB 2025-45 and SSA 2025 COLA data",
+        "IRS Rev. Proc. 2025-32 and IRS self-employment tax guidance (2026); IRS Rev. Proc. 2024-40, Publication 17, IRB 2025-45 and SSA 2025 COLA data (2025)",
     },
     fields: taxFields(85000),
     outputs: [
@@ -586,7 +586,7 @@ export const financeSalarySpecs = [
         TAX_DISCLAIMER,
       ],
       source:
-        "IRS Rev. Proc. 2024-40, IRS Publication 17 (2025), IRB 2025-45 and SSA 2025 COLA data",
+        "IRS Rev. Proc. 2025-32 and IRS self-employment tax guidance (2026); IRS Rev. Proc. 2024-40, Publication 17, IRB 2025-45 and SSA 2025 COLA data (2025)",
     },
     fields: taxFields(75000),
     outputs: [

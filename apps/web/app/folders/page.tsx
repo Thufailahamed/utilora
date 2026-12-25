@@ -4,6 +4,7 @@ import {
   FOLDERS,
 } from "@utilora/tool-registry/folders";
 import { Breadcrumbs } from "@/components/ui/primitives";
+import { AdSlot } from "@/components/ads/ad-slot";
 import { FolderShelf } from "@/components/folders/shelf";
 import { FolderGallery } from "@/components/folders/gallery";
 import { ApplyGuide } from "@/components/folders/guide";
@@ -52,6 +53,7 @@ export default function Page() {
       <DesignSky control={false} />
       <FolderGallery collections={FOLDER_COLLECTIONS} />
       <ApplyGuide />
+      <AdSlot placement="category_below_content" pageType="directory" />
       <DesignTiles />
     </div>
   );

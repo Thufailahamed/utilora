@@ -3305,7 +3305,7 @@
     "problem": "Estimate take-home pay using a versioned tax jurisdiction, pre-tax deductions and FICA where supported.",
     "demoInput": {
       "currency": "USD",
-      "jurisdiction": "us-federal-2025",
+      "jurisdiction": "us-federal-2026",
       "filingStatus": "single",
       "grossIncome": 85000,
       "preTaxDeductions": 0,
@@ -3315,33 +3315,33 @@
       "customStandardDeduction": 15000
     },
     "expectedResult": {
-      "jurisdictionName": "United States federal, tax year 2025",
-      "taxYear": "2025",
+      "jurisdictionName": "United States federal, tax year 2026",
+      "taxYear": "2026",
       "grossIncome": 85000,
-      "deduction": 15750,
-      "taxableIncome": 69250,
-      "incomeTax": 10149,
+      "deduction": 16100,
+      "taxableIncome": 68900,
+      "incomeTax": 9870,
       "socialSecurity": 5270,
       "medicare": 1232.5,
-      "totalTax": 16651.5,
-      "netAnnual": 68348.5,
-      "netMonthly": 5695.71,
-      "netBiweekly": 2628.79,
+      "totalTax": 16372.5,
+      "netAnnual": 68627.5,
+      "netMonthly": 5718.96,
+      "netBiweekly": 2639.52,
       "marginalRatePct": 22,
-      "effectiveRatePct": 19.59,
+      "effectiveRatePct": 19.261764705882353,
       "bracketBreakdown": [
-        "10% on 11925.00 = 1192.50",
-        "12% on 36550.00 = 4386.00",
-        "22% on 20775.00 = 4570.50"
+        "10% on 12400.00 = 1240.00",
+        "12% on 38000.00 = 4560.00",
+        "22% on 18500.00 = 4070.00"
       ]
     },
     "primaryOutput": {
       "key": "jurisdictionName",
       "label": "Jurisdiction",
-      "value": "United States federal, tax year 2025"
+      "value": "United States federal, tax year 2026"
     },
-    "exampleSummary": "currency USD, jurisdiction us-federal-2025, filingStatus single",
-    "videoHook": "Gross-to-Net Salary Calculator: currency USD, jurisdiction us-federal-2025, filingStatus single → Jurisdiction United States federal, tax year 2025",
+    "exampleSummary": "currency USD, jurisdiction us-federal-2026, filingStatus single",
+    "videoHook": "Gross-to-Net Salary Calculator: currency USD, jurisdiction us-federal-2026, filingStatus single → Jurisdiction United States federal, tax year 2026",
     "tutorialTitle": "Gross-to-Net Salary Calculator: worked example",
     "socialCaption": "Gross-to-Net Salary Calculator runs locally at utilora.com/finance/gross-to-net-salary. Hypothetical example, not financial advice.",
     "visualization": {
@@ -3474,7 +3474,7 @@
     "problem": "Estimate progressive income tax and statutory contributions for a supported jurisdiction or your own brackets.",
     "demoInput": {
       "currency": "USD",
-      "jurisdiction": "us-federal-2025",
+      "jurisdiction": "us-federal-2026",
       "filingStatus": "single",
       "grossIncome": 75000,
       "preTaxDeductions": 0,
@@ -3484,29 +3484,29 @@
       "customStandardDeduction": 15000
     },
     "expectedResult": {
-      "jurisdictionName": "United States federal, tax year 2025",
-      "taxYear": "2025",
-      "taxableIncome": 59250,
-      "incomeTax": 7949,
+      "jurisdictionName": "United States federal, tax year 2026",
+      "taxYear": "2026",
+      "taxableIncome": 58900,
+      "incomeTax": 7670,
       "socialSecurity": 4650,
       "medicare": 1087.5,
-      "totalTax": 13686.5,
-      "netAnnual": 61313.5,
+      "totalTax": 13407.5,
+      "netAnnual": 61592.5,
       "marginalRatePct": 22,
-      "effectiveRatePct": 18.248666666666665,
+      "effectiveRatePct": 17.876666666666665,
       "bracketBreakdown": [
-        "10% on 11925.00 = 1192.50",
-        "12% on 36550.00 = 4386.00",
-        "22% on 10775.00 = 2370.50"
+        "10% on 12400.00 = 1240.00",
+        "12% on 38000.00 = 4560.00",
+        "22% on 8500.00 = 1870.00"
       ]
     },
     "primaryOutput": {
       "key": "jurisdictionName",
       "label": "Jurisdiction",
-      "value": "United States federal, tax year 2025"
+      "value": "United States federal, tax year 2026"
     },
-    "exampleSummary": "currency USD, jurisdiction us-federal-2025, filingStatus single",
-    "videoHook": "Income Tax Calculator: currency USD, jurisdiction us-federal-2025, filingStatus single → Jurisdiction United States federal, tax year 2025",
+    "exampleSummary": "currency USD, jurisdiction us-federal-2026, filingStatus single",
+    "videoHook": "Income Tax Calculator: currency USD, jurisdiction us-federal-2026, filingStatus single → Jurisdiction United States federal, tax year 2026",
     "tutorialTitle": "Income Tax Calculator: worked example",
     "socialCaption": "Income Tax Calculator runs locally at utilora.com/finance/income-tax. Hypothetical example, not financial advice.",
     "visualization": {
@@ -4541,6 +4541,251 @@
     "visualization": {
       "type": "metric",
       "key": "equivalentSalary"
+    },
+    "disclosure": "Hypothetical example with user-supplied assumptions. Returns are not guaranteed; loans, tax and business results are estimates."
+  },
+  {
+    "id": "freelance_tax",
+    "capabilityId": "I1",
+    "group": "I",
+    "groupName": "Freelance, solar, insurance and software",
+    "name": "Freelance Tax Calculator",
+    "url": "/finance/freelance-tax",
+    "canonicalUrl": "https://utilora.com/finance/freelance-tax",
+    "question": "How does freelance tax calculator work with a realistic example?",
+    "problem": "Estimate US self-employment tax, federal income tax on freelance profit and the amount to set aside each quarter.",
+    "demoInput": {
+      "currency": "USD",
+      "jurisdiction": "us-federal-2026",
+      "filingStatus": "single",
+      "revenue": 90000,
+      "expenses": 10000,
+      "w2Wages": 0,
+      "preTaxDeductions": 0,
+      "itemizedDeductions": 0,
+      "stateTaxRatePct": 0,
+      "paymentsMade": 0
+    },
+    "expectedResult": {
+      "netProfit": 80000,
+      "selfEmploymentTax": 11303.64,
+      "halfSeDeduction": 5651.82,
+      "taxableIncome": 58248.18,
+      "incomeTax": 7526.6,
+      "stateTax": 0,
+      "totalTax": 18830.24,
+      "quarterlyPayment": 4707.56,
+      "remainingDue": 18830.24,
+      "takeHome": 61169.76,
+      "setAsidePct": 23.537799500000002,
+      "marginalRatePct": 22,
+      "source": "IRS Revenue Procedure 2025-32 (brackets and standard deduction); IRS self-employment tax guidance (2026 Social Security wage base and Medicare thresholds)."
+    },
+    "primaryOutput": {
+      "key": "quarterlyPayment",
+      "label": "Each quarterly payment",
+      "value": 4707.56
+    },
+    "exampleSummary": "currency USD, jurisdiction us-federal-2026, filingStatus single",
+    "videoHook": "Freelance Tax Calculator: currency USD, jurisdiction us-federal-2026, filingStatus single → Each quarterly payment 4707.56",
+    "tutorialTitle": "Freelance Tax Calculator: worked example",
+    "socialCaption": "Freelance Tax Calculator runs locally at utilora.com/finance/freelance-tax. Hypothetical example, not financial advice.",
+    "visualization": {
+      "type": "metric",
+      "key": "quarterlyPayment"
+    },
+    "disclosure": "Hypothetical example with user-supplied assumptions. Returns are not guaranteed; loans, tax and business results are estimates."
+  },
+  {
+    "id": "solar_panel_roi",
+    "capabilityId": "I2",
+    "group": "I",
+    "groupName": "Freelance, solar, insurance and software",
+    "name": "Solar Panel ROI Calculator",
+    "url": "/finance/solar-panel-roi",
+    "canonicalUrl": "https://utilora.com/finance/solar-panel-roi",
+    "question": "How does solar panel roi calculator work with a realistic example?",
+    "problem": "Work out the payback, return on investment and net present value of a solar panel system from your own quote.",
+    "demoInput": {
+      "currency": "USD",
+      "systemCost": 18000,
+      "incentives": 0,
+      "annualProductionKwh": 9000,
+      "selfUsePct": 60,
+      "electricityPrice": 0.18,
+      "exportPrice": 0.06,
+      "priceIncreasePct": 3,
+      "degradationPct": 0.5,
+      "annualMaintenance": 150,
+      "years": 25,
+      "discountRatePct": 5
+    },
+    "expectedResult": {
+      "netCost": 18000,
+      "firstYearSavings": 1038,
+      "lifetimeSavings": 34475,
+      "netProfit": 16475,
+      "roiPct": 91.52779944201478,
+      "npv": 356.56,
+      "payback": "14.8 years",
+      "cumulativeSeries": [
+        -16962, -15900.93, -14816.17, -13707.12, -12573.13, -11413.55,
+        -10227.72, -9014.94, -7774.53, -6505.76, -5207.9, -3880.19, -2521.86,
+        -1132.12, 289.84, 1744.85, 3233.77, 4757.46, 6316.83, 7912.78, 9546.25,
+        11218.22, 12929.65, 14681.57, 16475
+      ],
+      "labels": [
+        "Year 1",
+        "Year 2",
+        "Year 3",
+        "Year 4",
+        "Year 5",
+        "Year 6",
+        "Year 7",
+        "Year 8",
+        "Year 9",
+        "Year 10",
+        "Year 11",
+        "Year 12",
+        "Year 13",
+        "Year 14",
+        "Year 15",
+        "Year 16",
+        "Year 17",
+        "Year 18",
+        "Year 19",
+        "Year 20",
+        "Year 21",
+        "Year 22",
+        "Year 23",
+        "Year 24",
+        "Year 25"
+      ]
+    },
+    "primaryOutput": {
+      "key": "payback",
+      "label": "Payback time",
+      "value": "14.8 years"
+    },
+    "exampleSummary": "currency USD, systemCost 18000, incentives 0",
+    "videoHook": "Solar Panel ROI Calculator: currency USD, systemCost 18000, incentives 0 → Payback time 14.8 years",
+    "tutorialTitle": "Solar Panel ROI Calculator: worked example",
+    "socialCaption": "Solar Panel ROI Calculator runs locally at utilora.com/finance/solar-panel-roi. Hypothetical example, not financial advice.",
+    "visualization": {
+      "type": "series",
+      "series": ["cumulativeSeries", "labels"]
+    },
+    "disclosure": "Hypothetical example with user-supplied assumptions. Returns are not guaranteed; loans, tax and business results are estimates."
+  },
+  {
+    "id": "car_insurance_comparison",
+    "capabilityId": "I3",
+    "group": "I",
+    "groupName": "Freelance, solar, insurance and software",
+    "name": "Car Insurance Quote Comparison Calculator",
+    "url": "/finance/car-insurance-comparison",
+    "canonicalUrl": "https://utilora.com/finance/car-insurance-comparison",
+    "question": "How does car insurance quote comparison calculator work with a realistic example?",
+    "problem": "Compare car insurance quotes you already have by premium, deductible, fees and the chance of a claim.",
+    "demoInput": {
+      "currency": "USD",
+      "premiumA": 1500,
+      "deductibleA": 500,
+      "feesA": 0,
+      "premiumB": 1250,
+      "deductibleB": 1500,
+      "feesB": 0,
+      "premiumC": 0,
+      "deductibleC": 0,
+      "feesC": 0,
+      "claimChancePct": 10,
+      "claimAmount": 4000
+    },
+    "expectedResult": {
+      "cheapest": "Quote B",
+      "expectedSaving": 150,
+      "breakEven": "Quote B and Quote A cost the same at a 25.0% yearly claim chance.",
+      "comparison": [
+        "Quote A: 1550.00 expected, 2000.00 in a year with a claim",
+        "Quote B: 1400.00 expected, 2750.00 in a year with a claim"
+      ],
+      "expectedCosts": [1550, 1400],
+      "labels": ["Quote A", "Quote B"]
+    },
+    "primaryOutput": {
+      "key": "cheapest",
+      "label": "Lowest expected cost",
+      "value": "Quote B"
+    },
+    "exampleSummary": "currency USD, premiumA 1500, deductibleA 500",
+    "videoHook": "Car Insurance Quote Comparison Calculator: currency USD, premiumA 1500, deductibleA 500 → Lowest expected cost Quote B",
+    "tutorialTitle": "Car Insurance Quote Comparison Calculator: worked example",
+    "socialCaption": "Car Insurance Quote Comparison Calculator runs locally at utilora.com/finance/car-insurance-comparison. Hypothetical example, not financial advice.",
+    "visualization": {
+      "type": "series",
+      "series": ["expectedCosts", "labels"]
+    },
+    "disclosure": "Hypothetical example with user-supplied assumptions. Returns are not guaranteed; loans, tax and business results are estimates."
+  },
+  {
+    "id": "saas_pricing_comparison",
+    "capabilityId": "I4",
+    "group": "I",
+    "groupName": "Freelance, solar, insurance and software",
+    "name": "SaaS Pricing Comparison Calculator",
+    "url": "/finance/saas-pricing-comparison",
+    "canonicalUrl": "https://utilora.com/finance/saas-pricing-comparison",
+    "question": "How does saas pricing comparison calculator work with a realistic example?",
+    "problem": "Compare the total cost of up to three software plans by team size, term, discounts and setup fees.",
+    "demoInput": {
+      "currency": "USD",
+      "seats": 12,
+      "months": 12,
+      "baseA": 0,
+      "seatA": 15,
+      "includedA": 0,
+      "discountA": 0,
+      "setupA": 0,
+      "baseB": 99,
+      "seatB": 8,
+      "includedB": 5,
+      "discountB": 0,
+      "setupB": 0,
+      "includePlanC": true,
+      "baseC": 299,
+      "seatC": 0,
+      "includedC": 0,
+      "discountC": 0,
+      "setupC": 0
+    },
+    "expectedResult": {
+      "cheapest": "Plan B",
+      "saving": 1728,
+      "comparison": [
+        "Plan A: 2160.00 total, 15.00 per seat per month",
+        "Plan B: 1860.00 total, 12.92 per seat per month",
+        "Plan C: 3588.00 total, 24.92 per seat per month"
+      ],
+      "bands": [
+        "1–8 seats: Plan A",
+        "9–30 seats: Plan B",
+        "31–500 seats: Plan C"
+      ],
+      "totals": [2160, 1860, 3588],
+      "labels": ["Plan A", "Plan B", "Plan C"]
+    },
+    "primaryOutput": {
+      "key": "cheapest",
+      "label": "Cheapest plan",
+      "value": "Plan B"
+    },
+    "exampleSummary": "currency USD, seats 12, months 12",
+    "videoHook": "SaaS Pricing Comparison Calculator: currency USD, seats 12, months 12 → Cheapest plan Plan B",
+    "tutorialTitle": "SaaS Pricing Comparison Calculator: worked example",
+    "socialCaption": "SaaS Pricing Comparison Calculator runs locally at utilora.com/finance/saas-pricing-comparison. Hypothetical example, not financial advice.",
+    "visualization": {
+      "type": "series",
+      "series": ["totals", "labels"]
     },
     "disclosure": "Hypothetical example with user-supplied assumptions. Returns are not guaranteed; loans, tax and business results are estimates."
   }

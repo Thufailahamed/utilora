@@ -8,6 +8,7 @@ import {
   getCapability,
 } from "@utilora/calculator-engine/conversion";
 import { Breadcrumbs, SectionHeading } from "@/components/ui/primitives";
+import { AdSlot } from "@/components/ads/ad-slot";
 import { ConverterWorkspace } from "@/components/tool/converter-workspace";
 import { getToolUi } from "@/lib/tool-ui";
 import type { ClientTool } from "@/lib/client-tool";
@@ -174,6 +175,12 @@ export default async function ConverterPairPage({
           description="The conversion registry stores exact rational factors where the definition is exact, and labels approximate or context-dependent values."
         />
       </div>
+      <AdSlot
+        placement="tool_below_result"
+        pageType="converter"
+        categoryId="converters"
+        contentLength={1200}
+      />
     </div>
   );
 }

@@ -260,7 +260,7 @@ export default async function Page(props: Props) {
       <p className="dsn-note">
         Wrong credit or licence? <Link href="/home/sources">Tell us</Link>.
       </p>
-      <AdSlot placement="category_infeed" pageType="directory" />
+      <AdSlot placement="category_below_content" pageType="directory" />
     </div>
   );
 }

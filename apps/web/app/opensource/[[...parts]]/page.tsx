@@ -108,7 +108,7 @@ export default async function Page({ params }: Props) {
         </Directory>
       )}
       {!r && page === "home" && (
-        <AdSlot placement="category_infeed" pageType="directory" />
+        <AdSlot placement="category_below_content" pageType="directory" />
       )}
     </div>
   );

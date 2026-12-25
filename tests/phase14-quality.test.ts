@@ -60,7 +60,7 @@ describe("Phase 14 registry test matrix artifact", () => {
       });
     }
     expect(matrix.summary.testTotals.deterministicRepeat).toEqual({
-      pass: 626,
+      pass: 630,
       fail: 0,
     });
   });

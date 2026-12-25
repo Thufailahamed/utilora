@@ -371,6 +371,32 @@ export const IMMUTABLE_EXCLUDED_PATTERNS: string[] = [
   "/favorites",
   "/recent",
   "/feedback",
+  "/privacy",
+  "/privacy-choices",
+  "/cookies",
+  "/terms",
+  "/security",
+  "/accessibility",
+  "/contact",
+  "/design/favorites",
+  "/design/search",
+  "/home/search",
+  "/home/compare",
+  "/home/projects",
+  "/tech/saved",
+  "/tech/search",
+  "/tech/embed",
+  "/tech/embed/*",
+  "/deals/saved",
+  "/deals/search",
+  "/deals/profile",
+  "/deals/alerts",
+  "/deals/desk",
+  "/deals/submit",
+  "/deals/merchant",
+  "/play/favorites",
+  "/play/profile",
+  "/play/recent",
   "/developers/playground",
   "/developers/dashboard",
   "/developers/api-keys",
@@ -495,9 +521,36 @@ const FIRST_SEGMENT_PAGE_TYPES: Record<string, PageType> = {
   topics: "subcategory",
   collections: "collection",
   explore: "directory",
+  discover: "directory",
+  opensource: "directory",
+  gradients: "directory",
+  templates: "directory",
+  folders: "directory",
+  design: "directory",
+  home: "directory",
+  tech: "directory",
+  deals: "directory",
+  play: "directory",
+  workflows: "directory",
+  agents: "docs",
   blog: "article",
   help: "help",
   developers: "docs",
+  about: "article",
+  changelog: "article",
+  faq: "help",
+  mobile: "article",
+  roadmap: "article",
+  status: "docs",
+  "compress-image-to-100kb": "image-tool",
+  "compress-pdf-to-100kb": "pdf-tool",
+  "compress-pdf-to-200kb": "pdf-tool",
+  "heic-to-jpg": "image-tool",
+  "jpg-to-png": "image-tool",
+  "remove-image-background": "image-tool",
+  "monthly-loan-payment-calculator": "finance-tool",
+  "mortgage-payment-calculator": "finance-tool",
+  "wifi-qr-code-generator": "generator-tool",
   workspace: "workspace",
   settings: "settings",
   account: "account",
@@ -515,12 +568,117 @@ export function inferPageTypeFromPath(pathname: string): PathInference {
   if (clean === "/") return { pageType: "home" };
   const segments = clean.split("/").filter(Boolean);
   const first = segments[0] ?? "";
+  const second = segments[1] ?? "";
   if (first === "blog")
     return { pageType: segments.length === 1 ? "blog" : "article" };
   if (first === "collections" && segments.length === 1)
     return { pageType: "collection" };
   if (first === "tools" && segments.length === 1)
     return { pageType: "directory" };
+  if (first === "converters" && second === "pairs")
+    return { pageType: "converter", categoryId: "converters" };
+  if (first === "workflows") {
+    if (second === "run") return { pageType: "tool" };
+    return { pageType: "directory" };
+  }
+  if (first === "design") {
+    if (second === "collections") return { pageType: "collection" };
+    return { pageType: segments.length === 2 ? "category" : "directory" };
+  }
+  if (first === "home") {
+    if (second === "collections") return { pageType: "collection" };
+    if (second === "calculators") return { pageType: "calculator" };
+    return { pageType: segments.length === 2 ? "category" : "directory" };
+  }
+  if (first === "gradients") {
+    if (second === "collections") return { pageType: "collection" };
+    return { pageType: "directory" };
+  }
+  if (first === "tech") {
+    if (
+      second === "guides" ||
+      second === "glossary" ||
+      second === "compare" ||
+      second === "best"
+    )
+      return { pageType: segments.length > 2 ? "article" : "directory" };
+    if (second === "about") return { pageType: "docs" };
+    if (
+      segments.length === 2 &&
+      ![
+        "ai-hardware",
+        "ai-models",
+        "benchmarks",
+        "brands",
+        "compare",
+        "compatibility",
+        "deals",
+        "embed",
+        "finder",
+        "games",
+        "glossary",
+        "guides",
+        "pc-builder",
+        "products",
+        "rankings",
+        "saved",
+        "search",
+        "tools",
+      ].includes(second)
+    )
+      return { pageType: "category" };
+    return { pageType: "directory" };
+  }
+  if (first === "deals") {
+    if (second === "category") return { pageType: "category" };
+    if (second === "collection" || second === "collections")
+      return { pageType: "collection" };
+    if (second === "guides")
+      return { pageType: segments.length > 2 ? "article" : "directory" };
+    if (second === "how-it-works") return { pageType: "docs" };
+    if (
+      segments.length === 2 &&
+      ![
+        "alerts",
+        "browse",
+        "collections",
+        "countries",
+        "desk",
+        "free",
+        "guides",
+        "how-it-works",
+        "merchant",
+        "newsletter",
+        "pc-games",
+        "profile",
+        "saved",
+        "search",
+        "stores",
+        "submit",
+      ].includes(second)
+    )
+      return { pageType: "article" };
+    return { pageType: "directory" };
+  }
+  if (first === "play") {
+    if (second === "category") return { pageType: "category" };
+    if (second === "collection") return { pageType: "collection" };
+    if (second === "credits" || second === "licensing" || second === "policies")
+      return { pageType: "docs" };
+    if (
+      segments.length === 2 &&
+      ![
+        "daily",
+        "favorites",
+        "games",
+        "leaderboards",
+        "profile",
+        "recent",
+      ].includes(second)
+    )
+      return { pageType: "tool" };
+    return { pageType: "directory" };
+  }
   if (
     [
       "calculators",
@@ -548,7 +706,7 @@ export function inferPageTypeFromPath(pathname: string): PathInference {
   if (first === "topics") return { pageType: "subcategory" };
   if (first === "help")
     return { pageType: segments.length > 1 ? "help" : "docs" };
-  if (first === "developers") return { pageType: "docs" };
+  if (first === "developers" || first === "agents") return { pageType: "docs" };
   return { pageType: FIRST_SEGMENT_PAGE_TYPES[first] ?? "other" };
 }
 

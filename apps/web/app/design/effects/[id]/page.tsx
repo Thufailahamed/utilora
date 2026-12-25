@@ -255,7 +255,7 @@ export default async function Page(props: Props) {
           </li>
         ))}
       </ul>
-      <AdSlot placement="category_infeed" pageType="directory" />
+      <AdSlot placement="category_below_content" pageType="directory" />
     </div>
   );
 }

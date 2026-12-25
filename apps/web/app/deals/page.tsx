@@ -184,10 +184,7 @@ export default async function DealsHome({
         <div key={s.id}>
           <Block section={s} covers={covers} />
           {i === 2 && (
-            <AdSlot
-              placement="homepage_between_sections"
-              pageType="directory"
-            />
+            <AdSlot placement="category_infeed" pageType="directory" />
           )}
         </div>
       ))}

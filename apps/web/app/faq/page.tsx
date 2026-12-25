@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import { AdSlot } from "@/components/ads/ad-slot";
 import { Breadcrumbs, Callout, PageHeader } from "@/components/ui/primitives";
 import { faqItems } from "@/lib/site-content";
 
@@ -69,6 +70,7 @@ export default function FaqPage() {
           .
         </Callout>
       </div>
+      <AdSlot placement="article_end" pageType="help" contentLength={1500} />
     </div>
   );
 }

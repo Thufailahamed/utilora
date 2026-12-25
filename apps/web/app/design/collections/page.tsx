@@ -1,5 +1,6 @@
 import type { CSSProperties } from "react";
 import Link from "next/link";
+import { AdSlot } from "@/components/ads/ad-slot";
 import { ListedArt } from "@/components/design/art";
 import { DesignSky, DesignTiles } from "@/components/design/home-motion";
 import { WeightText } from "@/components/home/weight-text";
@@ -144,6 +145,7 @@ export default async function Page() {
           </ul>
         </section>
       ))}
+      <AdSlot placement="category_below_content" pageType="collection" />
       <DesignTiles />
     </div>
   );

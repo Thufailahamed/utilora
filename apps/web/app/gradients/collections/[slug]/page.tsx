@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { COLLECTIONS, inCollection } from "@utilora/tool-registry/gradients";
 import { Breadcrumbs, PageHeader } from "@/components/ui/primitives";
+import { AdSlot } from "@/components/ads/ad-slot";
 import { GradientArt } from "@/components/gradients/art";
 import { gradients } from "@/lib/gradient-data";
 import "../../gradients.css";
@@ -60,6 +61,7 @@ export default async function Page({ params }: Props) {
           </li>
         ))}
       </ul>
+      <AdSlot placement="category_below_content" pageType="collection" />
     </div>
   );
 }

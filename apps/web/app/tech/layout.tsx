@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { AdSlot } from "@/components/ads/ad-slot";
 import { TechLight } from "@/components/tech/look";
 import { CompareTray, TechNav } from "@/components/tech/nav";
 import "../gradients/gradients.css";
@@ -15,6 +16,16 @@ export default function TechLayout({
       <TechLight />
       <TechNav />
       {children}
+      <AdSlot
+        placement="category_below_content"
+        contentLength={1200}
+        className="ad-slot-section"
+      />
+      <AdSlot
+        placement="article_end"
+        contentLength={1200}
+        className="ad-slot-section"
+      />
       <CompareTray />
       <nav className="tc-end" aria-label="About Tech">
         <Link href="/tech/about/data-sources">Data sources</Link>

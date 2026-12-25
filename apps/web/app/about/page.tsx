@@ -11,6 +11,7 @@ import {
   Workflow,
 } from "lucide-react";
 import { productCategories, registry } from "@utilora/tool-registry";
+import { AdSlot } from "@/components/ads/ad-slot";
 import {
   Badge,
   Breadcrumbs,
@@ -223,6 +224,7 @@ export default function AboutPage() {
           </Callout>
         </div>
       </section>
+      <AdSlot placement="article_end" pageType="article" contentLength={1500} />
     </div>
   );
 }

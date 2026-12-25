@@ -7,6 +7,7 @@ import { financeStockSpecs } from "../groups/finance-stocks.ts";
 import { financeSalarySpecs } from "../groups/finance-salary.ts";
 import { financeBusinessSpecs } from "../groups/finance-business.ts";
 import { financePersonalSpecs } from "../groups/finance-personal.ts";
+import { financeDecisionSpecs } from "../groups/finance-decisions.ts";
 
 export type FinanceGroup = {
   id: string;
@@ -18,8 +19,8 @@ export type FinanceGroup = {
 };
 
 /**
- * The 100-capability Finance catalog, in the same A–H order as the product
- * brief. The category lives in one place so the website, registry, API, MCP,
+ * The Finance catalog: the 100 capabilities of the product brief (A–H) and
+ * the decision calculators added in group I. The category lives in one place so the website, registry, API, MCP,
  * SDK and CLI cannot drift.
  */
 export const FINANCE_GROUPS: readonly FinanceGroup[] = [
@@ -95,6 +96,15 @@ export const FINANCE_GROUPS: readonly FinanceGroup[] = [
     expectedCount: 10,
     specs: financePersonalSpecs,
   },
+  {
+    id: "I",
+    name: "Freelance, solar, insurance and software",
+    shortName: "Decisions",
+    description:
+      "Freelance tax, solar return, insurance quote and software plan comparisons.",
+    expectedCount: 4,
+    specs: financeDecisionSpecs,
+  },
 ];
 
 export const FINANCE_SPECS: readonly CalculatorSpec[] = FINANCE_GROUPS.flatMap(
@@ -154,9 +164,9 @@ export function assertFinanceCatalog(): number {
       slugs.add(spec.slug);
     }
   }
-  if (FINANCE_SPECS.length !== 100)
+  if (FINANCE_SPECS.length !== 104)
     throw new Error(
-      `Finance catalog has ${FINANCE_SPECS.length} capabilities; expected 100.`,
+      `Finance catalog has ${FINANCE_SPECS.length} capabilities; expected 104.`,
     );
   return FINANCE_SPECS.length;
 }

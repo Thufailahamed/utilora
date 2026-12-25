@@ -1,5 +1,17 @@
 /* Hero and card board. Sizes follow --u, one unit of a 1440px-wide frame. */
 .hm {
+  --u: clamp(0.62px, calc(100vw / 1440), 1.3px);
+  --hm-blue: #425bff;
+  --hm-night: #171716;
+  --hm-spring: cubic-bezier(0.34, 1.4, 0.64, 1);
+  --hm-out: cubic-bezier(0.2, 0.9, 0.2, 1);
+}
+@media (max-width: 860px) {
+  .hm {
+    --u: clamp(0.8px, calc(100vw / 430), 1.5px);
+  }
+}
+.hm {
   --hm-violet: #8656f5;
   --hm-sky: #8cc6ff;
   --hm-yellow: #ffc62e;

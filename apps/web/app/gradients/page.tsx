@@ -119,7 +119,7 @@ export default function Page() {
         </ul>
       </nav>
       <DesignTiles />
-      <AdSlot placement="category_infeed" pageType="directory" />
+      <AdSlot placement="category_below_content" pageType="directory" />
     </div>
   );
 }

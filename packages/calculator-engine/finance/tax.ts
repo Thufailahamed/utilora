@@ -115,6 +115,80 @@ export const TAX_JURISDICTIONS: TaxJurisdiction[] = [
       },
     },
   },
+  {
+    id: "us-federal-2026",
+    name: "United States federal, tax year 2026",
+    country: "United States",
+    taxYear: 2026,
+    effectiveDate: "2026-01-01",
+    verifiedAt: "2026-12-25",
+    source:
+      "IRS Revenue Procedure 2025-32 (brackets and standard deduction); IRS self-employment tax guidance (2026 Social Security wage base and Medicare thresholds).",
+    supportedDeductions: [
+      "Pre-tax deductions (for example traditional retirement contributions)",
+      "Standard deduction or user-entered itemized deductions",
+    ],
+    assumptions: [
+      "Federal income tax and employee FICA only: no state or local tax, credits, dependents or alternative minimum tax.",
+      "Pre-tax deductions reduce income tax but not Social Security or Medicare wages.",
+      "The additional 0.9% Medicare tax threshold is based on filing status.",
+    ],
+    standardDeduction: {
+      single: 16_100,
+      married_jointly: 32_200,
+      married_separately: 16_100,
+      head_of_household: 24_150,
+    },
+    brackets: {
+      single: [
+        { upTo: 12_400, ratePct: 10 },
+        { upTo: 50_400, ratePct: 12 },
+        { upTo: 105_700, ratePct: 22 },
+        { upTo: 201_775, ratePct: 24 },
+        { upTo: 256_225, ratePct: 32 },
+        { upTo: 640_600, ratePct: 35 },
+        { upTo: null, ratePct: 37 },
+      ],
+      married_jointly: [
+        { upTo: 24_800, ratePct: 10 },
+        { upTo: 100_800, ratePct: 12 },
+        { upTo: 211_400, ratePct: 22 },
+        { upTo: 403_550, ratePct: 24 },
+        { upTo: 512_450, ratePct: 32 },
+        { upTo: 768_700, ratePct: 35 },
+        { upTo: null, ratePct: 37 },
+      ],
+      married_separately: [
+        { upTo: 12_400, ratePct: 10 },
+        { upTo: 50_400, ratePct: 12 },
+        { upTo: 105_700, ratePct: 22 },
+        { upTo: 201_775, ratePct: 24 },
+        { upTo: 256_225, ratePct: 32 },
+        { upTo: 384_350, ratePct: 35 },
+        { upTo: null, ratePct: 37 },
+      ],
+      head_of_household: [
+        { upTo: 17_700, ratePct: 10 },
+        { upTo: 67_450, ratePct: 12 },
+        { upTo: 105_700, ratePct: 22 },
+        { upTo: 201_750, ratePct: 24 },
+        { upTo: 256_200, ratePct: 32 },
+        { upTo: 640_600, ratePct: 35 },
+        { upTo: null, ratePct: 37 },
+      ],
+    },
+    socialSecurity: { ratePct: 6.2, wageBase: 184_500 },
+    medicare: {
+      ratePct: 1.45,
+      additionalRatePct: 0.9,
+      additionalThreshold: {
+        single: 200_000,
+        married_jointly: 250_000,
+        married_separately: 125_000,
+        head_of_household: 200_000,
+      },
+    },
+  },
 ];
 
 export function getTaxJurisdiction(id: string): TaxJurisdiction | undefined {

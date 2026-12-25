@@ -111,7 +111,7 @@ export default function Page() {
       <p className="dsn-note">
         <Link href="/home/sources">Sources, licences and takedowns</Link>
       </p>
-      <AdSlot placement="category_infeed" pageType="directory" />
+      <AdSlot placement="category_below_content" pageType="directory" />
     </div>
   );
 }

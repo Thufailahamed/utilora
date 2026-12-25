@@ -51,14 +51,14 @@ function run(id: string, input: Record<string, unknown>) {
 }
 
 describe("Phase 10 finance catalog", () => {
-  it("publishes exactly 100 capabilities across the eight requested groups", () => {
+  it("publishes exactly 104 capabilities across nine groups", () => {
     expect(() => assertFinanceCatalog()).not.toThrow();
-    expect(FINANCE_SPECS).toHaveLength(100);
-    expect(FINANCE_CAPABILITIES).toHaveLength(100);
+    expect(FINANCE_SPECS).toHaveLength(104);
+    expect(FINANCE_CAPABILITIES).toHaveLength(104);
     expect(FINANCE_GROUPS.map((group) => group.specs.length)).toEqual([
-      15, 15, 15, 10, 10, 10, 15, 10,
+      15, 15, 15, 10, 10, 10, 15, 10, 4,
     ]);
-    expect(new Set(FINANCE_CAPABILITIES.map((item) => item.id)).size).toBe(100);
+    expect(new Set(FINANCE_CAPABILITIES.map((item) => item.id)).size).toBe(104);
   });
 
   it("registers every finance calculator under the Finance division", () => {
@@ -70,7 +70,7 @@ describe("Phase 10 finance catalog", () => {
       expect(getToolByRoute("finance", spec.slug)?.id).toBe(spec.id);
     }
     expect(registry.filter((tool) => tool.category === "finance")).toHaveLength(
-      100,
+      104,
     );
   });
 
@@ -113,7 +113,7 @@ describe("Phase 10 finance catalog", () => {
     }
     expect(
       CALCULATORS.filter((spec) => spec.division === "finance"),
-    ).toHaveLength(100);
+    ).toHaveLength(104);
   });
 });
 

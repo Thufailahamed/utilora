@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { AdSlot } from "@/components/ads/ad-slot";
 import { PlayNav } from "@/components/play/nav";
 import { PlayService } from "@/components/play/service";
 import { categories, gamesOrigin } from "@/lib/play/games";
@@ -20,6 +21,16 @@ export default function PlayLayout({
       <div className="pl-main">
         <PlayService />
         {children}
+        <AdSlot
+          placement="category_below_content"
+          contentLength={1200}
+          className="ad-slot-section"
+        />
+        <AdSlot
+          placement="article_end"
+          contentLength={1200}
+          className="ad-slot-section"
+        />
       </div>
     </div>
   );

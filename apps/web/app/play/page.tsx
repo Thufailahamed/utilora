@@ -196,7 +196,7 @@ export default function PlayPage() {
           ))}
         </div>
       </section>
-      <AdSlot placement="homepage_between_sections" />
+      <AdSlot placement="category_infeed" pageType="directory" />
 
       <Rail
         title="Brain games"

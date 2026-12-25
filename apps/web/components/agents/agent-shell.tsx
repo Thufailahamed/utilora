@@ -1,5 +1,6 @@
 import { ChevronDown } from "lucide-react";
 import type { ReactNode } from "react";
+import { AdSlot } from "@/components/ads/ad-slot";
 import { AgentNav } from "./agent-nav";
 
 export function AgentShell({ children }: { children: ReactNode }) {
@@ -17,6 +18,7 @@ export function AgentShell({ children }: { children: ReactNode }) {
           <AgentNav />
         </details>
         {children}
+        <AdSlot placement="article_end" pageType="docs" contentLength={1200} />
       </div>
     </div>
   );

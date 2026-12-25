@@ -28,14 +28,14 @@ test("Finance hub exposes the 100-calculator directory and filters", async ({
   await expect(page.getByRole("heading", { level: 1 })).toContainText(
     "Finance",
   );
-  await expect(page.getByText("100 financial calculators")).toBeVisible();
+  await expect(page.getByText("104 financial calculators")).toBeVisible();
   await page
-    .getByPlaceholder("Search 100 finance calculators…")
+    .getByPlaceholder("Search 104 finance calculators…")
     .fill("compound");
   await expect(
     page.locator('a[href="/finance/compound-interest"]').first(),
   ).toBeVisible();
-  await page.getByPlaceholder("Search 100 finance calculators…").fill("");
+  await page.getByPlaceholder("Search 104 finance calculators…").fill("");
   await page.getByRole("button", { name: /^Investing/ }).click();
   await expect(
     page.locator('a[href="/finance/portfolio-allocation"]').first(),
@@ -101,7 +101,7 @@ test("Tax calculator names its jurisdiction and tax year", async ({ page }) => {
   await page.locator("#field-income_tax-grossIncome").fill("85000");
   const result = await runCalculator(page);
   await expect(result).toContainText("United States federal");
-  await expect(result).toContainText("2025");
+  await expect(result).toContainText("2026");
   await expect(result).toContainText("Marginal rate");
 });
 

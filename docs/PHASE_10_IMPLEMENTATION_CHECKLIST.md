@@ -126,6 +126,13 @@ Persistent checklist for the 100 financial capabilities. Regenerated from the ca
 - [x] **H9** Debt-to-Income Ratio Calculator — `/finance/debt-to-income-ratio` (budgeting)
 - [x] **H10** Cost of Living Comparison Calculator — `/finance/cost-of-living-comparison` (budgeting)
 
+## I. Freelance, solar, insurance and software (4/4)
+
+- [x] **I1** Freelance Tax Calculator — `/finance/freelance-tax` (income-tax)
+- [x] **I2** Solar Panel ROI Calculator — `/finance/solar-panel-roi` (investing)
+- [x] **I3** Car Insurance Quote Comparison Calculator — `/finance/car-insurance-comparison` (budgeting)
+- [x] **I4** SaaS Pricing Comparison Calculator — `/finance/saas-pricing-comparison` (business)
+
 ## Shared platform work
 
 - [x] Shared financial engine: time value of money, rates, loans, mortgages, retirement, stocks, tax, business, personal finance and scenarios.

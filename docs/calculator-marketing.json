@@ -300,14 +300,7 @@
     },
     "expectedResult": {
       "factorization": "2^3 × 3^2 × 5",
-      "factors": [
-        2,
-        2,
-        2,
-        3,
-        3,
-        5
-      ],
+      "factors": [2, 2, 2, 3, 3, 5],
       "distinctCount": 3,
       "isPrime": false
     },
@@ -325,17 +318,7 @@
       "n": 36
     },
     "expectedResult": {
-      "divisors": [
-        1,
-        2,
-        3,
-        4,
-        6,
-        9,
-        12,
-        18,
-        36
-      ],
+      "divisors": [1, 2, 3, 4, 6, 9, 12, 18, 36],
       "count": 9,
       "sum": 91,
       "properSum": 55,
@@ -356,18 +339,7 @@
       "count": 10
     },
     "expectedResult": {
-      "multiples": [
-        7,
-        14,
-        21,
-        28,
-        35,
-        42,
-        49,
-        56,
-        63,
-        70
-      ],
+      "multiples": [7, 14, 21, 28, 35, 42, 49, 56, 63, 70],
       "text": "7, 14, 21, 28, 35, 42, 49, 56, 63, 70"
     },
     "videoHook": "List the first multiples of a number. Here is the answer in under 30 seconds.",
@@ -591,10 +563,7 @@
       "c": 6
     },
     "expectedResult": {
-      "roots": [
-        2,
-        3
-      ],
+      "roots": [2, 3],
       "discriminant": 1,
       "rootType": "Two distinct real roots",
       "vertexX": 2.5,
@@ -617,11 +586,7 @@
       "d": -6
     },
     "expectedResult": {
-      "roots": [
-        1,
-        2,
-        3
-      ],
+      "roots": [1, 2, 3],
       "rootCount": 3,
       "multiplicities": "1 (simple), 2 (simple), 3 (simple)",
       "sum": 6,
@@ -645,12 +610,7 @@
       "e": 24
     },
     "expectedResult": {
-      "roots": [
-        1,
-        2,
-        3,
-        4
-      ],
+      "roots": [1, 2, 3, 4],
       "rootCount": 4,
       "multiplicities": "1 (simple), 2 (simple), 3 (simple), 4 (simple)",
       "sum": 10,
@@ -673,12 +633,7 @@
     "expectedResult": {
       "result": "2x^3 − 3x^2 + x + 9",
       "degree": 3,
-      "coefficients": [
-        2,
-        -3,
-        1,
-        9
-      ],
+      "coefficients": [2, -3, 1, 9],
       "terms": 4
     },
     "videoHook": "Add two polynomials and return the combined polynomial and its coefficients. Here is the answer in under 30 seconds.",
@@ -698,12 +653,7 @@
     "expectedResult": {
       "result": "2x^3 − 3x^2 − x + 1",
       "degree": 3,
-      "coefficients": [
-        2,
-        -3,
-        -1,
-        1
-      ],
+      "coefficients": [2, -3, -1, 1],
       "terms": 4
     },
     "videoHook": "Subtract one polynomial from another and return the difference. Here is the answer in under 30 seconds.",
@@ -723,11 +673,7 @@
     "expectedResult": {
       "result": "2x^2 + 5x − 12",
       "degree": 2,
-      "coefficients": [
-        2,
-        5,
-        -12
-      ],
+      "coefficients": [2, 5, -12],
       "terms": 3
     },
     "videoHook": "Multiply two polynomials and return the expanded product. Here is the answer in under 30 seconds.",
@@ -784,10 +730,7 @@
     },
     "expectedResult": {
       "factorization": "(x − 2)(x − 3)",
-      "roots": [
-        2,
-        3
-      ],
+      "roots": [2, 3],
       "degree": 2,
       "leadingCoefficient": 1,
       "note": "Factors are exact over the rationals; non-rational roots are rounded to 12 significant digits."
@@ -809,11 +752,7 @@
       "simplified": "3x^2 + 2x",
       "degree": 2,
       "terms": 2,
-      "coefficients": [
-        3,
-        2,
-        0
-      ],
+      "coefficients": [3, 2, 0],
       "leadingCoefficient": 3
     },
     "videoHook": "Combine like terms in a one-variable polynomial expression and return the simplified form. Here is the answer in under 30 seconds.",
@@ -833,11 +772,7 @@
       "expanded": "2x^2 + 4x − 6",
       "degree": 2,
       "terms": 3,
-      "coefficients": [
-        2,
-        4,
-        -6
-      ],
+      "coefficients": [2, 4, -6],
       "leadingCoefficient": 2
     },
     "videoHook": "Distribute products and powers of a one-variable polynomial expression. Here is the answer in under 30 seconds.",
@@ -920,10 +855,7 @@
     "expectedResult": {
       "solution": "2 < x < 3",
       "interval": "(2, 3)",
-      "roots": [
-        2,
-        3
-      ],
+      "roots": [2, 3],
       "discriminant": 1
     },
     "videoHook": "Solve a x² + b x + c (relation) 0 using its real roots and interval notation. Here is the answer in under 30 seconds.",
@@ -942,10 +874,7 @@
       "c": 6
     },
     "expectedResult": {
-      "solutions": [
-        -1,
-        5
-      ],
+      "solutions": [-1, 5],
       "count": 2,
       "solution": "x = −1 or x = 5"
     },
@@ -1106,13 +1035,7 @@
     },
     "expectedResult": {
       "expansion": "x^4 + 4x^3 + 6x^2 + 4x + 1",
-      "coefficients": [
-        1,
-        4,
-        6,
-        4,
-        1
-      ],
+      "coefficients": [1, 4, 6, 4, 1],
       "termCount": 5,
       "largestCoefficient": 6
     },
@@ -2533,12 +2456,8 @@
     },
     "expectedResult": {
       "coefficients": [
-        0,
-        0.9999999999999997,
-        -4.8351080084163556e-15,
-        -0.1666666666667457,
-        7.737218273481025e-12,
-        0.008333333256617455
+        0, 0.9999999999999997, -4.8351080084163556e-15, -0.1666666666667457,
+        7.737218273481025e-12, 0.008333333256617455
       ],
       "series": "1*x - 0.166667*x^3 + 7.73722e-12*x^4 + 0.00833333*x^5"
     },
@@ -2558,12 +2477,8 @@
     },
     "expectedResult": {
       "coefficients": [
-        1,
-        0.9999999999999908,
-        0.49999999999983125,
-        0.16666666666249816,
-        0.04166666681153449,
-        0.008333332542800538
+        1, 0.9999999999999908, 0.49999999999983125, 0.16666666666249816,
+        0.04166666681153449, 0.008333332542800538
       ],
       "series": "1 + 1*x + 0.5*x^2 + 0.166667*x^3 + 0.0416667*x^4 + 0.00833333*x^5"
     },
@@ -2691,10 +2606,7 @@
       "rangeEnd": 3
     },
     "expectedResult": {
-      "criticalPoints": [
-        -1.0000000000002305,
-        1.000000000000007
-      ],
+      "criticalPoints": [-1.0000000000002305, 1.000000000000007],
       "count": 2,
       "classification": "x = -1 (maximum); x = 1 (minimum)"
     },
@@ -2714,12 +2626,8 @@
       "rangeEnd": 3
     },
     "expectedResult": {
-      "minima": [
-        1.000000000000007
-      ],
-      "maxima": [
-        -1.0000000000002305
-      ],
+      "minima": [1.000000000000007],
+      "maxima": [-1.0000000000002305],
       "summary": "1 local minimum(s), 1 local maximum(s)."
     },
     "videoHook": "Locate local minima and maxima of f(x) on an interval. Here is the answer in under 30 seconds.",
@@ -2738,9 +2646,7 @@
       "rangeEnd": 3
     },
     "expectedResult": {
-      "inflectionPoints": [
-        0
-      ],
+      "inflectionPoints": [0],
       "count": 1,
       "summary": "x = 0 (concavity changes from down to up)"
     },
@@ -2898,11 +2804,7 @@
     "expectedResult": {
       "value": 10,
       "degree": 2,
-      "coefficients": [
-        1,
-        1,
-        1
-      ]
+      "coefficients": [1, 1, 1]
     },
     "videoHook": "Fit the unique polynomial through point pairs and evaluate it at a target x. Here is the answer in under 30 seconds.",
     "tutorialTitle": "Polynomial interpolation calculator: worked example",
@@ -2942,10 +2844,7 @@
       "matrixB": "5 6; 7 8"
     },
     "expectedResult": {
-      "sum": [
-        "6   8",
-        "10  12"
-      ],
+      "sum": ["6   8", "10  12"],
       "dimensions": "2 × 2"
     },
     "videoHook": "Add two matrices of the same size element by element. Here is the answer in under 30 seconds.",
@@ -2963,10 +2862,7 @@
       "matrixB": "1 2; 3 4"
     },
     "expectedResult": {
-      "difference": [
-        "4  4",
-        "4  4"
-      ],
+      "difference": ["4  4", "4  4"],
       "dimensions": "2 × 2"
     },
     "videoHook": "Subtract one matrix from another of the same size, element by element. Here is the answer in under 30 seconds.",
@@ -2984,10 +2880,7 @@
       "matrixB": "5 6; 7 8"
     },
     "expectedResult": {
-      "product": [
-        "19  22",
-        "43  50"
-      ],
+      "product": ["19  22", "43  50"],
       "dimensions": "(2 × 2) · (2 × 2) = 2 × 2"
     },
     "videoHook": "Multiply two matrices when the columns of the first match the rows of the second. Here is the answer in under 30 seconds.",
@@ -3004,11 +2897,7 @@
       "matrix": "1 2 3; 4 5 6"
     },
     "expectedResult": {
-      "transpose": [
-        "1  4",
-        "2  5",
-        "3  6"
-      ],
+      "transpose": ["1  4", "2  5", "3  6"],
       "dimensions": "2 × 3 → 3 × 2"
     },
     "videoHook": "Flip a matrix across its diagonal, turning rows into columns. Here is the answer in under 30 seconds.",
@@ -3043,10 +2932,7 @@
       "matrix": "4 7; 2 6"
     },
     "expectedResult": {
-      "inverse": [
-        "0.6  -0.7",
-        "-0.2   0.4"
-      ],
+      "inverse": ["0.6  -0.7", "-0.2   0.4"],
       "determinant": 10,
       "note": "Multiplying the matrix by this inverse gives the identity matrix."
     },
@@ -3065,10 +2951,7 @@
     },
     "expectedResult": {
       "rank": 2,
-      "pivotColumns": [
-        1,
-        2
-      ],
+      "pivotColumns": [1, 2],
       "note": "Rank deficient: rank 2 of 3 possible."
     },
     "videoHook": "Find the rank of a matrix as the number of non-zero rows in its reduced form. Here is the answer in under 30 seconds.",
@@ -3086,10 +2969,7 @@
     },
     "expectedResult": {
       "trace": 5,
-      "diagonal": [
-        1,
-        4
-      ],
+      "diagonal": [1, 4],
       "dimensions": "2 × 2"
     },
     "videoHook": "Sum the main diagonal of a square matrix. Here is the answer in under 30 seconds.",
@@ -3106,11 +2986,7 @@
       "matrix": "2 1 1; 1 2 1; 1 1 2"
     },
     "expectedResult": {
-      "eigenvalues": [
-        4,
-        1,
-        1
-      ],
+      "eigenvalues": [4, 1, 1],
       "classification": "All eigenvalues are real (2 distinct, some repeated)",
       "note": "λ = 4, 1, 1"
     },
@@ -3132,10 +3008,7 @@
         "λ = 3: v = [0.7071067812, 0.7071067812]",
         "λ = 1: v = [-0.7071067812, 0.7071067812]"
       ],
-      "eigenvalues": [
-        3,
-        1
-      ],
+      "eigenvalues": [3, 1],
       "note": "Eigenvectors are normalized to unit length."
     },
     "videoHook": "Find normalized real eigenvectors by solving (A − λI)v = 0 for each real eigenvalue. Here is the answer in under 30 seconds.",
@@ -3152,14 +3025,8 @@
       "system": "2 1 | 5; 1 -1 | 1"
     },
     "expectedResult": {
-      "eliminated": [
-        "2     1 |    5",
-        "0  -1.5 | -1.5"
-      ],
-      "solution": [
-        "x1 = 2",
-        "x2 = 1"
-      ],
+      "eliminated": ["2     1 |    5", "0  -1.5 | -1.5"],
+      "solution": ["x1 = 2", "x2 = 1"],
       "classification": "Unique solution",
       "rank": 2
     },
@@ -3177,16 +3044,9 @@
       "matrix": "1 2 3; 4 5 6; 7 8 9"
     },
     "expectedResult": {
-      "rref": [
-        "1  0  -1",
-        "0  1   2",
-        "0  0   0"
-      ],
+      "rref": ["1  0  -1", "0  1   2", "0  0   0"],
       "rank": 2,
-      "pivotColumns": [
-        1,
-        2
-      ]
+      "pivotColumns": [1, 2]
     },
     "videoHook": "Compute the reduced row echelon form of a matrix with its rank and pivot columns. Here is the answer in under 30 seconds.",
     "tutorialTitle": "Reduced Row Echelon Form Calculator: worked example",
@@ -3202,14 +3062,8 @@
       "matrix": "4 3; 6 3"
     },
     "expectedResult": {
-      "l": [
-        "1  0",
-        "0.6666666667  1"
-      ],
-      "u": [
-        "6  3",
-        "0  1"
-      ],
+      "l": ["1  0", "0.6666666667  1"],
+      "u": ["6  3", "0  1"],
       "permutation": "Row order after pivoting: 2, 1 (1 swap)",
       "determinant": -6
     },
@@ -3228,11 +3082,7 @@
       "vectorB": "4, 5, 6"
     },
     "expectedResult": {
-      "result": [
-        5,
-        7,
-        9
-      ],
+      "result": [5, 7, 9],
       "dimension": 3
     },
     "videoHook": "Add two vectors component by component. Here is the answer in under 30 seconds.",
@@ -3250,11 +3100,7 @@
       "vectorB": "1, 2, 3"
     },
     "expectedResult": {
-      "result": [
-        3,
-        3,
-        3
-      ],
+      "result": [3, 3, 3],
       "dimension": 3
     },
     "videoHook": "Subtract one vector from another component by component. Here is the answer in under 30 seconds.",
@@ -3310,11 +3156,7 @@
       "vectorB": "4, 5, 6"
     },
     "expectedResult": {
-      "crossProduct": [
-        -3,
-        6,
-        -3
-      ],
+      "crossProduct": [-3, 6, -3],
       "magnitude": 7.3484692283495345,
       "perpendicularToBoth": true
     },
@@ -3352,15 +3194,9 @@
       "vectorB": "1, 0"
     },
     "expectedResult": {
-      "projection": [
-        3,
-        0
-      ],
+      "projection": [3, 0],
       "scalar": 3,
-      "orthogonalComponent": [
-        0,
-        4
-      ]
+      "orthogonalComponent": [0, 4]
     },
     "videoHook": "Project one vector onto another and split off the perpendicular component. Here is the answer in under 30 seconds.",
     "tutorialTitle": "Vector Projection Calculator: worked example",
@@ -3396,13 +3232,7 @@
     },
     "expectedResult": {
       "median": 5,
-      "sortedValues": [
-        1,
-        3,
-        5,
-        7,
-        9
-      ],
+      "sortedValues": [1, 3, 5, 7, 9],
       "count": 5
     },
     "videoHook": "Find the middle value of a list, averaging the two middle values when the count is even. Here is the answer in under 30 seconds.",
@@ -3420,10 +3250,7 @@
     },
     "expectedResult": {
       "mode": "3, 7",
-      "modes": [
-        3,
-        7
-      ],
+      "modes": [3, 7],
       "frequency": 2,
       "count": 7
     },
@@ -4657,7 +4484,7 @@
     "url": "/calculators/escape-velocity",
     "problem": "Find the escape velocity from a body's mass and radius, with Earth values by default.",
     "demoInput": {
-      "bodyMass": 5.9722e+24,
+      "bodyMass": 5.9722e24,
       "radius": 6371000
     },
     "expectedResult": {
@@ -4675,7 +4502,7 @@
     "url": "/calculators/orbital-velocity",
     "problem": "Find the circular-orbit speed and period around a body, with Earth values by default.",
     "demoInput": {
-      "bodyMass": 5.9722e+24,
+      "bodyMass": 5.9722e24,
       "orbitalRadius": 6371000
     },
     "expectedResult": {
@@ -5474,7 +5301,7 @@
     "expectedResult": {
       "moles": 1,
       "millimoles": 1000,
-      "entities": 6.02214076e+23,
+      "entities": 6.02214076e23,
       "formula": "n = m / M = 18.015 g ÷ 18.015 g/mol = 1 mol"
     },
     "videoHook": "Convert a mass of substance into moles, millimoles and number of entities. Here is the answer in under 30 seconds.",
@@ -5588,10 +5415,7 @@
       "amounts": "2, 3"
     },
     "expectedResult": {
-      "moleFractions": [
-        0.4,
-        0.6
-      ],
+      "moleFractions": [0.4, 0.6],
       "totalMoles": 5,
       "largestFraction": 0.6,
       "breakdown": "X1 = 0.4, X2 = 0.6"
@@ -5924,11 +5748,7 @@
     },
     "expectedResult": {
       "equation": "2H2 + O2 → 2H2O",
-      "coefficients": [
-        2,
-        1,
-        2
-      ],
+      "coefficients": [2, 1, 2],
       "isBalanced": true,
       "note": "The balance is unique up to multiplying every coefficient by the same number."
     },
@@ -8496,12 +8316,7 @@
       "slowestLap": 105,
       "averageLap": 97.5,
       "consistencyPct": 94.3,
-      "splits": [
-        "1m 30s",
-        "1m 35s",
-        "1m 45s",
-        "1m 40s"
-      ]
+      "splits": ["1m 30s", "1m 35s", "1m 45s", "1m 40s"]
     },
     "videoHook": "Turn recorded lap timestamps into split times, fastest and slowest laps and a consistency score. The page adds a live stopwatch with laps. Here is the answer in under 30 seconds.",
     "tutorialTitle": "Online Stopwatch: worked example",
@@ -8647,16 +8462,8 @@
       "totalSeconds": 4500,
       "longestLabel": "40m 00s",
       "shortestLabel": "10m 00s",
-      "order": [
-        "1. Pasta",
-        "2. Sauce",
-        "3. Bread"
-      ],
-      "lines": [
-        "Pasta: 10m 00s",
-        "Sauce: 25m 00s",
-        "Bread: 40m 00s"
-      ]
+      "order": ["1. Pasta", "2. Sauce", "3. Bread"],
+      "lines": ["Pasta: 10m 00s", "Sauce: 25m 00s", "Bread: 40m 00s"]
     },
     "videoHook": "Plan several named timers at once: total time, longest timer and the order they finish. The page runs them together. Here is the answer in under 30 seconds.",
     "tutorialTitle": "Multiple Timers: worked example",
@@ -8684,10 +8491,7 @@
         "Europe/London: UTC+01:00",
         "Asia/Colombo: UTC+05:30"
       ],
-      "businessHours": [
-        "Europe/London",
-        "Asia/Colombo"
-      ]
+      "businessHours": ["Europe/London", "Asia/Colombo"]
     },
     "videoHook": "Check the local time in several IANA time zones at one instant, with DST-aware offsets. The page shows a live world clock. Here is the answer in under 30 seconds.",
     "tutorialTitle": "World Clock: worked example",
@@ -8774,12 +8578,8 @@
         "London: 15:00 (2026-06-01) UTC+01:00",
         "Colombo: 19:30 (2026-06-01) UTC+05:30"
       ],
-      "outsideHours": [
-        "Asia/Colombo at 19:30"
-      ],
-      "sharedWindows": [
-        "No hour fits all zones"
-      ],
+      "outsideHours": ["Asia/Colombo at 19:30"],
+      "sharedWindows": ["No hour fits all zones"],
       "bestWindow": "08:00 UTC (2/3 inside business hours)"
     },
     "videoHook": "Show a meeting in every participant's local time and find the hours when everyone is inside business hours. Here is the answer in under 30 seconds.",
@@ -8802,11 +8602,7 @@
       "overtimeHours": 0,
       "averageHours": 7.92,
       "days": 3,
-      "perDay": [
-        "Mon: 8 h",
-        "Tue: 8.25 h",
-        "Wed: 7.5 h"
-      ]
+      "perDay": ["Mon: 8 h", "Tue: 8.25 h", "Wed: 7.5 h"]
     },
     "videoHook": "Track a week of shifts with breaks and see regular vs overtime hours. The page keeps a running local timesheet. Here is the answer in under 30 seconds.",
     "tutorialTitle": "Working Hours Tracker: worked example",
@@ -9008,11 +8804,7 @@
       "open": 3,
       "completionPct": 25,
       "highPriorityOpen": 1,
-      "nextUp": [
-        "Fix tap (P3)",
-        "Book dentist (P2)",
-        "Water plants (P1)"
-      ]
+      "nextUp": ["Fix tap (P3)", "Book dentist (P2)", "Water plants (P1)"]
     },
     "videoHook": "Score a to-do list by completion, priority and remaining effort, and get the next tasks to do. Here is the answer in under 30 seconds.",
     "tutorialTitle": "To-Do List: worked example",
@@ -9059,9 +8851,7 @@
       "scheduleCount": 1,
       "delegateCount": 1,
       "dropCount": 1,
-      "doNow": [
-        "Fix outage"
-      ],
+      "doNow": ["Fix outage"],
       "recommendedOrder": [
         "Fix outage",
         "Plan Q1",
@@ -9139,11 +8929,7 @@
       "longestMinutes": 90,
       "bestDay": "2026-12-22 (1h 30m)",
       "streakDays": 3,
-      "byLabel": [
-        "Writing: 140 min",
-        "Study: 45 min",
-        "Admin: 25 min"
-      ]
+      "byLabel": ["Writing: 140 min", "Study: 45 min", "Admin: 25 min"]
     },
     "videoHook": "Summarize focus sessions: total time, best day, time per label and day-to-day streaks. Here is the answer in under 30 seconds.",
     "tutorialTitle": "Focus Session Tracker: worked example",
@@ -9222,10 +9008,7 @@
       "characters": 82,
       "readingMinutes": 0.08,
       "summary": "Try the lentil soup again. Buy oats, lemons and olive oil.",
-      "tags": [
-        "food",
-        "errands"
-      ],
+      "tags": ["food", "errands"],
       "longNote": false
     },
     "videoHook": "Take a quick note and get its word count, reading time, tags and a summary line. The page saves notes locally. Here is the answer in under 30 seconds.",
@@ -9270,17 +9053,9 @@
       "progressPct": 50,
       "done": 2,
       "remaining": 2,
-      "owners": [
-        "Sam: 2",
-        "Ana: 1"
-      ],
-      "blockers": [
-        "Schedule send"
-      ],
-      "nextItems": [
-        "Schedule send",
-        "Proofread"
-      ]
+      "owners": ["Sam: 2", "Ana: 1"],
+      "blockers": ["Schedule send"],
+      "nextItems": ["Schedule send", "Proofread"]
     },
     "videoHook": "Track a project's checklist by owner and completion, and surface items with no owner. Here is the answer in under 30 seconds.",
     "tutorialTitle": "Project Checklist: worked example",
@@ -9328,15 +9103,7 @@
       "weekCount": 5,
       "eventCount": 2,
       "daysWithEvents": 2,
-      "headers": [
-        "Mon",
-        "Tue",
-        "Wed",
-        "Thu",
-        "Fri",
-        "Sat",
-        "Sun"
-      ],
+      "headers": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
       "eventLines": [
         "2026-12-24 (Thursday): Family dinner",
         "2026-12-31 (Thursday): New Year prep"
@@ -9360,9 +9127,7 @@
     "expectedResult": {
       "peopleCount": 3,
       "nextUp": "Sam in 5 days (turns 38)",
-      "upcoming": [
-        "Sam: 2026-12-28 (turns 38, 5 days)"
-      ],
+      "upcoming": ["Sam: 2026-12-28 (turns 38, 5 days)"],
       "lines": [
         "Sam: 2026-12-28 · turns 38 · in 5 days",
         "Maya: 2027-03-02 · turns 33 · in 69 days",
@@ -9432,10 +9197,7 @@
         "T+4h  Event ends",
         "T+4h 45m  Cleanup and thank-you notes"
       ],
-      "nextTasks": [
-        "Order cake",
-        "Playlist"
-      ]
+      "nextTasks": ["Order cake", "Playlist"]
     },
     "videoHook": "Plan an event with a countdown, a preparation timeline, checklist progress and a per-guest budget. Here is the answer in under 30 seconds.",
     "tutorialTitle": "Event Planner: worked example",
@@ -9532,12 +9294,7 @@
       "sharedWindow": "10:30–12:00",
       "sharedMinutes": 90,
       "slotCount": 4,
-      "slots": [
-        "10:30",
-        "10:45",
-        "11:00",
-        "11:15"
-      ]
+      "slots": ["10:30", "10:45", "11:00", "11:15"]
     },
     "videoHook": "Enter each attendee's available window and a meeting length to get the shared window and valid start times. Here is the answer in under 30 seconds.",
     "tutorialTitle": "Meeting Scheduler: worked example",
@@ -9560,12 +9317,7 @@
       "busyMinutes": 210,
       "longestBlock": "15:30–17:30",
       "freeBlockCount": 4,
-      "freeBlocks": [
-        "09:00–09:30",
-        "10:00–11:00",
-        "12:30–14:00",
-        "15:30–17:30"
-      ]
+      "freeBlocks": ["09:00–09:30", "10:00–11:00", "12:30–14:00", "15:30–17:30"]
     },
     "videoHook": "Subtract busy blocks from your working hours to get free windows, free minutes and the longest free block. Here is the answer in under 30 seconds.",
     "tutorialTitle": "Availability Planner: worked example",
@@ -9615,9 +9367,7 @@
       "seatsUsed": 3,
       "seatsLeft": 27,
       "overCapacity": false,
-      "dietary": [
-        "vegetarian: 2"
-      ]
+      "dietary": ["vegetarian: 2"]
     },
     "videoHook": "Manage RSVPs by party size and dietary needs, and see whether the guest list fits the venue. Here is the answer in under 30 seconds.",
     "tutorialTitle": "Event Guest List Manager: worked example",
@@ -9740,9 +9490,7 @@
       "activityCount": 4,
       "days": 2,
       "activityHours": 7,
-      "conflicts": [
-        "Day 2: “Lunch” overlaps “Hike”"
-      ],
+      "conflicts": ["Day 2: “Lunch” overlaps “Hike”"],
       "lines": [
         "Day 1 (2027-04-10) 08:00 · Breakfast (60m) @ Café",
         "Day 1 (2027-04-10) 10:00 · Museum (120m) @ Old town",
@@ -10007,10 +9755,7 @@
       "remaining": 1.51,
       "pctUsed": 99,
       "overBudget": false,
-      "byCategory": [
-        "Clothing: 69.49",
-        "Electronics: 79"
-      ]
+      "byCategory": ["Clothing: 69.49", "Electronics: 79"]
     },
     "videoHook": "Track purchases against a budget with category totals and a clear over-budget warning. Here is the answer in under 30 seconds.",
     "tutorialTitle": "Shopping Budget Tracker: worked example",
@@ -10081,9 +9826,7 @@
       "totalSaved": 16.8,
       "finalTotal": 67.2,
       "appliedCount": 1,
-      "applied": [
-        "SAVE20: saved 16.8"
-      ],
+      "applied": ["SAVE20: saved 16.8"],
       "skipped": [
         "FREESHIP: A non-stackable coupon is already applied",
         "MIN100: Needs a minimum spend of 100"
@@ -10444,11 +10187,7 @@
     },
     "expectedResult": {
       "plannedDays": 4,
-      "emptyDays": [
-        "Friday",
-        "Saturday",
-        "Sunday"
-      ],
+      "emptyDays": ["Friday", "Saturday", "Sunday"],
       "mealCount": 4,
       "servings": 8,
       "days": [
@@ -10554,11 +10293,7 @@
       "timerCount": 3,
       "nextAlert": "Eggs",
       "totalLabel": "49m 30s",
-      "timers": [
-        "Eggs: 6m 30s",
-        "Rice: 18m 00s",
-        "Oven: 25m 00s"
-      ]
+      "timers": ["Eggs: 6m 30s", "Rice: 18m 00s", "Oven: 25m 00s"]
     },
     "videoHook": "Run several cooking timers together, see which finishes first and the total kitchen time. The page rings each alarm. Here is the answer in under 30 seconds.",
     "tutorialTitle": "Kitchen Timer: worked example",
@@ -10625,11 +10360,7 @@
     "expectedResult": {
       "total": 5.73,
       "perServing": 1.43,
-      "lines": [
-        "Pasta: 1.54",
-        "Tomato sauce: 2.19",
-        "Cheese: 2"
-      ]
+      "lines": ["Pasta: 1.54", "Tomato sauce: 2.19", "Cheese: 2"]
     },
     "videoHook": "Cost a meal from package prices and the amount actually used, with cost per serving. Here is the answer in under 30 seconds.",
     "tutorialTitle": "Meal Cost Calculator: worked example",
@@ -10650,13 +10381,8 @@
       "totalItems": 4,
       "lowCount": 2,
       "expiredCount": 1,
-      "low": [
-        "Olive oil (0.2 L)",
-        "Honey (0.5 kg)"
-      ],
-      "expired": [
-        "Oats"
-      ]
+      "low": ["Olive oil (0.2 L)", "Honey (0.5 kg)"],
+      "expired": ["Oats"]
     },
     "videoHook": "Track pantry stock, flag low items and expired dates, and keep a use-first list. Stored locally on the page. Here is the answer in under 30 seconds.",
     "tutorialTitle": "Pantry Inventory Tracker: worked example",
@@ -10677,13 +10403,8 @@
       "expiredCount": 1,
       "soonCount": 2,
       "freshCount": 1,
-      "expired": [
-        "Leftovers"
-      ],
-      "useSoon": [
-        "Spinach",
-        "Milk"
-      ],
+      "expired": ["Leftovers"],
+      "useSoon": ["Spinach", "Milk"],
       "disclaimer": "Dates are estimates, not a food-safety guarantee. Check smell, texture and storage temperature; discard anything doubtful."
     },
     "videoHook": "Sort food by expiry date, see what has expired and what needs using soon. Not a food-safety guarantee. Here is the answer in under 30 seconds.",
@@ -10703,9 +10424,7 @@
     "expectedResult": {
       "eventCount": 4,
       "conflictCount": 1,
-      "conflicts": [
-        "Ana 2026-12-21: 09:00–11:00 Work ↔ 10:30–11:30 Call"
-      ],
+      "conflicts": ["Ana 2026-12-21: 09:00–11:00 Work ↔ 10:30–11:30 Call"],
       "busy": [
         "Ana: 2 events · 180 min",
         "Ben: 1 events · 120 min",
@@ -10734,12 +10453,7 @@
         "Ben (9): 1 h · Dishes, Dishes, Dishes, Dishes",
         "Cy (6): 0.75 h · Dishes, Dishes, Dishes"
       ],
-      "ineligible": [
-        "Cooking",
-        "Cooking",
-        "Cooking",
-        "Cooking"
-      ]
+      "ineligible": ["Cooking", "Cooking", "Cooking", "Cooking"]
     },
     "videoHook": "Assign chores to family members by age eligibility and balance the minutes across everyone. Here is the answer in under 30 seconds.",
     "tutorialTitle": "Family Chore Assignment Tool: worked example",
@@ -10922,10 +10636,7 @@
         "Ben: paid 45 · share 52.5 · -7.5",
         "Cy: paid 20 · share 62.5 · -42.5"
       ],
-      "transfers": [
-        "Cy → Ana: 42.5",
-        "Ben → Ana: 7.5"
-      ]
+      "transfers": ["Cy → Ana: 42.5", "Ben → Ana: 7.5"]
     },
     "videoHook": "Split shared expenses among a group and get the fewest transfers to settle up. Here is the answer in under 30 seconds.",
     "tutorialTitle": "Group Expense Organizer: worked example",
@@ -10944,14 +10655,8 @@
     "expectedResult": {
       "candidateCount": 3,
       "freeCount": 1,
-      "freeDates": [
-        "2027-01-17"
-      ],
-      "perMember": [
-        "Ana: free on 2",
-        "Ben: free on 2",
-        "Cy: free on 3"
-      ]
+      "freeDates": ["2027-01-17"],
+      "perMember": ["Ana: free on 2", "Ben: free on 2", "Cy: free on 3"]
     },
     "videoHook": "Find the dates when everyone in a group is free from a list of candidates and their busy days. Here is the answer in under 30 seconds.",
     "tutorialTitle": "Group Availability Planner: worked example",
@@ -10971,12 +10676,7 @@
       "participantCount": 4,
       "attempts": 4,
       "valid": true,
-      "pairs": [
-        "Ana → Dee",
-        "Ben → Cy",
-        "Cy → Ben",
-        "Dee → Ana"
-      ]
+      "pairs": ["Ana → Dee", "Ben → Cy", "Cy → Ben", "Dee → Ana"]
     },
     "videoHook": "Draw Secret Santa pairs that never self-assign and respect exclusion rules, reproducibly from a seed. Here is the answer in under 30 seconds.",
     "tutorialTitle": "Secret Santa Assignment Tool: worked example",
@@ -11002,11 +10702,7 @@
         "2. Option C: 68 (68/10)",
         "3. Option A: 62 (62/10)"
       ],
-      "equalWeights": [
-        "Option B",
-        "Option C",
-        "Option A"
-      ]
+      "equalWeights": ["Option B", "Option C", "Option A"]
     },
     "videoHook": "Score options against weighted criteria, rank them and check whether the winner survives equal weights. Here is the answer in under 30 seconds.",
     "tutorialTitle": "Weighted Decision Matrix: worked example",
@@ -11049,10 +10745,7 @@
     },
     "expectedResult": {
       "pool": 4,
-      "picked": [
-        "Walk in the park",
-        "Cook something new"
-      ],
+      "picked": ["Walk in the park", "Cook something new"],
       "note": "The same seed produces the same picks. This is a fun picker, not a secure random generator."
     },
     "videoHook": "Pick activities with optional weights from a seed you can repeat. The page re-rolls with a fresh seed. Here is the answer in under 30 seconds.",
@@ -11070,11 +10763,7 @@
     },
     "expectedResult": {
       "top1": "Fix leak",
-      "top3": [
-        "Fix leak",
-        "Tax return",
-        "Plan holiday"
-      ],
+      "top3": ["Fix leak", "Tax return", "Plan holiday"],
       "ranking": [
         "1. Fix leak · score 8.6 · Do now",
         "2. Tax return · score 7 · Do now",
@@ -11098,11 +10787,7 @@
     },
     "expectedResult": {
       "leader": "Beach",
-      "ties": [
-        "Beach",
-        "Mountains",
-        "City"
-      ],
+      "ties": ["Beach", "Mountains", "City"],
       "ranking": [
         "1. Beach · 1W 1L · score 0",
         "2. Mountains · 1W 1L · score 0",
@@ -11127,10 +10812,7 @@
       "validCount": 3,
       "invalidCount": 1,
       "duplicateCount": 1,
-      "domains": [
-        "developer.mozilla.org: 2",
-        "nextjs.org: 1"
-      ],
+      "domains": ["developer.mozilla.org: 2", "nextjs.org: 1"],
       "byCategory": [
         "Learning: MDN, Next.js",
         "Reference: MDN again",
@@ -11181,10 +10863,7 @@
       "finished": 2,
       "averageRating": 8.3,
       "topRated": "Severance",
-      "seriesProgress": [
-        "Severance: 4/10 episodes",
-        "The Bear: 28/28 episodes"
-      ]
+      "seriesProgress": ["Severance: 4/10 episodes", "The Bear: 28/28 episodes"]
     },
     "videoHook": "Track films and series: watch progress per show, statuses and your highest-rated titles. Here is the answer in under 30 seconds.",
     "tutorialTitle": "Movie and TV Watchlist: worked example",
@@ -11203,14 +10882,8 @@
       "itemCount": 4,
       "totalValue": 2150,
       "mostValuable": "Dune first edition",
-      "byCategory": [
-        "Books: 1200",
-        "Comics: 830",
-        "Records: 120"
-      ],
-      "duplicates": [
-        "Amazing Spider-Man #300"
-      ]
+      "byCategory": ["Books: 1200", "Comics: 830", "Records: 120"],
+      "duplicates": ["Amazing Spider-Man #300"]
     },
     "videoHook": "Track any collection by category, quantity, value and condition, with totals and duplicate names. Here is the answer in under 30 seconds.",
     "tutorialTitle": "Personal Collection Tracker: worked example",

@@ -8,12 +8,12 @@ import {
   type RefObject,
 } from "react";
 import Link from "next/link";
-import { ArrowUpRight, Asterisk, Pause, Play, Search } from "lucide-react";
+import { ArrowDown, Asterisk, Pause, Play, Search } from "lucide-react";
 import { openCommandPalette } from "@/components/ui/search-trigger";
-import { getCategoryIcon } from "@/lib/tool-icons";
 import type { Shot, ShotSet } from "./board-data";
 import { LoopVideo } from "./loop-video";
 import { dragWithInertia, motionOff, onScreen } from "./motion";
+import { SECTION_ICONS } from "./section-icons";
 import { ScrambleText } from "./scramble-text";
 import { Tiles } from "./tiles";
 import "./hero-stage.css";
@@ -213,11 +213,13 @@ function Arrow({ shape, at }: { shape: keyof typeof ARROWS; at: number }) {
 export function HeroStage({
   toolCount,
   sets,
-  categories,
+  gameCount,
+  sections,
 }: {
   toolCount: number;
   sets: ShotSet[];
-  categories: { id: string; name: string; href: string }[];
+  gameCount: number;
+  sections: { id: string; name: string; href: string }[];
 }) {
   const [index, setIndex] = useState(0);
   const [held, setHeld] = useState(false);
@@ -290,18 +292,18 @@ export function HeroStage({
     <div className="hm-top">
       <section className="hm-hero" aria-labelledby="home-title">
         <h1 id="home-title">
-          <ScrambleText>Everyday tools.</ScrambleText>
+          <ScrambleText>Tools and more.</ScrambleText>
           <br />
           <ScrambleText>All in one place.</ScrambleText>
         </h1>
         <p>
-          {toolCount} tools for images, PDFs, files, numbers, text and code.
-          Open one and start. No account needed.
+          {toolCount} tools and {gameCount} games, plus design resources, home
+          ideas, templates, tech comparisons and deals. No account needed.
         </p>
         <div className="hm-hero-actions">
-          <Link className="hm-btn is-solid" href="/tools">
-            Explore tools <ArrowUpRight size={18} aria-hidden="true" />
-          </Link>
+          <a className="hm-btn is-solid" href="#everything">
+            See what’s here <ArrowDown size={18} aria-hidden="true" />
+          </a>
           <button
             type="button"
             className="hm-btn is-outline"
@@ -310,14 +312,14 @@ export function HeroStage({
             <span aria-hidden="true">
               <Search size={17} />
             </span>
-            Search tools
+            Search Utilora
           </button>
         </div>
-        <nav className="hm-strip" aria-label="Tool categories">
+        <nav className="hm-strip" aria-label="Sections">
           <ul>
             {[0, 1].map((copy) =>
-              categories.map((entry) => {
-                const Icon = getCategoryIcon(entry.id);
+              sections.map((entry) => {
+                const Icon = SECTION_ICONS[entry.id] ?? Asterisk;
                 return (
                   <li
                     key={`${entry.id}-${copy}`}
@@ -342,7 +344,7 @@ export function HeroStage({
       <section
         ref={field}
         className="hm-board"
-        aria-label="Tools on the board"
+        aria-label="Pictures from every section"
         onPointerEnter={() => setHeld(true)}
         onPointerLeave={() => setHeld(false)}
         onFocusCapture={() => setHeld(true)}
@@ -371,7 +373,7 @@ export function HeroStage({
                 <rect className="is-base" />
                 <rect className="is-dash" />
               </svg>
-              <Link href="/tools">Open all tools</Link>
+              <a href="#everything">Open everything</a>
             </span>
           </div>
           <div

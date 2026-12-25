@@ -561,166 +561,6 @@
   line-height: 1.5;
 }
 
-/* ---------- Keyboard ---------- */
-.ut > section.kb {
-  margin: calc(120 * var(--u)) 12px 0;
-  padding: calc(84 * var(--u)) calc(var(--side) - 12px) calc(76 * var(--u));
-  border-radius: max(28px, calc(44 * var(--u)));
-  background: var(--night);
-  color: #f4f4f0;
-}
-.kb .ut-head p,
-.kb form p {
-  color: #b1b1ab;
-}
-.kb form {
-  display: flex;
-  align-items: center;
-  gap: 20px;
-  border-bottom: 1px solid #45453f;
-  transition: border-color 0.2s;
-}
-.kb form:focus-within {
-  border-color: #d3fa72;
-}
-.kb input {
-  flex: 1;
-  min-width: 0;
-  height: max(76px, calc(104 * var(--u)));
-  padding: 0;
-  border: 0;
-  outline: 0;
-  appearance: none;
-  background: none;
-  color: #f4f4f0;
-  caret-color: #d3fa72;
-  font: inherit;
-  font-size: max(36px, calc(64 * var(--u)));
-  font-weight: 560;
-  letter-spacing: -0.055em;
-}
-.kb input::placeholder {
-  color: #85857d;
-  opacity: 1;
-}
-.kb input::-webkit-search-cancel-button {
-  display: none;
-}
-.kb form p {
-  font-size: 15px;
-  font-variant-numeric: tabular-nums;
-}
-.kb-hits {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 8px;
-  min-height: 56px;
-  margin: 14px 0 calc(36 * var(--u));
-}
-.kb-hits li {
-  animation: ut-up 0.4s var(--out) calc(var(--n) * 40ms) backwards;
-}
-.kb-hits a {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  min-height: 56px;
-  padding: 0 16px;
-  border-radius: 16px;
-  background: #272725;
-  font-size: 15px;
-  font-weight: 540;
-  letter-spacing: -0.02em;
-  transition:
-    background 0.2s,
-    color 0.2s;
-}
-.kb-hits a:is(:hover, :focus-visible) {
-  background: #d3fa72;
-  color: #1c2408;
-}
-.kb-hits span {
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-.kb-hits svg {
-  flex: none;
-  width: 17px;
-  height: 17px;
-}
-.kb-hits svg:last-child {
-  margin-left: auto;
-}
-.kb-board {
-  --key: min(96px, calc((100cqw - 90px) / 10));
-  display: grid;
-  justify-content: center;
-  gap: 10px;
-  user-select: none;
-}
-.kb {
-  container-type: inline-size;
-}
-.kb-board > div {
-  display: flex;
-  justify-content: center;
-  gap: 8px;
-}
-.kb-key {
-  --side-color: #0b0b0a;
-  display: grid;
-  place-items: center;
-  flex: none;
-  width: calc((min(100cqw, 1180px) - 80px) / 11.4);
-  height: max(48px, calc(74 * var(--u)));
-  border-radius: 14px;
-  background: #2b2b29;
-  box-shadow:
-    inset 0 1px 0 #ffffff17,
-    0 6px 0 var(--side-color);
-  color: #a9a9a1;
-  font-size: max(17px, calc(24 * var(--u)));
-  font-weight: 560;
-  text-transform: uppercase;
-  transition:
-    transform 0.16s var(--out),
-    box-shadow 0.16s var(--out),
-    background 0.25s,
-    color 0.25s;
-}
-.kb-key[data-lit="true"] {
-  --side-color: #a5a49c;
-  background: #f1f0ea;
-  color: #171716;
-}
-.kb-key.is-enter {
-  --side-color: #7fa02a;
-  background: #d3fa72;
-  color: #1c2408;
-}
-.kb-key.is-wide {
-  width: calc((min(100cqw, 1180px) - 80px) / 7.6);
-}
-.kb-key.is-space {
-  width: min(48%, 520px);
-  font-size: 14px;
-  text-transform: none;
-}
-.kb-key:hover {
-  transform: translateY(2px);
-  box-shadow:
-    inset 0 1px 0 #ffffff17,
-    0 4px 0 var(--side-color);
-}
-.kb-key:is(:active, [data-down]) {
-  transform: translateY(6px);
-  box-shadow:
-    inset 0 1px 0 #ffffff17,
-    0 0 0 var(--side-color);
-  transition-duration: 0.04s;
-}
-
 /* ---------- File route ---------- */
 .fr-map {
   --loop: 7s;
@@ -907,7 +747,6 @@
 @supports (animation-timeline: view()) {
   .ut-head,
   .bn-card,
-  .kb-board > div,
   .fr-map,
   .fr dl > div {
     animation: ut-arrive linear both;
@@ -926,10 +765,6 @@
 @media (max-width: 1040px) {
   .ut > section:not(.wl) {
     padding-top: 84px;
-  }
-  .ut > section.kb {
-    margin-top: 84px;
-    padding-block: 52px 44px;
   }
   .ut-head {
     flex-direction: column;
@@ -985,11 +820,6 @@
   .is-photo {
     order: 1;
   }
-  .kb-hits {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    min-height: 120px;
-    align-content: start;
-  }
 }
 @media (max-width: 640px) {
   .ut {
@@ -1016,20 +846,6 @@
   .is-count .bn-more {
     order: 2;
     margin-top: 10px;
-  }
-  .kb-hits {
-    grid-template-columns: 1fr;
-    min-height: 248px;
-  }
-  .kb-board > div {
-    gap: 4px;
-  }
-  .kb-key {
-    width: calc((100cqw - 60px) / 10.4);
-    border-radius: 9px;
-  }
-  .kb-key.is-wide {
-    width: calc((100cqw - 60px) / 7.4);
   }
   .fr-map {
     flex-direction: column;
