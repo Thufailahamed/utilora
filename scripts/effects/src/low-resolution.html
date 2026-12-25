@@ -1,0 +1,43 @@
+<!--
+name: Low resolution
+summary: Pictures break into coarse blocks as you scroll and resolve into the next one.
+triggers: scroll
+subject: images
+tech: WebGL
+tags: pixel, mosaic, shader, slideshow
+auto: scroll
+-->
+<style>
+  .track {
+    height: 460vh;
+  }
+  canvas {
+    position: sticky;
+    top: 0;
+    display: block;
+    width: 100%;
+    height: 100vh;
+  }
+</style>
+<section class="track"><canvas></canvas></section>
+<script>
+  const draw = shader(one("canvas"), `
+  uniform float p;
+  vec4 pick(float n, vec2 c){
+    if(n<.5) return cover(tex0,ratio0,c);
+    if(n<1.5) return cover(tex1,ratio1,c);
+    if(n<2.5) return cover(tex2,ratio2,c);
+    return cover(tex3,ratio3,c);
+  }
+  void main(){
+    float n=min(floor(p*3.),2.), k=p*3.-n;
+    // Blocks are largest halfway between two pictures.
+    float bump=pow(sin(k*3.14159),1.6);
+    float cells=mix(260.,7.,sqrt(bump));
+    vec2 grid=vec2(cells*ratio,cells);
+    vec2 c=mix(uv,(floor(uv*grid)+.5)/grid,step(.02,bump));
+    float r=fract(sin(dot(floor(uv*grid),vec2(12.9,78.2)))*43758.5);
+    gl_FragColor=mix(pick(n,c),pick(n+1.,c),step(r*.5+.25,k));
+  }`, {{list:4:2}});
+  scrub(one(".track"), (p) => draw({ p }));
+</script>

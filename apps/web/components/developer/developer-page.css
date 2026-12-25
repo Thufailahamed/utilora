@@ -1,0 +1,371 @@
+/* /developer: one dark box. Raw on the left, understood on the right. */
+.is-developer .im-hero h1 {
+  font-size: calc(100 * var(--u));
+}
+.dv-samples {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  margin-top: calc(30 * var(--u));
+}
+.dv-samples button {
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 14px;
+  background: var(--soft);
+  font-size: 15.5px;
+  font-weight: 530;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+.dv-samples button:hover {
+  background: var(--line-strong);
+}
+.dv-samples button[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+.dv-box {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  height: max(620px, calc(690 * var(--u)));
+  margin-top: calc(22 * var(--u));
+  overflow: hidden;
+  border-radius: 40px;
+  background: #171716;
+  color: #f4f4f0;
+}
+[data-theme="dark"] .dv-box {
+  background: #101010;
+}
+.dv-hero[data-dragging] .dv-box {
+  box-shadow: 0 0 0 5px var(--accent);
+}
+.dv-in {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  padding: 18px 12px 26px 30px;
+}
+.dv-bar {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+.dv-bar label {
+  flex: 1;
+  color: #c4c4be;
+  font-size: 16px;
+}
+.dv-bar button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 13px;
+  border-radius: 14px;
+  font-size: 16px;
+  font-weight: 540;
+}
+.dv-bar button:hover:not(:disabled) {
+  background: #2d2d2a;
+}
+.dv-bar button:disabled {
+  opacity: 0.4;
+}
+.dv-bar svg {
+  width: 18px;
+  height: 18px;
+}
+.dv-box :focus-visible {
+  outline-color: #d3fa72;
+}
+.dv-in textarea {
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+  margin-top: 12px;
+  padding: 0 18px 0 0;
+  border: 0;
+  outline: 0;
+  resize: none;
+  background: none;
+  color: #f4f4f0;
+  caret-color: #d3fa72;
+  font-family: var(--font-mono);
+  font-size: 16px;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+  scrollbar-color: #55554f transparent;
+}
+.dv-in textarea::placeholder {
+  color: #a6a69f;
+  opacity: 1;
+}
+.dv-in:has(textarea:focus-visible) {
+  box-shadow: inset 4px 0 0 #d3fa72;
+}
+.dv-out {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-height: 0;
+  margin: 10px;
+  padding: 26px 30px 16px;
+  border-radius: 31px;
+  background: #d3fa72;
+  color: #1c2408;
+}
+.dv-out :focus-visible {
+  outline-color: #1c2408;
+}
+.dv-name span {
+  display: block;
+  font-size: 17px;
+  letter-spacing: -0.02em;
+}
+.dv-name strong {
+  display: flex;
+  align-items: center;
+  gap: 0.25em;
+  font-size: max(40px, calc(76 * var(--u)));
+  font-weight: 560;
+  letter-spacing: -0.06em;
+  line-height: 1.04;
+  animation: dv-land 0.45s var(--spring);
+}
+@keyframes dv-land {
+  from {
+    transform: translateY(16px);
+  }
+}
+.dv-name i {
+  flex: 1;
+  height: 0.74em;
+  border-radius: 0.24em;
+}
+.dv-moves {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.dv-moves button {
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 14px;
+  background: rgb(28 36 8 / 0.09);
+  font-size: 15.5px;
+  font-weight: 540;
+  letter-spacing: -0.02em;
+}
+.dv-moves button:hover {
+  background: rgb(28 36 8 / 0.18);
+}
+.dv-moves button[aria-pressed="true"] {
+  background: #1c2408;
+  color: #fff;
+}
+.dv-note {
+  max-width: 34em;
+  font-size: 18px;
+  letter-spacing: -0.02em;
+  line-height: 1.45;
+}
+.dv-warn {
+  display: grid;
+  gap: 3px;
+  margin: 0;
+  padding: 13px 18px;
+  border-radius: 17px;
+  background: #ffc82e;
+  color: #171716;
+  font-size: 15.5px;
+  line-height: 1.4;
+  list-style: none;
+}
+.dv-out pre {
+  flex: 1;
+  min-height: 90px;
+  margin: 0;
+  overflow: auto;
+  font-family: var(--font-mono);
+  font-size: 15.5px;
+  font-weight: 500;
+  line-height: 1.7;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  scrollbar-color: #7f9a3b transparent;
+}
+.dv-out dl {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 30px;
+}
+.dv-out dt {
+  font-size: 14px;
+}
+.dv-out dd {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 580;
+  letter-spacing: -0.03em;
+  overflow-wrap: anywhere;
+}
+.dv-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 8px;
+  border-top: 1px solid rgb(28 36 8 / 0.25);
+}
+.dv-foot :is(button, a) {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 48px;
+  font-size: 17px;
+  font-weight: 560;
+  letter-spacing: -0.025em;
+}
+.dv-foot :is(button, a):hover {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.dv-foot svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* ---------- Right now ---------- */
+.dv-now {
+  display: grid;
+  gap: calc(20 * var(--u));
+}
+.dv-clock {
+  display: block;
+  width: 100%;
+  border-radius: 30px;
+  text-align: left;
+}
+.dv-clock > span {
+  display: flex;
+  justify-content: space-between;
+  font-size: calc(224 * var(--u));
+  font-weight: 540;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.04em;
+  line-height: 0.95;
+}
+.dv-clock b {
+  font-weight: inherit;
+  animation: dv-land 0.4s var(--spring);
+}
+.dv-clock:hover > span {
+  color: var(--accent-deep);
+}
+.dv-clock small {
+  font-size: 17px;
+}
+.dv-now ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.dv-now li {
+  border-top: 1px solid var(--line-strong);
+}
+.dv-now li button {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 10fr);
+  align-items: baseline;
+  gap: 4px 20px;
+  width: 100%;
+  min-height: 60px;
+  padding: 16px 0;
+  text-align: left;
+  transition:
+    padding 0.35s var(--out),
+    background 0.15s;
+}
+.dv-now li button:hover:not(:disabled) {
+  padding-inline: 20px;
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+.dv-now li small {
+  font-size: 17px;
+}
+.dv-now li span {
+  min-height: 1.4em;
+  font-family: var(--font-mono);
+  font-size: max(16px, calc(25 * var(--u)));
+  letter-spacing: -0.03em;
+  overflow-wrap: anywhere;
+}
+.dv-now li .dv-renew {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-size: 17px;
+  font-weight: 540;
+}
+.dv-renew svg {
+  width: 18px;
+  height: 18px;
+}
+
+@media (max-width: 960px) {
+  .is-developer .im-hero h1 {
+    font-size: min(12vw, 76px);
+    line-height: 1;
+  }
+  .dv-samples {
+    flex-wrap: nowrap;
+    justify-content: start;
+    margin-inline: calc(var(--side) * -1);
+    padding: 3px var(--side);
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .dv-samples button {
+    flex: none;
+  }
+  .dv-box {
+    grid-template-columns: minmax(0, 1fr);
+    height: auto;
+    margin-inline: calc(var(--side) * -0.5);
+    border-radius: 32px;
+  }
+  .dv-in {
+    height: 236px;
+    padding: 10px 8px 12px 22px;
+  }
+  .dv-in textarea {
+    margin-top: 4px;
+  }
+  .dv-out {
+    margin: 6px;
+    padding: 22px 20px 10px;
+    border-radius: 27px;
+  }
+  .dv-out pre {
+    max-height: 340px;
+    font-size: 14px;
+  }
+  .dv-clock > span {
+    font-size: 16.4vw;
+  }
+  .dv-now li button {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dv-name strong,
+  .dv-clock b {
+    animation: none;
+  }
+}

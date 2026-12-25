@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Emergency stop button</title>
+<!--
+Emergency stop button by NguyenHaiNam24082000, from Uiverse
+https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/NguyenHaiNam24082000_nervous-insect-23.html
+Demo pictures were replaced with public domain ones.
+
+MIT License
+
+Copyright (c) 2023 Uiverse.io
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+html { background: #e8e8e8; color: #111; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; overflow-x: hidden; }
+@media (min-width: 600px) { body { zoom: 1.56; min-height: 64.00vh; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+.background-button {
+  background: repeating-linear-gradient(
+    45deg,
+    #3c2209 0 20px,
+    #ff9c00 20px 40px
+  );
+  width: 10em;
+  height: 10em;
+  -webkit-box-shadow: 15px 15px 50px 5px #5f5f5f;
+  box-shadow: 15px 15px 50px 5px #5f5f5f;
+  position: relative;
+  display: inline-block;
+  outline: 2px solid black;
+}
+
+.background-button::before {
+  content: "";
+  display: inline-block;
+  position: absolute;
+  top: 15%;
+  left: 15%;
+  width: 70%;
+  height: 70%;
+  background: #a0b8c4;
+  border: 2px solid #3c2209;
+}
+
+.button {
+  background: #cc2a1f;
+  width: 65%;
+  height: 65%;
+  border-radius: 50%;
+  position: absolute;
+  top: 7.5%;
+  left: 18.25%;
+  color: white;
+  font-size: 1em;
+  font-weight: 900;
+  font-family: "Courier New", Courier, monospace;
+  -webkit-box-shadow: 0 15px 0 0 #842a2a;
+  box-shadow: 0 15px 0 0 #842a2a;
+  -webkit-transition: all 0.5s ease;
+  transition: all 0.5s ease;
+  border: 2px solid black;
+}
+
+.button:active {
+  -webkit-box-shadow: 0 1px 1px 1px #8c0606;
+  box-shadow: 0 1px 1px 1px #8c0606;
+  top: 15%;
+}
+
+.background-button:has(.button:active) + .emergency {
+  display: block;
+  -webkit-transform: rotate(0deg) scaleY(1);
+  -ms-transform: rotate(0deg) scaleY(1);
+  transform: rotate(0deg) scaleY(1);
+  -webkit-animation: anims 0.25s cubic-bezier(0.075, 0.82, 0.165, 1);
+  animation: anims 0.25s cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+
+@keyframes anims {
+  0% {
+    -webkit-transform: rotate(-30deg) scaleY(0.25);
+    transform: rotate(-30deg) scaleY(0.25);
+  }
+
+  100% {
+    -webkit-transform: rotate(0deg) scaleY(1);
+    transform: rotate(0deg) scaleY(1);
+  }
+}
+
+.emergency {
+  position: absolute;
+  display: none;
+}
+</style>
+</head>
+<body>
+<div class="background-button">
+  <button class="button">EMERGENCY</button>
+</div>
+</body>
+</html>

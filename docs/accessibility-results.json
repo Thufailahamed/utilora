@@ -1,0 +1,156 @@
+{
+  "generatedAt": "2026-12-24T07:33:00.001Z",
+  "method": "axe-core tags wcag2a/wcag2aa/wcag21a/wcag21aa/wcag22aa in Chrome via Playwright against production build; light and dark color schemes; manual screen-reader/zoom checks remain pending.",
+  "scans": [
+    {
+      "name": "home",
+      "path": "/",
+      "theme": "light",
+      "violations": [],
+      "passes": 31,
+      "incomplete": 2
+    },
+    {
+      "name": "tools",
+      "path": "/tools",
+      "theme": "light",
+      "violations": [],
+      "passes": 28,
+      "incomplete": 2
+    },
+    {
+      "name": "tool-percentage",
+      "path": "/calculators/percentage",
+      "theme": "light",
+      "violations": [],
+      "passes": 31,
+      "incomplete": 2
+    },
+    {
+      "name": "tool-pdf-compress",
+      "path": "/pdf/compress-to-size",
+      "theme": "light",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "name": "landing-compress-pdf-200",
+      "path": "/compress-pdf-to-200kb",
+      "theme": "light",
+      "violations": [],
+      "passes": 30,
+      "incomplete": 1
+    },
+    {
+      "name": "landing-wifi-qr",
+      "path": "/wifi-qr-code-generator",
+      "theme": "light",
+      "violations": [],
+      "passes": 31,
+      "incomplete": 1
+    },
+    {
+      "name": "landing-monthly-loan",
+      "path": "/monthly-loan-payment-calculator",
+      "theme": "light",
+      "violations": [],
+      "passes": 31,
+      "incomplete": 1
+    },
+    {
+      "name": "category-image",
+      "path": "/image",
+      "theme": "light",
+      "violations": [],
+      "passes": 33,
+      "incomplete": 1
+    },
+    {
+      "name": "search",
+      "path": "/search",
+      "theme": "light",
+      "violations": [],
+      "passes": 27,
+      "incomplete": 1
+    },
+    {
+      "name": "home",
+      "path": "/",
+      "theme": "dark",
+      "violations": [],
+      "passes": 31,
+      "incomplete": 2
+    },
+    {
+      "name": "tools",
+      "path": "/tools",
+      "theme": "dark",
+      "violations": [],
+      "passes": 28,
+      "incomplete": 2
+    },
+    {
+      "name": "tool-percentage",
+      "path": "/calculators/percentage",
+      "theme": "dark",
+      "violations": [],
+      "passes": 31,
+      "incomplete": 2
+    },
+    {
+      "name": "tool-pdf-compress",
+      "path": "/pdf/compress-to-size",
+      "theme": "dark",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "name": "landing-compress-pdf-200",
+      "path": "/compress-pdf-to-200kb",
+      "theme": "dark",
+      "violations": [],
+      "passes": 30,
+      "incomplete": 1
+    },
+    {
+      "name": "landing-wifi-qr",
+      "path": "/wifi-qr-code-generator",
+      "theme": "dark",
+      "violations": [],
+      "passes": 31,
+      "incomplete": 1
+    },
+    {
+      "name": "landing-monthly-loan",
+      "path": "/monthly-loan-payment-calculator",
+      "theme": "dark",
+      "violations": [],
+      "passes": 31,
+      "incomplete": 1
+    },
+    {
+      "name": "category-image",
+      "path": "/image",
+      "theme": "dark",
+      "violations": [],
+      "passes": 33,
+      "incomplete": 1
+    },
+    {
+      "name": "search",
+      "path": "/search",
+      "theme": "dark",
+      "violations": [],
+      "passes": 27,
+      "incomplete": 1
+    }
+  ],
+  "summary": {
+    "scans": 18,
+    "pagesWithViolations": 0,
+    "totalViolations": 0,
+    "totalViolationNodes": 0
+  }
+}

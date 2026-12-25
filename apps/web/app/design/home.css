@@ -1,0 +1,344 @@
+/* /design and /design/collections. Other pages share design.css only. */
+
+/* ---------- Aurora ---------- */
+.dsn-sky {
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 auto;
+  overflow: hidden;
+  height: clamp(760px, 118vh, 1180px);
+  /* Shown until the canvas draws, and kept when WebGL is missing. */
+  background:
+    radial-gradient(50% 40% at 22% 34%, rgb(14 172 129 / 0.3), transparent),
+    radial-gradient(46% 38% at 52% 22%, rgb(66 91 255 / 0.28), transparent),
+    radial-gradient(48% 42% at 82% 30%, rgb(134 86 245 / 0.28), transparent);
+  pointer-events: none;
+}
+.dsn-sky:has([data-ready]) {
+  background: none;
+}
+.dsn-sky canvas:not([data-ready]) {
+  visibility: hidden;
+}
+.dsn-sky canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* ---------- Hero ---------- */
+.dsn-home .dsn-hero {
+  position: relative;
+  align-content: center;
+  min-height: clamp(440px, 66vh, 680px);
+}
+.dsn-home .dsn-hero h1 {
+  max-width: none;
+  font-size: clamp(2.75rem, 6.6vw, 6rem);
+  letter-spacing: -0.06em;
+}
+.dsn-home h1 .wt {
+  display: block;
+}
+.dsn-home .dsn-hero p {
+  max-width: 34em;
+  color: color-mix(in srgb, var(--text) 84%, transparent);
+  text-wrap: balance;
+}
+[data-theme="dark"] .dsn-home .dsn-hero p,
+.dsn-home > nav a {
+  color: var(--text);
+}
+.dsn-home .dsn-hero .grad-search {
+  box-shadow: 0 18px 50px -20px rgb(20 20 40 / 0.35);
+}
+.dsn-home .dsn-pause {
+  /* Sits over the foot of the hero. */
+  position: relative;
+  z-index: 1;
+  display: flex;
+  width: 44px;
+  margin: -68px auto 24px;
+  padding: 0;
+  background: color-mix(in srgb, var(--surface) 72%, transparent);
+}
+[data-reduce-motion="true"] .dsn-home .dsn-pause {
+  display: none;
+}
+
+/* Real pieces from the library around the headline. */
+.dsn-float {
+  display: none;
+}
+@media (min-width: 1240px) {
+  .dsn-float {
+    position: absolute;
+    display: block;
+    will-change: translate;
+  }
+  .dsn-float > a {
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    width: var(--w);
+    height: var(--h, var(--w));
+    border: 5px solid var(--surface);
+    border-radius: 26px;
+    background: var(--surface);
+    box-shadow: 0 24px 50px -22px rgb(20 20 40 / 0.5);
+    rotate: var(--turn);
+    transition:
+      scale 0.5s var(--out),
+      rotate 0.5s var(--out);
+  }
+  .dsn-float > a:is(:hover, :focus-visible) {
+    rotate: 0deg;
+    scale: 1.1;
+  }
+  .dsn-float :is(.dsn-image, .dsn-tile, .grad-art) {
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    aspect-ratio: auto;
+    object-fit: cover;
+  }
+  .dsn-float .dsn-font-card {
+    height: auto;
+    padding: 0;
+    background: none;
+  }
+  .dsn-float .dsn-font {
+    font-size: 52px !important;
+  }
+  .dsn-float.is-bare > a {
+    overflow: visible;
+    border: 0;
+    background: none;
+    box-shadow: none;
+    filter: drop-shadow(0 16px 16px rgb(20 20 40 / 0.28));
+  }
+  .dsn-float.is-bare .dsn-vector {
+    width: 100%;
+    height: 100%;
+  }
+}
+[data-theme="dark"] .dsn-float .dsn-vector.is-mono {
+  filter: invert(1);
+}
+
+/* ---------- Tiles ---------- */
+.dsn-home .dsn-hub {
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+}
+.dsn-home .dsn-hub > li {
+  grid-column: span 4;
+  perspective: 1100px;
+}
+.dsn-home .dsn-hub > :is(.is-icons, .is-wallpapers) {
+  grid-column: span 7;
+}
+.dsn-home .dsn-hub > :is(.is-fonts, .is-mockups) {
+  grid-column: span 5;
+}
+.dsn-home .dsn-hub > li {
+  --tone: #425bff;
+}
+.dsn-home .dsn-hub > :is(.is-fonts, .is-effects) {
+  --tone: #8656f5;
+}
+.dsn-home .dsn-hub > :is(.is-illustrations, .is-gradients) {
+  --tone: #ec4799;
+}
+.dsn-home .dsn-hub > :is(.is-textures, .is-wallpapers) {
+  --tone: #0eac81;
+}
+.dsn-home .dsn-hub > .is-patterns {
+  --tone: #ff6937;
+}
+.dsn-home .dsn-hub a {
+  position: relative;
+  transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transition:
+    transform 0.5s var(--out),
+    border-color 0.3s,
+    box-shadow 0.5s var(--out);
+}
+.dsn-home .dsn-hub a:is(:hover, :focus-visible) {
+  box-shadow: 0 34px 60px -34px color-mix(in srgb, var(--tone) 70%, #14142a);
+}
+/* The edge nearest the pointer lights up, across neighbouring tiles too. */
+.dsn-home .dsn-hub a::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  padding: 2px;
+  border-radius: inherit;
+  background: radial-gradient(
+    340px circle at var(--mx, -999px) var(--my, -999px),
+    var(--tone),
+    transparent
+  );
+  mask:
+    linear-gradient(#000 0 0) content-box exclude,
+    linear-gradient(#000 0 0);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s;
+}
+.dsn-home .dsn-hub[data-lit] a::before {
+  opacity: 1;
+}
+/* A pool of the tile's tone follows the pointer over the artwork. */
+.dsn-home .dsn-cover:is(.is-icons, .is-fonts, .is-illustrations, .is-mockups) {
+  background:
+    radial-gradient(
+      260px circle at var(--mx, 50%) var(--my, 0),
+      color-mix(in srgb, var(--tone) var(--pool, 0%), transparent),
+      transparent
+    ),
+    var(--surface-muted);
+}
+.dsn-home a:hover .dsn-cover {
+  --pool: 34%;
+}
+.dsn-home .dsn-cover {
+  height: 260px;
+}
+.dsn-home
+  :is(.is-icons, .is-fonts, .is-mockups, .is-wallpapers)
+  > a
+  .dsn-cover {
+  height: 320px;
+}
+.dsn-home .dsn-cover :is(.dsn-image, .dsn-tile) {
+  height: 100%;
+  min-height: 0;
+  transition:
+    scale 0.7s var(--out),
+    translate 0.7s var(--out);
+}
+.dsn-home .dsn-cover:not(.is-mockups) {
+  grid-auto-rows: minmax(0, 1fr);
+}
+.dsn-home .dsn-cover .dsn-vector {
+  transition: scale 0.25s var(--out);
+}
+.dsn-home a:hover .dsn-cover:not(.is-mockups) :is(.dsn-image, .dsn-tile) {
+  scale: 1.07;
+}
+.dsn-home a:hover .is-mockups .dsn-image {
+  translate: 0 -10px;
+}
+.dsn-home a:hover .is-mockups .dsn-image:nth-child(even) {
+  translate: 0 10px;
+}
+.dsn-home .dsn-cover .grad-art {
+  transition: scale 1.2s var(--out);
+}
+.dsn-home a:hover .dsn-cover .grad-art {
+  scale: 1.12;
+}
+.dsn-home .dsn-cover .dsn-font-card {
+  transition: translate 0.6s var(--out);
+}
+.dsn-home a:hover .dsn-font-card:nth-child(odd) {
+  translate: 0 -12px;
+}
+.dsn-home a:hover .dsn-font-card:nth-child(even) {
+  translate: 0 12px;
+}
+.dsn-home .is-icons .dsn-vector {
+  width: 34px;
+  height: 34px;
+}
+
+@media (max-width: 1040px) {
+  .dsn-home .dsn-hub > li:nth-child(n) {
+    grid-column: span 6;
+  }
+}
+@media (max-width: 680px) {
+  .dsn-home .dsn-hero {
+    min-height: 0;
+    padding-bottom: 84px;
+  }
+  .dsn-home .dsn-hub > li:nth-child(n) {
+    grid-column: 1 / -1;
+  }
+  .dsn-home .dsn-hub > li:nth-child(n) .dsn-cover {
+    height: 230px;
+  }
+}
+
+/* ---------- Wallpapers ---------- */
+.dsn-home .dsn-grid.is-wallpapers {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
+  columns: auto;
+}
+.dsn-home .dsn-grid.is-wallpapers li {
+  margin: 0;
+}
+.dsn-home .dsn-grid.is-wallpapers .dsn-image {
+  aspect-ratio: 4 / 3;
+  border-radius: 24px;
+  transition: scale 0.6s var(--out);
+}
+.dsn-home .dsn-grid.is-wallpapers a:hover .dsn-image {
+  scale: 0.97;
+}
+
+/* ---------- Entrances and drift ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  .dsn-home h1 [data-letter] {
+    animation: dsn-letter 0.8s var(--out) backwards;
+    animation-delay: calc(var(--n) * 16ms);
+  }
+  .dsn-home .dsn-hero > :is(p, form) {
+    animation: dsn-rise 0.9s var(--out) 0.3s backwards;
+  }
+  .dsn-home .dsn-hero > form {
+    animation-delay: 0.4s;
+  }
+  .dsn-float > a {
+    animation:
+      dsn-pop 0.9s var(--out) calc(0.35s + var(--i) * 70ms) backwards,
+      dsn-drift calc(7s + var(--i) * 0.9s) ease-in-out calc(var(--i) * -2.3s)
+        infinite alternate;
+  }
+  .dsn-home:has(.dsn-pause[data-paused]) .dsn-float > a {
+    animation-play-state: paused;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dsn-home .dsn-pause {
+    display: none;
+  }
+}
+@keyframes dsn-letter {
+  from {
+    opacity: 0;
+    transform: translateY(0.5em) rotate(6deg);
+    filter: blur(8px);
+  }
+}
+@keyframes dsn-rise {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+}
+@keyframes dsn-pop {
+  from {
+    opacity: 0;
+    scale: 0.4;
+  }
+}
+@keyframes dsn-drift {
+  from {
+    transform: translateY(-9px);
+  }
+  to {
+    transform: translateY(9px);
+  }
+}

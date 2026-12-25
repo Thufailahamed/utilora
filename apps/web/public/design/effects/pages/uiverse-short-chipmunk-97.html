@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Soft plan picker</title>
+<!--
+Soft plan picker by SanjanaSogimatt, from Uiverse
+https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Radio-buttons/SanjanaSogimatt_short-chipmunk-97.html
+Demo pictures were replaced with public domain ones.
+
+MIT License
+
+Copyright (c) 2023 Uiverse.io
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+html { background: #212121; color: #111; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; overflow-x: hidden; }
+@media (min-width: 600px) { body { zoom: 1.20; min-height: 83.33vh; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+.radio-input {
+  box-shadow:
+    -10px -15px 15px rgba(255, 255, 255, 0.5),
+    10px 10px 25px rgba(70, 70, 70, 0.5);
+  margin: auto;
+  height: 80px;
+  width: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  position: absolute;
+  border-radius: 50px;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: white;
+}
+
+.radio-input input[type="radio"] {
+  display: none;
+}
+
+.label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  font-family: "poppins", sans-serif;
+  padding: 18px 15px;
+  border-radius: 35px;
+  transition: 0.5s;
+  cursor: pointer;
+  color: black;
+}
+
+.radio-input input[type="radio"]:checked + label {
+  box-shadow:
+    10px 10px 15px rgba(0, 0, 0, 0.151),
+    10px 10px 15px rgba(0, 0, 0, 0.218);
+  background: linear-gradient(45deg, #cf6efb, #4f29cd);
+  color: white;
+  transform: translateY(-4px);
+}
+
+.radio-input input[type="radio"]:hover:not(:checked) + label {
+  box-shadow:
+    inset 10px 10px 15px rgba(0, 0, 0, 0.151),
+    inset 10px 10px 15px rgba(0, 0, 0, 0.218);
+}
+</style>
+</head>
+<body>
+<div class="radio-input">
+  <input value="value-1" name="value-radio" id="value-1" type="radio" />
+  <label for="value-1" class="label">BASIC</label>
+  <input value="value-2" name="value-radio" id="value-2" type="radio" />
+  <label for="value-2" class="label">STANDARD</label>
+  <input value="value-3" name="value-radio" id="value-3" type="radio" />
+  <label for="value-3" class="label">PREMIUM</label>
+</div>
+</body>
+</html>

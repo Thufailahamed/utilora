@@ -1,0 +1,610 @@
+/* A world for each type of game. scripts/skin.mjs sets id="utilora" and
+   data-play on <html>, and loads this after the family skin. The first part
+   spends the variables; each theme below only sets them, plus its own details.
+     --w-wall / --w-base   room behind the game, and its plain colour
+     --w-side            score and control panel     --w-frame  rings round the board
+     --w-key / --w-go      normal and main button      --w-digit  score numbers */
+#utilora {
+  --w-felt: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .62 0 0 0 -.12'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  --w-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='300'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.006 .22' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .75 0 0 0 -.12'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  --w-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --w-ink: #f4f4f0;
+  --w-ink-2: #c4c4be;
+  --w-well: rgb(0 0 0 / 0.42);
+  --w-round: 28px;
+  --w-key-round: 999px;
+  --w-key-ink: var(--w-ink);
+  --w-key-edge: none;
+  --w-go-ink: #1a1408;
+  --w-go-edge: var(--w-key-edge);
+  --w-board: #1b1b1b;
+  --w-lift: 0 26px 60px rgb(0 0 0 / 0.42);
+  --w-side-edge: var(--w-lift);
+  --w-digit: var(--w-ink);
+  background: var(--w-base);
+}
+#utilora body {
+  --fg: var(--w-ink);
+  --text: var(--w-ink);
+  --muted: var(--w-ink-2);
+  background: none;
+}
+#utilora,
+#utilora[data-theme][data-mode] {
+  --accent: var(--w-go);
+  --accent-contrast: var(--w-go-ink);
+}
+#utilora body[class*="g-"] {
+  --accent: var(--w-go);
+  --accent-2: var(--w-go);
+  --sun: var(--w-go);
+}
+#utilora::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: var(--w-wall);
+}
+
+/* Panels */
+#utilora .host::before,
+#utilora .stage-side,
+#utilora body[class*="g-"] .panel {
+  background: var(--w-side);
+  box-shadow: var(--w-side-edge);
+  border-radius: var(--w-round);
+}
+#utilora .stage-main {
+  background: var(--w-board);
+  box-shadow: var(--w-frame), var(--w-lift);
+  border-radius: var(--w-round);
+}
+#utilora body:not([class*="g-"]) :is(.panel, .wrap:not(.panel .wrap)) {
+  box-shadow: var(--w-frame), var(--w-lift);
+}
+#utilora body:not([class*="g-"]) .panel {
+  background: var(--w-board);
+  border-color: transparent;
+}
+@media (min-width: 860px) {
+  #utilora .stage-side,
+  #utilora body[class*="g-"] .panel {
+    background: none;
+    box-shadow: none;
+  }
+  #utilora body[class*="g-"] .panel::before {
+    background: var(--w-side);
+    box-shadow: var(--w-side-edge);
+    border-radius: var(--w-round);
+  }
+  #utilora
+    body[class*="g-"]:not(
+      .g-klondike,
+      .g-freecell,
+      .g-spider,
+      .g-hex,
+      .g-mancala
+    )
+    .panel
+    > :is(#board, #target, .c4-wrap, .hs-wrap) {
+    box-shadow: var(--w-frame), var(--w-lift);
+  }
+}
+#utilora .stage-note .hint {
+  color: var(--w-ink);
+}
+
+/* Text and numbers */
+#utilora .host :is(.stage-side, .stage-note) :is(.status, .hint, b, strong),
+#utilora .panel > .row .status:first-child {
+  color: var(--w-ink);
+}
+#utilora .host .score-cell .label,
+#utilora body[class*="g-"] .panel .status {
+  color: var(--w-ink-2);
+}
+#utilora body[class*="g-"] .panel .status:first-child {
+  color: var(--w-ink);
+}
+#utilora .host .score-cell .val,
+#utilora :is(.stat, .hud-item) span {
+  color: var(--w-digit);
+}
+
+/* Buttons */
+#utilora .host :is(.btn, select),
+#utilora body[class*="g-"] .panel :is(.btn, select),
+#utilora body[class*="g-"] .panel [class$="-pad"] button,
+#utilora .btn-ghost {
+  background-color: var(--w-key);
+  color: var(--w-key-ink);
+  border-radius: var(--w-key-round);
+  box-shadow: var(--w-key-edge);
+}
+#utilora :is(.host, .panel) :is(.btn, select, button):hover:not(:disabled) {
+  filter: brightness(1.12);
+}
+#utilora .host .btn.primary,
+#utilora .host-bar #do-new,
+#utilora body[class*="g-"] .panel :is(#new-btn, .btn.primary),
+#utilora :is(.btn-primary, .start-btn, #btn-roll) {
+  background: var(--w-go);
+  color: var(--w-go-ink);
+  border-radius: var(--w-key-round);
+  box-shadow: var(--w-go-edge);
+}
+#utilora
+  :is(.host .btn, .panel .btn, .btn-primary, .start-btn, #btn-roll):active:not(
+    :disabled
+  ) {
+  transform: translateY(2px);
+}
+#utilora body[class*="g-"] .panel .btn .glyph {
+  color: inherit;
+}
+#utilora .diff-btn {
+  color: var(--w-key-ink);
+}
+#utilora .host .difficulty,
+#utilora body[class*="g-"] .panel .chips {
+  background: var(--w-well);
+  border-radius: var(--w-key-round);
+}
+#utilora body[class*="g-"] .panel .chip {
+  border-radius: var(--w-key-round);
+  color: var(--w-key-ink);
+}
+#utilora body[class*="g-"] .panel .chip:is(.active, [aria-selected="true"]),
+#utilora .diff-btn.active {
+  background: var(--w-go);
+  color: var(--w-go-ink);
+}
+#utilora .new-record {
+  background: var(--w-go);
+  color: var(--w-go-ink);
+}
+@media (max-width: 859px) {
+  #utilora {
+    --w-round: 22px;
+  }
+}
+
+/* ---------- Slot machine: dice and luck ---------- */
+#utilora[data-play="slots"] {
+  --w-base: #5a0b14;
+  --w-wall:
+    radial-gradient(circle at 38% 50%, rgb(255 190 80 / 0.34), transparent 62%),
+    repeating-conic-gradient(
+      from 0deg at 38% 50%,
+      #8d1420 0 7.5deg,
+      #6d0d18 0 15deg
+    );
+  --w-side: linear-gradient(90deg, #3a060c, #6b0f1b 12% 88%, #3a060c);
+  --w-side-edge:
+    inset 0 0 0 3px #f1bf4b, inset 0 0 0 6px #7a4a0c, var(--w-lift);
+  --w-board: #1c0508;
+  --w-frame: 0 0 0 3px #f1bf4b, 0 0 0 5px #7a4a0c;
+  --w-ink: #fff4dc;
+  --w-ink-2: #f0cf9a;
+  --w-key: #3b070d;
+  --w-key-edge: inset 0 0 0 1.5px #c98f2c, 0 3px 0 #22040a;
+  --w-go: linear-gradient(#ffe48f, #f3b93a 55%, #d68f16);
+  --w-go-edge: inset 0 1px 0 #fff6cf, 0 4px 0 #7c4a08;
+  --w-round: 20px;
+  --w-on: #fff3bf;
+  --w-off: #a8641a;
+}
+#utilora[data-play="slots"][data-mode] {
+  --accent: #f7c447;
+}
+/* Two sets of bulbs in a checkerboard, lit in turn. */
+#utilora[data-play="slots"] .stage-main {
+  border: 16px solid transparent;
+  background:
+    linear-gradient(#1c0508, #2b080d 50%, #1c0508) padding-box,
+    radial-gradient(circle at 25% 25%, var(--w-on) 3.5px, transparent 4.5px) 0
+      0 / 32px 32px round border-box,
+    radial-gradient(circle at 75% 75%, var(--w-on) 3.5px, transparent 4.5px) 0
+      0 / 32px 32px round border-box,
+    radial-gradient(circle at 75% 25%, var(--w-off) 3.5px, transparent 4.5px) 0
+      0 / 32px 32px round border-box,
+    radial-gradient(circle at 25% 75%, var(--w-off) 3.5px, transparent 4.5px) 0
+      0 / 32px 32px round border-box,
+    #a3121f border-box;
+  background-origin: border-box;
+  animation: play-bulbs 1.1s step-end infinite;
+}
+@keyframes play-bulbs {
+  50% {
+    --w-on: #a8641a;
+    --w-off: #fff3bf;
+  }
+}
+/* Scores sit in reel windows. */
+#utilora[data-play="slots"] .host .score-cell .val {
+  display: grid;
+  place-items: center;
+  min-height: 1.75em;
+  margin-top: 5px;
+  padding: 0 6px;
+  border-radius: 8px;
+  background: linear-gradient(#8f8470, #fffaf0 28%, #fffaf0 72%, #8f8470);
+  box-shadow:
+    0 0 0 2px #f1bf4b,
+    0 0 0 4px #22040a;
+  color: #7c0d18;
+  font-weight: 750;
+}
+#utilora[data-play="slots"] .host .score-cell {
+  text-align: center;
+}
+/* The lever drops while a main button is held. host.js sets --w-board-w. */
+@media (min-width: 860px) {
+  #utilora[data-play="slots"] .host[data-roomy]::after {
+    content: "";
+    grid-column: 1;
+    grid-row: 1 / 4;
+    place-self: center;
+    width: 44px;
+    height: 230px;
+    margin-left: calc(var(--w-board-w) + 50px);
+    background:
+      radial-gradient(
+          circle at 36% 32%,
+          rgb(255 235 225 / 0.85),
+          transparent 28%
+        )
+        50% 0 / 42px 42px no-repeat,
+      radial-gradient(
+          circle closest-side,
+          #e0202f 35%,
+          #7d0a15 97%,
+          transparent
+        )
+        50% 0 / 42px 42px no-repeat,
+      linear-gradient(90deg, #8d8d8d, #fafafa 45%, #6f6f6f) 50% 30px / 11px
+        120px no-repeat,
+      linear-gradient(90deg, #7a4a0c, #f1bf4b 45%, #7a4a0c) 0 100% / 28px 100px
+        no-repeat;
+    border-radius: 21px 21px 8px 8px;
+    transition: transform 0.18s ease-in;
+  }
+  #utilora[data-play="slots"]
+    .host[data-roomy]:has(.btn.primary:active)::after {
+    transform: translateY(26px) scaleY(0.72);
+  }
+}
+
+/* ---------- Casino table: cards ---------- */
+#utilora[data-play="casino"] {
+  --w-base: #6d1632;
+  --w-wall:
+    var(--w-felt),
+    radial-gradient(
+      ellipse 36% 44% at 37% 50%,
+      transparent 98.6%,
+      rgb(240 200 120 / 0.42) 99% 99.5%,
+      transparent 99.9%
+    ),
+    radial-gradient(ellipse at 40% 42%, #a52a50, #6d1632 58%, #3f0a1c);
+  --w-side:
+    var(--w-grain), linear-gradient(100deg, #5b2c17, #43200f 60%, #341709);
+  --w-side-edge:
+    inset 0 0 0 1.5px rgb(240 200 120 / 0.75),
+    inset 0 2px 0 3px rgb(255 255 255 / 0.05), var(--w-lift);
+  --w-board:
+    var(--w-felt), radial-gradient(ellipse at 50% 40%, #17704e, #0b4530);
+  --w-frame: 0 0 0 2px #e5bd6c, 0 0 0 11px #4a2411, 0 0 0 13px #1f0e06;
+  --w-ink: #fff3dc;
+  --w-ink-2: #e6c79a;
+  --w-key: #2a1208;
+  --w-key-edge: inset 0 0 0 1px rgb(240 200 120 / 0.55);
+  --w-go: #efc872;
+  --w-go-edge: inset 0 0 0 3px #efc872, inset 0 0 0 4.5px rgb(74 36 17 / 0.6);
+  --w-round: 24px;
+}
+
+/* ---------- Arcade cabinet ---------- */
+#utilora[data-play="arcade"] {
+  --w-base: #0b0d08;
+  --w-wall:
+    linear-gradient(#0b0d08 34%, transparent 62%),
+    radial-gradient(
+      ellipse at 38% 112%,
+      rgb(186 250 69 / 0.42),
+      transparent 60%
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgb(186 250 69 / 0.26) 0 1.5px,
+      transparent 0 56px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      rgb(186 250 69 / 0.26) 0 1.5px,
+      transparent 0 56px
+    ),
+    #0b0d08;
+  --w-side: linear-gradient(#24271f, #14160f 70%, #1c1f17);
+  --w-side-edge:
+    inset 0 0 0 2px #3d4433, inset 0 5px 0 2px var(--tone), var(--w-lift);
+  --w-board: #050604;
+  --w-frame:
+    0 0 0 9px #191b15, 0 0 0 11px #bafa45, 0 0 34px 8px rgb(186 250 69 / 0.38);
+  --w-ink: #f5f8ee;
+  --w-ink-2: #b9c1ab;
+  --w-well: #050604;
+  --w-key: #3a3f32;
+  --w-key-edge: inset 0 1px 0 rgb(255 255 255 / 0.16), 0 5px 0 #0a0b08;
+  --w-go: #d3fa72;
+  --w-go-edge: inset 0 2px 0 #f2ffd0, 0 5px 0 #587a10;
+  --w-digit: #d3fa72;
+  --w-round: 14px;
+}
+#utilora[data-play="arcade"] .host .score-cell .val,
+#utilora[data-play="arcade"] :is(.stat, .hud-item) span {
+  font-family: var(--w-mono);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-shadow: 0 0 14px rgb(186 250 69 / 0.55);
+}
+/* Screen lines over the play field; they never take a click. */
+#utilora[data-play="arcade"] .stage-main > .center:has(> canvas:only-child) {
+  position: relative;
+}
+#utilora[data-play="arcade"]
+  .stage-main
+  > .center:has(> canvas:only-child)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    rgb(0 0 0 / 0.13) 0 1px,
+    transparent 0 3px
+  );
+}
+
+/* ---------- Wooden table: board games ---------- */
+#utilora[data-play="table"] {
+  --w-base: #7a4524;
+  --w-wall:
+    radial-gradient(ellipse at 38% 40%, transparent 30%, rgb(24 8 0 / 0.55)),
+    repeating-linear-gradient(
+      0deg,
+      rgb(30 12 2 / 0.55) 0 2px,
+      transparent 0 132px
+    ),
+    var(--w-grain), linear-gradient(#985628, #824621);
+  --w-side: var(--w-felt), linear-gradient(#30402f, #223022);
+  --w-side-edge:
+    inset 0 0 0 6px #223022, inset 0 0 0 7.5px rgb(226 200 146 / 0.55),
+    var(--w-lift);
+  --w-board: var(--w-grain), linear-gradient(#4a2915, #38200f);
+  --w-frame: 0 0 0 2px #c99a5b, 0 0 0 11px #4b2812, 0 0 0 12.5px #2a1407;
+  --w-ink: #fbf3e2;
+  --w-ink-2: #cfcaa9;
+  --w-key: #18231a;
+  --w-key-edge: inset 0 0 0 1px rgb(226 200 146 / 0.4);
+  --w-go: #ecd3a0;
+  --w-go-ink: #33200c;
+  --w-go-edge: inset 0 -3px 0 rgb(94 60 20 / 0.4), 0 2px 5px rgb(0 0 0 / 0.4);
+  --w-round: 16px;
+  --w-key-round: 12px;
+}
+
+/* ---------- Cutting mat and notepad: puzzles ---------- */
+#utilora[data-play="mat"] {
+  --w-base: #45288c;
+  --w-wall:
+    radial-gradient(ellipse at 38% 45%, transparent 40%, rgb(16 4 48 / 0.42)),
+    repeating-linear-gradient(
+      90deg,
+      rgb(224 210 255 / 0.32) 0 1.5px,
+      transparent 0 125px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      rgb(224 210 255 / 0.32) 0 1.5px,
+      transparent 0 125px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgb(224 210 255 / 0.12) 0 1px,
+      transparent 0 25px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      rgb(224 210 255 / 0.12) 0 1px,
+      transparent 0 25px
+    ),
+    #4f2f9f;
+  /* Punched holes, then ruled lines. */
+  --w-side:
+    radial-gradient(circle, #3a2078 4.5px, transparent 5px) 50% 4px / 30px 16px
+      repeat-x,
+    repeating-linear-gradient(transparent 0 29px, rgb(80 60 160 / 0.13) 0 30px)
+      0 26px,
+    #faf7ee;
+  --w-side-edge:
+    0 1px 0 #d8d2c0, 0 5px 0 -1px #ece6d6, 0 6px 0 -1px #cfc8b5, var(--w-lift);
+  --w-board: #1e1636;
+  --w-frame: 0 0 0 1px rgb(255 255 255 / 0.2);
+  --w-key: #e7e1f6;
+  --w-key-ink: #251a45;
+  --w-well: #e4deef;
+  --w-go: #8656f5;
+  --w-go-ink: #fff;
+  --w-round: 12px;
+  --w-key-round: 10px;
+}
+#utilora[data-play="mat"][data-mode],
+#utilora[data-play="mat"] body[class*="g-"] {
+  --accent: #d3fa72;
+  --accent-contrast: #1c2408;
+}
+/* The notepad is light, so its text is dark. */
+#utilora[data-play="mat"] :is(.stage-side, .host-bar),
+#utilora[data-play="mat"] body[class*="g-"] .panel > :not(#board, .hs-wrap) {
+  --w-ink: #251a45;
+  --w-ink-2: #5c5277;
+  --fg: #251a45;
+  --text: #251a45;
+  --muted: #5c5277;
+  --w-digit: #5a2fd0;
+}
+#utilora[data-play="mat"] .host .status.win {
+  color: #2f6b12;
+}
+#utilora[data-play="mat"] .host .status.lose {
+  color: #b3261e;
+}
+@media (max-width: 859px) {
+  #utilora[data-play="mat"] body[class*="g-"] .panel {
+    --w-ink: #251a45;
+    --w-ink-2: #5c5277;
+    --fg: #251a45;
+    --text: #251a45;
+    --muted: #5c5277;
+    padding-top: 26px;
+  }
+  #utilora[data-play="mat"] .stage-side {
+    padding-top: 26px;
+  }
+  /* Loose cream cells need a darker ground than the paper. */
+  #utilora[data-play="mat"] body:is(.g-futoshiki, .g-tents) .panel > #board {
+    background: #cbbfe8;
+    border-radius: 10px;
+  }
+}
+@media (min-width: 860px) {
+  #utilora[data-play="mat"] .stage-note {
+    --w-ink: #3c3158;
+  }
+}
+
+/* ---------- Blueprint: brain games ---------- */
+#utilora[data-play="blueprint"] {
+  --w-base: #0a5474;
+  --w-wall:
+    repeating-linear-gradient(
+      90deg,
+      rgb(200 240 255 / 0.2) 0 1px,
+      transparent 0 100px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      rgb(200 240 255 / 0.2) 0 1px,
+      transparent 0 100px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgb(200 240 255 / 0.08) 0 1px,
+      transparent 0 20px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      rgb(200 240 255 / 0.08) 0 1px,
+      transparent 0 20px
+    ),
+    radial-gradient(ellipse at 38% 40%, #0d6d95, #084862);
+  --w-side: rgb(4 42 60 / 0.88);
+  --w-side-edge:
+    inset 0 0 0 1.5px #d5f2ff, inset 0 0 0 6px transparent,
+    inset 0 0 0 7px rgb(213 242 255 / 0.35);
+  --w-board: #062f43;
+  --w-frame:
+    0 0 0 1.5px #d5f2ff, 0 0 0 8px rgb(4 42 60 / 0.6),
+    0 0 0 9px rgb(213 242 255 / 0.5);
+  --w-lift: 0 0 0 transparent;
+  --w-ink: #eefaff;
+  --w-ink-2: #a9d6e8;
+  --w-key: #0b4a66;
+  --w-key-edge: inset 0 0 0 1.5px rgb(213 242 255 / 0.7);
+  --w-go: #e9f9ff;
+  --w-go-ink: #07374d;
+  --w-round: 3px;
+  --w-key-round: 3px;
+}
+#utilora[data-play="blueprint"] .host .score-cell :is(.label, .val),
+#utilora[data-play="blueprint"] :is(.stat, .hud-item) :is(small, span),
+#utilora[data-play="blueprint"] body[class*="g-"] .panel .status + .status {
+  font-family: var(--w-mono);
+  letter-spacing: -0.03em;
+}
+#utilora[data-play="blueprint"] .stage-main canvas {
+  border-radius: 0;
+}
+
+/* ---------- Chalkboard: word games ---------- */
+#utilora[data-play="chalk"] {
+  --w-chalk: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='700' height='500'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.004 .011' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 .3 0 0 0 -.1'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  --w-base: #17483a;
+  --w-wall:
+    var(--w-chalk), radial-gradient(ellipse at 38% 40%, #1f5f4c, #123a2f);
+  --w-side: var(--w-grain), linear-gradient(100deg, #7c4d26, #633a1b);
+  --w-side-edge:
+    inset 0 0 0 1px rgb(255 230 190 / 0.3), inset 0 -4px 0 rgb(0 0 0 / 0.25),
+    var(--w-lift);
+  --w-board: var(--w-chalk), #14332a;
+  --w-frame:
+    0 0 0 9px #8a582c, 0 0 0 10px #54310f, inset 0 0 26px rgb(0 0 0 / 0.5);
+  --w-ink: #fffaf0;
+  --w-ink-2: #f0d9b8;
+  --w-key: #3c210d;
+  --w-go: #ffe27a;
+  --w-go-ink: #33270a;
+  --w-go-edge: inset 0 -3px 0 rgb(120 86 0 / 0.35);
+  --w-round: 8px;
+  --w-key-round: 8px;
+}
+
+/* ---------- Stadium scoreboard: sports ---------- */
+#utilora[data-play="stadium"] {
+  --w-base: #17246f;
+  --w-wall:
+    radial-gradient(
+      ellipse 34% 48% at 12% -6%,
+      rgb(255 255 255 / 0.55),
+      transparent
+    ),
+    radial-gradient(
+      ellipse 34% 48% at 64% -6%,
+      rgb(255 255 255 / 0.55),
+      transparent
+    ),
+    linear-gradient(transparent 55%, rgb(5 8 36 / 0.6)),
+    repeating-linear-gradient(100deg, #2b3fc4 0 90px, #2436a8 0 180px);
+  --w-side:
+    radial-gradient(rgb(255 255 255 / 0.07) 1px, transparent 1.5px) 0 0 / 6px
+      6px,
+    #0b0e1f;
+  --w-side-edge:
+    inset 0 0 0 5px #39415f, inset 0 0 0 6px #0b0e1f, var(--w-lift);
+  --w-board: #10142a;
+  --w-frame: 0 0 0 4px #f4f6ff, 0 0 0 10px #425bff, 0 0 0 12px #0d1546;
+  --w-ink: #f6f7ff;
+  --w-ink-2: #b7bfe6;
+  --w-key: #262d4d;
+  --w-go: #ffc83d;
+  --w-go-ink: #231a02;
+  --w-digit: #ffc83d;
+  --w-round: 12px;
+  --w-key-round: 8px;
+}
+#utilora[data-play="stadium"] .host .score-cell .val,
+#utilora[data-play="stadium"] :is(.stat, .hud-item) span {
+  font-family: var(--w-mono);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  text-shadow: 0 0 12px rgb(255 200 61 / 0.5);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #utilora .stage-main,
+  #utilora .host::after {
+    animation: none;
+    transition: none;
+  }
+}

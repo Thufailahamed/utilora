@@ -1,0 +1,58 @@
+<!--
+name: Slow lanterns
+summary: Warm lights rise through the dark, blur with distance and sway in the air.
+triggers: loop
+subject: background
+tech: Canvas
+tags: bokeh, light, float, ambient
+auto: none
+-->
+<style>
+  html {
+    background: #0c0a12;
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: 100vh;
+  }
+</style>
+<canvas></canvas>
+<script>
+  const c = canvas2d(one("canvas"));
+  const lights = Array.from({ length: 70 }, (_, i) => ({
+    x: (i * 0.618) % 1,
+    y: (i * 0.7549) % 1,
+    z: ((i * 7) % 10) / 10 + 0.1,
+    hue: 24 + ((i * 13) % 26),
+  })).sort((a, b) => a.z - b.z);
+  frame((time) => {
+    c.globalCompositeOperation = "source-over";
+    c.fillStyle = "#0c0a12";
+    c.fillRect(0, 0, c.w, c.h);
+    c.globalCompositeOperation = "lighter";
+    for (const l of lights) {
+      const y =
+        ((((l.y - time * 0.018 * (0.4 + l.z)) % 1.3) + 1.3) % 1.3) - 0.15;
+      const x =
+        l.x * 1.1 - 0.05 + Math.sin(time * 0.5 + l.y * 20) * 0.012 * (1 + l.z);
+      const r = c.h * (0.012 + l.z ** 2 * 0.085);
+      const g = c.createRadialGradient(
+        x * c.w,
+        y * c.h,
+        0,
+        x * c.w,
+        y * c.h,
+        r * 1.25,
+      );
+      const light = 0.5 + 0.12 * Math.sin(time * 3 + l.x * 40);
+      g.addColorStop(0, `hsla(${l.hue + 14},100%,72%,${light})`);
+      g.addColorStop(0.62, `hsla(${l.hue},100%,56%,${light * 0.62})`);
+      g.addColorStop(1, `hsla(${l.hue},100%,45%,0)`);
+      c.fillStyle = g;
+      c.beginPath();
+      c.arc(x * c.w, y * c.h, r * 1.25, 0, 7);
+      c.fill();
+    }
+  });
+</script>

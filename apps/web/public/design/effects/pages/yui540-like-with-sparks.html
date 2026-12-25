@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Like with sparks</title>
+<!--
+Like with sparks by yui540, from yui540
+https://github.com/yui540/css-animations/blob/e30edfcfcc3e0f7a3bd44f3d5566ee23c9aaa186/2026-06-07/tips-3.html
+Demo pictures were replaced with public domain ones. The markup was formatted and drawings were embedded.
+
+MIT License
+
+Copyright (c) 2026 yui540
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+body { margin: 0; }
+@media (min-width: 600px) { body { zoom: 1.35; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+html {
+  background-color: #e0e0e0;
+}
+
+.container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  max-width: 320px;
+  width: 100%;
+  aspect-ratio: 1;
+  background-color: #fff;
+  transform: translate(-50%, -50%);
+  overflow: hidden;
+}
+
+.wrapper {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  transform: scale(3.4);
+}
+
+.heart {
+  --size: 24px;
+  position: relative;
+  width: var(--size);
+  height: var(--size);
+}
+
+.heart__stroke {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+@keyframes popup {
+  0% {
+    transform: scale(0);
+  }
+  40% {
+    transform: scale(1.6);
+  }
+  60% {
+    transform: scale(1.04);
+  }
+  80% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1.04);
+  }
+}
+
+.heart__fill {
+  position: absolute;
+  top: 5.3%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  animation: popup 0.7s ease-in-out 0.2s both;
+}
+
+.cross {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.cross__bar {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  height: 50%;
+  transform-origin: bottom center;
+}
+
+.cross__bar:nth-child(1) {
+  transform: translateX(-50%);
+}
+.cross__bar:nth-child(2) {
+  transform: translateX(-50%) rotate(90deg);
+}
+.cross__bar:nth-child(3) {
+  transform: translateX(-50%) rotate(180deg);
+}
+.cross__bar:nth-child(4) {
+  transform: translateX(-50%) rotate(270deg);
+}
+
+.cross--line {
+  width: 160%;
+  height: 160%;
+}
+
+.cross--line .cross__bar {
+  width: 1px;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.cross--line .cross__bar::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 999px;
+  background-color: currentColor;
+  animation: cross-line-slide 0.45s cubic-bezier(0.75, 0.02, 0.15, 1)
+    var(--delay, 0s) both;
+}
+
+@keyframes cross-line-slide {
+  from {
+    transform: translateY(-101%);
+  }
+  to {
+    transform: translateY(101%);
+  }
+}
+
+.cross--seg {
+  width: 220%;
+  height: 220%;
+}
+
+.cross--seg .cross__bar {
+  width: 2.5px;
+}
+
+.cross__seg {
+  display: block;
+  width: 100%;
+  height: 40%;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.cross__seg::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 999px;
+  background-color: currentColor;
+  animation: cross-seg-slide 1s cubic-bezier(0.75, 0.02, 0.15, 1)
+    var(--delay, 0s) both;
+}
+
+@keyframes cross-seg-slide {
+  from {
+    transform: translateY(101%);
+  }
+  to {
+    transform: translateY(-101%);
+  }
+}
+
+.cross--0 {
+  --delay: 0s;
+  color: #fe587a;
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+.cross--1 {
+  --delay: 0.3s;
+  color: #f9dc65;
+  width: 150%;
+  height: 150%;
+  transform: translate(-50%, -50%);
+}
+.cross--2 {
+  --delay: 0.4s;
+  color: #f9dc65;
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="wrapper">
+    <div class="heart">
+      <img
+        class="heart__stroke"
+        src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjUiIHZpZXdCb3g9IjAgMCAyNCAyNSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTE2LjMgNC42MDAxQzE0LjYgNC42MDAxIDEzLjEgNS4yODc5NiAxMiA2LjU2NTQxQzEwLjkgNS4yODc5NiA5LjQgNC42MDAxIDcuNyA0LjYwMDFDNC42IDQuNjAwMSAyIDcuMTU1MDEgMiAxMC4yMDEzQzIgMTAuMzk3OCAyIDEwLjU5NDMgMiAxMC43OTA5QzIuNCAxNS40MDk0IDcuNCAxOS4yNDE3IDEwLjMgMjEuMTA4OEMxMC44IDIxLjQwMzYgMTEuNCAyMS42MDAxIDEyIDIxLjYwMDFDMTIuNiAyMS42MDAxIDEzLjIgMjEuNDAzNiAxMy43IDIxLjEwODhDMTYuNiAxOS4yNDE3IDIxLjYgMTUuNDA5NCAyMiAxMC44ODkxQzIyIDEwLjY5MjYgMjIgMTAuNDk2MSAyMiAxMC4yOTk1QzIyIDcuMTU1MDEgMTkuNCA0LjYwMDEgMTYuMyA0LjYwMDFaTTIwIDEwLjU5NDNDMTkuNyAxNC41MjUgMTQuNyAxOC4wNjI1IDEyLjYgMTkuMzRDMTIuMiAxOS41MzY1IDExLjggMTkuNTM2NSAxMS40IDE5LjM0QzkuMyAxNy45NjQzIDQuNCAxNC40MjY3IDQgMTAuNDk2MUM0IDEwLjQ5NjEgNCAxMC4yOTk1IDQgMTAuMjAxM0M0IDguMjM1OTMgNS43IDYuNTY1NDEgNy43IDYuNTY1NDFDOS4yIDYuNTY1NDEgMTAuNSA3LjQ0OTgxIDExLjEgOC43MjcyNkMxMS4yIDkuMTIwMzMgMTEuNiA5LjMxNjg2IDEyIDkuMzE2ODZDMTIuNCA5LjMxNjg2IDEyLjggOS4xMjAzMyAxMi45IDguNzI3MjZDMTMuNSA3LjQ0OTgxIDE0LjggNi41NjU0MSAxNi4zIDYuNTY1NDFDMTguMyA2LjU2NTQxIDIwIDguMjM1OTMgMjAgMTAuMjAxM0MyMCAxMC4yOTk1IDIwIDEwLjQ5NjEgMjAgMTAuNTk0M1oiIGZpbGw9IiNhYWEiLz4KPC9zdmc+Cg=="
+        alt=""
+      />
+
+      <img
+        class="heart__fill"
+        src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjUiIHZpZXdCb3g9IjAgMCAyNCAyNSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTE2LjI4NTcgMy4yOTk4QzE0LjU3MTQgMy4yOTk4IDEzLjA0NzYgNC4wNTk1OCAxMiA1LjI5NDIyQzEwLjk1MjQgNC4wNTk1OCA5LjMzMzMzIDMuMjk5OCA3LjYxOTA1IDMuMjk5OEM0LjU3MTQzIDMuMjk5OCAyIDUuODY0MDUgMiA4LjkwMzE2QzIgOS4wOTMxIDIgOS4yODMwNCAyIDkuNDcyOTlDMi4zODA5NSAxNC4xMjY2IDcuMzMzMzMgMTguMDIwNSAxMC4yODU3IDE5LjgyNDlDMTAuNzYxOSAyMC4xMDk5IDExLjMzMzMgMjAuMjk5OCAxMiAyMC4yOTk4QzEyLjU3MTQgMjAuMjk5OCAxMy4xNDI5IDIwLjEwOTkgMTMuNzE0MyAxOS44MjQ5QzE2LjY2NjcgMTcuOTI1NSAyMS42MTkgMTQuMTI2NiAyMiA5LjQ3Mjk5QzIyIDkuMjgzMDQgMjIgOS4wOTMxIDIyIDguOTAzMTZDMjIgNS44NjQwNSAxOS40Mjg2IDMuMjk5OCAxNi4yODU3IDMuMjk5OFoiIGZpbGw9IiNGRTU4N0EiLz4KPC9zdmc+Cg=="
+        alt=""
+      />
+
+      <div class="cross cross--line cross--0">
+        <div class="cross__bar"></div>
+        <div class="cross__bar"></div>
+        <div class="cross__bar"></div>
+        <div class="cross__bar"></div>
+      </div>
+
+      <div class="cross cross--seg cross--1">
+        <div class="cross__bar"><span class="cross__seg"></span></div>
+        <div class="cross__bar"><span class="cross__seg"></span></div>
+        <div class="cross__bar"><span class="cross__seg"></span></div>
+        <div class="cross__bar"><span class="cross__seg"></span></div>
+      </div>
+
+      <div class="cross cross--seg cross--2">
+        <div class="cross__bar"><span class="cross__seg"></span></div>
+        <div class="cross__bar"><span class="cross__seg"></span></div>
+        <div class="cross__bar"><span class="cross__seg"></span></div>
+        <div class="cross__bar"><span class="cross__seg"></span></div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

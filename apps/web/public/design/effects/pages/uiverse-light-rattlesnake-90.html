@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lilac glow button</title>
+<!--
+Lilac glow button by hssqrshi, from Uiverse
+https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/hssqrshi_light-rattlesnake-90.html
+Demo pictures were replaced with public domain ones.
+
+MIT License
+
+Copyright (c) 2023 Uiverse.io
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+html { background: #212121; color: #111; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; overflow-x: hidden; }
+@media (min-width: 600px) { body { zoom: 2.45; min-height: 40.83vh; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+.button {
+  background-color: #c47dfb;
+  background-image: linear-gradient(to bottom, #d992ff, #c47dfb);
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background-color 0.3s ease;
+  transform: perspective(500px) rotateX(0deg);
+}
+
+.button:hover {
+  background-color: #b46cea;
+  transform: perspective(500px) rotateX(5deg);
+  animation: glow 1.5s infinite alternate;
+}
+
+.button:focus {
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(196, 125, 251, 0.5);
+}
+
+.button:active {
+  transform: perspective(500px) rotateX(-5deg) translateY(2px);
+  box-shadow:
+    0 4px 8px rgba(0, 0, 0, 0.2),
+    0 10px 15px rgba(0, 0, 0, 0.2);
+}
+
+@keyframes glow {
+  0% {
+    box-shadow:
+      0 0 10px rgba(196, 125, 251, 0.5),
+      0 0 20px rgba(196, 125, 251, 0.5),
+      0 0 30px rgba(196, 125, 251, 0.5);
+  }
+  100% {
+    box-shadow:
+      0 0 20px rgba(196, 125, 251, 0.8),
+      0 0 30px rgba(196, 125, 251, 0.8),
+      0 0 40px rgba(196, 125, 251, 0.8);
+  }
+}
+
+.button .text {
+  transition:
+    transform 0.3s ease,
+    color 0.3s ease,
+    font-size 0.3s ease;
+}
+
+.button:hover .text {
+  transform: scale(1.2);
+  font-size: 18px;
+  color: #e0bbff;
+}
+
+.arrow {
+  display: inline-block;
+  margin-left: 8px;
+  transition: transform 0.3s ease;
+  font-size: 16px;
+}
+
+.button:hover .arrow {
+  transform: translateX(5px);
+}
+</style>
+</head>
+<body>
+<button class="button">Join Now<span class="arrow">&gt;</span></button>
+</body>
+</html>

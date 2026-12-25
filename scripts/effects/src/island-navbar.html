@@ -1,0 +1,202 @@
+<!--
+name: Island navbar
+summary: A small floating bar grows into a full menu and shrinks back to a pill.
+triggers: click
+subject: components
+tags: navbar, navigation, expandable, floating, dynamic island, menu
+auto: click
+-->
+<style>
+  html {
+    background: #0b0b0c;
+  }
+  main {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+    font-size: max(min(2vw, 3vh, 24px), min(3.6vw, 1.9vh), 10px);
+  }
+  main > img {
+    position: absolute;
+    inset: 0;
+  }
+  nav {
+    position: absolute;
+    top: 1.6em;
+    left: 50%;
+    width: 17em;
+    overflow: hidden;
+    border-radius: 1.7em;
+    background: #121212;
+    translate: -50% 0;
+    transition: width 0.6s cubic-bezier(0.3, 1.25, 0.4, 1);
+  }
+  nav.open {
+    width: min(27em, 94vw);
+  }
+  .bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 3.4em;
+    padding: 0 0.4em 0 1.3em;
+  }
+  .bar strong {
+    font-size: 1.15em;
+    letter-spacing: -0.04em;
+  }
+  .bar button {
+    position: relative;
+    width: 2.7em;
+    height: 2.7em;
+    border: 0;
+    border-radius: 50%;
+    background: #2b2b2e;
+  }
+  .bar button::before,
+  .bar button::after {
+    content: "";
+    position: absolute;
+    left: 30%;
+    right: 30%;
+    top: calc(50% - 1px);
+    height: 2px;
+    border-radius: 2px;
+    background: #fff;
+    translate: 0 -0.22em;
+    transition:
+      translate 0.35s,
+      rotate 0.45s cubic-bezier(0.3, 1.5, 0.5, 1);
+  }
+  .bar button::after {
+    translate: 0 0.22em;
+  }
+  .open .bar button::before {
+    translate: 0;
+    rotate: 45deg;
+  }
+  .open .bar button::after {
+    translate: 0;
+    rotate: -45deg;
+  }
+  .more {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.55s cubic-bezier(0.3, 1.2, 0.4, 1);
+  }
+  .open .more {
+    grid-template-rows: 1fr;
+  }
+  ul {
+    overflow: hidden;
+    padding: 0 1.3em;
+    list-style: none;
+  }
+  li {
+    opacity: 0;
+    transform: translateY(1.4em);
+    filter: blur(8px);
+    transition:
+      opacity 0.2s,
+      transform 0.2s,
+      filter 0.2s;
+  }
+  .open li {
+    opacity: 1;
+    transform: none;
+    filter: none;
+    transition-duration: 0.5s;
+    transition-delay: calc(0.08s + var(--i) * 0.05s);
+  }
+  li:last-child {
+    padding-bottom: 1em;
+  }
+  a {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    padding: 0.28em 0;
+    color: #fff;
+    font-size: 2em;
+    letter-spacing: -0.05em;
+    text-decoration: none;
+  }
+  a small {
+    color: #a9a9a4;
+    font-size: 0.45em;
+    letter-spacing: 0;
+  }
+  a:hover {
+    color: #d3fa72;
+  }
+  :focus-visible {
+    outline: 3px solid #d3fa72;
+    outline-offset: -2px;
+    border-radius: 0.4em;
+  }
+  .bar button:focus-visible {
+    border-radius: 50%;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      transition-duration: 0.01s !important;
+      animation: none !important;
+    }
+  }
+</style>
+<main>
+  {{img:6}}
+  <nav aria-label="Main">
+    <div class="bar">
+      <strong>Fieldhouse</strong
+      ><button
+        data-tap
+        aria-expanded="false"
+        aria-controls="more"
+        aria-label="Menu"
+      ></button>
+    </div>
+    <div class="more" id="more" inert>
+      <ul>
+        <li style="--i: 0">
+          <a href="#rooms">Rooms<small>12 to choose from</small></a>
+        </li>
+        <li style="--i: 1">
+          <a href="#kitchen">Kitchen<small>Open until ten</small></a>
+        </li>
+        <li style="--i: 2">
+          <a href="#walks">Walks<small>Maps and routes</small></a>
+        </li>
+        <li style="--i: 3">
+          <a href="#contact">Contact<small>Write to us</small></a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+</main>
+<script>
+  const nav = one("nav");
+  const button = one("button");
+  const more = one(".more");
+  const set = (open) => {
+    nav.classList.toggle("open", open);
+    button.setAttribute("aria-expanded", open);
+    more.inert = !open;
+  };
+  button.addEventListener("click", () => set(!nav.classList.contains("open")));
+  addEventListener("keydown", (e) => {
+    if (e.key !== "Escape" || more.inert) return;
+    set(false);
+    button.focus();
+  });
+  addEventListener("pointerdown", (e) => nav.contains(e.target) || set(false));
+  all("a").forEach((a) =>
+    a.addEventListener("click", (e) => {
+      e.preventDefault(); // remove this line for real links
+      set(false);
+    }),
+  );
+  document.body.dataset.pace = 2.6;
+</script>

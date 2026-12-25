@@ -1,0 +1,18 @@
+{
+  "name": "@utilora/media-engine",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./index.ts",
+    "./edit": "./edit.ts",
+    "./gif": "./gif.ts",
+    "./audio": "./audio.ts",
+    "./sound": "./sound.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@utilora/file-core": "workspace:*"
+  }
+}

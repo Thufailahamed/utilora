@@ -1,0 +1,71 @@
+<!--
+name: Settling cards
+summary: Full-width cards slide over each other. The ones below shrink and darken.
+triggers: scroll
+subject: layout
+tags: sticky, cards, stack, sections
+auto: scroll
+-->
+<style>
+  main {
+    padding: 10vh 5vw 40vh;
+  }
+  .card {
+    position: sticky;
+    top: 10vh;
+    height: 78vh;
+    margin-bottom: 14vh;
+    border-radius: 28px;
+    overflow: hidden;
+    transform-origin: 50% 0;
+    background: #1b1b1d;
+    will-change: transform;
+  }
+  .card img {
+    position: absolute;
+    inset: 0;
+  }
+  .card h2 {
+    position: absolute;
+    left: 4vw;
+    bottom: 4vw;
+    font-size: clamp(36px, 8vw, 110px);
+    color: #fff;
+    text-shadow: 0 2px 40px #0009;
+  }
+</style>
+<main>
+  <article class="card">
+    {{img:0}}
+    <h2>North</h2>
+  </article>
+  <article class="card">
+    {{img:1}}
+    <h2>East</h2>
+  </article>
+  <article class="card">
+    {{img:2}}
+    <h2>South</h2>
+  </article>
+  <article class="card">
+    {{img:3}}
+    <h2>West</h2>
+  </article>
+</main>
+<script>
+  const cards = all(".card");
+  frame(() => {
+    cards.forEach((card, i) => {
+      const next = cards[i + 1];
+      if (!next) return;
+      // 0 when the next card enters the screen, 1 when it covers this one.
+      const cover = clamp(
+        1 -
+          (next.getBoundingClientRect().top - innerHeight * 0.1) /
+            (innerHeight * 0.9),
+      );
+      card.style.transform = `scale(${1 - cover * 0.1}) translateY(${-cover * 3}vh)`;
+      card.style.filter = `brightness(${1 - cover * 0.6})`;
+    });
+  });
+</script>

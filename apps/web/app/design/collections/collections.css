@@ -1,0 +1,227 @@
+/* /design/collections: a hand of prints, then a pile per collection. */
+.dsn-shelves .dsn-hero {
+  min-height: 0;
+  padding: clamp(28px, 4vw, 56px) 0 0;
+}
+.dsn-shelves .dsn-pause {
+  margin: -44px 0 0 auto;
+}
+.dsn-shelves .grad-head {
+  margin-top: clamp(48px, 6vw, 84px);
+}
+
+/* ---------- The hand ---------- */
+.dsn-hand {
+  /* Card width; every other measure of the fan follows from it. */
+  --c: min(13.2vw, 190px);
+  position: relative;
+  width: 100%;
+  height: calc(var(--c) * 2);
+  margin-top: clamp(20px, 3vw, 40px);
+}
+.dsn-hand > a {
+  position: absolute;
+  top: calc(var(--c) * 0.16);
+  left: calc(50% - var(--c) / 2);
+  width: var(--c);
+  height: calc(var(--c) * 1.32);
+  transform-origin: 50% calc(var(--c) * 6.4);
+  rotate: calc(var(--step) * 5.5deg);
+}
+.dsn-hand > a:hover {
+  z-index: 1;
+}
+.dsn-hand > a > span {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  height: 100%;
+  border: 5px solid var(--surface);
+  border-radius: 24px;
+  background: var(--surface);
+  box-shadow: 0 26px 46px -24px rgb(20 20 40 / 0.6);
+  transition:
+    translate 0.5s var(--out),
+    scale 0.5s var(--out);
+}
+.dsn-hand :is(.dsn-image, .dsn-tile) {
+  width: 100%;
+  height: 100%;
+  border-radius: 18px;
+  aspect-ratio: auto;
+}
+.dsn-hand b {
+  position: absolute;
+  inset: auto 8px 8px;
+  padding: 7px 10px;
+  border-radius: 12px;
+  background: rgb(18 18 18 / 0.82);
+  color: #fff;
+  font-size: 0.8125rem;
+  font-weight: 540;
+  line-height: 1.2;
+  text-align: center;
+  opacity: 0;
+  translate: 0 8px;
+  transition:
+    opacity 0.3s,
+    translate 0.4s var(--out);
+}
+@media (hover: hover) {
+  .dsn-hand > a:hover > span {
+    translate: 0 -14%;
+    scale: 1.08;
+  }
+  .dsn-hand > a:hover b {
+    opacity: 1;
+    translate: 0;
+  }
+  /* Neighbours rise a little, like a dock. */
+  .dsn-hand > a:hover + a > span,
+  .dsn-hand > a:has(+ a:hover) > span {
+    translate: 0 -6%;
+  }
+}
+
+/* ---------- Piles ---------- */
+.dsn-shelves .dsn-cover.dsn-pile {
+  display: block;
+  position: relative;
+  height: 300px;
+  background:
+    radial-gradient(
+      300px circle at var(--mx, 50%) var(--my, 40%),
+      color-mix(in srgb, var(--tone) var(--pool, 22%), transparent),
+      transparent
+    ),
+    color-mix(in srgb, var(--tone) 13%, var(--surface-muted));
+}
+.dsn-shelves a:hover .dsn-pile {
+  --pool: 62%;
+}
+.dsn-print {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  overflow: hidden;
+  width: 52%;
+  aspect-ratio: 4 / 3;
+  border: 4px solid var(--surface);
+  border-radius: 18px;
+  background: var(--surface);
+  box-shadow: 0 16px 30px -16px rgb(20 20 40 / 0.55);
+  translate: calc(-50% + var(--x)) calc(-50% + var(--y));
+  rotate: var(--r);
+  transition:
+    translate 0.7s var(--out),
+    scale 0.7s var(--out),
+    rotate 0.7s var(--out);
+}
+.dsn-print:nth-child(1) {
+  --x: 0%;
+  --y: 13%;
+  --r: -2deg;
+  z-index: 4;
+}
+.dsn-print:nth-child(2) {
+  --x: 20%;
+  --y: -4%;
+  --r: 7deg;
+  z-index: 3;
+}
+.dsn-print:nth-child(3) {
+  --x: -20%;
+  --y: -2%;
+  --r: -9deg;
+  z-index: 2;
+}
+.dsn-print:nth-child(4) {
+  --x: 2%;
+  --y: -13%;
+  --r: 3deg;
+  z-index: 1;
+}
+/* The pile deals itself out, so all four can be seen. */
+.dsn-shelves a:is(:hover, :focus-visible) {
+  .dsn-print {
+    scale: 0.8;
+  }
+  .dsn-print:nth-child(1) {
+    --x: -41%;
+    --y: 40%;
+    --r: -5deg;
+  }
+  .dsn-print:nth-child(2) {
+    --x: 41%;
+    --y: -40%;
+    --r: 5deg;
+  }
+  .dsn-print:nth-child(3) {
+    --x: -41%;
+    --y: -42%;
+    --r: 3deg;
+  }
+  .dsn-print:nth-child(4) {
+    --x: 41%;
+    --y: 42%;
+    --r: -3deg;
+  }
+}
+.dsn-print > * {
+  border-radius: 13px;
+}
+.dsn-print .dsn-font-card {
+  justify-content: center;
+  height: 100%;
+}
+.dsn-shelves a:hover .dsn-print .dsn-font-card:nth-child(n) {
+  translate: none;
+}
+/* Specimen cards are all paper, so the ones behind take some of the tone. */
+.dsn-print:nth-child(n + 2) .dsn-font-card {
+  background: color-mix(in srgb, var(--tone) 12%, var(--surface));
+}
+.dsn-print:nth-child(3) .dsn-font-card {
+  background: color-mix(in srgb, var(--tone) 24%, var(--surface));
+}
+.dsn-shelves .dsn-print .dsn-font {
+  overflow: visible;
+  font-size: clamp(44px, 4.6vw, 68px) !important;
+}
+
+@media (max-width: 1040px) {
+  /* Three to a shelf: the last one takes the full row. */
+  .dsn-shelves .dsn-hub > li:nth-child(3):last-child {
+    grid-column: 1 / -1;
+  }
+  .dsn-print {
+    width: min(52%, 250px);
+  }
+}
+@media (max-width: 680px) {
+  .dsn-hand {
+    --c: 25.5vw;
+  }
+  .dsn-hand > .is-outer {
+    display: none;
+  }
+  .dsn-shelves .dsn-hero {
+    padding-bottom: 56px;
+  }
+  .dsn-shelves .dsn-hub > li:nth-child(n) .dsn-pile {
+    height: 260px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .dsn-hand > a {
+    animation: dsn-deal 1.1s var(--out) 0.35s backwards;
+  }
+}
+@keyframes dsn-deal {
+  from {
+    opacity: 0;
+    rotate: 0deg;
+    translate: 0 40%;
+  }
+}

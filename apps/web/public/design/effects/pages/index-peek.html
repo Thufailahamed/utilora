@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Index peek</title>
+<!-- Index peek by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+html {
+  background: #efeee9;
+  color: #121212;
+}
+main {
+  height: 100vh;
+  display: grid;
+  align-content: center;
+  padding: 0 6vw;
+}
+a {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 1.7vh 0;
+  border-top: 1px solid #12121226;
+  color: inherit;
+  text-decoration: none;
+  font-size: clamp(28px, 6.4vw, 100px);
+  letter-spacing: -0.05em;
+  line-height: 1.05;
+  transition:
+    padding 0.5s cubic-bezier(0.2, 0.9, 0.2, 1),
+    opacity 0.4s;
+}
+a small {
+  font-size: clamp(13px, 1.4vw, 20px);
+  letter-spacing: 0;
+}
+a.on {
+  padding-left: 3vw;
+}
+main:has(.on) a:not(.on) {
+  opacity: 0.24;
+}
+#peek {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 24vw;
+  height: 30vw;
+  margin: -15vw 0 0 -12vw;
+  overflow: hidden;
+  border-radius: 6px;
+  pointer-events: none;
+}
+#peek img {
+  position: absolute;
+  inset: 0;
+  clip-path: inset(100% 0 0);
+  transition: clip-path 0.7s cubic-bezier(0.2, 0.9, 0.2, 1);
+}
+#peek img.on {
+  clip-path: inset(0);
+}
+</style>
+</head>
+<body>
+<main>
+  <a href="#1">Aurora<small>2019</small></a
+  ><a href="#2">Savanna<small>2020</small></a
+  ><a href="#3">Headland<small>2022</small></a
+  ><a href="#4">Terminus<small>2023</small></a
+  ><a href="#5">Petal<small>2024</small></a>
+</main>
+<div id="peek">
+  <img src="/design/effects/img/aurora.webp" alt="" />
+  <img src="/design/effects/img/savanna.webp" alt="" />
+  <img src="/design/effects/img/surf.webp" alt="" />
+  <img src="/design/effects/img/bus.webp" alt="" />
+  <img src="/design/effects/img/petals.webp" alt="" />
+</div>
+<script>
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+
+const one = (s, root = document) => root.querySelector(s);
+
+const all = (s, root = document) => [...root.querySelectorAll(s)];
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Calls fn(seconds, delta) on every frame. Time stands still for people who
+// prefer reduced motion; input still works.
+const frame = (fn) => {
+  let last = performance.now();
+  let time = 0;
+  const step = (now) => {
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    if (!still) time += dt;
+    fn(time, dt);
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+};
+
+// Smoothed pointer: x and y in pixels, nx and ny from -1 to 1.
+const pointer = (soft = 0.12) => {
+  const m = {
+    x: innerWidth / 2,
+    y: innerHeight / 2,
+    nx: 0,
+    ny: 0,
+    vx: 0,
+    vy: 0,
+    tx: innerWidth / 2,
+    ty: innerHeight / 2,
+    moved: false,
+  };
+  addEventListener("pointermove", (e) => {
+    m.tx = e.clientX;
+    m.ty = e.clientY;
+    m.moved = true;
+  });
+  frame(() => {
+    m.vx = (m.tx - m.x) * soft;
+    m.vy = (m.ty - m.y) * soft;
+    m.x += m.vx;
+    m.y += m.vy;
+    m.nx = (m.x / innerWidth) * 2 - 1;
+    m.ny = (m.y / innerHeight) * 2 - 1;
+  });
+  return m;
+};
+
+// Adds the class "on" while the pointer or keyboard focus is on an element.
+const hover = (el, fn = () => {}) => {
+  const set = (on) => () => {
+    el.classList.toggle("on", on);
+    fn(on);
+  };
+  el.addEventListener("pointerenter", set(true));
+  el.addEventListener("pointerleave", set(false));
+  el.addEventListener("focus", set(true));
+  el.addEventListener("blur", set(false));
+};
+
+const peek = one("#peek");
+const pictures = all("img", peek);
+let level = 1;
+all("a").forEach((link, i) =>
+  hover(link, (on) => {
+    pictures[i].classList.toggle("on", on);
+    if (on) pictures[i].style.zIndex = ++level;
+  }),
+);
+addEventListener("click", (e) => e.preventDefault());
+const m = pointer(0.1);
+frame(
+  () =>
+    (peek.style.transform = `translate(${m.x}px, ${m.y}px) rotate(${clamp(m.vx * 0.5, -12, 12)}deg)`),
+);
+</script>
+</body>
+</html>

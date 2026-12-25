@@ -1,0 +1,164 @@
+[
+  {
+    "id": "SEC-01",
+    "area": "Security",
+    "severity": "high",
+    "title": "ReDoS/CPU exhaustion via developer_debugging regex_test",
+    "status": "fixed",
+    "action": "Regex test now uses the shared safe-regex validator (rejects nested quantifiers, repeated alternations, lookarounds, backreferences and large counts), caps pattern/input/match/output sizes and is regression-tested.",
+    "evidence": "packages/text-engine/developer/debugging.ts; tests/phase14-security.test.ts"
+  },
+  {
+    "id": "SEC-02",
+    "area": "Security",
+    "severity": "high",
+    "title": "pdf_compress advertised on remote API but rasterize mode fails in Worker",
+    "status": "fixed",
+    "action": "pdf_compress is now local-only (web, local-mcp, cli, sdk / browser, node), matching its processing metadata; SDK manifests regenerated and API/MCP counts updated.",
+    "evidence": "packages/tool-registry/pdf-tools.ts; tests/phase14-security.test.ts; apps/api/api.test.ts"
+  },
+  {
+    "id": "SEC-03",
+    "area": "Security",
+    "severity": "high",
+    "title": "Production dependency advisories (xlsx 0.18.5, image-size 1.2.1)",
+    "status": "fixed",
+    "action": "Replaced xlsx with an internal stored-ZIP OOXML writer validated by tests and Python zipfile, removed the xlsx dependency, and overrode pptxgenjs>image-size to 2.4.0. corepack pnpm audit --prod reports 0 vulnerabilities.",
+    "evidence": "packages/pdf-engine/office.ts; package.json overrides; pnpm-lock.yaml; scripts/phase14-independent-checks.mjs"
+  },
+  {
+    "id": "SEC-04",
+    "area": "Security",
+    "severity": "medium",
+    "title": "SSRF private-destination filter bypass (IPv4-mapped IPv6, WebSocket host checks)",
+    "status": "fixed",
+    "action": "Unified HTTP/WebSocket URL validation blocks private/loopback/link-local/ULA/multicast/mapped IPv6, private IPv4 ranges, numeric IP forms and single-label hostnames; regression tests added.",
+    "evidence": "packages/text-engine/developer/api.ts; tests/phase14-security.test.ts"
+  },
+  {
+    "id": "SEC-05",
+    "area": "Security",
+    "severity": "medium",
+    "title": "Remote jobs bypass admin feature-flag kill switch",
+    "status": "fixed",
+    "action": "POST /api/v1/jobs and processJob now enforce the per-tool feature flag before execution; invalid input is rejected before reserving credit. Covered by API regression test.",
+    "evidence": "apps/api/index.ts; apps/api/api.test.ts"
+  },
+  {
+    "id": "SEC-06",
+    "area": "Security",
+    "severity": "medium",
+    "title": "GZIP limit discards chunks while inflation continues",
+    "status": "fixed",
+    "action": "gunzipBytes aborts inflation immediately when the output cap is exceeded; forged-ISIZE regression test verifies bounded time.",
+    "evidence": "packages/archive-engine/index.ts; tests/phase14-security.test.ts"
+  },
+  {
+    "id": "SEC-07",
+    "area": "Developer ecosystem",
+    "severity": "medium",
+    "title": "SDK, developer portal and agent pages over-advertised remote capability",
+    "status": "fixed",
+    "action": "Regenerated TypeScript/Python PDF manifests from the live registry, filtered developer API reference and playground to the 832 API-capable tools, and marked local-only tools honestly on contract, agent and tool pages.",
+    "evidence": "packages/sdk-typescript/pdf-tools.generated.ts; sdks/python/utilora/pdf_tools_generated.py; apps/web/components/developer/*; tests/phase14-security.test.ts"
+  },
+  {
+    "id": "SEC-08",
+    "area": "Security",
+    "severity": "low",
+    "title": "Failed remote jobs kept reserved execution credit",
+    "status": "fixed",
+    "action": "Job reservations are marked succeeded only for completed jobs and failed otherwise so the D1 trigger refunds the credit. Regression test covers failed job then successful sync call.",
+    "evidence": "apps/api/index.ts; apps/api/api.test.ts"
+  },
+  {
+    "id": "SEC-09",
+    "area": "Security",
+    "severity": "medium",
+    "title": "Admin app hardening (headers/CSP, login rate limit, pre-auth probes)",
+    "status": "partially fixed",
+    "action": "Added strict admin headers/CSP, best-effort per-IP login rate limit and gated /health probes behind authorization. Remaining: replace shared static operator token cookie with revocable per-operator sessions, RBAC/MFA and edge rate limiting.",
+    "evidence": "apps/admin/next.config.ts; apps/admin/app/actions.ts; apps/admin/app/health/page.tsx"
+  },
+  {
+    "id": "SEC-10",
+    "area": "Security",
+    "severity": "low",
+    "title": "Web CSP inline allowances and extra security headers",
+    "status": "mitigated",
+    "action": "Added HSTS (production), COOP, CORP and X-DNS-Prefetch-Control headers. 'unsafe-inline' remains required by the current Next.js inline bootstrap; nonce/hash CSP migration remains a future hardening item.",
+    "evidence": "apps/web/next.config.ts"
+  },
+  {
+    "id": "SEC-11",
+    "area": "Documentation",
+    "severity": "low",
+    "title": "Security/developer documentation drift",
+    "status": "fixed",
+    "action": "Updated SECURITY.md, PROCESSING_SECURITY.md, DEVELOPER_API.md and developer portal scope tables to match implemented scopes, file upload format, jobs and cancellation.",
+    "evidence": "docs/SECURITY_AUDIT.md; docs/DEVELOPER_API.md; docs/SECURITY.md"
+  },
+  {
+    "id": "LAUNCH-01",
+    "area": "Advertising",
+    "severity": "high",
+    "title": "Live AdSense approval, publisher ID, unit IDs and certified CMP not configured",
+    "status": "blocked",
+    "action": "Operator must obtain AdSense approval, configure publisher/units via approved secrets and a Google-certified CMP for EEA/UK/CH before enabling the master switch. Keep ads inert until then.",
+    "evidence": "docs/ADSENSE_APPROVAL_CHECKLIST.md; docs/PHASE_13_HANDOFF.md"
+  },
+  {
+    "id": "LAUNCH-02",
+    "area": "Legal",
+    "severity": "high",
+    "title": "Legal pages (privacy, terms, cookies, accessibility, security) remain drafts needing review",
+    "status": "manual",
+    "action": "Complete legal/business review with verified entity, contact and jurisdiction details before publishing a production launch.",
+    "evidence": "apps/web/lib/site-content.ts; docs/SECURITY_AUDIT.md"
+  },
+  {
+    "id": "LAUNCH-03",
+    "area": "Infrastructure",
+    "severity": "high",
+    "title": "Production deployment, staging resources, R2/KV/Queues and secrets not provisioned or authorized",
+    "status": "blocked",
+    "action": "Provision staging resources, apply pending migration 0006, configure secrets and deploy web/API/MCP/admin with explicit authorization. R2-backed uploads/jobs return honest STORAGE_NOT_CONFIGURED until configured.",
+    "evidence": "docs/PRODUCTION_DEPLOYMENT.md; docs/ROLLBACK_AND_RECOVERY.md; docs/INFRASTRUCTURE_COST_REPORT.md"
+  },
+  {
+    "id": "LAUNCH-04",
+    "area": "Search integrations",
+    "severity": "medium",
+    "title": "Search Console, Bing Webmaster, analytics and IndexNow credentials not connected",
+    "status": "manual",
+    "action": "Verify domain ownership, provide verification tokens/IndexNow key via environment secrets, submit sitemap index and monitor coverage. Metrics stay unavailable until authorized integrations exist.",
+    "evidence": "docs/SEO_STRATEGY.md; docs/SEO_AUDIT.md"
+  },
+  {
+    "id": "LAUNCH-05",
+    "area": "Accessibility",
+    "severity": "medium",
+    "title": "Manual screen-reader, zoom and physical-device checks not performed",
+    "status": "manual",
+    "action": "Run manual screen-reader, 200%/400% zoom and physical iOS/Android/Safari/Edge checks before declaring WCAG 2.2 AA conformance; automated axe and browser checks are recorded in the accessibility report.",
+    "evidence": "docs/ACCESSIBILITY_REPORT.md; docs/BROWSER_COMPATIBILITY.md"
+  },
+  {
+    "id": "LAUNCH-06",
+    "area": "Performance",
+    "severity": "medium",
+    "title": "Production field Core Web Vitals and live-ad performance not measured",
+    "status": "manual",
+    "action": "Measure real-user LCP/INP/CLS on the deployed staging/production origin (including when ads are enabled) with an authorized analytics/RUM setup; local lab measurements are in the performance report.",
+    "evidence": "docs/PERFORMANCE_REPORT.md"
+  },
+  {
+    "id": "LAUNCH-07",
+    "area": "Infrastructure",
+    "severity": "medium",
+    "title": "No production monitoring, alerting, automated backups or load test",
+    "status": "manual",
+    "action": "Configure Cloudflare observability/alerting and scheduled D1 exports using scripts/backup-d1.mjs; execute authorized staging load tests before launch.",
+    "evidence": "docs/PRODUCTION_DEPLOYMENT.md; docs/ROLLBACK_AND_RECOVERY.md"
+  }
+]

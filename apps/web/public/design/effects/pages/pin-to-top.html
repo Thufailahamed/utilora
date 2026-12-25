@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Pin to top</title>
+<!-- Pin to top by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+html {
+  background: #eaeaea;
+  color: #121212;
+}
+main {
+  height: 100vh;
+  display: grid;
+  place-content: center;
+  font-size: max(min(2vw, 3vh, 24px), min(3.6vw, 1.9vh), 10px);
+}
+section {
+  width: min(24em, 92vw);
+}
+h2 {
+  margin: 0 0 0.6em 1em;
+  font-size: 0.95em;
+  font-weight: 500;
+  letter-spacing: 0;
+  color: #55554f;
+}
+h2:not(:first-child) {
+  margin-top: 1.2em;
+}
+ul {
+  display: grid;
+  gap: 0.4em;
+  min-height: 3.6em;
+  padding: 0;
+  border-radius: 1.2em;
+  list-style: none;
+}
+#pinned:empty {
+  display: grid;
+  place-items: center;
+  background: #dededb;
+  color: #55554f;
+}
+#pinned:empty::before {
+  content: "Nothing pinned yet";
+}
+li {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 3.6em;
+  padding: 0 0.5em 0 1.2em;
+  border-radius: 1.2em;
+  background: #fff;
+  letter-spacing: -0.02em;
+}
+#pinned li {
+  background: #121212;
+  color: #fff;
+}
+button {
+  display: grid;
+  place-items: center;
+  width: 2.75em;
+  height: 2.75em;
+  border: 0;
+  border-radius: 0.8em;
+  background: none;
+}
+button:hover {
+  background: #8884;
+}
+button:focus-visible {
+  outline: 3px solid #425bff;
+}
+svg {
+  display: block;
+  width: 1.5em;
+  height: 1.5em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+svg {
+  rotate: 40deg;
+  transition: rotate 0.4s cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+#pinned svg {
+  rotate: 0deg;
+  fill: #d3fa72;
+  stroke: #d3fa72;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01s !important;
+    animation: none !important;
+  }
+}
+</style>
+</head>
+<body>
+<main>
+  <section>
+    <h2>Pinned</h2>
+    <ul id="pinned" aria-label="Pinned"></ul>
+    <h2>Everything else</h2>
+    <ul id="rest" aria-label="Everything else">
+      <li>
+        Travel plan<button aria-pressed="false" aria-label="Pin Travel plan">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M9 3h6l-1 7 3 3H7l3-3z" />
+            <path d="M12 13v8" />
+          </svg>
+        </button>
+      </li>
+      <li>
+        Shopping list<button
+          aria-pressed="false"
+          aria-label="Pin Shopping list"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M9 3h6l-1 7 3 3H7l3-3z" />
+            <path d="M12 13v8" />
+          </svg>
+        </button>
+      </li>
+      <li>
+        Reading notes<button
+          aria-pressed="false"
+          aria-label="Pin Reading notes"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M9 3h6l-1 7 3 3H7l3-3z" />
+            <path d="M12 13v8" />
+          </svg>
+        </button>
+      </li>
+      <li>
+        Garden ideas<button aria-pressed="false" aria-label="Pin Garden ideas">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M9 3h6l-1 7 3 3H7l3-3z" />
+            <path d="M12 13v8" />
+          </svg>
+        </button>
+      </li>
+    </ul>
+  </section>
+</main>
+<script>
+const one = (s, root = document) => root.querySelector(s);
+
+const all = (s, root = document) => [...root.querySelectorAll(s)];
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+const pinned = one("#pinned");
+const rest = one("#rest");
+const rows = all("li");
+rows.forEach((row) => {
+  const button = one("button", row);
+  button.dataset.tap = "";
+  button.addEventListener("click", () => {
+    const moving = [...rows, ...all("h2")];
+    const before = moving.map((el) => el.getBoundingClientRect().top);
+    const pin = row.parentElement !== pinned;
+    if (pin) pinned.append(row);
+    // Back to its old place between the rows that are still here.
+    else
+      rest.insertBefore(
+        row,
+        rows
+          .slice(rows.indexOf(row) + 1)
+          .find((r) => r.parentElement === rest) ?? null,
+      );
+    button.setAttribute("aria-pressed", pin);
+    if (document.activeElement === document.body) button.blur();
+    if (still) return;
+    moving.forEach((el, i) => {
+      const away = before[i] - el.getBoundingClientRect().top;
+      if (!away) return;
+      el.style.zIndex = el === row ? 1 : 0;
+      const lift = el === row ? 1.04 : 1;
+      el.animate(
+        [
+          { transform: `translateY(${away}px)` },
+          {
+            transform: `translateY(${away * 0.4}px) scale(${lift})`,
+            offset: 0.35,
+          },
+          { transform: "none" },
+        ],
+        { duration: 560, easing: "cubic-bezier(0.3, 1.1, 0.4, 1)" },
+      );
+    });
+  });
+});
+document.body.dataset.pace = 1.4;
+</script>
+</body>
+</html>

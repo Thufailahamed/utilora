@@ -1,0 +1,25 @@
+{
+  "name": "@utilora/text-engine",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./index.ts",
+    "./developer": "./developer/index.ts",
+    "./templates": "./templates.ts",
+    "./generator": "./generator/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "yaml": "2.9.1",
+    "ajv": "8.20.0",
+    "prettier": "3.10.3",
+    "@noble/hashes": "2.5.1",
+    "diff": "8.0.4",
+    "qrcode": "1.5.4"
+  },
+  "devDependencies": {
+    "@types/qrcode": "1.5.6"
+  }
+}

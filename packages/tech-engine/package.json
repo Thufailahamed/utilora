@@ -1,0 +1,15 @@
+{
+  "name": "@utilora/tech-engine",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./index.ts",
+    "./categories": "./categories.ts",
+    "./compare": "./compare.ts",
+    "./*": "./*.ts",
+    "./data/*": "./data/*"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  }
+}

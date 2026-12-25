@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Reading light</title>
+<!-- Reading light by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+.track {
+  height: 320vh;
+}
+.pin {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 0 9vw;
+}
+p {
+  font-size: clamp(26px, 5.2vw, 76px);
+  letter-spacing: -0.045em;
+  line-height: 1.08;
+}
+</style>
+</head>
+<body>
+<section class="track">
+  <div class="pin">
+    <p>
+      We drew the map after the walk. Every hill was already in our legs, so the
+      pencil only had to remember.
+    </p>
+  </div>
+</section>
+<script>
+const lerp = (a, b, t) => a + (b - a) * t;
+
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+
+// Part of a 0-1 progress, stretched back to 0-1.
+const span = (p, a, b) => clamp((p - a) / (b - a));
+
+const one = (s, root = document) => root.querySelector(s);
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Calls fn(seconds, delta) on every frame. Time stands still for people who
+// prefer reduced motion; input still works.
+const frame = (fn) => {
+  let last = performance.now();
+  let time = 0;
+  const step = (now) => {
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    if (!still) time += dt;
+    fn(time, dt);
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+};
+
+// Eased scroll progress (0-1) through a section taller than the screen.
+const scrub = (section, fn, soft = 0.12) => {
+  let p = 0;
+  frame(() => {
+    const box = section.getBoundingClientRect();
+    const goal = clamp(-box.top / (box.height - innerHeight));
+    const was = p;
+    p = still ? goal : lerp(p, goal, soft);
+    fn(p, p - was);
+  });
+};
+
+// Wraps every letter or word in a span. Screen readers get the whole text.
+const split = (el, by = "letters") => {
+  const text = el.textContent.trim().replace(/\s+/g, " ");
+  const parts = [];
+  el.textContent = "";
+  const spoken = document.createElement("span");
+  spoken.textContent = text;
+  spoken.style.cssText =
+    "position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)";
+  const shown = document.createElement("span");
+  shown.setAttribute("aria-hidden", "true");
+  el.append(spoken, shown);
+  text.split(" ").forEach((word, i) => {
+    if (i) shown.append(" ");
+    const w = document.createElement("span");
+    w.style.cssText = "display:inline-block;white-space:nowrap";
+    shown.append(w);
+    if (by === "words") {
+      w.textContent = word;
+      parts.push(w);
+    } else
+      for (const letter of word) {
+        const s = document.createElement("span");
+        s.style.display = "inline-block";
+        s.textContent = letter;
+        w.append(s);
+        parts.push(s);
+      }
+  });
+  return parts;
+};
+
+const words = split(one("p"), "words");
+scrub(one(".track"), (p) => {
+  words.forEach((word, i) => {
+    const lit = span(p * (words.length + 4) - i, 0, 4);
+    word.style.opacity = 0.13 + 0.87 * lit;
+    word.style.transform = `translateY(${(1 - lit) * 0.12}em)`;
+  });
+});
+</script>
+</body>
+</html>

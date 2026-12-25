@@ -1,0 +1,1030 @@
+/* The look of Discover: browser windows, the ring and coloured light. Layout
+   and controls live in style.css. --mat is the calm colour of a site's own
+   screenshot, --mx/--my the pointer. */
+.discover {
+  --out: cubic-bezier(0.22, 1, 0.36, 1);
+  position: relative;
+}
+.discover > .breadcrumbs {
+  position: relative;
+  z-index: 1;
+}
+
+/* ---------- Section links ---------- */
+.dc-nav {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  justify-content: space-between;
+  overflow-x: auto;
+  padding: 7px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--surface) 82%, transparent);
+  box-shadow: 0 24px 46px -36px rgb(20 20 40 / 0.6);
+  backdrop-filter: blur(18px);
+  scrollbar-width: none;
+  white-space: nowrap;
+}
+.dc-nav a {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 14px;
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 15px;
+  font-weight: 500;
+  transition:
+    background-color 0.25s,
+    color 0.25s;
+}
+.dc-nav a:hover {
+  background: var(--soft);
+  color: var(--text);
+}
+.dc-nav a[aria-current] {
+  background: var(--control);
+  color: var(--control-text);
+}
+.dc-nav a:focus-visible {
+  outline-offset: -3px;
+}
+
+/* ---------- Browser windows ---------- */
+.dc-bar {
+  display: flex;
+  flex: none;
+  gap: 4px;
+  align-items: center;
+  height: 24px;
+  padding: 0 10px;
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1;
+}
+.dc-bar i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--text) 20%, transparent);
+}
+.dc-bar span {
+  overflow: hidden;
+  margin-left: 6px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.dc-window {
+  display: block;
+  overflow: hidden;
+  border-radius: 14px;
+  background: var(--mat);
+  box-shadow: 0 30px 60px -28px rgb(10 10 30 / 0.6);
+}
+.dc-window img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: top;
+}
+.dc-preview {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 22px 48px -10px rgb(0 0 0 / 0.3);
+  transition: transform 0.8s var(--out);
+}
+.dc-preview img {
+  display: block;
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+  object-fit: cover;
+  object-position: top;
+}
+.dc-frame:hover .dc-preview {
+  transform: translateY(-2%) scale(1.045);
+}
+
+/* ---------- Light behind a heading ---------- */
+.dc-glow {
+  --tint: var(--mat, oklch(0.8 0.03 230));
+  /* The screenshot colour, with enough strength to read as light. */
+  --tint: oklch(
+    from var(--mat, oklch(0.8 0.03 230)) 0.74 calc(c * 2.4 + 0.05) h
+  );
+  position: absolute;
+  z-index: -1;
+  top: -130px;
+  right: calc(50% - 50vw);
+  left: calc(50% - 50vw);
+  overflow: hidden;
+  height: 860px;
+  mask-image: linear-gradient(#000 50%, transparent);
+  pointer-events: none;
+}
+.dc-glow i {
+  position: absolute;
+  width: 64%;
+  height: 90%;
+  border-radius: 50%;
+  background: radial-gradient(
+    closest-side,
+    color-mix(in srgb, var(--tint) 52%, transparent),
+    transparent
+  );
+  animation: dc-float 19s ease-in-out infinite alternate;
+}
+.dc-glow i:first-child {
+  top: -16%;
+  right: -10%;
+}
+.dc-glow i:nth-child(2) {
+  bottom: -6%;
+  left: -16%;
+  background: radial-gradient(
+    closest-side,
+    color-mix(in srgb, var(--tint) 40%, rgb(134 86 245 / 0.26)),
+    transparent
+  );
+  opacity: 0.7;
+  animation-duration: 26s;
+  animation-direction: alternate-reverse;
+}
+/* Dots that light up around the pointer. */
+.dc-glow b {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+      circle,
+      color-mix(in srgb, var(--tint) 45%, var(--text)) 1.5px,
+      transparent 2.1px
+    )
+    0 0 / 24px 24px;
+  mask-image: radial-gradient(
+    250px circle at var(--gx, 70%) var(--gy, 40%),
+    #000,
+    transparent
+  );
+  opacity: 0;
+  transition: opacity 0.5s;
+}
+.dc-glow[data-near] b {
+  opacity: 0.5;
+}
+@keyframes dc-float {
+  to {
+    transform: translate(8%, 12%) scale(1.14);
+  }
+}
+
+/* ---------- Headings ---------- */
+.dc-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 32px 56px;
+  align-items: center;
+  min-height: 330px;
+  padding: 12px 0;
+}
+.dc-hero > div:first-of-type {
+  min-width: 0;
+}
+.dc-hero p {
+  max-width: 48ch;
+  margin-top: 20px;
+  color: color-mix(in srgb, var(--text) 78%, transparent);
+  font-size: clamp(17px, 1.4vw, 20px);
+  line-height: 1.45;
+  text-wrap: pretty;
+}
+.dc-hero .dc-top {
+  width: min(100%, 500px);
+  margin-top: 28px;
+}
+.dc-search {
+  min-height: 60px;
+  box-shadow: 0 22px 40px -30px rgb(20 20 40 / 0.6);
+}
+.dc-search:focus-within {
+  outline: 3px solid var(--accent-deep);
+  outline-offset: 2px;
+}
+.discover .dc-search input:focus-visible {
+  outline: none;
+}
+.dc-top .dc-button {
+  width: 60px;
+  min-height: 60px;
+}
+.dc-top .dc-button svg {
+  transition: rotate 0.6s var(--out);
+}
+.dc-top .dc-button:hover svg {
+  rotate: 180deg;
+}
+
+.dc-hero:not(.dc-hero-home, :has(.dc-fan)) {
+  min-height: 240px;
+}
+.discover > .dc-dark {
+  justify-self: start;
+  min-height: 54px;
+  padding: 0 26px;
+}
+
+/* ---------- Four windows held like cards ---------- */
+.dc-fan {
+  position: relative;
+  width: 440px;
+  height: 320px;
+}
+.dc-fan > a {
+  position: absolute;
+  top: 46px;
+  left: 88px;
+  width: 262px;
+  rotate: calc(var(--i) * 13deg);
+  transform-origin: 50% 165%;
+  transition:
+    rotate 0.7s var(--out),
+    translate 0.7s var(--out),
+    scale 0.5s var(--out);
+}
+.dc-fan > a:nth-child(1) {
+  --i: -1.5;
+}
+.dc-fan > a:nth-child(2) {
+  --i: -0.5;
+}
+.dc-fan > a:nth-child(3) {
+  --i: 0.5;
+}
+.dc-fan > a:nth-child(4) {
+  --i: 1.5;
+}
+.dc-fan[data-count="3"] > a {
+  translate: 18px 0;
+}
+.dc-fan:hover > a {
+  rotate: calc(var(--i) * 17deg);
+}
+.dc-fan > a:hover {
+  z-index: 1;
+  translate: 0 -16px;
+  scale: 1.06;
+}
+
+/* ---------- Opening: the ring of windows ---------- */
+.discover .dsn-sky {
+  position: absolute;
+  z-index: -2;
+  /* The sky starts at the top of the document, behind the site header. */
+  inset: -130px calc(50% - 50vw) auto;
+  overflow: hidden;
+  height: clamp(860px, 120vh, 1180px);
+  background:
+    radial-gradient(50% 40% at 30% 30%, rgb(6 168 220 / 0.28), transparent),
+    radial-gradient(48% 42% at 76% 30%, rgb(134 86 245 / 0.3), transparent);
+  mask-image: linear-gradient(#000 70%, transparent);
+  pointer-events: none;
+}
+.discover .dsn-sky:has([data-ready]) {
+  background: none;
+}
+.discover .dsn-sky canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.discover .dsn-sky canvas:not([data-ready]) {
+  visibility: hidden;
+}
+.dc-panorama {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+.discover .dc-hero-home {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  justify-items: center;
+  min-height: 0;
+  padding: clamp(8px, 3vh, 36px) 0 0;
+  text-align: center;
+}
+.discover .dc-hero-home h1 {
+  font-size: clamp(46px, 7.4vw, 112px);
+  letter-spacing: -0.06em;
+  line-height: 0.95;
+}
+.dc-hero-home .dc-top {
+  text-align: left;
+}
+.discover .dc-hero-home p {
+  max-width: 60ch;
+  text-wrap: balance;
+}
+.dc-ring {
+  position: relative;
+  overflow: hidden;
+  height: clamp(400px, 34vw, 640px);
+  margin: 8px calc(50% - 50vw) 0;
+  perspective: 1100px;
+  perspective-origin: 50% 46%;
+  mask-image: linear-gradient(
+    90deg,
+    transparent,
+    #000 7%,
+    #000 93%,
+    transparent
+  );
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+}
+.dc-ring[data-held] {
+  cursor: grabbing;
+}
+.dc-ring[data-held] a {
+  pointer-events: none;
+}
+.dc-ring > div {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translateZ(790px) rotateX(calc(-3deg + var(--nod, 0deg)))
+    rotateY(var(--turn, 0deg));
+  transform-style: preserve-3d;
+}
+.dc-ring a {
+  position: absolute;
+  top: -150px;
+  left: -181px;
+  width: 362px;
+  color: var(--text);
+}
+.dc-ring .dc-window {
+  border-radius: 18px;
+  transition:
+    translate 0.5s var(--out),
+    scale 0.5s var(--out),
+    box-shadow 0.5s;
+}
+.dc-ring a > b {
+  position: absolute;
+  top: calc(100% + 2px);
+  left: 0;
+  width: 100%;
+  font-size: 17px;
+  font-weight: 580;
+  letter-spacing: -0.02em;
+  text-align: center;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.dc-ring a:hover .dc-window {
+  translate: 0 -10px;
+  scale: 1.04;
+  box-shadow: 0 44px 70px -26px rgb(10 10 30 / 0.7);
+}
+.dc-ring a:hover > b {
+  opacity: 1;
+}
+.dc-panorama > .grad-round {
+  position: relative;
+  z-index: 2;
+  justify-self: center;
+  width: 48px;
+  height: 48px;
+  min-height: 48px;
+  margin-top: -34px;
+  padding: 0;
+  border: 0;
+  background: var(--control);
+  color: var(--control-text);
+}
+
+/* ---------- Site of the Day ---------- */
+.dc-spotlight {
+  --deep: oklch(from var(--mat) calc(l - 0.12) calc(c * 1.9) calc(h + 26));
+  isolation: isolate;
+  min-height: 520px;
+  border-radius: 40px;
+}
+.dc-spotlight::before,
+.dc-spotlight::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+}
+.dc-spotlight::before {
+  inset: -30%;
+  background:
+    radial-gradient(40% 46% at 76% 30%, var(--deep), transparent),
+    radial-gradient(34% 40% at 22% 86%, rgb(255 255 255 / 0.55), transparent);
+  animation: dc-float 18s ease-in-out infinite alternate;
+}
+.dc-spotlight::after {
+  inset: 0;
+  background: radial-gradient(
+    420px circle at var(--mx, 50%) var(--my, 50%),
+    rgb(255 255 255 / 0.42),
+    transparent
+  );
+  opacity: 0;
+  transition: opacity 0.5s;
+}
+.dc-spotlight:hover::after {
+  opacity: 1;
+}
+[data-theme="dark"] .dc-spotlight::before {
+  opacity: 0.32;
+}
+[data-theme="dark"] .dc-spotlight::after {
+  background: radial-gradient(
+    420px circle at var(--mx, 50%) var(--my, 50%),
+    rgb(255 255 255 / 0.12),
+    transparent
+  );
+}
+.dc-spotlight p:first-child svg {
+  margin: -3px 8px 0 0;
+}
+.dc-spotlight h2 {
+  font-size: clamp(44px, 6vw, 92px);
+}
+.dc-spotlight-shot {
+  display: flex;
+  flex-direction: column;
+  align-self: center;
+  overflow: hidden;
+  aspect-ratio: 16 / 11;
+  margin: 44px -40px 44px 0;
+  border-radius: 18px;
+  box-shadow: 0 50px 90px -30px rgb(0 0 0 / 0.55);
+  transform: perspective(1400px) rotateY(calc(-9deg + var(--ry, 0deg) * 2.4))
+    rotateX(calc(3deg + var(--rx, 0deg) * 2));
+  transition: transform 0.7s var(--out);
+}
+.dc-spotlight-shot .dc-bar {
+  height: 32px;
+  padding: 0 14px;
+  font-size: 13px;
+}
+.dc-spotlight-shot .dc-bar i {
+  width: 9px;
+  height: 9px;
+}
+.dc-spotlight-shot img {
+  display: block;
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+  object-fit: cover;
+  object-position: top;
+}
+
+/* ---------- Toolbar ---------- */
+.dc-toolbar {
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 34px;
+  background: color-mix(in srgb, var(--surface) 88%, transparent);
+  box-shadow: 0 24px 46px -40px rgb(20 20 40 / 0.6);
+}
+.discover .dc-toolbar > button,
+.discover .dc-menu > button:not(.is-active) {
+  border-color: transparent;
+  background: transparent;
+}
+.discover .dc-toolbar > button:hover,
+.discover .dc-menu > button:not(.is-active):is(:hover, [aria-expanded="true"]) {
+  background: var(--soft);
+}
+.dc-options:not([hidden]) {
+  transform-origin: 40px 0;
+  animation: dc-open 0.3s var(--out);
+}
+@keyframes dc-open {
+  from {
+    opacity: 0;
+    transform: translateY(-8px) scale(0.97);
+  }
+}
+
+/* ---------- Covers that answer the pointer ---------- */
+.dc-frame,
+.dc-stack {
+  transform: perspective(1200px) rotateX(var(--rx, 0deg))
+    rotateY(var(--ry, 0deg));
+  transition: transform 0.6s var(--out);
+}
+.dc-cover,
+.dc-stack {
+  position: relative;
+  isolation: isolate;
+  border-radius: 28px;
+}
+.dc-list .dc-frame {
+  transform: none;
+}
+.dc-cover::before,
+.dc-stack::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: radial-gradient(
+    circle at 84% 0%,
+    oklch(
+      from var(--mat, var(--soft)) calc(l - 0.1) calc(c * 2 + 0.01) calc(h + 22)
+    ),
+    transparent 66%
+  );
+  opacity: 0.8;
+}
+[data-theme="dark"] :is(.dc-cover, .dc-stack)::before {
+  opacity: 0.22;
+}
+/* The edge nearest the pointer lights up, across neighbouring tiles too. */
+.dc-cover::after,
+.dc-stack::after {
+  content: "";
+  position: absolute;
+  z-index: 5;
+  inset: 0;
+  padding: 2px;
+  border-radius: inherit;
+  background: radial-gradient(
+    300px circle at var(--mx, 50%) var(--my, 50%),
+    color-mix(in srgb, var(--text) 74%, transparent),
+    transparent
+  );
+  mask:
+    linear-gradient(#000 0 0) content-box exclude,
+    linear-gradient(#000 0 0);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s;
+}
+[data-lit] :is(.dc-cover, .dc-stack)::after {
+  opacity: 1;
+}
+.dc-list .dc-cover {
+  border-radius: 16px;
+}
+.dc-list .dc-bar {
+  display: none;
+}
+.dc-compact .dc-cover {
+  border-radius: 20px;
+}
+.dc-list > .dc-card {
+  transition:
+    padding 0.45s var(--out),
+    background-color 0.3s;
+}
+.dc-list > .dc-card:hover {
+  padding-inline: 18px;
+  background: linear-gradient(90deg, var(--soft), transparent);
+}
+
+/* ---------- Stacks ---------- */
+.dc-stack > span {
+  position: absolute;
+  z-index: 3;
+  top: 28%;
+  left: 13%;
+  overflow: hidden;
+  width: 74%;
+  border-radius: 12px;
+  box-shadow: 0 -8px 34px rgb(0 0 0 / 0.22);
+  transition: transform 0.7s var(--out);
+}
+.dc-stack img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.dc-stack > span:nth-child(2) {
+  z-index: 2;
+  top: 19%;
+  left: 18%;
+  width: 64%;
+}
+.dc-stack > span:nth-child(3) {
+  z-index: 1;
+  top: 11%;
+  left: 23%;
+  width: 54%;
+}
+.dc-tile:is(:hover, :focus-visible) .dc-stack > span {
+  transform: translateY(7%);
+}
+.dc-tile:is(:hover, :focus-visible) .dc-stack > span:nth-child(2) {
+  transform: translate(-13%, -2%) rotate(-7deg);
+}
+.dc-tile:is(:hover, :focus-visible) .dc-stack > span:nth-child(3) {
+  transform: translate(19%, -1%) rotate(8deg);
+}
+.dc-tile h3 {
+  margin-top: 16px;
+  font-size: 22px;
+  font-weight: 560;
+  letter-spacing: -0.035em;
+}
+.dc-tile h3 small {
+  margin-left: 4px;
+  font-size: 15px;
+  font-weight: 440;
+  letter-spacing: 0;
+}
+.dc-tile p {
+  max-width: 52ch;
+  margin-top: 6px;
+}
+.dc-collections {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.dc-section > h2,
+.dc-section-head h2 {
+  font-size: clamp(30px, 3.6vw, 52px);
+  letter-spacing: -0.05em;
+}
+.dc-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  align-items: center;
+  justify-content: space-between;
+}
+.dc-section-head > a {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  min-height: 46px;
+  padding: 0 20px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--surface);
+  font-weight: 540;
+}
+.discover > .dc-section {
+  margin-top: 56px;
+}
+.discover .dc-more {
+  min-height: 60px;
+  background: var(--control);
+  color: var(--control-text);
+}
+
+/* ---------- Invitation ---------- */
+.dc-invite {
+  position: relative;
+  display: grid;
+  gap: 16px;
+  justify-items: center;
+  isolation: isolate;
+  overflow: hidden;
+  margin: 56px 0 12px;
+  padding: clamp(48px, 8vw, 112px) 24px;
+  border-radius: 48px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  text-align: center;
+}
+.dc-invite::before,
+.dc-invite::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  bottom: -90%;
+  left: -10%;
+  width: 62%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgb(6 168 220 / 0.6), transparent);
+  animation: dc-float 17s ease-in-out infinite alternate;
+}
+.dc-invite::after {
+  right: -8%;
+  left: auto;
+  background: radial-gradient(closest-side, rgb(14 172 129 / 0.7), transparent);
+  animation-duration: 23s;
+}
+.dc-invite h2 {
+  max-width: 12em;
+  font-size: clamp(38px, 5.6vw, 80px);
+  letter-spacing: -0.06em;
+  line-height: 0.96;
+}
+.discover .dc-invite p {
+  color: inherit;
+  font-size: 18px;
+}
+.discover .dc-invite .dc-button {
+  min-height: 54px;
+  margin-top: 8px;
+  padding: 0 26px;
+  border: 0;
+  background: var(--accent-ink);
+  color: #fff;
+}
+
+/* ---------- Empty results ---------- */
+.dc-empty {
+  display: grid;
+  justify-items: center;
+  padding-block: 56px;
+  border-style: dashed;
+  border-radius: 36px;
+  text-align: center;
+}
+.dc-ghosts {
+  position: relative;
+  width: 220px;
+  height: 130px;
+}
+.dc-ghosts i {
+  position: absolute;
+  inset: 14px 45px 20px;
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  background: linear-gradient(var(--soft) 18px, var(--surface) 18px);
+  box-shadow: 0 18px 30px -20px rgb(10 10 30 / 0.5);
+}
+.dc-ghosts i:nth-child(1) {
+  translate: -34px 6px;
+  rotate: -9deg;
+}
+.dc-ghosts i:nth-child(2) {
+  translate: 34px 6px;
+  rotate: 9deg;
+}
+.dc-empty a {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ---------- One site ---------- */
+.dc-profile > header h1 {
+  font-size: clamp(48px, 8vw, 124px);
+  letter-spacing: -0.065em;
+  line-height: 0.92;
+}
+.dc-profile > header p {
+  color: color-mix(in srgb, var(--text) 82%, transparent);
+}
+.dc-stage {
+  position: relative;
+  isolation: isolate;
+  border-radius: 40px;
+}
+.dc-stage::before,
+.dc-stage::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    radial-gradient(
+      50% 70% at 84% 0%,
+      oklch(from var(--mat) calc(l - 0.12) calc(c * 2) calc(h + 26)),
+      transparent
+    ),
+    radial-gradient(44% 70% at 8% 100%, rgb(255 255 255 / 0.5), transparent);
+}
+.dc-stage::after {
+  background: radial-gradient(
+    460px circle at var(--mx, 50%) var(--my, 50%),
+    rgb(255 255 255 / 0.4),
+    transparent
+  );
+  opacity: 0;
+  transition: opacity 0.5s;
+}
+.dc-stage:hover::after {
+  opacity: 1;
+}
+[data-theme="dark"] .dc-stage::before,
+[data-theme="dark"] .dc-stage:hover::after {
+  opacity: 0.22;
+}
+.dc-stage .dc-preview {
+  border-radius: 18px 18px 0 0;
+  transform: perspective(1500px) rotateX(calc(var(--rx, 0deg) * 1.4))
+    rotateY(calc(var(--ry, 0deg) * 1.4));
+  transform-origin: 50% 100%;
+}
+.dc-stage .dc-bar {
+  height: 36px;
+  padding: 0 16px;
+  font-size: 13px;
+}
+.dc-stage .dc-bar i {
+  width: 9px;
+  height: 9px;
+}
+.dc-phone {
+  transform: translate(
+    calc(var(--ry, 0deg) / 1deg * -3px),
+    calc(var(--rx, 0deg) / 1deg * 3px)
+  );
+  transition: transform 0.8s var(--out);
+}
+.dc-facts {
+  gap: 12px;
+}
+.dc-facts > div {
+  padding: 20px 22px 24px;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--surface);
+}
+.dc-palette {
+  min-height: clamp(240px, 26vw, 380px);
+  border-radius: 40px;
+}
+.dc-face {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  background:
+    radial-gradient(
+      260px circle at var(--mx, 100%) var(--my, 0%),
+      color-mix(in srgb, var(--accent) 34%, transparent),
+      transparent
+    ),
+    var(--surface);
+}
+.dc-views img {
+  border-radius: 28px;
+}
+.dc-guide {
+  padding: clamp(28px, 5vw, 72px);
+  border: 1px solid var(--line);
+  border-radius: 40px;
+  background: var(--surface);
+}
+.dc-guide li {
+  align-items: start;
+}
+.dc-guide li::before {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* ---------- Compare and submit ---------- */
+.dc-table {
+  border: 1px solid var(--line);
+  border-radius: 32px;
+}
+.dc-table th img {
+  display: block;
+  width: 100%;
+  max-width: 260px;
+  height: auto;
+  margin-bottom: 10px;
+  border-radius: 12px;
+}
+.dc-table thead th {
+  vertical-align: bottom;
+}
+.dc-table tr:last-child > * {
+  border-bottom: 0;
+}
+.dc-submit {
+  border-radius: 36px;
+  box-shadow: 0 40px 70px -54px rgb(20 20 40 / 0.7);
+}
+
+/* ---------- Entrances ---------- */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    html:not([data-reduce-motion="true"])
+      .discover
+      :is(
+        .dc-grid > .dc-card,
+        .dc-tile,
+        .dc-section-head,
+        .dc-invite,
+        .dc-face,
+        .dc-views img,
+        .dc-palette
+      ) {
+      animation: dc-rise linear backwards;
+      animation-timeline: view();
+      animation-range: entry 0% entry 50%;
+    }
+  }
+}
+@keyframes dc-rise {
+  from {
+    opacity: 0;
+    translate: 0 50px;
+    scale: 0.965;
+  }
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 1100px) {
+  .dc-fan {
+    display: none;
+  }
+  .dc-hero {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+    padding-block: 20px;
+  }
+  .dc-collections {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 860px) {
+  .dc-spotlight {
+    min-height: 0;
+    border-radius: 32px;
+  }
+  .dc-spotlight-shot {
+    margin: 0 -24px 32px 24px;
+  }
+  .dc-ring > div {
+    transform: translateZ(620px) rotateX(calc(-3deg + var(--nod, 0deg)))
+      rotateY(var(--turn, 0deg));
+  }
+  .dc-facts {
+    gap: 10px;
+  }
+}
+@media (max-width: 640px) {
+  .dc-hero-home .dc-top {
+    margin-top: 22px;
+  }
+  .dc-ring {
+    height: 300px;
+  }
+  .dc-hero:not(.dc-hero-home, :has(.dc-fan)) {
+    min-height: 0;
+  }
+  .dc-glow i {
+    width: 150%;
+    height: 62%;
+  }
+  .dc-toolbar {
+    border-radius: 28px;
+  }
+  .dc-collections {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .dc-stage,
+  .dc-palette,
+  .dc-guide,
+  .dc-invite {
+    border-radius: 28px;
+  }
+  .dc-stage .dc-bar {
+    height: 26px;
+    font-size: 11px;
+  }
+  .dc-tiles .dc-bar,
+  .dc-compact .dc-bar {
+    display: none;
+  }
+}
+
+/* ---------- Calm ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .discover .dc-glow i,
+  .discover .dc-options,
+  .discover .dc-spotlight::before,
+  .discover .dc-invite::before,
+  .discover .dc-invite::after {
+    animation: none;
+  }
+}
+[data-reduce-motion="true"] .discover :is(.dc-glow i, .dc-options),
+[data-reduce-motion="true"] .discover .dc-spotlight::before,
+[data-reduce-motion="true"] .discover .dc-invite::before,
+[data-reduce-motion="true"] .discover .dc-invite::after {
+  animation: none;
+}

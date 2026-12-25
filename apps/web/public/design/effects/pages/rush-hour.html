@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Rush hour</title>
+<!-- Rush hour by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+html {
+  background: #d3fa72;
+  color: #121212;
+}
+.track {
+  height: 400vh;
+}
+.pin {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1vh;
+}
+.line {
+  white-space: nowrap;
+  font-size: 17vw;
+  font-weight: 600;
+  letter-spacing: -0.06em;
+  line-height: 1;
+  will-change: transform;
+}
+.line:nth-child(2) {
+  color: #1217;
+}
+</style>
+</head>
+<body>
+<section class="track">
+  <div class="pin">
+    <div class="line">Uptown local —</div>
+    <div class="line">Downtown express —</div>
+    <div class="line">Mind the gap —</div>
+  </div>
+</section>
+<script>
+const lerp = (a, b, t) => a + (b - a) * t;
+
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+
+// Part of a 0-1 progress, stretched back to 0-1.
+const span = (p, a, b) => clamp((p - a) / (b - a));
+
+const all = (s, root = document) => [...root.querySelectorAll(s)];
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Calls fn(seconds, delta) on every frame. Time stands still for people who
+// prefer reduced motion; input still works.
+const frame = (fn) => {
+  let last = performance.now();
+  let time = 0;
+  const step = (now) => {
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    if (!still) time += dt;
+    fn(time, dt);
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+};
+
+const lines = all(".line").map((el) => {
+  const text = el.textContent;
+  el.setAttribute("aria-label", text);
+  el.innerHTML = `<span aria-hidden="true">${`${text}&nbsp;`.repeat(8)}</span>`;
+  return el;
+});
+let x = 0;
+let was = scrollY;
+let speed = 0;
+frame((_, dt) => {
+  speed = lerp(speed, (scrollY - was) * 0.9, 0.1);
+  was = scrollY;
+  x += (still ? 0 : 60 * dt) + speed;
+  lines.forEach((el, i) => {
+    const part = el.firstChild.offsetWidth / 8;
+    const at = (((x * (1 + i * 0.25)) % part) + part) % part;
+    el.style.transform = `translateX(${i % 2 ? at - part : -at}px) skewX(${clamp(-speed * 0.4, -16, 16)}deg)`;
+  });
+});
+</script>
+</body>
+</html>

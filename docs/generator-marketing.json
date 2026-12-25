@@ -1,0 +1,1891 @@
+[
+  {
+    "id": "qr_universal",
+    "label": "Universal QR Code Generator",
+    "group": "A",
+    "groupName": "QR codes and barcodes",
+    "toolId": "generator_codes",
+    "problem": "Encode any text or URL as a customisable QR code with colour, error correction and an optional centre logo.",
+    "sampleInput": {
+      "content": "https://utilora.com",
+      "size": 320,
+      "errorCorrection": "H"
+    },
+    "expectedOutput": "https://utilora.com",
+    "expectedFormat": "text",
+    "videoHook": "Watch Universal QR Code Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Universal QR Code Generator: a quick Utilora tutorial",
+    "caption": "Universal QR Code Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/codes",
+    "formats": ["SVG", "PNG", "PDF", "TXT"]
+  },
+  {
+    "id": "qr_website",
+    "label": "Website QR Code Generator",
+    "group": "A",
+    "groupName": "QR codes and barcodes",
+    "toolId": "generator_codes",
+    "problem": "Create a scannable QR code that opens a website URL.",
+    "sampleInput": {
+      "url": "https://utilora.com"
+    },
+    "expectedOutput": "https://utilora.com",
+    "expectedFormat": "text",
+    "videoHook": "Watch Website QR Code Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Website QR Code Generator: a quick Utilora tutorial",
+    "caption": "Website QR Code Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/codes",
+    "formats": ["SVG", "PNG", "PDF", "TXT"]
+  },
+  {
+    "id": "qr_wifi",
+    "label": "Wi-Fi QR Code Generator",
+    "group": "A",
+    "groupName": "QR codes and barcodes",
+    "toolId": "generator_codes",
+    "problem": "Share a Wi-Fi network with a QR code that phones can join without typing the password.",
+    "sampleInput": {
+      "ssid": "Utilora Guest",
+      "password": "change-me-123",
+      "encryption": "WPA"
+    },
+    "expectedOutput": "WIFI:T:WPA;S:Utilora Guest;P:change-me-123;;",
+    "expectedFormat": "text",
+    "videoHook": "Watch Wi-Fi QR Code Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Wi-Fi QR Code Generator: a quick Utilora tutorial",
+    "caption": "Wi-Fi QR Code Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/codes",
+    "formats": ["SVG", "PNG", "PDF", "TXT"]
+  },
+  {
+    "id": "qr_email",
+    "label": "Email QR Code Generator",
+    "group": "A",
+    "groupName": "QR codes and barcodes",
+    "toolId": "generator_codes",
+    "problem": "Open a pre-filled email with recipient, subject and body.",
+    "sampleInput": {
+      "to": "hello@example.com",
+      "subject": "Hello from a QR code"
+    },
+    "expectedOutput": "mailto:hello@example.com?subject=Hello+from+a+QR+code",
+    "expectedFormat": "text",
+    "videoHook": "Watch Email QR Code Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Email QR Code Generator: a quick Utilora tutorial",
+    "caption": "Email QR Code Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/codes",
+    "formats": ["SVG", "PNG", "PDF", "TXT"]
+  },
+  {
+    "id": "qr_sms",
+    "label": "SMS QR Code Generator",
+    "group": "A",
+    "groupName": "QR codes and barcodes",
+    "toolId": "generator_codes",
+    "problem": "Start a text message to a number with a pre-filled message.",
+    "sampleInput": {
+      "phone": "+15550100",
+      "message": "Hello from Utilora"
+    },
+    "expectedOutput": "SMSTO:+15550100:Hello from Utilora",
+    "expectedFormat": "text",
+    "videoHook": "Watch SMS QR Code Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "SMS QR Code Generator: a quick Utilora tutorial",
+    "caption": "SMS QR Code Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/codes",
+    "formats": ["SVG", "PNG", "PDF", "TXT"]
+  },
+  {
+    "id": "qr_whatsapp",
+    "label": "WhatsApp QR Code Generator",
+    "group": "A",
+    "groupName": "QR codes and barcodes",
+    "toolId": "generator_codes",
+    "problem": "Open a WhatsApp chat with a phone number and optional message.",
+    "sampleInput": {
+      "phone": "15550100",
+      "message": "Hi! I found you via a QR code."
+    },
+    "expectedOutput": "https://wa.me/15550100?text=Hi!%20I%20found%20you%20via%20a%20QR%20code.",
+    "expectedFormat": "text",
+    "videoHook": "Watch WhatsApp QR Code Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "WhatsApp QR Code Generator: a quick Utilora tutorial",
+    "caption": "WhatsApp QR Code Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/codes",
+    "formats": ["SVG", "PNG", "PDF", "TXT"]
+  },
+  {
+    "id": "qr_vcard",
+    "label": "Contact vCard QR Code Generator",
+    "group": "A",
+    "groupName": "QR codes and barcodes",
+    "toolId": "generator_codes",
+    "problem": "Share contact details that phones can save to an address book.",
+    "sampleInput": {
+      "firstName": "Avery",
+      "lastName": "Okafor",
+      "organization": "Utilora"
+    },
+    "expectedOutput": "BEGIN:VCARD\nVERSION:3.0\nN:Okafor;Avery;;;\nFN:Avery Okafor\nORG:Utilora\nEND:VCARD",
+    "expectedFormat": "text",
+    "videoHook": "Watch Contact vCard QR Code Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Contact vCard QR Code Generator: a quick Utilora tutorial",
+    "caption": "Contact vCard QR Code Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/codes",
+    "formats": ["SVG", "PNG", "PDF", "VCF"]
+  },
+  {
+    "id": "qr_location",
+    "label": "Location QR Code Generator",
+    "group": "A",
+    "groupName": "QR codes and barcodes",
+    "toolId": "generator_codes",
+    "problem": "Open map coordinates with an optional place label.",
+    "sampleInput": {
+      "latitude": 40.7128,
+      "longitude": -74.006,
+      "label": "Harbor City"
+    },
+    "expectedOutput": "geo:40.712800,-74.006000?q=40.712800,-74.006000(Harbor%20City)",
+    "expectedFormat": "text",
+    "videoHook": "Watch Location QR Code Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Location QR Code Generator: a quick Utilora tutorial",
+    "caption": "Location QR Code Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/codes",
+    "formats": ["SVG", "PNG", "PDF", "TXT"]
+  },
+  {
+    "id": "qr_calendar",
+    "label": "Calendar Event QR Code Generator",
+    "group": "A",
+    "groupName": "QR codes and barcodes",
+    "toolId": "generator_codes",
+    "problem": "Add a calendar event (iCalendar) by scanning a QR code.",
+    "sampleInput": {
+      "title": "Utilora product review",
+      "start": "2026-03-04T10:00:00",
+      "end": "2026-03-04T11:00:00"
+    },
+    "expectedOutput": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Utilora//Generator//EN\r\nBEGIN:VEVENT\r\nUID:1797942656093-1772598600000@utilora.local\r\nDTSTAMP:20261222T123056Z\r\nDTSTART:20260304T043000Z\r\nDTEND:20260304T053000Z\r\nSUMMARY:Utilora product review\r\nEND:VEVENT\r\nEND:VCALENDAR",
+    "expectedFormat": "text",
+    "videoHook": "Watch Calendar Event QR Code Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Calendar Event QR Code Generator: a quick Utilora tutorial",
+    "caption": "Calendar Event QR Code Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/codes",
+    "formats": ["SVG", "PNG", "PDF", "ICS"]
+  },
+  {
+    "id": "qr_text",
+    "label": "Text QR Code Generator",
+    "group": "A",
+    "groupName": "QR codes and barcodes",
+    "toolId": "generator_codes",
+    "problem": "Encode a note, code snippet or any plain text.",
+    "sampleInput": {
+      "text": "Hello from Utilora"
+    },
+    "expectedOutput": "Hello from Utilora",
+    "expectedFormat": "text",
+    "videoHook": "Watch Text QR Code Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Text QR Code Generator: a quick Utilora tutorial",
+    "caption": "Text QR Code Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/codes",
+    "formats": ["SVG", "PNG", "PDF", "TXT"]
+  },
+  {
+    "id": "qr_bulk",
+    "label": "Bulk QR Code Generator",
+    "group": "A",
+    "groupName": "QR codes and barcodes",
+    "toolId": "generator_codes",
+    "problem": "Encode one QR code per line and download every SVG together as a ZIP.",
+    "sampleInput": {
+      "lines": "https://utilora.com\nhttps://utilora.com/tools",
+      "size": 240
+    },
+    "expectedOutput": "https://utilora.com\nhttps://utilora.com/tools",
+    "expectedFormat": "text",
+    "videoHook": "Watch Bulk QR Code Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Bulk QR Code Generator: a quick Utilora tutorial",
+    "caption": "Bulk QR Code Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/codes",
+    "formats": ["SVG", "ZIP", "TXT"]
+  },
+  {
+    "id": "barcode_code128",
+    "label": "Code 128 Barcode Generator",
+    "group": "A",
+    "groupName": "QR codes and barcodes",
+    "toolId": "generator_codes",
+    "problem": "Encode printable ASCII as Code 128B with a verified check symbol.",
+    "sampleInput": {
+      "content": "UTILORA-2026"
+    },
+    "expectedOutput": "UTILORA-2026",
+    "expectedFormat": "code128",
+    "videoHook": "Watch Code 128 Barcode Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Code 128 Barcode Generator: a quick Utilora tutorial",
+    "caption": "Code 128 Barcode Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/codes",
+    "formats": ["SVG", "PNG", "PDF", "TXT"]
+  },
+  {
+    "id": "barcode_ean13",
+    "label": "EAN-13 Barcode Generator",
+    "group": "A",
+    "groupName": "QR codes and barcodes",
+    "toolId": "generator_codes",
+    "problem": "Render an EAN-13 barcode and compute or verify its check digit.",
+    "sampleInput": {
+      "digits": "400638133393"
+    },
+    "expectedOutput": "4006381333931",
+    "expectedFormat": "ean13",
+    "videoHook": "Watch EAN-13 Barcode Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "EAN-13 Barcode Generator: a quick Utilora tutorial",
+    "caption": "EAN-13 Barcode Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/codes",
+    "formats": ["SVG", "PNG", "PDF", "TXT"]
+  },
+  {
+    "id": "barcode_upca",
+    "label": "UPC-A Barcode Generator",
+    "group": "A",
+    "groupName": "QR codes and barcodes",
+    "toolId": "generator_codes",
+    "problem": "Render a UPC-A barcode and compute or verify its check digit.",
+    "sampleInput": {
+      "digits": "03600029145"
+    },
+    "expectedOutput": "036000291452",
+    "expectedFormat": "upca",
+    "videoHook": "Watch UPC-A Barcode Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "UPC-A Barcode Generator: a quick Utilora tutorial",
+    "caption": "UPC-A Barcode Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/codes",
+    "formats": ["SVG", "PNG", "PDF", "TXT"]
+  },
+  {
+    "id": "barcode_code39",
+    "label": "Code 39 Barcode Generator",
+    "group": "A",
+    "groupName": "QR codes and barcodes",
+    "toolId": "generator_codes",
+    "problem": "Encode A–Z, digits and common symbols as Code 39.",
+    "sampleInput": {
+      "content": "UTILORA-39"
+    },
+    "expectedOutput": "UTILORA-39",
+    "expectedFormat": "code39",
+    "videoHook": "Watch Code 39 Barcode Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Code 39 Barcode Generator: a quick Utilora tutorial",
+    "caption": "Code 39 Barcode Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/codes",
+    "formats": ["SVG", "PNG", "PDF", "TXT"]
+  },
+  {
+    "id": "password",
+    "label": "Secure Password Generator",
+    "group": "B",
+    "groupName": "Passwords, identifiers and randomisation",
+    "toolId": "generator_random",
+    "problem": "Generate cryptographically secure passwords with configurable length, character sets and exclusions.",
+    "sampleInput": {
+      "length": 20,
+      "count": 3
+    },
+    "expectedOutput": "count: 3, length: 20, poolSize: 79, entropyBits: 126.1, secure: true",
+    "expectedFormat": "text",
+    "videoHook": "Watch Secure Password Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Secure Password Generator: a quick Utilora tutorial",
+    "caption": "Secure Password Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/random",
+    "formats": ["TXT", "JSON"]
+  },
+  {
+    "id": "passphrase",
+    "label": "Passphrase Generator",
+    "group": "B",
+    "groupName": "Passwords, identifiers and randomisation",
+    "toolId": "generator_random",
+    "problem": "Build memorable multi-word passphrases from a curated word list.",
+    "sampleInput": {
+      "words": 5,
+      "count": 3
+    },
+    "expectedOutput": "count: 3, words: 5, wordPool: 295, entropyBits: 47.7, secure: true",
+    "expectedFormat": "text",
+    "videoHook": "Watch Passphrase Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Passphrase Generator: a quick Utilora tutorial",
+    "caption": "Passphrase Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/random",
+    "formats": ["TXT", "JSON"]
+  },
+  {
+    "id": "pin",
+    "label": "PIN Generator",
+    "group": "B",
+    "groupName": "Passwords, identifiers and randomisation",
+    "toolId": "generator_random",
+    "problem": "Generate numeric PINs with optional leading zeros.",
+    "sampleInput": {
+      "length": 6,
+      "count": 3
+    },
+    "expectedOutput": "count: 3, length: 6, entropyBits: 19.9, secure: true",
+    "expectedFormat": "text",
+    "videoHook": "Watch PIN Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "PIN Generator: a quick Utilora tutorial",
+    "caption": "PIN Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/random",
+    "formats": ["TXT", "JSON"]
+  },
+  {
+    "id": "uuid",
+    "label": "UUID Generator",
+    "group": "B",
+    "groupName": "Passwords, identifiers and randomisation",
+    "toolId": "generator_random",
+    "problem": "Generate RFC 4122 version 4 or time-ordered version 7 UUIDs.",
+    "sampleInput": {
+      "count": 3,
+      "version": "v4"
+    },
+    "expectedOutput": "e9192fc4-c16c-476a-819c-5cee8e27d96f\n72d9be7b-ac74-47ff-a27c-7ee97006331e\n326482f0-f7f8-4597-8558-5666ec6e7ffe",
+    "expectedFormat": "text",
+    "videoHook": "Watch UUID Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "UUID Generator: a quick Utilora tutorial",
+    "caption": "UUID Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/random",
+    "formats": ["TXT", "JSON"]
+  },
+  {
+    "id": "ulid",
+    "label": "ULID Generator",
+    "group": "B",
+    "groupName": "Passwords, identifiers and randomisation",
+    "toolId": "generator_random",
+    "problem": "Generate sortable 26-character ULIDs (timestamp + randomness).",
+    "sampleInput": {
+      "count": 3
+    },
+    "expectedOutput": "01MAEVQFEJ80Z3FNPPYMCJEP3Y\n01MAEVQFEJABGCZ05Q9BQWCR11\n01MAEVQFEJZADMK7ESE0MB7BWE",
+    "expectedFormat": "text",
+    "videoHook": "Watch ULID Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "ULID Generator: a quick Utilora tutorial",
+    "caption": "ULID Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/random",
+    "formats": ["TXT", "JSON"]
+  },
+  {
+    "id": "api_token",
+    "label": "Secure API Token Generator",
+    "group": "B",
+    "groupName": "Passwords, identifiers and randomisation",
+    "toolId": "generator_random",
+    "problem": "Generate high-entropy API tokens with a prefix and encoding.",
+    "sampleInput": {
+      "prefix": "utl_",
+      "bytes": 32,
+      "count": 2
+    },
+    "expectedOutput": "count: 2, bytes: 32, format: base64url, entropyBits: 256, secure: true",
+    "expectedFormat": "text",
+    "videoHook": "Watch Secure API Token Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Secure API Token Generator: a quick Utilora tutorial",
+    "caption": "Secure API Token Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/random",
+    "formats": ["TXT", "JSON"]
+  },
+  {
+    "id": "random_number",
+    "label": "Random Number Generator",
+    "group": "B",
+    "groupName": "Passwords, identifiers and randomisation",
+    "toolId": "generator_random",
+    "problem": "Draw integers or decimals in a range, with an optional seed.",
+    "sampleInput": {
+      "min": 1,
+      "max": 100,
+      "count": 6,
+      "seed": "utilora"
+    },
+    "expectedOutput": "11, 3, 3, 4, 87, 57",
+    "expectedFormat": "text",
+    "videoHook": "Watch Random Number Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Random Number Generator: a quick Utilora tutorial",
+    "caption": "Random Number Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/random",
+    "formats": ["TXT", "JSON", "CSV"]
+  },
+  {
+    "id": "random_letter",
+    "label": "Random Letter Generator",
+    "group": "B",
+    "groupName": "Passwords, identifiers and randomisation",
+    "toolId": "generator_random",
+    "problem": "Pick random letters with configurable case.",
+    "sampleInput": {
+      "count": 12,
+      "letterCase": "mixed"
+    },
+    "expectedOutput": "beURTbElkBeD",
+    "expectedFormat": "text",
+    "videoHook": "Watch Random Letter Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Random Letter Generator: a quick Utilora tutorial",
+    "caption": "Random Letter Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/random",
+    "formats": ["TXT"]
+  },
+  {
+    "id": "random_string",
+    "label": "Random String Generator",
+    "group": "B",
+    "groupName": "Passwords, identifiers and randomisation",
+    "toolId": "generator_random",
+    "problem": "Create random strings from a preset or custom alphabet.",
+    "sampleInput": {
+      "length": 16,
+      "count": 3,
+      "charset": "alphanumeric"
+    },
+    "expectedOutput": "mbNa4onzN3RrM5qg\nViVxn5JGKX9Axevi\n1T93yKuCARjr8vrr",
+    "expectedFormat": "text",
+    "videoHook": "Watch Random String Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Random String Generator: a quick Utilora tutorial",
+    "caption": "Random String Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/random",
+    "formats": ["TXT", "JSON"]
+  },
+  {
+    "id": "random_sequence",
+    "label": "Random Sequence Generator",
+    "group": "B",
+    "groupName": "Passwords, identifiers and randomisation",
+    "toolId": "generator_random",
+    "problem": "Shuffle a list or draw a unique random sequence from it.",
+    "sampleInput": {
+      "items": "alpha, bravo, charlie, delta, echo",
+      "count": 3
+    },
+    "expectedOutput": "bravo, charlie, delta",
+    "expectedFormat": "text",
+    "videoHook": "Watch Random Sequence Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Random Sequence Generator: a quick Utilora tutorial",
+    "caption": "Random Sequence Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/random",
+    "formats": ["TXT", "JSON"]
+  },
+  {
+    "id": "palette",
+    "label": "Color Palette Generator",
+    "group": "C",
+    "groupName": "Design and visual assets",
+    "toolId": "generator_design",
+    "problem": "Build harmonious colour palettes from a base colour using colour-theory schemes.",
+    "sampleInput": {
+      "baseColor": "#3b6f5a",
+      "scheme": "analogous",
+      "count": 5
+    },
+    "expectedOutput": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"720\" height=\"160\" viewBox=\"0 0 720 160\" role=\"img\" aria-label=\"Colour palette\"><rect width=\"720\" height=\"160\" rx=\"18\" fill=\"#ffffff\"/><rect x=\"12\" y=\"12\" width=\"133\" height=\"114\" rx=\"14\" fill=\"#3b6f5a\"/><text x=\"78.5\" y=\"144\" text-anchor=\"middle\" font-family=\"ui-monospa…",
+    "expectedFormat": "svg",
+    "videoHook": "Watch Color Palette Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Color Palette Generator: a quick Utilora tutorial",
+    "caption": "Color Palette Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/design",
+    "formats": ["CSS", "JSON", "SVG"]
+  },
+  {
+    "id": "complementary_color",
+    "label": "Complementary Color Generator",
+    "group": "C",
+    "groupName": "Design and visual assets",
+    "toolId": "generator_design",
+    "problem": "Find the opposite colour on the wheel plus supporting accents.",
+    "sampleInput": {
+      "baseColor": "#3b6f5a",
+      "count": 4
+    },
+    "expectedOutput": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"720\" height=\"160\" viewBox=\"0 0 720 160\" role=\"img\" aria-label=\"Colour palette\"><rect width=\"720\" height=\"160\" rx=\"18\" fill=\"#ffffff\"/><rect x=\"12\" y=\"12\" width=\"168\" height=\"114\" rx=\"14\" fill=\"#3b6f5a\"/><text x=\"96\" y=\"144\" text-anchor=\"middle\" font-family=\"ui-monospace…",
+    "expectedFormat": "svg",
+    "videoHook": "Watch Complementary Color Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Complementary Color Generator: a quick Utilora tutorial",
+    "caption": "Complementary Color Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/design",
+    "formats": ["CSS", "JSON", "SVG"]
+  },
+  {
+    "id": "analogous_color",
+    "label": "Analogous Color Generator",
+    "group": "C",
+    "groupName": "Design and visual assets",
+    "toolId": "generator_design",
+    "problem": "Create neighbouring colours for calm, cohesive designs.",
+    "sampleInput": {
+      "baseColor": "#3b6f5a",
+      "count": 5,
+      "angle": 30
+    },
+    "expectedOutput": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"720\" height=\"160\" viewBox=\"0 0 720 160\" role=\"img\" aria-label=\"Colour palette\"><rect width=\"720\" height=\"160\" rx=\"18\" fill=\"#ffffff\"/><rect x=\"12\" y=\"12\" width=\"133\" height=\"114\" rx=\"14\" fill=\"#506f3b\"/><text x=\"78.5\" y=\"144\" text-anchor=\"middle\" font-family=\"ui-monospa…",
+    "expectedFormat": "svg",
+    "videoHook": "Watch Analogous Color Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Analogous Color Generator: a quick Utilora tutorial",
+    "caption": "Analogous Color Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/design",
+    "formats": ["CSS", "JSON", "SVG"]
+  },
+  {
+    "id": "color_shades",
+    "label": "Color Shade Generator",
+    "group": "C",
+    "groupName": "Design and visual assets",
+    "toolId": "generator_design",
+    "problem": "Darken a colour into a usable shade ramp.",
+    "sampleInput": {
+      "baseColor": "#3b6f5a",
+      "count": 6
+    },
+    "expectedOutput": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"720\" height=\"160\" viewBox=\"0 0 720 160\" role=\"img\" aria-label=\"Colour palette\"><rect width=\"720\" height=\"160\" rx=\"18\" fill=\"#ffffff\"/><rect x=\"12\" y=\"12\" width=\"110\" height=\"114\" rx=\"14\" fill=\"#2d5444\"/><text x=\"67\" y=\"144\" text-anchor=\"middle\" font-family=\"ui-monospace…",
+    "expectedFormat": "svg",
+    "videoHook": "Watch Color Shade Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Color Shade Generator: a quick Utilora tutorial",
+    "caption": "Color Shade Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/design",
+    "formats": ["CSS", "JSON", "SVG"]
+  },
+  {
+    "id": "color_tints",
+    "label": "Color Tint Generator",
+    "group": "C",
+    "groupName": "Design and visual assets",
+    "toolId": "generator_design",
+    "problem": "Lighten a colour into a tint ramp.",
+    "sampleInput": {
+      "baseColor": "#3b6f5a",
+      "count": 6
+    },
+    "expectedOutput": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"720\" height=\"160\" viewBox=\"0 0 720 160\" role=\"img\" aria-label=\"Colour palette\"><rect width=\"720\" height=\"160\" rx=\"18\" fill=\"#ffffff\"/><rect x=\"12\" y=\"12\" width=\"110\" height=\"114\" rx=\"14\" fill=\"#498a70\"/><text x=\"67\" y=\"144\" text-anchor=\"middle\" font-family=\"ui-monospace…",
+    "expectedFormat": "svg",
+    "videoHook": "Watch Color Tint Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Color Tint Generator: a quick Utilora tutorial",
+    "caption": "Color Tint Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/design",
+    "formats": ["CSS", "JSON", "SVG"]
+  },
+  {
+    "id": "gradient",
+    "label": "Gradient Generator",
+    "group": "C",
+    "groupName": "Design and visual assets",
+    "toolId": "generator_design",
+    "problem": "Design a linear or radial gradient and export CSS or SVG.",
+    "sampleInput": {
+      "color1": "#d3fa72",
+      "color2": "#0eac81",
+      "angle": 135
+    },
+    "expectedOutput": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"720\" height=\"360\" viewBox=\"0 0 720 360\" role=\"img\" aria-label=\"Gradient preview\"><defs><linearGradient id=\"g\" x1=\"14.644660940672622%\" y1=\"14.64466094067263%\" x2=\"85.35533905932738%\" y2=\"85.35533905932738%\"><stop offset=\"0.0%\" stop-color=\"#d3fa72\"/><stop offset=\"100.0%\"…",
+    "expectedFormat": "svg",
+    "videoHook": "Watch Gradient Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Gradient Generator: a quick Utilora tutorial",
+    "caption": "Gradient Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/design",
+    "formats": ["CSS", "SVG"]
+  },
+  {
+    "id": "mesh_gradient",
+    "label": "Mesh Gradient Generator",
+    "group": "C",
+    "groupName": "Design and visual assets",
+    "toolId": "generator_design",
+    "problem": "Create a soft multi-colour mesh gradient as an SVG.",
+    "sampleInput": {
+      "colors": "#d3fa72, #0eac81, #8656f5",
+      "blobs": 6
+    },
+    "expectedOutput": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"720\" height=\"420\" viewBox=\"0 0 720 420\" role=\"img\" aria-label=\"Mesh gradient utilora\"><defs><filter id=\"blur\"><feGaussianBlur stdDeviation=\"70\"/></filter></defs><rect width=\"720\" height=\"420\" fill=\"#d3fa72\"/><g filter=\"url(#blur)\"><circle cx=\"81.7\" cy=\"21.7\" r=\"63.9\" fi…",
+    "expectedFormat": "svg",
+    "videoHook": "Watch Mesh Gradient Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Mesh Gradient Generator: a quick Utilora tutorial",
+    "caption": "Mesh Gradient Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/design",
+    "formats": ["SVG", "CSS"]
+  },
+  {
+    "id": "svg_wave",
+    "label": "SVG Wave Generator",
+    "group": "C",
+    "groupName": "Design and visual assets",
+    "toolId": "generator_design",
+    "problem": "Generate layered smooth wave shapes for headers and dividers.",
+    "sampleInput": {
+      "width": 720,
+      "height": 320,
+      "layers": 4
+    },
+    "expectedOutput": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"720\" height=\"320\" viewBox=\"0 0 720 320\" role=\"img\" aria-label=\"Wave layers\"><rect width=\"720\" height=\"320\" rx=\"16\" fill=\"#ffffff\"/><polygon points=\"0,320 0.0,147.9 30.0,153.3 60.0,153.3 90.0,147.7 120.0,137.4 150.0,123.8 180.0,108.5 210.0,93.8 240.0,81.4 270.0,73.1 300.…",
+    "expectedFormat": "svg",
+    "videoHook": "Watch SVG Wave Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "SVG Wave Generator: a quick Utilora tutorial",
+    "caption": "SVG Wave Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/design",
+    "formats": ["SVG"]
+  },
+  {
+    "id": "svg_blob",
+    "label": "SVG Blob Generator",
+    "group": "C",
+    "groupName": "Design and visual assets",
+    "toolId": "generator_design",
+    "problem": "Create organic blob shapes for illustrations and backgrounds.",
+    "sampleInput": {
+      "size": 480,
+      "points": 7,
+      "seed": "utilora"
+    },
+    "expectedOutput": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"480\" viewBox=\"0 0 480 480\" role=\"img\" aria-label=\"Organic blob\"><rect width=\"480\" height=\"480\" rx=\"20\" fill=\"#ffffff\"/><path d=\"M426.7 240.0 Q381.3 300.1 200.9 411.5 Q268.4 385.9 80.6 316.7 Q140.7 364.1 82.0 163.9 Q81.3 240.3 201.5 71.1 Q141.7 117.5 337.5 1…",
+    "expectedFormat": "svg",
+    "videoHook": "Watch SVG Blob Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "SVG Blob Generator: a quick Utilora tutorial",
+    "caption": "SVG Blob Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/design",
+    "formats": ["SVG"]
+  },
+  {
+    "id": "geometric_pattern",
+    "label": "Geometric Pattern Generator",
+    "group": "C",
+    "groupName": "Design and visual assets",
+    "toolId": "generator_design",
+    "problem": "Produce a tiling geometric SVG pattern.",
+    "sampleInput": {
+      "pattern": "triangles",
+      "spacing": 48
+    },
+    "expectedOutput": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"640\" height=\"640\" viewBox=\"0 0 640 640\" role=\"img\" aria-label=\"Geometric pattern\"><defs><pattern id=\"p\" width=\"48\" height=\"48\" patternUnits=\"userSpaceOnUse\"><path d=\"M0 48L24 0L48 48Z\" fill=\"none\" stroke=\"#1c2b1d\" stroke-width=\"1.5\"/></pattern></defs><rect width=\"640\" h…",
+    "expectedFormat": "svg",
+    "videoHook": "Watch Geometric Pattern Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Geometric Pattern Generator: a quick Utilora tutorial",
+    "caption": "Geometric Pattern Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/design",
+    "formats": ["SVG"]
+  },
+  {
+    "id": "background_pattern",
+    "label": "Background Pattern Generator",
+    "group": "C",
+    "groupName": "Design and visual assets",
+    "toolId": "generator_design",
+    "problem": "Generate CSS-ready tiling background patterns.",
+    "sampleInput": {
+      "pattern": "diagonal",
+      "tile": 24
+    },
+    "expectedOutput": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"640\" height=\"640\" viewBox=\"0 0 640 640\" role=\"img\" aria-label=\"Background pattern\"><defs><pattern id=\"bg\" width=\"24\" height=\"24\" patternUnits=\"userSpaceOnUse\"><path d=\"M0 24L24 0\" stroke=\"#1c2b1d\" stroke-width=\"3\"/></pattern></defs><rect width=\"640\" height=\"640\" fill=\"#…",
+    "expectedFormat": "svg",
+    "videoHook": "Watch Background Pattern Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Background Pattern Generator: a quick Utilora tutorial",
+    "caption": "Background Pattern Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/design",
+    "formats": ["SVG", "CSS"]
+  },
+  {
+    "id": "abstract_background",
+    "label": "Abstract Background Generator",
+    "group": "C",
+    "groupName": "Design and visual assets",
+    "toolId": "generator_design",
+    "problem": "Compose an abstract background from seeded shapes.",
+    "sampleInput": {
+      "style": "blobs",
+      "seed": "utilora"
+    },
+    "expectedOutput": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"960\" height=\"540\" viewBox=\"0 0 960 540\" role=\"img\" aria-label=\"Abstract background\"><rect width=\"960\" height=\"540\" fill=\"#0f172a\"/><g><circle cx=\"244\" cy=\"81\" r=\"50\" fill=\"#0f172a\" opacity=\"0.55\"/><circle cx=\"780\" cy=\"191\" r=\"264\" fill=\"#d3fa72\" opacity=\"0.55\"/><circle …",
+    "expectedFormat": "svg",
+    "videoHook": "Watch Abstract Background Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Abstract Background Generator: a quick Utilora tutorial",
+    "caption": "Abstract Background Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/design",
+    "formats": ["SVG"]
+  },
+  {
+    "id": "avatar",
+    "label": "Avatar Generator",
+    "group": "C",
+    "groupName": "Design and visual assets",
+    "toolId": "generator_design",
+    "problem": "Create deterministic identicon, initials or ring avatars.",
+    "sampleInput": {
+      "seed": "Avery Okafor",
+      "style": "identicon"
+    },
+    "expectedOutput": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"240\" height=\"240\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Identicon avatar\"><rect width=\"100\" height=\"100\" rx=\"24\" fill=\"#083344\"/><rect x=\"44\" y=\"14\" width=\"13\" height=\"13\" rx=\"3\" fill=\"#67e8f9\"/><rect x=\"29\" y=\"29\" width=\"13\" height=\"13\" rx=\"3\" fill=\"#67e8f9\"/><r…",
+    "expectedFormat": "svg",
+    "videoHook": "Watch Avatar Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Avatar Generator: a quick Utilora tutorial",
+    "caption": "Avatar Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/design",
+    "formats": ["SVG"]
+  },
+  {
+    "id": "initials_logo",
+    "label": "Initials Logo Generator",
+    "group": "C",
+    "groupName": "Design and visual assets",
+    "toolId": "generator_design",
+    "problem": "Turn initials into a clean monogram logo.",
+    "sampleInput": {
+      "initials": "UL",
+      "shape": "rounded"
+    },
+    "expectedOutput": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"240\" height=\"240\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Initials logo UL\"><rect width=\"100\" height=\"100\" rx=\"24\" fill=\"#d3fa72\"/><circle cx=\"72\" cy=\"28\" r=\"10\" fill=\"#0eac81\" opacity=\"0.9\"/><text x=\"50\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui, sans-ser…",
+    "expectedFormat": "svg",
+    "videoHook": "Watch Initials Logo Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Initials Logo Generator: a quick Utilora tutorial",
+    "caption": "Initials Logo Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/design",
+    "formats": ["SVG"]
+  },
+  {
+    "id": "icon",
+    "label": "Icon Generator",
+    "group": "C",
+    "groupName": "Design and visual assets",
+    "toolId": "generator_design",
+    "problem": "Generate a simple app or feature icon from a built-in symbol set.",
+    "sampleInput": {
+      "icon": "bolt"
+    },
+    "expectedOutput": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"160\" height=\"160\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"bolt icon\"><rect width=\"100\" height=\"100\" rx=\"22\" fill=\"#d3fa72\"/><g transform=\"translate(22 22) scale(2.33)\"><path d=\"M13 2 4 14h6l-1 8 9-12h-6z\" fill=\"none\" stroke=\"#1c2b1d\" stroke-width=\"5\" stroke-linecap…",
+    "expectedFormat": "svg",
+    "videoHook": "Watch Icon Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Icon Generator: a quick Utilora tutorial",
+    "caption": "Icon Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/design",
+    "formats": ["SVG"]
+  },
+  {
+    "id": "lorem_ipsum",
+    "label": "Lorem Ipsum Generator",
+    "group": "D",
+    "groupName": "Text and naming",
+    "toolId": "generator_text",
+    "problem": "Generate classic placeholder paragraphs for layouts and mockups.",
+    "sampleInput": {
+      "paragraphs": 2,
+      "sentences": 3,
+      "seed": "utilora"
+    },
+    "expectedOutput": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ad pariatur et est amet quis excepteur do dolor eiusmod nulla nulla. Duis commodo ipsum ex minim nullam commodo mollit tempor curabitur turpis do.\n\nTempor reprehenderit dolor esse elit amet curabitur ut aliquip est nulla aute. Ullamco esse nullam ullamco nisi …",
+    "expectedFormat": "text",
+    "videoHook": "Watch Lorem Ipsum Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Lorem Ipsum Generator: a quick Utilora tutorial",
+    "caption": "Lorem Ipsum Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/naming",
+    "formats": ["TXT", "JSON"]
+  },
+  {
+    "id": "random_word",
+    "label": "Random Word Generator",
+    "group": "D",
+    "groupName": "Text and naming",
+    "toolId": "generator_text",
+    "problem": "Draw words from a curated list, filtered by part of speech and length.",
+    "sampleInput": {
+      "count": 10,
+      "partOfSpeech": "noun"
+    },
+    "expectedOutput": "lantern\nharbor\nharbor\nharbor\nsignal\ndrift\nforest\natlas\nledger\ndrift",
+    "expectedFormat": "text",
+    "videoHook": "Watch Random Word Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Random Word Generator: a quick Utilora tutorial",
+    "caption": "Random Word Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/naming",
+    "formats": ["TXT", "JSON"]
+  },
+  {
+    "id": "random_sentence",
+    "label": "Random Sentence Generator",
+    "group": "D",
+    "groupName": "Text and naming",
+    "toolId": "generator_text",
+    "problem": "Compose placeholder sentences of a chosen length.",
+    "sampleInput": {
+      "count": 3,
+      "words": 12
+    },
+    "expectedOutput": "Elit dolor ipsum dolor lacus cillum lorem commodo qui fugiat pariatur tempor.\nAd pariatur et est amet quis excepteur do dolor eiusmod nulla nulla.\nDuis commodo ipsum ex minim nullam commodo mollit tempor curabitur turpis do.",
+    "expectedFormat": "text",
+    "videoHook": "Watch Random Sentence Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Random Sentence Generator: a quick Utilora tutorial",
+    "caption": "Random Sentence Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/naming",
+    "formats": ["TXT", "JSON"]
+  },
+  {
+    "id": "random_paragraph",
+    "label": "Random Paragraph Generator",
+    "group": "D",
+    "groupName": "Text and naming",
+    "toolId": "generator_text",
+    "problem": "Generate multi-sentence placeholder paragraphs.",
+    "sampleInput": {
+      "count": 2,
+      "sentences": 4
+    },
+    "expectedOutput": "Dolor ipsum dolor lacus cillum lorem commodo qui fugiat pariatur tempor ad. Et est amet quis excepteur do dolor eiusmod nulla nulla duis commodo ipsum ex minim. Commodo mollit tempor curabitur turpis do tempor reprehenderit dolor esse elit amet curabitur ut aliquip est. Aute ullamco esse nullam ullamco nisi curabitu…",
+    "expectedFormat": "text",
+    "videoHook": "Watch Random Paragraph Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Random Paragraph Generator: a quick Utilora tutorial",
+    "caption": "Random Paragraph Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/naming",
+    "formats": ["TXT", "JSON"]
+  },
+  {
+    "id": "username",
+    "label": "Username Generator",
+    "group": "D",
+    "groupName": "Text and naming",
+    "toolId": "generator_text",
+    "problem": "Invent available-looking usernames in several styles.",
+    "sampleInput": {
+      "count": 8,
+      "style": "playful"
+    },
+    "expectedOutput": "quiet_fox3\nswift_summit57\nswift_prism72\nhidden_sparrow16\nlunar_sparrow21\nelectric_fox32\nrapid_comet4\nneon_sparrow59",
+    "expectedFormat": "text",
+    "videoHook": "Watch Username Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Username Generator: a quick Utilora tutorial",
+    "caption": "Username Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/naming",
+    "formats": ["TXT", "JSON"]
+  },
+  {
+    "id": "business_name",
+    "label": "Business Name Generator",
+    "group": "D",
+    "groupName": "Text and naming",
+    "toolId": "generator_text",
+    "problem": "Generate industry-aware business name ideas.",
+    "sampleInput": {
+      "count": 8,
+      "industry": "technology"
+    },
+    "expectedOutput": "Byte Forge\nByte Path\nByte Core\nStack Layer\nSignal Layer\nLoop Forge\nStack Labs\nCloud Layer",
+    "expectedFormat": "text",
+    "videoHook": "Watch Business Name Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Business Name Generator: a quick Utilora tutorial",
+    "caption": "Business Name Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/naming",
+    "formats": ["TXT", "JSON"]
+  },
+  {
+    "id": "brand_name",
+    "label": "Brand Name Generator",
+    "group": "D",
+    "groupName": "Text and naming",
+    "toolId": "generator_text",
+    "problem": "Generate short brand names from a keyword.",
+    "sampleInput": {
+      "keyword": "lumen",
+      "count": 8
+    },
+    "expectedOutput": "Lumenlabs\nLumenhq\nLumenSparrow\nLumenFalcon\nLumenbase\nLumenio\nLumenFox\nLumenPrism",
+    "expectedFormat": "text",
+    "videoHook": "Watch Brand Name Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Brand Name Generator: a quick Utilora tutorial",
+    "caption": "Brand Name Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/naming",
+    "formats": ["TXT", "JSON"]
+  },
+  {
+    "id": "project_name",
+    "label": "Project Name Generator",
+    "group": "D",
+    "groupName": "Text and naming",
+    "toolId": "generator_text",
+    "problem": "Name an app, library or company project.",
+    "sampleInput": {
+      "kind": "app",
+      "keyword": "orbit",
+      "count": 8
+    },
+    "expectedOutput": "Quiet Orbit\nSwift Orbit\nRustic Orbit\nSilent Orbit\nHidden Orbit\nLunar Orbit\nWild Orbit\nRapid Orbit",
+    "expectedFormat": "text",
+    "videoHook": "Watch Project Name Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Project Name Generator: a quick Utilora tutorial",
+    "caption": "Project Name Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/naming",
+    "formats": ["TXT", "JSON"]
+  },
+  {
+    "id": "domain_idea",
+    "label": "Domain Name Idea Generator",
+    "group": "D",
+    "groupName": "Text and naming",
+    "toolId": "generator_text",
+    "problem": "Combine a keyword with common TLDs into domain ideas.",
+    "sampleInput": {
+      "keyword": "orbit",
+      "count": 8
+    },
+    "expectedOutput": "orbit.com\norbitkit.dev\norbit.app\norbitlab.dev\ntryorbit.com\norbithq.dev\ngetorbit.app\norbit.io",
+    "expectedFormat": "text",
+    "videoHook": "Watch Domain Name Idea Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Domain Name Idea Generator: a quick Utilora tutorial",
+    "caption": "Domain Name Idea Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/naming",
+    "formats": ["TXT", "JSON"]
+  },
+  {
+    "id": "character_name",
+    "label": "Character Name Generator",
+    "group": "D",
+    "groupName": "Text and naming",
+    "toolId": "generator_text",
+    "problem": "Create character names for fiction by genre.",
+    "sampleInput": {
+      "genre": "fantasy",
+      "count": 8
+    },
+    "expectedOutput": "Briar Ashvale\nAelric Ashvale\nThorne Goldleaf\nAelric Thistledown\nOrin Goldleaf\nLyra Blackthorn\nDara Ironwood\nCaelen Stormwatch",
+    "expectedFormat": "text",
+    "videoHook": "Watch Character Name Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Character Name Generator: a quick Utilora tutorial",
+    "caption": "Character Name Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/naming",
+    "formats": ["TXT", "JSON"]
+  },
+  {
+    "id": "mock_json",
+    "label": "Mock JSON Data Generator",
+    "group": "E",
+    "groupName": "Developer and mock data",
+    "toolId": "generator_data",
+    "problem": "Generate synthetic JSON records from a compact field schema.",
+    "sampleInput": {
+      "count": 5,
+      "schema": "id:integer(1,999), name:name, email:email"
+    },
+    "expectedOutput": "[\n  {\n    \"id\": 103,\n    \"name\": \"Avery Bennett\",\n    \"email\": \"avery.ivanova@example.com\"\n  },\n  {\n    \"id\": 567,\n    \"name\": \"Avery Chen\",\n    \"email\": \"mateo.haddad@example.com\"\n  },\n  {\n    \"id\": 607,\n    \"name\": \"Sam Silva\",\n    \"email\": \"robin.nakamura@example.com\"\n  },\n  {\n    \"id\": 802,\n    \"name\": \"Avery Si…",
+    "expectedFormat": "json",
+    "videoHook": "Watch Mock JSON Data Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Mock JSON Data Generator: a quick Utilora tutorial",
+    "caption": "Mock JSON Data Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/mock-data",
+    "formats": ["JSON", "TXT"]
+  },
+  {
+    "id": "mock_csv",
+    "label": "Mock CSV Data Generator",
+    "group": "E",
+    "groupName": "Developer and mock data",
+    "toolId": "generator_data",
+    "problem": "Generate synthetic CSV records ready for spreadsheets and tests.",
+    "sampleInput": {
+      "count": 5
+    },
+    "expectedOutput": "id,name,email\n103,Avery Bennett,avery.ivanova@example.com\n567,Avery Chen,mateo.haddad@example.com\n607,Sam Silva,robin.nakamura@example.com\n802,Avery Silva,robin.okafor@example.com\n39,Sam Kim,robin.novak@example.com",
+    "expectedFormat": "csv",
+    "videoHook": "Watch Mock CSV Data Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Mock CSV Data Generator: a quick Utilora tutorial",
+    "caption": "Mock CSV Data Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/mock-data",
+    "formats": ["CSV"]
+  },
+  {
+    "id": "mock_xml",
+    "label": "Mock XML Data Generator",
+    "group": "E",
+    "groupName": "Developer and mock data",
+    "toolId": "generator_data",
+    "problem": "Generate synthetic XML records from a field schema.",
+    "sampleInput": {
+      "count": 3
+    },
+    "expectedOutput": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<records>\n  <record>\n    <id>103</id>\n    <name>Avery Bennett</name>\n    <email>avery.ivanova@example.com</email>\n  </record>\n  <record>\n    <id>567</id>\n    <name>Avery Chen</name>\n    <email>mateo.haddad@example.com</email>\n  </record>\n  <record>\n    <id>607</id>\n    <name>Sa…",
+    "expectedFormat": "xml",
+    "videoHook": "Watch Mock XML Data Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Mock XML Data Generator: a quick Utilora tutorial",
+    "caption": "Mock XML Data Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/mock-data",
+    "formats": ["XML"]
+  },
+  {
+    "id": "mock_sql",
+    "label": "Mock SQL Data Generator",
+    "group": "E",
+    "groupName": "Developer and mock data",
+    "toolId": "generator_data",
+    "problem": "Generate INSERT statements with synthetic records.",
+    "sampleInput": {
+      "count": 3
+    },
+    "expectedOutput": "INSERT INTO \"mock_users\" (\"id\", \"name\", \"email\") VALUES (103, 'Avery Bennett', 'avery.ivanova@example.com');\nINSERT INTO \"mock_users\" (\"id\", \"name\", \"email\") VALUES (567, 'Avery Chen', 'mateo.haddad@example.com');\nINSERT INTO \"mock_users\" (\"id\", \"name\", \"email\") VALUES (607, 'Sam Silva', 'robin.nakamura@example.com');",
+    "expectedFormat": "sql",
+    "videoHook": "Watch Mock SQL Data Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Mock SQL Data Generator: a quick Utilora tutorial",
+    "caption": "Mock SQL Data Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/mock-data",
+    "formats": ["SQL"]
+  },
+  {
+    "id": "synthetic_user",
+    "label": "Synthetic User Profile Generator",
+    "group": "E",
+    "groupName": "Developer and mock data",
+    "toolId": "generator_data",
+    "problem": "Generate clearly synthetic user profiles for UI and API tests.",
+    "sampleInput": {
+      "count": 3
+    },
+    "expectedOutput": "[\n  {\n    \"id\": \"syn_0001\",\n    \"firstName\": \"Avery\",\n    \"lastName\": \"Bennett\",\n    \"email\": \"avery.bennett@example.com\",\n    \"phone\": \"+1 555-0102\",\n    \"company\": \"Example Labs\",\n    \"jobTitle\": \"Tester\",\n    \"address\": {\n      \"street\": \"100 Example Street\",\n      \"city\": \"Meadowbrook\",\n      \"region\": \"CA\",\n   …",
+    "expectedFormat": "json",
+    "videoHook": "Watch Synthetic User Profile Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Synthetic User Profile Generator: a quick Utilora tutorial",
+    "caption": "Synthetic User Profile Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/mock-data",
+    "formats": ["JSON", "CSV"]
+  },
+  {
+    "id": "synthetic_email",
+    "label": "Synthetic Email Address Generator",
+    "group": "E",
+    "groupName": "Developer and mock data",
+    "toolId": "generator_data",
+    "problem": "Generate test email addresses on reserved example domains.",
+    "sampleInput": {
+      "count": 5
+    },
+    "expectedOutput": "avery.bennett12@example.com\navery.novak61@example.com\navery.novak75@example.com\nmorgan.silva23@example.com\nsam.silva28@example.com",
+    "expectedFormat": "text",
+    "videoHook": "Watch Synthetic Email Address Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Synthetic Email Address Generator: a quick Utilora tutorial",
+    "caption": "Synthetic Email Address Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/mock-data",
+    "formats": ["TXT", "CSV", "JSON"]
+  },
+  {
+    "id": "synthetic_address",
+    "label": "Synthetic Address Generator",
+    "group": "E",
+    "groupName": "Developer and mock data",
+    "toolId": "generator_data",
+    "problem": "Generate clearly fictional postal addresses for form testing.",
+    "sampleInput": {
+      "count": 4
+    },
+    "expectedOutput": "[\n  {\n    \"line1\": \"100 Example Street\",\n    \"city\": \"Meadowbrook\",\n    \"region\": \"CA\",\n    \"postalCode\": \"00000\",\n    \"country\": \"United States\",\n    \"fictional\": true\n  },\n  {\n    \"line1\": \"101 Example Street\",\n    \"city\": \"Meadowbrook\",\n    \"region\": \"CA\",\n    \"postalCode\": \"00000\",\n    \"country\": \"United States\"…",
+    "expectedFormat": "json",
+    "videoHook": "Watch Synthetic Address Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Synthetic Address Generator: a quick Utilora tutorial",
+    "caption": "Synthetic Address Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/mock-data",
+    "formats": ["TXT", "CSV", "JSON"]
+  },
+  {
+    "id": "test_phone",
+    "label": "Test Phone Number Generator",
+    "group": "E",
+    "groupName": "Developer and mock data",
+    "toolId": "generator_data",
+    "problem": "Generate fictional phone numbers from reserved/drama ranges.",
+    "sampleInput": {
+      "count": 5
+    },
+    "expectedOutput": "(555) 0110\n(555) 0102\n(555) 0102\n(555) 0103\n(555) 0186",
+    "expectedFormat": "text",
+    "videoHook": "Watch Test Phone Number Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Test Phone Number Generator: a quick Utilora tutorial",
+    "caption": "Test Phone Number Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/mock-data",
+    "formats": ["TXT", "CSV", "JSON"]
+  },
+  {
+    "id": "random_date",
+    "label": "Random Date Generator",
+    "group": "E",
+    "groupName": "Developer and mock data",
+    "toolId": "generator_data",
+    "problem": "Draw random dates between two bounds.",
+    "sampleInput": {
+      "count": 5
+    },
+    "expectedOutput": "2025-02-07\n2025-01-11\n2025-01-09\n2025-01-15\n2025-11-13",
+    "expectedFormat": "text",
+    "videoHook": "Watch Random Date Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Random Date Generator: a quick Utilora tutorial",
+    "caption": "Random Date Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/mock-data",
+    "formats": ["TXT", "CSV", "JSON"]
+  },
+  {
+    "id": "random_timestamp",
+    "label": "Random Timestamp Generator",
+    "group": "E",
+    "groupName": "Developer and mock data",
+    "toolId": "generator_data",
+    "problem": "Draw random ISO timestamps or epoch values.",
+    "sampleInput": {
+      "count": 5
+    },
+    "expectedOutput": "2025-02-07T07:17:22.866Z\n2025-01-11T15:44:10.526Z\n2025-01-09T23:31:58.459Z\n2025-01-15T11:04:27.802Z\n2025-11-13T10:53:56.466Z",
+    "expectedFormat": "text",
+    "videoHook": "Watch Random Timestamp Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Random Timestamp Generator: a quick Utilora tutorial",
+    "caption": "Random Timestamp Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/mock-data",
+    "formats": ["TXT", "CSV", "JSON"]
+  },
+  {
+    "id": "placeholder_image",
+    "label": "Placeholder Image Generator",
+    "group": "E",
+    "groupName": "Developer and mock data",
+    "toolId": "generator_data",
+    "problem": "Create a labelled SVG placeholder at any common size.",
+    "sampleInput": {
+      "width": 800,
+      "height": 450
+    },
+    "expectedOutput": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"450\" viewBox=\"0 0 800 450\" role=\"img\" aria-label=\"Placeholder 800 by 450\"><rect width=\"800\" height=\"450\" fill=\"#e5e7eb\"/><path d=\"M0 0H800V450\" fill=\"none\" stroke=\"#374151\" stroke-opacity=\"0.25\"/><path d=\"M800 0L0 450\" stroke=\"#374151\" stroke-opacity=\"0.18\"…",
+    "expectedFormat": "svg",
+    "videoHook": "Watch Placeholder Image Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Placeholder Image Generator: a quick Utilora tutorial",
+    "caption": "Placeholder Image Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/mock-data",
+    "formats": ["SVG"]
+  },
+  {
+    "id": "test_dataset",
+    "label": "Test Dataset Generator",
+    "group": "E",
+    "groupName": "Developer and mock data",
+    "toolId": "generator_data",
+    "problem": "Generate records full of awkward edge cases for parser tests.",
+    "sampleInput": {
+      "count": 12
+    },
+    "expectedOutput": "[\n  {\n    \"id\": 1,\n    \"label\": \"\",\n    \"score\": 10.25,\n    \"active\": false,\n    \"empty\": null,\n    \"unicode\": \"café\"\n  },\n  {\n    \"id\": 2,\n    \"label\": \" leading space\",\n    \"score\": 3.97,\n    \"active\": true,\n    \"empty\": null,\n    \"unicode\": \"東京\"\n  },\n  {\n    \"id\": 3,\n    \"label\": \"trailing space \",\n    \"score\": 0…",
+    "expectedFormat": "json",
+    "videoHook": "Watch Test Dataset Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Test Dataset Generator: a quick Utilora tutorial",
+    "caption": "Test Dataset Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/mock-data",
+    "formats": ["JSON", "CSV"]
+  },
+  {
+    "id": "mock_api_response",
+    "label": "Mock API Response Generator",
+    "group": "E",
+    "groupName": "Developer and mock data",
+    "toolId": "generator_data",
+    "problem": "Build realistic JSON API envelopes for front-end tests.",
+    "sampleInput": {
+      "resource": "users",
+      "count": 3
+    },
+    "expectedOutput": "{\n  \"data\": [\n    {\n      \"id\": 103,\n      \"name\": \"Avery Bennett\",\n      \"email\": \"avery.ivanova@example.com\"\n    },\n    {\n      \"id\": 567,\n      \"name\": \"Avery Chen\",\n      \"email\": \"mateo.haddad@example.com\"\n    },\n    {\n      \"id\": 607,\n      \"name\": \"Sam Silva\",\n      \"email\": \"robin.nakamura@example.com\"\n    }…",
+    "expectedFormat": "json",
+    "videoHook": "Watch Mock API Response Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Mock API Response Generator: a quick Utilora tutorial",
+    "caption": "Mock API Response Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/mock-data",
+    "formats": ["JSON"]
+  },
+  {
+    "id": "sql_table",
+    "label": "SQL Table Definition Generator",
+    "group": "E",
+    "groupName": "Developer and mock data",
+    "toolId": "generator_data",
+    "problem": "Turn a column list into CREATE TABLE, constraints and indexes.",
+    "sampleInput": {
+      "tableName": "customers"
+    },
+    "expectedOutput": "CREATE TABLE \"customers\" (\n  id SERIAL PRIMARY KEY,\n  name varchar(120) NOT NULL,\n  email varchar(180) UNIQUE\n);\nCREATE INDEX \"idx_customers_name\" ON \"customers\" (\"name\");\nCREATE INDEX \"idx_customers_email\" ON \"customers\" (\"email\");",
+    "expectedFormat": "sql",
+    "videoHook": "Watch SQL Table Definition Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "SQL Table Definition Generator: a quick Utilora tutorial",
+    "caption": "SQL Table Definition Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/mock-data",
+    "formats": ["SQL"]
+  },
+  {
+    "id": "html_table",
+    "label": "HTML Table Generator",
+    "group": "E",
+    "groupName": "Developer and mock data",
+    "toolId": "generator_data",
+    "problem": "Generate escaped HTML tables from a schema and record count.",
+    "sampleInput": {
+      "count": 5,
+      "schema": "name:name, role:job_title, city:city"
+    },
+    "expectedOutput": "<table class=\"striped\">\n  <caption>Synthetic records</caption>\n  <thead>\n    <tr><th scope=\"col\">name</th><th scope=\"col\">role</th><th scope=\"col\">city</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Jordan Bennett</td><td>Engineer</td><td>Harbor City</td></tr>\n    <tr><td>Kwame Haddad</td><td>Engineer</td><td>Northgate<…",
+    "expectedFormat": "html",
+    "videoHook": "Watch HTML Table Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "HTML Table Generator: a quick Utilora tutorial",
+    "caption": "HTML Table Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/mock-data",
+    "formats": ["HTML"]
+  },
+  {
+    "id": "invoice",
+    "label": "Invoice Generator",
+    "group": "F",
+    "groupName": "Business and documents",
+    "toolId": "generator_documents",
+    "problem": "Create a professional invoice with line items, discounts, tax and totals.",
+    "sampleInput": {
+      "documentNumber": "INV-2026-001",
+      "items": "Design system audit|1|1200\nComponent library|3|450"
+    },
+    "expectedOutput": "INVOICE INV-2026-001\nFrom: Utilora Studio\nBill to: Northwind Labs\nIssued: 2026-03-01    Due date: 2026-03-31\nDesign system audit  1 × $1,200.00 = $1,200.00\nComponent library  3 × $450.00 = $1,350.00\nSubtotal: $2,550.00\nTax (8%): $204.00\nTOTAL: $2,754.00",
+    "expectedFormat": "text",
+    "videoHook": "Watch Invoice Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Invoice Generator: a quick Utilora tutorial",
+    "caption": "Invoice Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/documents",
+    "formats": ["HTML", "PDF", "JSON", "TXT"]
+  },
+  {
+    "id": "quotation",
+    "label": "Quotation Generator",
+    "group": "F",
+    "groupName": "Business and documents",
+    "toolId": "generator_documents",
+    "problem": "Prepare a quotation with pricing, terms and a validity date.",
+    "sampleInput": {
+      "documentNumber": "QUO-2026-014",
+      "items": "Design system audit|1|1200\nComponent library|3|450"
+    },
+    "expectedOutput": "QUOTATION QUO-2026-014\nFrom: Utilora Studio\nPrepared for: Northwind Labs\nIssued: 2026-03-01    Valid until: 2026-03-31\nDesign system audit  1 × $1,200.00 = $1,200.00\nComponent library  3 × $450.00 = $1,350.00\nSubtotal: $2,550.00\nTax (8%): $204.00\nTOTAL: $2,754.00",
+    "expectedFormat": "text",
+    "videoHook": "Watch Quotation Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Quotation Generator: a quick Utilora tutorial",
+    "caption": "Quotation Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/documents",
+    "formats": ["HTML", "PDF", "JSON", "TXT"]
+  },
+  {
+    "id": "receipt",
+    "label": "Receipt Generator",
+    "group": "F",
+    "groupName": "Business and documents",
+    "toolId": "generator_documents",
+    "problem": "Issue a receipt with line items, tax and a paid total.",
+    "sampleInput": {
+      "documentNumber": "RCP-2026-021",
+      "items": "Design system audit|1|1200\nComponent library|3|450"
+    },
+    "expectedOutput": "RECEIPT RCP-2026-021\nFrom: Utilora Studio\nReceived from: Northwind Labs\nIssued: 2026-03-01    Paid on: 2026-03-31\nDesign system audit  1 × $1,200.00 = $1,200.00\nComponent library  3 × $450.00 = $1,350.00\nSubtotal: $2,550.00\nTax (8%): $204.00\nTOTAL: $2,754.00",
+    "expectedFormat": "text",
+    "videoHook": "Watch Receipt Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Receipt Generator: a quick Utilora tutorial",
+    "caption": "Receipt Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/documents",
+    "formats": ["HTML", "PDF", "JSON", "TXT"]
+  },
+  {
+    "id": "purchase_order",
+    "label": "Purchase Order Generator",
+    "group": "F",
+    "groupName": "Business and documents",
+    "toolId": "generator_documents",
+    "problem": "Create a purchase order with supplier details and line items.",
+    "sampleInput": {
+      "documentNumber": "PO-2026-007",
+      "items": "Design system audit|1|1200\nComponent library|3|450"
+    },
+    "expectedOutput": "PURCHASE ORDER PO-2026-007\nBuyer: Utilora Studio\nSupplier: Northwind Labs\nIssued: 2026-03-01    Delivery date: 2026-03-31\nDesign system audit  1 × $1,200.00 = $1,200.00\nComponent library  3 × $450.00 = $1,350.00\nSubtotal: $2,550.00\nTax (8%): $204.00\nTOTAL: $2,754.00",
+    "expectedFormat": "text",
+    "videoHook": "Watch Purchase Order Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Purchase Order Generator: a quick Utilora tutorial",
+    "caption": "Purchase Order Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/documents",
+    "formats": ["HTML", "PDF", "JSON", "TXT"]
+  },
+  {
+    "id": "delivery_note",
+    "label": "Delivery Note Generator",
+    "group": "F",
+    "groupName": "Business and documents",
+    "toolId": "generator_documents",
+    "problem": "Generate a delivery note listing shipped items.",
+    "sampleInput": {
+      "documentNumber": "DN-2026-031",
+      "items": "Design system audit|1|1200\nComponent library|3|450"
+    },
+    "expectedOutput": "DELIVERY NOTE DN-2026-031\nFrom: Utilora Studio\nDeliver to: Northwind Labs\nIssued: 2026-03-01    Delivery date: 2026-03-31\nDesign system audit  1 × $1,200.00 = $1,200.00\nComponent library  3 × $450.00 = $1,350.00\nSubtotal: $2,550.00\nTax (8%): $204.00\nTOTAL: $2,754.00",
+    "expectedFormat": "text",
+    "videoHook": "Watch Delivery Note Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Delivery Note Generator: a quick Utilora tutorial",
+    "caption": "Delivery Note Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/documents",
+    "formats": ["HTML", "PDF", "JSON", "TXT"]
+  },
+  {
+    "id": "packing_slip",
+    "label": "Packing Slip Generator",
+    "group": "F",
+    "groupName": "Business and documents",
+    "toolId": "generator_documents",
+    "problem": "Include a packing slip with package contents and quantities.",
+    "sampleInput": {
+      "documentNumber": "PS-2026-044",
+      "items": "Design system audit|1|1200\nComponent library|3|450"
+    },
+    "expectedOutput": "PACKING SLIP PS-2026-044\nFrom: Utilora Studio\nShip to: Northwind Labs\nIssued: 2026-03-01    Ship date: 2026-03-31\nDesign system audit  1 × $1,200.00 = $1,200.00\nComponent library  3 × $450.00 = $1,350.00\nSubtotal: $2,550.00\nTax (8%): $204.00\nTOTAL: $2,754.00",
+    "expectedFormat": "text",
+    "videoHook": "Watch Packing Slip Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Packing Slip Generator: a quick Utilora tutorial",
+    "caption": "Packing Slip Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/documents",
+    "formats": ["HTML", "PDF", "JSON", "TXT"]
+  },
+  {
+    "id": "proforma_invoice",
+    "label": "Proforma Invoice Generator",
+    "group": "F",
+    "groupName": "Business and documents",
+    "toolId": "generator_documents",
+    "problem": "Draft a proforma invoice before goods or services are supplied.",
+    "sampleInput": {
+      "documentNumber": "PRO-2026-003",
+      "items": "Design system audit|1|1200\nComponent library|3|450"
+    },
+    "expectedOutput": "PROFORMA INVOICE PRO-2026-003\nFrom: Utilora Studio\nBill to: Northwind Labs\nIssued: 2026-03-01    Valid until: 2026-03-31\nDesign system audit  1 × $1,200.00 = $1,200.00\nComponent library  3 × $450.00 = $1,350.00\nSubtotal: $2,550.00\nTax (8%): $204.00\nTOTAL: $2,754.00",
+    "expectedFormat": "text",
+    "videoHook": "Watch Proforma Invoice Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Proforma Invoice Generator: a quick Utilora tutorial",
+    "caption": "Proforma Invoice Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/documents",
+    "formats": ["HTML", "PDF", "JSON", "TXT"]
+  },
+  {
+    "id": "credit_note",
+    "label": "Credit Note Generator",
+    "group": "F",
+    "groupName": "Business and documents",
+    "toolId": "generator_documents",
+    "problem": "Create a credit note referencing an original invoice.",
+    "sampleInput": {
+      "documentNumber": "CN-2026-002",
+      "items": "Design system audit|1|1200\nComponent library|3|450"
+    },
+    "expectedOutput": "CREDIT NOTE CN-2026-002\nFrom: Utilora Studio\nCredit to: Northwind Labs\nIssued: 2026-03-01    Issued: 2026-03-31\nDesign system audit  1 × $1,200.00 = $1,200.00\nComponent library  3 × $450.00 = $1,350.00\nSubtotal: $2,550.00\nTax (8%): $204.00\nTOTAL: $2,754.00",
+    "expectedFormat": "text",
+    "videoHook": "Watch Credit Note Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Credit Note Generator: a quick Utilora tutorial",
+    "caption": "Credit Note Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/documents",
+    "formats": ["HTML", "PDF", "JSON", "TXT"]
+  },
+  {
+    "id": "debit_note",
+    "label": "Debit Note Generator",
+    "group": "F",
+    "groupName": "Business and documents",
+    "toolId": "generator_documents",
+    "problem": "Create a debit note for additional charges.",
+    "sampleInput": {
+      "documentNumber": "DN-2026-002",
+      "items": "Design system audit|1|1200\nComponent library|3|450"
+    },
+    "expectedOutput": "DEBIT NOTE DN-2026-002\nFrom: Utilora Studio\nCharged to: Northwind Labs\nIssued: 2026-03-01    Issued: 2026-03-31\nDesign system audit  1 × $1,200.00 = $1,200.00\nComponent library  3 × $450.00 = $1,350.00\nSubtotal: $2,550.00\nTax (8%): $204.00\nTOTAL: $2,754.00",
+    "expectedFormat": "text",
+    "videoHook": "Watch Debit Note Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Debit Note Generator: a quick Utilora tutorial",
+    "caption": "Debit Note Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/documents",
+    "formats": ["HTML", "PDF", "JSON", "TXT"]
+  },
+  {
+    "id": "business_letter",
+    "label": "Business Letter Generator",
+    "group": "F",
+    "groupName": "Business and documents",
+    "toolId": "generator_documents",
+    "problem": "Write a formatted business letter with sender, recipient and signature blocks.",
+    "sampleInput": {
+      "subject": "Partnership proposal"
+    },
+    "expectedOutput": "Avery Okafor\n\n\n01 Mar 2026\n\n\n\n\nPartnership proposal\n\nDear Jordan,\n\n\n\nSincerely,\nAvery Okafor",
+    "expectedFormat": "text",
+    "videoHook": "Watch Business Letter Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Business Letter Generator: a quick Utilora tutorial",
+    "caption": "Business Letter Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/documents",
+    "formats": ["HTML", "PDF", "TXT"]
+  },
+  {
+    "id": "meeting_agenda",
+    "label": "Meeting Agenda Generator",
+    "group": "F",
+    "groupName": "Business and documents",
+    "toolId": "generator_documents",
+    "problem": "Lay out a timed meeting agenda with owners and attendees.",
+    "sampleInput": {
+      "title": "Weekly product review"
+    },
+    "expectedOutput": "Weekly product review\n2026-03-04 10:00–11:00\nLocation: \nFacilitator: \nAttendees: \n\n1. Roadmap review (Avery, 20 min)\n\n",
+    "expectedFormat": "text",
+    "videoHook": "Watch Meeting Agenda Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Meeting Agenda Generator: a quick Utilora tutorial",
+    "caption": "Meeting Agenda Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/documents",
+    "formats": ["HTML", "TXT"]
+  },
+  {
+    "id": "meeting_minutes",
+    "label": "Meeting Minutes Template Generator",
+    "group": "F",
+    "groupName": "Business and documents",
+    "toolId": "generator_documents",
+    "problem": "Record decisions, discussion and action items from a meeting.",
+    "sampleInput": {
+      "title": "Weekly product review"
+    },
+    "expectedOutput": "Weekly product review\n2026-03-04\nAttendees: \nAbsent: \n\nDISCUSSION\n\n\nDECISIONS\n\n\nACTION ITEMS",
+    "expectedFormat": "text",
+    "videoHook": "Watch Meeting Minutes Template Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Meeting Minutes Template Generator: a quick Utilora tutorial",
+    "caption": "Meeting Minutes Template Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/documents",
+    "formats": ["HTML", "TXT"]
+  },
+  {
+    "id": "project_proposal",
+    "label": "Project Proposal Generator",
+    "group": "F",
+    "groupName": "Business and documents",
+    "toolId": "generator_documents",
+    "problem": "Assemble a client proposal with scope, deliverables, timeline and investment.",
+    "sampleInput": {
+      "client": "Northwind Labs",
+      "project": "Generator platform rollout"
+    },
+    "expectedOutput": "PROPOSAL: Generator platform rollout\nClient: Northwind Labs\nValid until: 2026-04-01\nInvestment: 0\n\nBACKGROUND\n\n\nSCOPE\n\n\nDELIVERABLES\n\nTIMELINE",
+    "expectedFormat": "text",
+    "videoHook": "Watch Project Proposal Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Project Proposal Generator: a quick Utilora tutorial",
+    "caption": "Project Proposal Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/documents",
+    "formats": ["HTML", "PDF", "TXT"]
+  },
+  {
+    "id": "certificate",
+    "label": "Certificate Generator",
+    "group": "F",
+    "groupName": "Business and documents",
+    "toolId": "generator_documents",
+    "problem": "Create a printable certificate of achievement.",
+    "sampleInput": {
+      "recipient": "Avery Okafor"
+    },
+    "expectedOutput": "CERTIFICATE OF ACHIEVEMENT\n\nAwarded to: Avery Okafor\n\n\nIssuer: Utilora Academy\nSigner: \nDate: 2026-03-04",
+    "expectedFormat": "text",
+    "videoHook": "Watch Certificate Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Certificate Generator: a quick Utilora tutorial",
+    "caption": "Certificate Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/documents",
+    "formats": ["HTML", "PDF", "TXT"]
+  },
+  {
+    "id": "business_card",
+    "label": "Business Card Generator",
+    "group": "F",
+    "groupName": "Business and documents",
+    "toolId": "generator_documents",
+    "problem": "Design a printable business card in three layouts.",
+    "sampleInput": {
+      "name": "Avery Okafor",
+      "layout": "modern"
+    },
+    "expectedOutput": "Avery Okafor\n\nUtilora\n\n\n\n",
+    "expectedFormat": "text",
+    "videoHook": "Watch Business Card Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Business Card Generator: a quick Utilora tutorial",
+    "caption": "Business Card Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/documents",
+    "formats": ["HTML", "TXT"]
+  },
+  {
+    "id": "flashcards",
+    "label": "Flashcard Generator",
+    "group": "G",
+    "groupName": "Education and productivity",
+    "toolId": "generator_education",
+    "problem": "Turn a term/definition list into printable cut-out flashcards.",
+    "sampleInput": {
+      "cards": "Bonjour|Hello\nMerci|Thank you"
+    },
+    "expectedOutput": "Bonjour\tHello\nMerci\tThank you",
+    "expectedFormat": "text",
+    "videoHook": "Watch Flashcard Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Flashcard Generator: a quick Utilora tutorial",
+    "caption": "Flashcard Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/education",
+    "formats": ["HTML", "JSON", "TXT"]
+  },
+  {
+    "id": "multiplication_worksheet",
+    "label": "Multiplication Worksheet Generator",
+    "group": "G",
+    "groupName": "Education and productivity",
+    "toolId": "generator_education",
+    "problem": "Create a times-table practice sheet with a matching answer key.",
+    "sampleInput": {
+      "tables": "2, 3, 4",
+      "questions": 12
+    },
+    "expectedOutput": "1. 3 × 10 = ____\n2. 3 × 8 = ____\n3. 4 × 7 = ____\n4. 2 × 10 = ____\n5. 3 × 11 = ____\n6. 3 × 1 = ____\n7. 3 × 12 = ____\n8. 3 × 3 = ____\n9. 4 × 1 = ____\n10. 4 × 2 = ____\n11. 2 × 11 = ____\n12. 3 × 7 = ____\n\nAnswer key\n1. 30\n2. 24\n3. 28\n4. 20\n5. 33\n6. 3\n7. 36\n8. 9\n9. 4\n10. 8\n11. 22\n12. 21",
+    "expectedFormat": "text",
+    "videoHook": "Watch Multiplication Worksheet Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Multiplication Worksheet Generator: a quick Utilora tutorial",
+    "caption": "Multiplication Worksheet Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/education",
+    "formats": ["HTML", "TXT"]
+  },
+  {
+    "id": "arithmetic_worksheet",
+    "label": "Arithmetic Worksheet Generator",
+    "group": "G",
+    "groupName": "Education and productivity",
+    "toolId": "generator_education",
+    "problem": "Practice addition, subtraction, multiplication and division.",
+    "sampleInput": {
+      "operations": "+, -",
+      "questions": 16
+    },
+    "expectedOutput": "1. 12 + 12 = ____\n2. 88 + 61 = ____\n3. 99 + 75 = ____\n4. 64 - 23 = ____\n5. 64 + 28 = ____\n6. 38 - 14 = ____\n7. 21 - 13 = ____\n8. 62 + 63 = ____\n9. 98 + 12 = ____\n10. 36 + 95 = ____\n11. 79 + 23 = ____\n12. 97 - 21 = ____\n13. 56 + 12 = ____\n14. 18 - 15 = ____\n15. 45 - 25 = ____\n16. 63 - 52 = ____\n\nAnswer key\n1. 24\n2. 1…",
+    "expectedFormat": "text",
+    "videoHook": "Watch Arithmetic Worksheet Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Arithmetic Worksheet Generator: a quick Utilora tutorial",
+    "caption": "Arithmetic Worksheet Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/education",
+    "formats": ["HTML", "TXT"]
+  },
+  {
+    "id": "spelling_worksheet",
+    "label": "Spelling Worksheet Generator",
+    "group": "G",
+    "groupName": "Education and productivity",
+    "toolId": "generator_education",
+    "problem": "Create spelling practice with missing letters, scrambling or repetition.",
+    "sampleInput": {
+      "words": "rhythm\nnecessary\nseparate"
+    },
+    "expectedOutput": "1. _ h y t h _ ____\n2. _ e c e s _ a r _ ____\n3. s _ p a _ _ t e ____\n\nAnswer key\n1. rhythm\n2. necessary\n3. separate",
+    "expectedFormat": "text",
+    "videoHook": "Watch Spelling Worksheet Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Spelling Worksheet Generator: a quick Utilora tutorial",
+    "caption": "Spelling Worksheet Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/education",
+    "formats": ["HTML", "TXT"]
+  },
+  {
+    "id": "word_search",
+    "label": "Word Search Puzzle Generator",
+    "group": "G",
+    "groupName": "Education and productivity",
+    "toolId": "generator_education",
+    "problem": "Build a word search grid with every word placed and an answer key.",
+    "sampleInput": {
+      "words": "forest, river, meadow, summit, willow",
+      "size": 14
+    },
+    "expectedOutput": "Word search\n\nF O R E S T K H Y L U D V Z\nD D N A O C B V E K U P M J\nO Y J K V A W B X P S Q X E\nH V T E D P J M U O D M L X\nA P I C I B I K O K X I D V\nW G B S T C Q N K R K U J P\nF Q X J S F L C L R P S A J\nB C Y L K G V A L X B X G E\nJ L M V Z W M J S G Q J X J\nZ Y W E O E U T U R L L M K\nR A C L A L F D M Y U J …",
+    "expectedFormat": "text",
+    "videoHook": "Watch Word Search Puzzle Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Word Search Puzzle Generator: a quick Utilora tutorial",
+    "caption": "Word Search Puzzle Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/education",
+    "formats": ["HTML", "TXT", "JSON"]
+  },
+  {
+    "id": "crossword",
+    "label": "Crossword Puzzle Generator",
+    "group": "G",
+    "groupName": "Education and productivity",
+    "toolId": "generator_education",
+    "problem": "Interlock words from answer/clue pairs into a crossword with clues.",
+    "sampleInput": {
+      "words": "HARBOR|A sheltered place for ships\nLANTERN|A portable light\nMEADOW|A grassy field\nORBIT|A path around a planet\nQUARTZ|A hard mineral\nWILLOW|A graceful tree",
+      "size": 17
+    },
+    "expectedOutput": "█ █ █ █ █ █ █ █ █ █ W █\n█ █ █ █ █ █ █ █ █ █ I █\n█ █ █ █ █ █ █ █ █ █ L █\n█ █ █ █ █ █ █ █ H █ L █\n█ █ █ █ █ █ M E A D O W\n█ █ █ █ █ █ █ █ R █ W █\n█ █ █ █ Q █ █ █ B █ █ █\n█ █ █ █ U █ █ █ O █ █ █\n█ █ █ L A N T E R N █ █\n█ █ █ █ R █ █ █ █ █ █ █\nO R B I T █ █ █ █ █ █ █\n█ █ █ █ Z █ █ █ █ █ █ █",
+    "expectedFormat": "text",
+    "videoHook": "Watch Crossword Puzzle Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Crossword Puzzle Generator: a quick Utilora tutorial",
+    "caption": "Crossword Puzzle Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/education",
+    "formats": ["HTML", "JSON"]
+  },
+  {
+    "id": "sudoku",
+    "label": "Sudoku Puzzle Generator",
+    "group": "G",
+    "groupName": "Education and productivity",
+    "toolId": "generator_education",
+    "problem": "Generate Sudoku puzzles with a guaranteed unique solution and answers.",
+    "sampleInput": {
+      "difficulty": "medium",
+      "count": 1
+    },
+    "expectedOutput": "Puzzle 1 (medium, 35 givens)\n. 3 . | . 1 . | 4 . .\n6 . . | 5 . 3 | 8 . 9\n. . . | 2 6 4 | 3 7 .\n------+-------+------\n. 5 . | 1 . . | . . 6\n. . 6 | . 8 . | 9 . .\n4 . . | . . 2 | . 8 .\n------+-------+------\n. 6 3 | 8 9 7 | . . .\n9 . 8 | 4 . 1 | . . 3\n. . 4 | . 5 . | . 9 .\n\nSolution\n7 3 5 | 9 1 8 | 4 6 2\n6 4 2 | 5 7 3 …",
+    "expectedFormat": "text",
+    "videoHook": "Watch Sudoku Puzzle Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Sudoku Puzzle Generator: a quick Utilora tutorial",
+    "caption": "Sudoku Puzzle Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/education",
+    "formats": ["HTML", "TXT", "JSON"]
+  },
+  {
+    "id": "weekly_timetable",
+    "label": "Weekly Timetable Generator",
+    "group": "G",
+    "groupName": "Education and productivity",
+    "toolId": "generator_education",
+    "problem": "Build a printable weekly timetable, blank or filled with subjects.",
+    "sampleInput": {
+      "title": "My weekly timetable"
+    },
+    "expectedOutput": "Period,Monday,Tuesday,Wednesday,Thursday,Friday\n08:00,Science,English,History,Art,Music\n09:00,Math,Science,English,History,Art\n10:00,Music,Math,Science,English,History\n11:00,Art,Music,Math,Science,English\n13:00,History,Art,Music,Math,Science\n14:00,English,History,Art,Music,Math",
+    "expectedFormat": "csv",
+    "videoHook": "Watch Weekly Timetable Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Weekly Timetable Generator: a quick Utilora tutorial",
+    "caption": "Weekly Timetable Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/education",
+    "formats": ["HTML", "CSV"]
+  },
+  {
+    "id": "study_schedule",
+    "label": "Study Schedule Generator",
+    "group": "G",
+    "groupName": "Education and productivity",
+    "toolId": "generator_education",
+    "problem": "Spread study hours across the days before an exam.",
+    "sampleInput": {
+      "subjects": "Math|6\nHistory|4",
+      "startDate": "2026-03-01",
+      "examDate": "2026-03-15"
+    },
+    "expectedOutput": "2026-03-01\tMath\t1h\n2026-03-01\tMath\t1h\n2026-03-02\tMath\t1h\n2026-03-02\tMath\t1h\n2026-03-03\tMath\t1h\n2026-03-03\tMath\t1h\n2026-03-04\tHistory\t1h\n2026-03-04\tHistory\t1h\n2026-03-05\tHistory\t1h\n2026-03-05\tHistory\t1h",
+    "expectedFormat": "text",
+    "videoHook": "Watch Study Schedule Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Study Schedule Generator: a quick Utilora tutorial",
+    "caption": "Study Schedule Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/education",
+    "formats": ["HTML", "CSV", "TXT"]
+  },
+  {
+    "id": "checklist",
+    "label": "Printable Checklist Generator",
+    "group": "G",
+    "groupName": "Education and productivity",
+    "toolId": "generator_education",
+    "problem": "Turn a list into a printable checklist with optional notes.",
+    "sampleInput": {
+      "title": "Launch checklist",
+      "items": "Write release notes\nRun the full test suite\nCheck accessibility"
+    },
+    "expectedOutput": "[ ] Write release notes\n[ ] Run the full test suite\n[ ] Check accessibility",
+    "expectedFormat": "text",
+    "videoHook": "Watch Printable Checklist Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Printable Checklist Generator: a quick Utilora tutorial",
+    "caption": "Printable Checklist Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/education",
+    "formats": ["HTML", "TXT", "CSV"]
+  },
+  {
+    "id": "name_picker",
+    "label": "Random Name Picker",
+    "group": "H",
+    "groupName": "Everyday and creative",
+    "toolId": "generator_everyday",
+    "problem": "Pick one or more names from a list, with an optional wheel preview.",
+    "sampleInput": {
+      "names": "Avery, Jordan, Sam, Riley, Morgan, Casey",
+      "count": 2
+    },
+    "expectedOutput": "Sam, Jordan",
+    "expectedFormat": "text",
+    "videoHook": "Watch Random Name Picker run in seconds — no upload, no signup.",
+    "tutorialTitle": "Random Name Picker: a quick Utilora tutorial",
+    "caption": "Random Name Picker in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/everyday",
+    "formats": ["TXT", "JSON", "SVG"]
+  },
+  {
+    "id": "team_generator",
+    "label": "Random Team Generator",
+    "group": "H",
+    "groupName": "Everyday and creative",
+    "toolId": "generator_everyday",
+    "problem": "Split a list of people into balanced random teams.",
+    "sampleInput": {
+      "names": "Avery, Jordan, Sam, Riley, Morgan, Casey, Alex, Taylor",
+      "teamCount": 2
+    },
+    "expectedOutput": "Team A: Sam, Jordan, Casey, Taylor\nTeam B: Morgan, Riley, Alex, Avery",
+    "expectedFormat": "text",
+    "videoHook": "Watch Random Team Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Random Team Generator: a quick Utilora tutorial",
+    "caption": "Random Team Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/everyday",
+    "formats": ["TXT", "CSV", "JSON"]
+  },
+  {
+    "id": "tournament_bracket",
+    "label": "Tournament Bracket Generator",
+    "group": "H",
+    "groupName": "Everyday and creative",
+    "toolId": "generator_everyday",
+    "problem": "Seed a single-elimination bracket with byes and optional simulation.",
+    "sampleInput": {
+      "participants": "Avery, Jordan, Sam, Riley, Morgan, Casey"
+    },
+    "expectedOutput": "Quarter-finals\n  M1: Sam vs Jordan\n  M2: Riley vs Morgan\n  M3: Casey vs Avery\n  M4: Bye vs Bye (bye)\n\nSemi-finals\n  M5: Bye vs Bye (bye)\n  M6: Bye vs Bye (bye)\n\nFinal\n  M7: Bye vs Bye (bye)",
+    "expectedFormat": "text",
+    "videoHook": "Watch Tournament Bracket Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Tournament Bracket Generator: a quick Utilora tutorial",
+    "caption": "Tournament Bracket Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/everyday",
+    "formats": ["TXT", "CSV", "JSON"]
+  },
+  {
+    "id": "spin_wheel",
+    "label": "Spin the Wheel Generator",
+    "group": "H",
+    "groupName": "Everyday and creative",
+    "toolId": "generator_everyday",
+    "problem": "Spin a multi-option wheel and see the winner, with an SVG wheel.",
+    "sampleInput": {
+      "options": "Pizza\nSushi\nTacos\nSalad"
+    },
+    "expectedOutput": "Pizza",
+    "expectedFormat": "text",
+    "videoHook": "Watch Spin the Wheel Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Spin the Wheel Generator: a quick Utilora tutorial",
+    "caption": "Spin the Wheel Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/everyday",
+    "formats": ["TXT", "JSON", "SVG"]
+  },
+  {
+    "id": "dice_roller",
+    "label": "Random Dice Roller",
+    "group": "H",
+    "groupName": "Everyday and creative",
+    "toolId": "generator_everyday",
+    "problem": "Roll dice notation like 2d6+1, securely or reproducibly.",
+    "sampleInput": {
+      "dice": "2d6+1",
+      "rolls": 3,
+      "seed": "utilora"
+    },
+    "expectedOutput": "1 + 1 + 1 = 3\n1 + 1 + 1 = 3\n6 + 4 + 1 = 11",
+    "expectedFormat": "text",
+    "videoHook": "Watch Random Dice Roller run in seconds — no upload, no signup.",
+    "tutorialTitle": "Random Dice Roller: a quick Utilora tutorial",
+    "caption": "Random Dice Roller in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/everyday",
+    "formats": ["TXT", "CSV", "JSON"]
+  },
+  {
+    "id": "coin_flip",
+    "label": "Coin Flip Generator",
+    "group": "H",
+    "groupName": "Everyday and creative",
+    "toolId": "generator_everyday",
+    "problem": "Flip one or many coins and summarise heads/tails.",
+    "sampleInput": {
+      "count": 10,
+      "seed": "utilora"
+    },
+    "expectedOutput": "Tails, Tails, Tails, Tails, Heads, Heads, Tails, Heads, Heads, Heads",
+    "expectedFormat": "text",
+    "videoHook": "Watch Coin Flip Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Coin Flip Generator: a quick Utilora tutorial",
+    "caption": "Coin Flip Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/everyday",
+    "formats": ["TXT", "CSV"]
+  },
+  {
+    "id": "decision_wheel",
+    "label": "Decision Wheel Generator",
+    "group": "H",
+    "groupName": "Everyday and creative",
+    "toolId": "generator_everyday",
+    "problem": "Pick weighted decisions from a list and preview them on a wheel.",
+    "sampleInput": {
+      "options": "Work on the report|3\nTake a walk|1\nCall a friend|1"
+    },
+    "expectedOutput": "Work on the report",
+    "expectedFormat": "text",
+    "videoHook": "Watch Decision Wheel Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Decision Wheel Generator: a quick Utilora tutorial",
+    "caption": "Decision Wheel Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/everyday",
+    "formats": ["TXT", "JSON", "SVG"]
+  },
+  {
+    "id": "seating_arrangement",
+    "label": "Seating Arrangement Generator",
+    "group": "H",
+    "groupName": "Everyday and creative",
+    "toolId": "generator_everyday",
+    "problem": "Seat guests across tables and print the arrangement.",
+    "sampleInput": {
+      "names": "Avery, Jordan, Sam, Riley, Morgan, Casey",
+      "tables": 2
+    },
+    "expectedOutput": "Table 1: Sam, Riley, Casey\nTable 2: Jordan, Morgan, Avery",
+    "expectedFormat": "text",
+    "videoHook": "Watch Seating Arrangement Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Seating Arrangement Generator: a quick Utilora tutorial",
+    "caption": "Seating Arrangement Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/everyday",
+    "formats": ["TXT", "CSV", "HTML"]
+  },
+  {
+    "id": "calendar",
+    "label": "Printable Calendar Generator",
+    "group": "H",
+    "groupName": "Everyday and creative",
+    "toolId": "generator_everyday",
+    "problem": "Create a clean printable month calendar.",
+    "sampleInput": {
+      "year": 2026,
+      "month": 3
+    },
+    "expectedOutput": "March 2026 calendar (HTML export)",
+    "expectedFormat": "text",
+    "videoHook": "Watch Printable Calendar Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Printable Calendar Generator: a quick Utilora tutorial",
+    "caption": "Printable Calendar Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/everyday",
+    "formats": ["HTML", "TXT"]
+  },
+  {
+    "id": "habit_tracker",
+    "label": "Habit Tracker Generator",
+    "group": "H",
+    "groupName": "Everyday and creative",
+    "toolId": "generator_everyday",
+    "problem": "Print a habit grid for a chosen number of days.",
+    "sampleInput": {
+      "habits": "Read 20 pages\nWalk 8,000 steps",
+      "days": 21
+    },
+    "expectedOutput": "habit,day_1,day_2,day_3,day_4,day_5,day_6,day_7,day_8,day_9,day_10,day_11,day_12,day_13,day_14,day_15,day_16,day_17,day_18,day_19,day_20,day_21\nRead 20 pages,,,,,,,,,,,,,,,,,,,,,\nWalk 8,,,,,,,,,,,,,,,,,,,,,\n000 steps,,,,,,,,,,,,,,,,,,,,,",
+    "expectedFormat": "csv",
+    "videoHook": "Watch Habit Tracker Generator run in seconds — no upload, no signup.",
+    "tutorialTitle": "Habit Tracker Generator: a quick Utilora tutorial",
+    "caption": "Habit Tracker Generator in your browser with Utilora. Configure it once, then export or regenerate.",
+    "canonicalUrl": "/generators/everyday",
+    "formats": ["HTML", "CSV"]
+  }
+]

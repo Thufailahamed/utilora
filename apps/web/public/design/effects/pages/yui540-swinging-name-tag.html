@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Swinging name tag</title>
+<!--
+Swinging name tag by yui540, from yui540
+https://github.com/yui540/css-animations/blob/e30edfcfcc3e0f7a3bd44f3d5566ee23c9aaa186/2026-04-18/tips-3.html
+Demo pictures were replaced with public domain ones. The markup was formatted and drawings were embedded.
+
+MIT License
+
+Copyright (c) 2026 yui540
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+body { margin: 0; }
+@media (min-width: 600px) { body { zoom: 1.35; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+html {
+  background-color: #e0e0e0;
+}
+
+.container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  max-width: 320px;
+  width: 100%;
+  aspect-ratio: 1;
+  background-color: #fff;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-content: center;
+  overflow: hidden;
+}
+
+.panel {
+  position: relative;
+  animation: translate-x 0.84s ease-in-out 0s both;
+}
+@keyframes translate-x {
+  from {
+    transform: translateX(32%);
+  }
+  40% {
+    transform: translateX(-16%);
+  }
+  70% {
+    transform: translateX(8%);
+  }
+  to {
+    transform: translateX(0%);
+  }
+}
+
+.panel__inner {
+  position: relative;
+  animation: translate-y 0.84s ease-in-out 0s both;
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -95%);
+    width: 6%;
+    height: 200%;
+    background-color: #888;
+    border-radius: 999px;
+  }
+}
+@keyframes translate-y {
+  from {
+    transform: translateY(-150%);
+  }
+  40% {
+    transform: translateY(20%);
+  }
+  60% {
+    transform: translateY(0);
+  }
+  80% {
+    transform: translateY(10%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.panel__block {
+  position: relative;
+  width: 90px;
+  aspect-ratio: 20 / 26;
+  border-radius: 12px;
+  background-color: #bbb;
+  transform-origin: 50% 10%;
+  animation: shake 0.84s ease-in-out 0s both;
+
+  &::after {
+    content: "";
+    display: block;
+    position: absolute;
+    top: 8%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 15%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background-color: #eee;
+  }
+}
+@keyframes shake {
+  from {
+    transform: rotate(50deg);
+  }
+  40% {
+    transform: rotate(-16deg);
+  }
+  70% {
+    transform: rotate(8deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="panel">
+    <div class="panel__inner">
+      <div class="panel__block"></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

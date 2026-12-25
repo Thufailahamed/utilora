@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Dealt hand</title>
+<!-- Dealt hand by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+html {
+  background: #1f3a2c;
+}
+.track {
+  height: 320vh;
+}
+.pin {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow: hidden;
+}
+.card {
+  position: absolute;
+  left: 50%;
+  top: 22vh;
+  width: 19vw;
+  height: 27vw;
+  margin-left: -9.5vw;
+  padding: 0.5vw;
+  border-radius: 1vw;
+  background: #f7f6f0;
+  transform-origin: 50% 62vw;
+  box-shadow: 0 1vw 3vw #0006;
+  will-change: transform;
+}
+.card img {
+  border-radius: 0.6vw;
+}
+</style>
+</head>
+<body>
+<section class="track">
+  <div class="pin">
+    <div class="card"><img src="/design/effects/img/aurora.webp" alt="" /></div>
+    <div class="card">
+      <img src="/design/effects/img/savanna.webp" alt="" />
+    </div>
+    <div class="card"><img src="/design/effects/img/surf.webp" alt="" /></div>
+    <div class="card"><img src="/design/effects/img/bus.webp" alt="" /></div>
+    <div class="card"><img src="/design/effects/img/petals.webp" alt="" /></div>
+    <div class="card"><img src="/design/effects/img/train.webp" alt="" /></div>
+    <div class="card"><img src="/design/effects/img/fog.webp" alt="" /></div>
+    <div class="card"><img src="/design/effects/img/branch.webp" alt="" /></div>
+    <div class="card">
+      <img src="/design/effects/img/balloon.webp" alt="" />
+    </div>
+  </div>
+</section>
+<script>
+const lerp = (a, b, t) => a + (b - a) * t;
+
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+
+// Part of a 0-1 progress, stretched back to 0-1.
+const span = (p, a, b) => clamp((p - a) / (b - a));
+
+const smooth = (t) => t * t * (3 - 2 * t);
+
+const one = (s, root = document) => root.querySelector(s);
+
+const all = (s, root = document) => [...root.querySelectorAll(s)];
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Calls fn(seconds, delta) on every frame. Time stands still for people who
+// prefer reduced motion; input still works.
+const frame = (fn) => {
+  let last = performance.now();
+  let time = 0;
+  const step = (now) => {
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    if (!still) time += dt;
+    fn(time, dt);
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+};
+
+// Eased scroll progress (0-1) through a section taller than the screen.
+const scrub = (section, fn, soft = 0.12) => {
+  let p = 0;
+  frame(() => {
+    const box = section.getBoundingClientRect();
+    const goal = clamp(-box.top / (box.height - innerHeight));
+    const was = p;
+    p = still ? goal : lerp(p, goal, soft);
+    fn(p, p - was);
+  });
+};
+
+const cards = all(".card");
+const middle = (cards.length - 1) / 2;
+scrub(one(".track"), (p) => {
+  const open = smooth(span(p, 0.05, 0.55));
+  const lift = span(p, 0.55, 1) * (cards.length - 1);
+  cards.forEach((card, i) => {
+    const near = Math.max(0, 1 - Math.abs(lift - i)) * span(p, 0.5, 0.6);
+    card.style.transform = `rotate(${(i - middle) * 8.4 * open + (1 - open) * (i - middle) * 0.5}deg) translateY(${-near * 5}vw)`;
+  });
+});
+</script>
+</body>
+</html>

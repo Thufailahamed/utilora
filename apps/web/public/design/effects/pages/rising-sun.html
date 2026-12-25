@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Rising sun</title>
+<!-- Rising sun by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+main {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  background: linear-gradient(#0a1030, #1f2a5c 60%, #3b3f7a);
+  transition: 0.1s;
+}
+main::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(#4aa3ff, #a9dbff 55%, #ffe3b0);
+  opacity: 0;
+  transition: opacity 1.4s;
+}
+.on::before {
+  opacity: 1;
+}
+.orb {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 24vmin;
+  height: 24vmin;
+  margin: -12vmin;
+  border-radius: 50%;
+  background: #e9ecf5;
+  box-shadow:
+    inset -3vmin -1vmin 0 #c3c9dd,
+    0 0 12vmin #cdd6ff66;
+  transform: rotate(-40deg) translateY(-34vmin);
+  transform-origin: 50% 90vmin;
+  transition: 1.6s cubic-bezier(0.6, 0, 0.2, 1);
+}
+.sun {
+  background: #ffd447;
+  box-shadow: 0 0 18vmin #ffd447cc;
+  transform: rotate(60deg) translateY(-34vmin);
+}
+.on .moon {
+  transform: rotate(-90deg) translateY(-34vmin);
+}
+.on .sun {
+  transform: rotate(0deg) translateY(-14vmin);
+}
+.star {
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: #fff;
+  transition: opacity 0.9s;
+  animation: blink 3s infinite alternate;
+}
+.on .star {
+  opacity: 0 !important;
+  animation: none;
+}
+@keyframes blink {
+  to {
+    opacity: 0.25;
+  }
+}
+.hill {
+  position: absolute;
+  left: -10%;
+  right: -10%;
+  bottom: -46vh;
+  height: 80vh;
+  border-radius: 50%;
+  background: #0d1328;
+  transition: background 1.4s;
+}
+.hill:last-of-type {
+  left: 30%;
+  right: -40%;
+  bottom: -54vh;
+  background: #080d1e;
+}
+.on .hill {
+  background: #5aa85a;
+}
+.on .hill:last-of-type {
+  background: #3f8a4b;
+}
+button {
+  position: absolute;
+  left: 50%;
+  bottom: 7vh;
+  width: 132px;
+  height: 68px;
+  margin-left: -66px;
+  border: 0;
+  border-radius: 99px;
+  background: #ffffff38;
+  backdrop-filter: blur(12px);
+}
+button::after {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 7px;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: #fff;
+  transition: transform 0.7s cubic-bezier(0.4, 1.5, 0.5, 1);
+}
+.on button::after {
+  transform: translateX(64px);
+}
+button:focus-visible {
+  outline: 4px solid #fff;
+  outline-offset: 4px;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01s !important;
+    animation: none !important;
+  }
+}
+</style>
+</head>
+<body>
+<main>
+  <div class="orb moon"></div>
+  <div class="orb sun"></div>
+  <div class="hill"></div>
+  <div class="hill"></div>
+  <button
+    data-tap
+    role="switch"
+    aria-checked="false"
+    aria-label="Daylight"
+  ></button>
+</main>
+<script>
+const one = (s, root = document) => root.querySelector(s);
+
+const main = one("main");
+for (let i = 0; i < 60; i++) {
+  const star = document.createElement("i");
+  star.className = "star";
+  star.style.cssText = `left:${(i * 61.8) % 100}%;top:${(i * 38.2) % 62}%;animation-delay:${-i * 0.37}s;scale:${0.6 + (i % 5) * 0.3}`;
+  main.prepend(star);
+}
+one("button").addEventListener("click", (e) =>
+  e.target.setAttribute("aria-checked", main.classList.toggle("on")),
+);
+</script>
+</body>
+</html>

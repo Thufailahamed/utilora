@@ -1,0 +1,50 @@
+<!--
+name: Momentum lean
+summary: Pictures lean and stretch with your scrolling speed, then spring back upright.
+triggers: scroll
+subject: images
+tags: velocity, skew, spring, list
+auto: scroll
+-->
+<style>
+  html {
+    background: #efeee9;
+  }
+  main {
+    display: grid;
+    gap: 9vh;
+    padding: 14vh 0 30vh;
+  }
+  main img {
+    width: 52vw;
+    height: auto;
+    aspect-ratio: 16/10;
+    border-radius: 4px;
+    will-change: transform;
+  }
+  main img:nth-child(3n + 1) {
+    margin-left: 7vw;
+  }
+  main img:nth-child(3n + 2) {
+    margin-left: 41vw;
+  }
+  main img:nth-child(3n) {
+    margin-left: 24vw;
+  }
+</style>
+<main>{{imgs:9:3}}</main>
+<script>
+  const pictures = all("main img");
+  let was = scrollY;
+  let lean = 0;
+  let push = 0;
+  frame(() => {
+    const speed = clamp(scrollY - was, -90, 90);
+    was = scrollY;
+    // A light spring: it overshoots once before it rests.
+    push = push * 0.8 + (speed * 0.22 - lean) * 0.12;
+    lean += push;
+    for (const img of pictures)
+      img.style.transform = `skewY(${lean}deg) scaleY(${1 + Math.abs(lean) * 0.012})`;
+  });
+</script>

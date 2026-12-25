@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Venetian strips</title>
+<!-- Venetian strips by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+.track {
+  height: 420vh;
+}
+.pin {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow: hidden;
+}
+.layer {
+  position: absolute;
+  inset: 0;
+  display: flex;
+}
+.strip {
+  flex: 1;
+  margin-right: -1px;
+  overflow: hidden;
+  will-change: transform;
+}
+.strip img {
+  width: 100vw;
+  max-width: none;
+}
+</style>
+</head>
+<body>
+<section class="track"><div class="pin"></div></section>
+<script>
+const lerp = (a, b, t) => a + (b - a) * t;
+
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+
+// Part of a 0-1 progress, stretched back to 0-1.
+const span = (p, a, b) => clamp((p - a) / (b - a));
+
+const out = (t) => 1 - (1 - t) ** 4;
+
+const one = (s, root = document) => root.querySelector(s);
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Calls fn(seconds, delta) on every frame. Time stands still for people who
+// prefer reduced motion; input still works.
+const frame = (fn) => {
+  let last = performance.now();
+  let time = 0;
+  const step = (now) => {
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    if (!still) time += dt;
+    fn(time, dt);
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+};
+
+// Eased scroll progress (0-1) through a section taller than the screen.
+const scrub = (section, fn, soft = 0.12) => {
+  let p = 0;
+  frame(() => {
+    const box = section.getBoundingClientRect();
+    const goal = clamp(-box.top / (box.height - innerHeight));
+    const was = p;
+    p = still ? goal : lerp(p, goal, soft);
+    fn(p, p - was);
+  });
+};
+
+const count = 12;
+const layers = [
+  "/design/effects/img/fog.webp",
+  "/design/effects/img/branch.webp",
+  "/design/effects/img/balloon.webp",
+].map((src, n) => {
+  const layer = document.createElement("div");
+  layer.className = "layer";
+  layer.innerHTML = Array.from(
+    { length: count },
+    (_, i) =>
+      `<div class="strip"><img src="${src}" alt="" style="margin-left:${(-100 * i) / count}vw"></div>`,
+  ).join("");
+  one(".pin").append(layer);
+  return [...layer.children];
+});
+scrub(one(".track"), (p) => {
+  layers.forEach((strips, n) => {
+    strips.forEach((strip, i) => {
+      const k = n
+        ? out(span(p * 2 - n + 1, (i / count) * 0.45, (i / count) * 0.45 + 0.5))
+        : 1;
+      strip.style.transform = `translateY(${(1 - k) * (i % 2 ? 102 : -102)}%)`;
+      strip.firstChild.style.transform = `scale(${1.25 - 0.25 * k})`;
+    });
+  });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!--
+name: Merging ink
+summary: Soft blobs chase the pointer and melt together where they meet.
+triggers: pointer
+subject: background
+tech: SVG, JavaScript
+tags: gooey, blob, cursor, metaball
+auto: pointer
+-->
+<style>
+  html {
+    background: #efeee9;
+    color: #121212;
+  }
+  main {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+    display: grid;
+    place-items: center;
+  }
+  .ink {
+    position: absolute;
+    inset: 0;
+    filter: url(#goo);
+  }
+  .ink i {
+    position: absolute;
+    left: 0;
+    top: 0;
+    border-radius: 50%;
+    background: #121212;
+    will-change: transform;
+  }
+  h1 {
+    z-index: 1;
+    font-size: clamp(40px, 11vw, 180px);
+    color: #fff;
+    mix-blend-mode: difference;
+  }
+</style>
+<main>
+  <svg style="position: absolute" width="0" height="0" aria-hidden="true">
+    <filter id="goo">
+      <feGaussianBlur stdDeviation="16" />
+      <feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 26 -11" />
+    </filter>
+  </svg>
+  <div class="ink"></div>
+  <h1>Spill</h1>
+</main>
+<script>
+  const m = pointer(0.2);
+  const blobs = Array.from({ length: 9 }, (_, i) => {
+    const el = document.createElement("i");
+    const size = innerWidth * (0.17 - i * 0.013);
+    el.style.cssText = `width:${size}px;height:${size}px;margin:${-size / 2}px`;
+    one(".ink").append(el);
+    return { el, x: innerWidth / 2, y: innerHeight / 2 };
+  });
+  // A few drops stay where they are, so there is something to melt into.
+  [
+    [18, 26, 9],
+    [80, 22, 13],
+    [73, 78, 10],
+    [26, 76, 14],
+    [50, 14, 6],
+  ].forEach(([x, y, s]) => {
+    const el = document.createElement("i");
+    el.style.cssText = `left:${x}vw;top:${y}vh;width:${s}vw;height:${s}vw;margin:${-s / 2}vw`;
+    one(".ink").append(el);
+  });
+  frame(() => {
+    blobs.forEach((b, i) => {
+      const ahead = i ? blobs[i - 1] : m;
+      b.x = lerp(b.x, ahead.x, 0.24);
+      b.y = lerp(b.y, ahead.y, 0.24);
+      b.el.style.transform = `translate(${b.x}px, ${b.y}px)`;
+    });
+  });
+</script>

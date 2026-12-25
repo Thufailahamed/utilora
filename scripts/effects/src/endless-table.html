@@ -1,0 +1,54 @@
+<!--
+name: Endless table
+summary: Drag in any direction across a table of pictures that never runs out.
+triggers: drag, loop
+subject: images
+tags: infinite, canvas, grid, inertia
+auto: drag
+-->
+<style>
+  html {
+    background: #efeee9;
+  }
+  main {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+  }
+  main img {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 22vw;
+    height: 17vw;
+    border-radius: 5px;
+    pointer-events: none;
+    will-change: transform;
+  }
+</style>
+<main tabindex="0" aria-label="Drag to explore">{{imgs:24}}</main>
+<script>
+  const main = one("main");
+  const d = drag(main);
+  const cards = all("img", main);
+  const cols = 6;
+  const rows = 4;
+  let sx = 0;
+  let sy = 0;
+  frame(() => {
+    if (!d.down && !still) d.x -= 0.25;
+    sx = lerp(sx, d.x, 0.14);
+    sy = lerp(sy, d.y, 0.14);
+    const w = innerWidth * 0.24;
+    const h = innerWidth * 0.19;
+    const squeeze = 1 - Math.min(0.12, Math.hypot(d.vx, d.vy) * 0.004);
+    cards.forEach((card, i) => {
+      const col = i % cols;
+      const row = Math.floor(i / cols);
+      const wrap = (v, size) => ((v % size) + size) % size;
+      const x = wrap(col * w + sx, cols * w) - w;
+      const y = wrap(row * h + sy + (col % 2) * h * 0.5, rows * h) - h;
+      card.style.transform = `translate(${x}px, ${y}px) scale(${squeeze})`;
+    });
+  });
+</script>

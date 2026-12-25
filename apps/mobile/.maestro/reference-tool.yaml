@@ -1,0 +1,42 @@
+appId: com.utilora.app
+---
+- launchApp
+- tapOn:
+    text: Open
+    optional: true
+- assertVisible: "Recently used"
+- scrollUntilVisible:
+    element: "Percentage calculator.*"
+    direction: DOWN
+    optional: true
+- tapOn: "Percentage calculator.*"
+- assertVisible: "Run percentage calculator"
+- tapOn:
+    text: "Add favorite"
+    optional: true
+- assertVisible: "Favorited.*"
+- tapOn: "Run percentage calculator"
+- assertVisible: "30"
+- scrollUntilVisible:
+    element: "Copy result"
+    direction: DOWN
+- tapOn: "Copy result"
+- assertVisible: "Result copied to clipboard."
+- tapOn: "Save result"
+- assertVisible: "Saved in Workspace."
+- tapOn: "Back"
+- tapOn: "Workspace, tab, 4 of 5"
+- assertVisible: "Favorites.*"
+- tapOn: "Saved.*"
+- assertVisible: "Percentage calculator.*"
+- tapOn: "Home, tab, 1 of 5"
+- assertVisible: "Recently used"
+- stopApp
+- launchApp
+- assertVisible: "Recently used"
+- scrollUntilVisible:
+    element: "Percentage calculator.*"
+    direction: DOWN
+    optional: true
+- tapOn: "Percentage calculator.*"
+- assertVisible: "Favorited.*"

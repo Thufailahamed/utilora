@@ -1,0 +1,598 @@
+/* Site header: a dark ticker, then a clear bar over the page. An open menu pulls
+   the page colour down like a sheet, and the sheet's lower edge melts into what
+   is behind. */
+.site-header {
+  --ease: cubic-bezier(0.33, 0, 0.2, 1);
+  --out: cubic-bezier(0.16, 1, 0.3, 1);
+  --gutter: 24px;
+  --sheet: 0px;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+.sh-bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: calc(var(--header-height) - 20px);
+  padding-inline: var(--gutter);
+}
+
+/* ---------- Ticker ---------- */
+.sh-ticker {
+  height: 20px;
+  overflow: hidden;
+  background: #171716;
+  color: #cac7bf;
+  font-size: 11.35px;
+  font-weight: 500;
+  line-height: 20px;
+  letter-spacing: -0.01em;
+}
+.sh-ticker ul {
+  display: flex;
+  width: max-content;
+  animation: sh-slide 90s linear infinite;
+}
+.sh-ticker:hover ul {
+  animation-play-state: paused;
+}
+.sh-ticker li {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+}
+.sh-ticker li::after {
+  content: "";
+  width: 4px;
+  height: 4px;
+  margin-inline: 9px;
+  background: currentColor;
+}
+@keyframes sh-slide {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* ---------- Behind the bar ---------- */
+.sh-melt,
+.sh-melt::before,
+.sh-sheet,
+.sh-soft {
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+.sh-melt {
+  height: calc(100% + 34px);
+  background: linear-gradient(
+    color-mix(in srgb, var(--bg) 72%, transparent),
+    color-mix(in srgb, var(--bg) 55%, transparent) 50%,
+    transparent
+  );
+  backdrop-filter: blur(4px);
+  mask: linear-gradient(#000 60%, transparent);
+}
+.sh-melt::before {
+  content: "";
+  height: calc(100% - 34px);
+  backdrop-filter: blur(22px);
+  mask: linear-gradient(#000 40%, transparent);
+}
+.sh-sheet {
+  height: calc(100% + var(--sheet));
+  background: var(--bg);
+  opacity: 0;
+  transition:
+    opacity 0.22s var(--ease),
+    height 0.32s var(--ease);
+}
+.sh-soft {
+  top: calc(100% + var(--sheet) - 40px);
+  height: 320px;
+  background: linear-gradient(
+    var(--bg) 40px,
+    color-mix(in srgb, var(--bg) 62%, transparent) 42%,
+    transparent
+  );
+  backdrop-filter: blur(14px);
+  mask: linear-gradient(#000 34%, transparent);
+  opacity: 0;
+  transition:
+    opacity 0.22s var(--ease),
+    top 0.32s var(--ease);
+}
+.site-header[data-open] :is(.sh-sheet, .sh-soft) {
+  opacity: 1;
+}
+
+/* ---------- Words ---------- */
+.site-header .brand,
+.drawer-head .brand {
+  gap: 2px;
+  min-height: 44px;
+  /* The mark has empty corners; line its edge up with the gutter. */
+  margin-left: -4px;
+  font-size: 25px;
+}
+:is(.site-header, .drawer-head) .brand-mark {
+  color: var(--accent-deep);
+}
+.sh-nav {
+  height: 100%;
+  margin-left: 16px;
+}
+.sh-nav > ul {
+  display: flex;
+  height: 100%;
+}
+.sh-nav > ul > li {
+  display: flex;
+  align-items: center;
+}
+/* Words sit 32px apart; the padding fills the gap so targets touch. */
+.sh-word,
+.sh-actions .search-trigger-header {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 100%;
+  min-height: 44px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 10px;
+  background: none;
+  box-shadow: none;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 450;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+.sh-word:is([aria-expanded="true"], .is-active) {
+  font-weight: 500;
+}
+.sh-chevron {
+  width: 14px;
+  height: 14px;
+  transition: rotate 0.28s var(--ease);
+}
+.sh-word[aria-expanded="true"] .sh-chevron {
+  rotate: x 180deg;
+}
+
+/* ---------- Actions ---------- */
+.sh-actions {
+  display: flex;
+  align-items: center;
+  flex: none;
+  margin-left: auto;
+}
+.sh-actions :is(.search-trigger-header, .account-menu-wrap > .sh-word) {
+  gap: 8px;
+  padding-inline: 8px;
+}
+.sh-actions .account-menu-wrap {
+  margin: 0 8px;
+}
+.sh-actions :is(.search-trigger-header, .account-menu-wrap > .sh-word) svg {
+  width: 14px;
+  height: 14px;
+}
+.search-trigger-header .search-trigger-key {
+  display: none;
+}
+.sh-cta {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 30px;
+  padding-inline: 12px;
+  border-radius: 9px;
+  background: var(--control);
+  color: var(--control-text);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  transition:
+    background 0.28s var(--ease),
+    color 0.28s var(--ease),
+    translate 0.28s var(--ease);
+}
+@supports (corner-shape: squircle) {
+  .sh-cta {
+    border-radius: 12px;
+    corner-shape: squircle;
+  }
+}
+/* 44px target around a slimmer button. */
+.sh-cta::before {
+  content: "";
+  position: absolute;
+  inset: -7px 0;
+}
+.sh-cta:hover {
+  translate: 0 -1px;
+}
+.sh-cta:active {
+  translate: 0 1px;
+}
+.sh-cta svg {
+  width: 16px;
+  height: 16px;
+}
+.sh-burger {
+  position: relative;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  margin-right: -14px;
+  border-radius: 10px;
+}
+.sh-burger i {
+  position: absolute;
+  left: 15px;
+  top: 21px;
+  width: 14px;
+  height: 1.6px;
+  background: var(--text);
+}
+.sh-burger i:first-child {
+  translate: 0 -5px;
+}
+.sh-burger i:nth-child(3) {
+  translate: 0 5px;
+}
+.sh-actions > .sh-mobile {
+  display: none;
+}
+
+/* ---------- Menu ---------- */
+.sh-menu {
+  position: absolute;
+  inset: 100% 0 auto;
+  max-height: calc(100dvh - var(--header-height) - 30px);
+  padding: 28px 64px 12px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  animation: sh-in 0.32s var(--ease) 0.04s backwards;
+}
+.sh-menu[aria-hidden] {
+  animation: sh-out 0.14s var(--ease) forwards;
+}
+@keyframes sh-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+@keyframes sh-out {
+  to {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+.sh-cols {
+  display: flex;
+  gap: 64px;
+}
+.sh-col {
+  flex: 1 1 0;
+  min-width: 0;
+}
+.sh-label {
+  margin-bottom: 12px;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  letter-spacing: -0.01em;
+}
+.sh-col li {
+  animation: sh-in 0.32s var(--ease) calc(0.04s + var(--n) * 0.012s) backwards;
+}
+.sh-col li + li {
+  border-top: 1px solid var(--line);
+}
+.sh-row {
+  display: grid;
+  grid-template-columns: 16px minmax(0, 1fr);
+  column-gap: 12px;
+  align-items: center;
+  padding: 16px 0 20px;
+  border-radius: 6px;
+}
+/* Pointing at one row quiets the others, by colour so they stay readable. */
+.sh-row > * {
+  transition: color 0.2s var(--ease);
+}
+.sh-menu:has(.sh-row:hover) .sh-row:not(:hover) > * {
+  color: var(--muted);
+}
+.sh-row:hover > .sh-row-text {
+  color: var(--text);
+}
+.sh-row-icon {
+  width: 16px;
+  height: 16px;
+}
+.sh-row-title {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: -0.02em;
+}
+.sh-row-text {
+  grid-column: 2;
+  margin-top: 4px;
+  overflow: hidden;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 450;
+  line-height: 20px;
+  letter-spacing: -0.01em;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ---------- Account ---------- */
+.account-menu-wrap {
+  position: relative;
+}
+.account-menu {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  width: 280px;
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--surface);
+  box-shadow: var(--shadow-md);
+  transform-origin: 90% 0;
+  animation: sh-drop 0.26s var(--out);
+}
+@keyframes sh-drop {
+  from {
+    opacity: 0;
+    transform: translateY(-8px) scale(0.96);
+  }
+}
+.account-menu-head {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  margin-bottom: 6px;
+  padding: 10px 10px 14px;
+  border-bottom: 1px solid var(--line);
+}
+.account-menu-head strong {
+  margin-top: 6px;
+  font-size: 16px;
+  font-weight: 540;
+  letter-spacing: -0.02em;
+}
+.account-menu-head p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.4;
+}
+.account-menu [role="menuitem"] {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-height: 44px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  transition: opacity 0.2s ease;
+}
+.account-menu:has([role="menuitem"]:hover) [role="menuitem"]:not(:hover) {
+  opacity: 0.45;
+}
+
+.account-theme {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 6px;
+  padding: 6px 0 0 10px;
+  border-top: 1px solid var(--line);
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 1320px) {
+  .sh-menu {
+    padding-inline: 40px;
+  }
+  .sh-cols {
+    gap: 40px;
+  }
+}
+@media (max-width: 1180px) {
+  .sh-nav {
+    margin-left: 8px;
+  }
+  .sh-word {
+    padding-inline: 12px;
+  }
+}
+@media (max-width: 1100px) {
+  .sh-word {
+    padding-inline: 9px;
+  }
+}
+@media (max-width: 1040px) {
+  .sh-nav,
+  .sh-actions > .search-trigger-header,
+  .sh-actions > .account-menu-wrap {
+    display: none;
+  }
+  .sh-actions {
+    gap: 6px;
+  }
+  .sh-actions > .sh-mobile {
+    display: inline-flex;
+  }
+  .sh-actions > .sh-burger {
+    display: block;
+  }
+  .sh-actions .sh-cta,
+  .drawer-head .sh-cta {
+    height: 36px;
+    padding-inline: 14px;
+  }
+  .sh-cta::before {
+    inset-block: -4px;
+  }
+  .sh-cta:not(.is-search) {
+    background: #d3fa72;
+    color: #1c2408;
+  }
+}
+@media (max-width: 560px) {
+  .site-header .brand > span {
+    display: none;
+  }
+}
+@media (max-width: 350px) {
+  .site-header {
+    --gutter: 16px;
+  }
+}
+
+/* Drawer: the bar stays, and a dark sheet covers the page under it. */
+.drawer-layer {
+  inset: 20px 0 0;
+  background: none;
+  backdrop-filter: none;
+}
+.drawer-layer .mobile-drawer {
+  width: 100%;
+  border: 0;
+  box-shadow: none;
+  background: none;
+}
+.drawer-layer .drawer-head {
+  gap: 6px;
+  height: calc(var(--header-height) - 20px);
+  padding: 0 24px;
+  border: 0;
+  background: var(--bg);
+}
+.drawer-head .brand {
+  margin-right: auto;
+}
+.drawer-home {
+  margin-left: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+.drawer-head .sh-burger i:first-child {
+  rotate: 45deg;
+  translate: 0;
+  animation: sh-cross 0.28s cubic-bezier(0.33, 0, 0.2, 1);
+}
+.drawer-head .sh-burger i:last-child {
+  rotate: -45deg;
+  animation: sh-cross 0.28s cubic-bezier(0.33, 0, 0.2, 1);
+}
+@keyframes sh-cross {
+  from {
+    rotate: 0deg;
+  }
+}
+.drawer-layer .drawer-scroll {
+  padding: 29px 24px 48px;
+  background: #171716;
+  color: #e6e3dc;
+  animation: sh-sheet-in 0.32s cubic-bezier(0.33, 0, 0.2, 1);
+}
+@keyframes sh-sheet-in {
+  from {
+    clip-path: inset(0 0 100%);
+  }
+  to {
+    clip-path: inset(0);
+  }
+}
+.drawer-layer .drawer-section {
+  padding: 0 0 24px;
+  border: 0;
+}
+.drawer-layer .drawer-section h2 {
+  margin-bottom: 4px;
+  padding: 10px 12px 12px;
+  border-radius: 12px;
+  background: #232322;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: -0.02em;
+}
+.drawer-layer .drawer-link-list {
+  gap: 0;
+}
+.drawer-layer .drawer-link-list a {
+  gap: 10px;
+  min-height: 44px;
+  padding: 0 14px 0 18px;
+  font-size: 15px;
+  font-weight: 450;
+  letter-spacing: -0.005em;
+}
+.drawer-layer .drawer-link-list a > svg {
+  width: 16px;
+  height: 16px;
+  color: inherit;
+}
+.drawer-layer .drawer-link-list a > svg:last-child {
+  margin-left: auto;
+  opacity: 0.8;
+}
+.drawer-layer .drawer-theme {
+  margin: 0;
+  padding: 16px 14px 0 18px;
+  font-size: 15px;
+}
+@media (max-width: 350px) {
+  .drawer-layer .drawer-head {
+    padding-inline: 16px;
+  }
+  .drawer-home {
+    display: none;
+  }
+}
+
+/* ---------- Calm ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .site-header,
+  .drawer-layer {
+    &,
+    & *,
+    & *::before {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+}
+html[data-reduce-motion="true"] :is(.site-header, .drawer-layer) {
+  &,
+  & *,
+  & *::before {
+    animation: none !important;
+    transition: none !important;
+  }
+}

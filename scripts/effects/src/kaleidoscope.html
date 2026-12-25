@@ -1,0 +1,32 @@
+<!--
+name: Mirror flower
+summary: The pointer steers a kaleidoscope that folds one photo into turning symmetry.
+triggers: pointer, loop
+subject: background
+tech: WebGL
+tags: mirror, symmetry, shader, pattern
+auto: pointer
+-->
+<style>
+  canvas {
+    display: block;
+    width: 100%;
+    height: 100vh;
+  }
+</style>
+<canvas></canvas>
+<script>
+  const draw = shader(one("canvas"), `
+  uniform vec2 at;
+  void main(){
+    vec2 p=(uv-.5)*vec2(ratio,1.);
+    float r=length(p), a=atan(p.y,p.x)+time*.08;
+    float wedge=3.14159/6.;
+    a=abs(mod(a,2.*wedge)-wedge)+at.x*2.;
+    vec2 c=vec2(cos(a),sin(a))*r*(.75+at.y*.3)+vec2(.5+at.x*.35,.5+at.y*.3+time*.012);
+    c=1.-abs(1.-mod(c,2.));
+    gl_FragColor=cover(tex0,ratio0,c)*(1.12-r*.4);
+  }`, {{list:1:4}});
+  const m = pointer(0.05);
+  frame((time) => draw({ time, at: [m.nx * 0.5, -m.ny * 0.5] }));
+</script>

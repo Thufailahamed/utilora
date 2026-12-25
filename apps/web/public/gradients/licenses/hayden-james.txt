@@ -1,0 +1,32 @@
+Hayden James gradients by Hayden James
+Licence: CC BY 4.0
+Published in the cpt-city archive with the author's permission.
+https://gitlab.com/jjg/cpt-city/-/tree/320373d09bb302446faf424889fa35c3a6f9bbdb/src/0/hj
+The colours are unchanged. Utilora converted the files to CSS.
+
+Licence record in the archive:
+
+copying:
+  author:
+    - href: https://haydenjames.io/
+      name: Hayden James
+  licence:
+    informal: CC BY 4.0
+    year:
+      - 2026
+    text:
+      href: https://creativecommons.org/licenses/by/4.0/
+  src:
+    format: CSS gradient
+    link:
+      - href: https://dewedda.com/map
+        content: Eastern Caribbean weather interactive Map
+      - href: https://doc.rainbow.ai/tile_colors/
+        content: RainViewer Universal Blue
+    remark:
+      - Permission for inclusion received by email, August 2026
+      - The author acknowledges RainViewer's "Universal Blue" as
+        inspiration for the scheme
+
+The precipitation scheme used by De Wedda, an Eastern Caribbean
+Weather Interactive Map

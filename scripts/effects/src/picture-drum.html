@@ -1,0 +1,55 @@
+<!--
+name: Picture drum
+summary: Pictures ride the outside of a slow vertical cylinder that turns as you scroll.
+triggers: scroll
+subject: images
+tags: 3d, cylinder, gallery, rotate
+auto: scroll
+-->
+<style>
+  .track {
+    height: 500vh;
+  }
+  .pin {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: hidden;
+    perspective: 1100px;
+    display: grid;
+    place-items: center;
+  }
+  .drum {
+    position: relative;
+    width: min(46vw, 460px);
+    aspect-ratio: 16/10;
+    transform-style: preserve-3d;
+  }
+  .drum img {
+    position: absolute;
+    inset: 0;
+    border-radius: 6px;
+    backface-visibility: hidden;
+  }
+</style>
+<section class="track">
+  <div class="pin"><div class="drum">{{imgs:12}}</div></div>
+</section>
+<script>
+  const drum = one(".drum");
+  const cards = all("img", drum);
+  const step = 360 / cards.length;
+  // Radius at which neighbours sit edge to edge, plus a gap.
+  const radius = () =>
+    (drum.offsetHeight / 2 / Math.tan(Math.PI / cards.length)) * 1.07;
+  const place = () =>
+    cards.forEach(
+      (c, i) =>
+        (c.style.transform = `rotateX(${-i * step}deg) translateZ(${radius()}px)`),
+    );
+  place();
+  addEventListener("resize", place);
+  scrub(one(".track"), (p) => {
+    drum.style.transform = `translateZ(${-radius()}px) rotateX(${p * (360 - step)}deg)`;
+  });
+</script>

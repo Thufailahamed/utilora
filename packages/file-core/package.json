@@ -1,0 +1,17 @@
+{
+  "name": "@utilora/file-core",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./index.ts",
+    "./browser": "./browser.ts",
+    "./node": "./node.ts",
+    "./icon-containers": "./icon-containers.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@noble/hashes": "^2.0.0"
+  }
+}

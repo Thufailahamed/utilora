@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Momentum lean</title>
+<!-- Momentum lean by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+html {
+  background: #efeee9;
+}
+main {
+  display: grid;
+  gap: 9vh;
+  padding: 14vh 0 30vh;
+}
+main img {
+  width: 52vw;
+  height: auto;
+  aspect-ratio: 16/10;
+  border-radius: 4px;
+  will-change: transform;
+}
+main img:nth-child(3n + 1) {
+  margin-left: 7vw;
+}
+main img:nth-child(3n + 2) {
+  margin-left: 41vw;
+}
+main img:nth-child(3n) {
+  margin-left: 24vw;
+}
+</style>
+</head>
+<body>
+<main>
+  <img src="/design/effects/img/bus.webp" alt="" />
+  <img src="/design/effects/img/petals.webp" alt="" />
+  <img src="/design/effects/img/train.webp" alt="" />
+  <img src="/design/effects/img/fog.webp" alt="" />
+  <img src="/design/effects/img/branch.webp" alt="" />
+  <img src="/design/effects/img/balloon.webp" alt="" />
+  <img src="/design/effects/img/bubble.webp" alt="" />
+  <img src="/design/effects/img/dusk.webp" alt="" />
+  <img src="/design/effects/img/bridge.webp" alt="" />
+</main>
+<script>
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+
+const all = (s, root = document) => [...root.querySelectorAll(s)];
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Calls fn(seconds, delta) on every frame. Time stands still for people who
+// prefer reduced motion; input still works.
+const frame = (fn) => {
+  let last = performance.now();
+  let time = 0;
+  const step = (now) => {
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    if (!still) time += dt;
+    fn(time, dt);
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+};
+
+const pictures = all("main img");
+let was = scrollY;
+let lean = 0;
+let push = 0;
+frame(() => {
+  const speed = clamp(scrollY - was, -90, 90);
+  was = scrollY;
+  // A light spring: it overshoots once before it rests.
+  push = push * 0.8 + (speed * 0.22 - lean) * 0.12;
+  lean += push;
+  for (const img of pictures)
+    img.style.transform = `skewY(${lean}deg) scaleY(${1 + Math.abs(lean) * 0.012})`;
+});
+</script>
+</body>
+</html>

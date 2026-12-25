@@ -1,0 +1,62 @@
+<!--
+name: Centre stage
+summary: The middle picture of a grid grows until it fills the screen and its neighbours leave.
+triggers: scroll
+subject: images
+tags: grid, zoom, fullscreen, hero
+auto: scroll
+-->
+<style>
+  .track {
+    height: 340vh;
+  }
+  .pin {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: hidden;
+  }
+  .grid {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    grid-template: repeat(3, 1fr) / repeat(3, 1fr);
+    gap: 1.4vw;
+    padding: 1.4vw;
+    will-change: transform;
+  }
+  .grid img {
+    min-height: 0;
+    border-radius: 6px;
+  }
+  h2 {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    font-size: clamp(40px, 10vw, 150px);
+    text-shadow: 0 0 70px #000a;
+  }
+</style>
+<section class="track">
+  <div class="pin">
+    <div class="grid">{{imgs:9}}</div>
+    <h2>Front row</h2>
+  </div>
+</section>
+<script>
+  const grid = one(".grid");
+  const middle = all("img", grid)[4];
+  const title = one("h2");
+  scrub(one(".track"), (p) => {
+    const k = smooth(span(p, 0.05, 0.75));
+    const full = Math.max(
+      innerWidth / middle.offsetWidth,
+      innerHeight / middle.offsetHeight,
+    );
+    grid.style.transform = `scale(${full ** k})`;
+    middle.style.borderRadius = `${6 * (1 - k)}px`;
+    title.style.opacity = span(p, 0.72, 0.88);
+    title.style.transform = `translateY(${(1 - out(span(p, 0.72, 0.95))) * 12}vh)`;
+  });
+</script>

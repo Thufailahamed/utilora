@@ -1,0 +1,81 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "web",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "apps/web/node_modules/next/dist/bin/next",
+        "dev",
+        "apps/web",
+        "--webpack",
+        "--port",
+        "3040"
+      ],
+      "port": 3040
+    },
+    {
+      "name": "web-play",
+      "runtimeExecutable": "env",
+      "runtimeArgs": [
+        "UTILORA_NEXT_DIST_DIR=.next-play",
+        "NEXT_PUBLIC_SITE_URL=http://localhost:3060",
+        "NEXT_PUBLIC_GAMES_ORIGIN=http://localhost:3061",
+        "UTILORA_PLAY_API_URL=http://127.0.0.1:8787",
+        "node",
+        "apps/web/node_modules/next/dist/bin/next",
+        "dev",
+        "apps/web",
+        "--webpack",
+        "--port",
+        "3060"
+      ],
+      "port": 3060
+    },
+    {
+      "name": "play-games",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["apps/play-games/scripts/serve-games.mjs"],
+      "port": 3061
+    },
+    {
+      "name": "play-api",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "apps/api/node_modules/wrangler/bin/wrangler.js",
+        "dev",
+        "-c",
+        "apps/api/wrangler.toml",
+        "--port",
+        "8787",
+        "--local"
+      ],
+      "port": 8787
+    },
+    {
+      "name": "site",
+      "runtimeExecutable": "env",
+      "runtimeArgs": [
+        "UTILORA_API_URL=http://127.0.0.1:8797",
+        "node",
+        "apps/web/node_modules/next/dist/bin/next",
+        "dev",
+        "apps/web",
+        "--webpack",
+        "--port",
+        "3040"
+      ],
+      "port": 3040
+    },
+    {
+      "name": "site-api",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "scripts/deals/local-api.mjs",
+        "--port=8797",
+        "--site=http://localhost:3040"
+      ],
+      "port": 8797
+    }
+  ]
+}

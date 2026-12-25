@@ -1,0 +1,43 @@
+ImageJ lookup tables by Wayne Rasband
+Licence: Public domain
+Published in the cpt-city archive with the author's permission.
+https://gitlab.com/jjg/cpt-city/-/tree/320373d09bb302446faf424889fa35c3a6f9bbdb/src/0/imagej
+The colours are unchanged. Utilora converted the files to CSS.
+
+Licence record in the archive:
+
+copying:
+  author:
+    - name: Wayne Rasband
+      org: Research Services Branch, National Institute of Mental Health,
+           Bethesda, Maryland, USA.
+  licence:
+    informal: Public domain
+    year:
+      - 2013
+    text:
+      href: https://imagej.net/ij/docs/intro.html
+      content: |-
+        ImageJ is a public domain Java image processing program
+        inspired by NIH Image for the Macintosh. It runs, either
+        as an online applet or as a downloadable application, on
+        any computer with a Java 1.4 or later virtual machine.
+        Downloadable distributions are available for Windows,
+        Mac OS, Mac OS X and Linux.
+  src:
+    format: CIAO 4.5 LUT files
+    link:
+      - href: https://imagej.net/ij/
+        content: ImageJ homepage
+      - href: https://cxc.harvard.edu/ciao/threads/auxlut/
+        content: CIAO LUT page
+    remark:
+      - |-
+        The CIAO project has converted the ImageJ colour
+        maps to the CIAO LUT format, these file being
+        particularly easy to convert to the cpt format.
+
+The lookup tables from ImageJ, a public domain Java image
+processing program inspired by NIH Image, translated to files
+by the CIAO (Chandra Interactive Analysis of Observations)
+toolset

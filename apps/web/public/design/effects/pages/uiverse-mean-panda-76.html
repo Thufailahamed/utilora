@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Bento skeleton</title>
+<!--
+Bento skeleton by TemRevil, from Uiverse
+https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/TemRevil_mean-panda-76.html
+Demo pictures were replaced with public domain ones.
+
+MIT License
+
+Copyright (c) 2023 Uiverse.io
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+html { background: #212121; color: #111; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; overflow-x: hidden; }
+@media (min-width: 600px) { body { zoom: 1.00; min-height: 100.00vh; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+.loading {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.loading-box {
+  width: 450px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+}
+.color {
+  background-color: #eee;
+  border-radius: 5px;
+}
+.grid {
+  width: 100%;
+  display: grid;
+  grid-template-rows: 120px 120px 120px;
+  grid-template-areas:
+    "l1 l2 l3"
+    "l1 l2 l4"
+    "l6 l6 l5";
+  gap: 10px;
+}
+
+.l1 {
+  grid-area: l1;
+  animation: Loading 6s 0s infinite linear;
+}
+.l2 {
+  grid-area: l2;
+  animation: Loading 5s 1s infinite linear;
+}
+.l3 {
+  grid-area: l3;
+  animation: Loading 4s 2s infinite linear;
+}
+.l4 {
+  grid-area: l4;
+  animation: Loading 3s 3s infinite linear;
+}
+.l5 {
+  grid-area: l5;
+  animation: Loading 2s 4s infinite linear;
+}
+.l6 {
+  grid-area: l6;
+  animation: Loading 1s 5s infinite linear;
+}
+
+@keyframes Loading {
+  0% {
+    background-color: #eee;
+  }
+  50% {
+    background-color: #333;
+  }
+  100% {
+    background-color: #eee;
+  }
+}
+
+@media (max-width: 500px) {
+  .loading-box {
+    width: 90%;
+  }
+}
+@media (max-width: 400px) {
+  .grid {
+    grid-template-rows: 80px 80px 80px;
+  }
+}
+</style>
+</head>
+<body>
+<div class="loading">
+  <div class="loading-box">
+    <div class="grid">
+      <div class="color l1"></div>
+      <div class="color l2"></div>
+      <div class="color l3"></div>
+      <div class="color l4"></div>
+      <div class="color l5"></div>
+      <div class="color l6"></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

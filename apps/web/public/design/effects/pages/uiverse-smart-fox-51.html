@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Raised option list</title>
+<!--
+Raised option list by kyle1dev, from Uiverse
+https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Radio-buttons/kyle1dev_smart-fox-51.html
+Demo pictures were replaced with public domain ones.
+
+MIT License
+
+Copyright (c) 2023 Uiverse.io
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+html { background: #e8e8e8; color: #111; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; overflow-x: hidden; }
+@media (min-width: 600px) { body { zoom: 1.13; min-height: 88.89vh; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+.custom-radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 320px;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.2);
+  padding: 16px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+.custom-radio-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  padding: 12px 20px;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.2);
+  transition:
+    background-color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  font-size: 16px;
+  color: #333333;
+  user-select: none;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+.custom-radio-container:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+  transform: scale(1.03);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+}
+.custom-radio-container input[type="radio"] {
+  opacity: 0;
+  position: absolute;
+}
+.custom-radio-checkmark {
+  position: relative;
+  height: 24px;
+  width: 24px;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.3);
+  transition:
+    background-color 0.4s ease,
+    transform 0.4s ease;
+  margin-right: 12px;
+  display: inline-block;
+  vertical-align: middle;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+.custom-radio-container input[type="radio"]:checked + .custom-radio-checkmark {
+  background-color: #ffffff;
+  border-color: #007bff;
+  box-shadow: 0 0 0 8px rgba(0, 123, 255, 0.2);
+  transform: scale(1.2);
+  animation: pulse 0.6s forwards;
+}
+.custom-radio-checkmark::after {
+  content: "";
+  position: absolute;
+  display: none;
+}
+.custom-radio-container
+  input[type="radio"]:checked
+  + .custom-radio-checkmark::after {
+  display: block;
+  left: 50%;
+  top: 50%;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #007bff;
+  transform: translate(-50%, -50%);
+}
+@keyframes pulse {
+  0% {
+    transform: scale(1.2);
+  }
+  50% {
+    transform: scale(1.4);
+  }
+  100% {
+    transform: scale(1.2);
+  }
+}
+</style>
+</head>
+<body>
+<div class="custom-radio-group">
+  <label class="custom-radio-container">
+    <input type="radio" name="custom-radio" value="option1" />
+    <span class="custom-radio-checkmark"></span>
+    Option 1
+  </label>
+  <label class="custom-radio-container">
+    <input type="radio" name="custom-radio" value="option2" />
+    <span class="custom-radio-checkmark"></span>
+    Option 2
+  </label>
+  <label class="custom-radio-container">
+    <input type="radio" name="custom-radio" value="option3" />
+    <span class="custom-radio-checkmark"></span>
+    Option 3
+  </label>
+</div>
+</body>
+</html>

@@ -1,0 +1,1683 @@
+{
+  "source": {
+    "id": "planning-portal",
+    "name": "Planning Portal, common projects",
+    "category": "renovation",
+    "url": "https://www.planningportal.co.uk/permission/common-projects",
+    "method": "Links from the public index",
+    "license": "External link",
+    "evidence": "Title and address only",
+    "found": 60,
+    "published": 60,
+    "duplicates": 0,
+    "rejected": {},
+    "importedAt": "2026-12-24T09:24:27.210Z"
+  },
+  "items": [
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Additional storeys extending upwards: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/additional-storeys-extending-upwards",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "additional storeys extending upwards"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "additional-storeys-extending-upwards-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Adverts and signs: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/adverts-and-signs",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "adverts and signs"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "adverts-and-signs-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Balconies: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/balconies",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "balconies"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "balconies-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Basements: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/basements",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "basements"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "basements-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Biomass fuelled appliances: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/biomass-fuelled-appliances",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "biomass fuelled appliances"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "biomass-fuelled-appliances-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Boilers and heating: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/boilers-and-heating",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "boilers and heating"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "boilers-and-heating-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Ceilings and floors: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/ceilings-and-floors",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "ceilings and floors"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "ceilings-and-floors-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Change of use: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/change-of-use",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "change of use"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "change-of-use-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Conservatories: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/conservatories",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "conservatories"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "conservatories-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Damp proofing: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/damp-proofing",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "damp proofing"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "damp-proofing-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Decking: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/decking",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "decking"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "decking-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Decorations: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/decorations",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "decorations"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "decorations-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Demolition: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/demolition",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "demolition"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "demolition-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Doors and windows: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/doors-and-windows",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "doors and windows"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "doors-and-windows-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Drains and sewers: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/drains-and-sewers",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "drains and sewers"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "drains-and-sewers-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Dropped kerbs: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/dropped-kerbs",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "dropped kerbs"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "dropped-kerbs-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Electrics: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/electrics",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "electrics"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "electrics-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Electric vehicle charging: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/electric-vehicle-charging",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "electric vehicle charging"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "electric-vehicle-charging-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Energy saving: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/energy-saving",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "energy saving"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "energy-saving-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Extensions: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/extensions",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "extensions"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "extensions-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "External walls: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/external-walls",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "external walls"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "external-walls-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Fascias: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/fascias",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "fascias"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "fascias-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Fences gates and garden walls: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/fences-gates-and-garden-walls",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "fences gates and garden walls"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "fences-gates-and-garden-walls-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Financing your project: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/financing-your-project",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "financing your project"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "financing-your-project-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Flats and maisonettes: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/flats-and-maisonettes",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "flats and maisonettes"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "flats-and-maisonettes-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Flue chimney or soil and vent pipe: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/flue-chimney-or-soil-and-vent-pipe",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "flue chimney or soil and vent pipe"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "flue-chimney-or-soil-and-vent-pipe-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Flues for biomass and combined heat and power systems non domestic: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/flues-for-biomass-and-combined-heat-and-power-systems-non-domestic",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "flues for biomass and combined heat and power systems non domestic"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "flues-for-biomass-and-combined-heat-and-power-systems-no-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Fuel tanks: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/fuel-tanks",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "fuel tanks"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "fuel-tanks-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Garage conversion: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/garage-conversion",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "garage conversion"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "garage-conversion-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Gate ornaments: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/gate-ornaments",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "gate ornaments"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "gate-ornaments-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Heat pumps: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/heat-pumps",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "heat pumps"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "heat-pumps-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Heat pumps non domestic: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/heat-pumps-non-domestic",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "heat pumps non domestic"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "heat-pumps-non-domestic-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Hedges: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/hedges",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "hedges"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "hedges-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Hydro electricity: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/hydro-electricity",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "hydro electricity"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "hydro-electricity-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Insulation: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/insulation",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "insulation"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "insulation-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Internal walls: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/internal-walls",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "internal walls"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "internal-walls-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Kitchens and bathrooms: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/kitchens-and-bathrooms",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "kitchens and bathrooms"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "kitchens-and-bathrooms-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Lighting: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/lighting",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "lighting"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "lighting-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Loft conversion: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/loft-conversion",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "loft conversion"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "loft-conversion-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Micro combined heat and power: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/micro-combined-heat-and-power",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "micro combined heat and power"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "micro-combined-heat-and-power-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Neighbourhood planning: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/neighbourhood-planning",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "neighbourhood planning"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "neighbourhood-planning-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Outbuildings: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/outbuildings",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "outbuildings"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "outbuildings-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Outdoor kitchens: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/outdoor-kitchens",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "outdoor kitchens"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "outdoor-kitchens-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Patio and driveway: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/patio-and-driveway",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "patio and driveway"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "patio-and-driveway-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Paving your front garden: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/paving-your-front-garden",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "paving your front garden"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "paving-your-front-garden-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Porches: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/porches",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "porches"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "porches-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Roof: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/roof",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": ["planning permission", "building regulations", "guide", "roof"],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "roof-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Satellite tv and radio antenna: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/satellite-tv-and-radio-antenna",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "satellite tv and radio antenna"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "satellite-tv-and-radio-antenna-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Security: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/security",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "security"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "security-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Self build homes: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/self-build-homes",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "self build homes"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "self-build-homes-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Shops: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/shops",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": ["planning permission", "building regulations", "guide", "shops"],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "shops-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Solar panels: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/solar-panels",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "solar panels"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "solar-panels-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Solar panels non domestic: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/solar-panels-non-domestic",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "solar panels non domestic"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "solar-panels-non-domestic-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Swimming pools: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/swimming-pools",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "swimming pools"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "swimming-pools-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Trees: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/trees",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": ["planning permission", "building regulations", "guide", "trees"],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "trees-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Underpinning: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/underpinning",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "underpinning"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "underpinning-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Utilities: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/utilities",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "utilities"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "utilities-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Warehouses and industrial buildings: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/warehouses-and-industrial-buildings",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "warehouses and industrial buildings"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "warehouses-and-industrial-buildings-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Wind turbines: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/wind-turbines",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "wind turbines"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "wind-turbines-planning-rules-pp",
+      "source": "planning-portal"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Working from home: planning rules",
+      "author": "Planning Portal",
+      "sourceUrl": "https://www.planningportal.co.uk/permission/common-projects/working-from-home",
+      "kind": "Planning rules",
+      "styles": [],
+      "tags": [
+        "planning permission",
+        "building regulations",
+        "guide",
+        "working from home"
+      ],
+      "country": "United Kingdom",
+      "description": "Planning permission and building regulations for this type of project in England and Wales. Opens the official page.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Planning Portal",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "working-from-home-planning-rules-pp",
+      "source": "planning-portal"
+    }
+  ]
+}

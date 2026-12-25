@@ -1,0 +1,73 @@
+<!--
+name: Magnet buttons
+summary: Buttons lean towards the pointer when it comes close and snap back when it leaves.
+triggers: pointer
+subject: layout
+tags: magnetic, button, cursor, spring
+auto: pointer
+-->
+<style>
+  html {
+    background: #d3fa72;
+    color: #121212;
+  }
+  main {
+    height: 100vh;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
+    gap: 4vw;
+    padding: 8vw;
+  }
+  button {
+    width: 19vw;
+    height: 19vw;
+    min-width: 110px;
+    min-height: 110px;
+    border: 0;
+    border-radius: 50%;
+    background: #121212;
+    color: #fff;
+    font-size: clamp(16px, 2vw, 30px);
+    will-change: transform;
+  }
+  button span {
+    display: block;
+    will-change: transform;
+    pointer-events: none;
+  }
+  button:focus-visible {
+    outline: 4px solid #121212;
+    outline-offset: 6px;
+  }
+</style>
+<main>
+  <button><span>Listen</span></button><button><span>Watch</span></button
+  ><button><span>Read</span></button>
+</main>
+<script>
+  const m = pointer(1);
+  const buttons = all("button").map((el) => ({
+    el,
+    label: el.firstChild,
+    x: 0,
+    y: 0,
+    vx: 0,
+    vy: 0,
+  }));
+  frame(() => {
+    for (const b of buttons) {
+      const box = b.el.getBoundingClientRect();
+      const dx = m.x - (box.left - b.x + box.width / 2);
+      const dy = m.y - (box.top - b.y + box.height / 2);
+      const pull = Math.hypot(dx, dy) < box.width * 0.95 ? 0.42 : 0;
+      b.vx = (b.vx + (dx * pull - b.x) * 0.14) * 0.76;
+      b.vy = (b.vy + (dy * pull - b.y) * 0.14) * 0.76;
+      b.x += b.vx;
+      b.y += b.vy;
+      b.el.style.transform = `translate(${b.x}px, ${b.y}px)`;
+      b.label.style.transform = `translate(${b.x * 0.35}px, ${b.y * 0.35}px)`;
+    }
+  });
+</script>

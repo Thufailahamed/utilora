@@ -1,0 +1,13 @@
+{
+  "name": "@utilora/workflow-engine",
+  "private": true,
+  "type": "module",
+  "exports": "./index.ts",
+  "dependencies": {
+    "@utilora/tool-runtime": "workspace:*",
+    "@utilora/tool-registry": "workspace:*"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  }
+}

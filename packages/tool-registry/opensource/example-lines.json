@@ -1,0 +1,419 @@
+{
+  "yt-dlp/yt-dlp": [
+    "86991dfea6bcfd83eb25c29579026f60460aed13",
+    [null, null, [0, 2076]]
+  ],
+  "ollama/ollama": ["e26e8ad74e547a85e3c723c7410cee2ffe87cedf", [[0, 83]]],
+  "huggingface/transformers": [
+    "7c10499824af65dad91c0f7e0122ab6282d5994c",
+    [null, null, [0, 111]]
+  ],
+  "browser-use/browser-use": [
+    "6cc0b70b6d20d43d41d20fd9c30e4e4888c78feb",
+    [null, null, [0, 132]]
+  ],
+  "D4Vinci/Scrapling": [
+    "47eb841fe5c8873d629f9dc5b5a09dddedc0f259",
+    [null, null, [0, 81]]
+  ],
+  "fastapi/fastapi": [
+    "7cc661ea2f63568045e62e654fb1f5dc7beabc71",
+    [
+      [0, 134],
+      [0, 201]
+    ]
+  ],
+  "django/django": [
+    "839abf0081a919cce3b73c11830df1a3482f2443",
+    [null, null, [2, 21]]
+  ],
+  "unclecode/crawl4ai": [
+    "7fc14a5a715636cebb0cb1620be55b292f3db910",
+    [null, null, [0, 123], [0, 258]]
+  ],
+  "hiyouga/LlamaFactory": [
+    "7af909522a951e3ad9f022ea6f88b6755257eaa5",
+    [null, null, [0, 644]]
+  ],
+  "pallets/flask": [
+    "49943b5a94413a530761350f04e896f76e8d620e",
+    [
+      [2, 140],
+      [0, 34]
+    ]
+  ],
+  "scikit-learn/scikit-learn": [
+    "6bc0bbcca5e0d30fec68ec4be8363e5a1a787516",
+    [null, null, [2, 26]]
+  ],
+  "scrapy/scrapy": [
+    "4a421e451845ac0b3047402e43dc285a37ca7664",
+    [null, null, [2, 54]]
+  ],
+  "ultralytics/ultralytics": [
+    "3633e0106344e57d294c49d76a50f2506bb137d0",
+    [null, null, [0, 95]]
+  ],
+  "keras-team/keras": [
+    "fc7249af7e57c4046aae39f0ac2edd3983ebe441",
+    [null, null, [0, 107]]
+  ],
+  "Textualize/rich": [
+    "6ac483cbea39cab124dfd3483bba70ffafb71050",
+    [null, null, [0, 57]]
+  ],
+  "psf/requests": [
+    "76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+    [
+      [0, 35],
+      [0, 12]
+    ]
+  ],
+  "roboflow/supervision": [
+    "85ce398650fbe437d837d0fd7ac5a171d627077a",
+    [null, null, [0, 62]]
+  ],
+  "astral-sh/ruff": [
+    "c43b2afd786a3169a2dae50238f41932bfa81474",
+    [
+      [0, 137],
+      [0, 165]
+    ]
+  ],
+  "pandas-dev/pandas": [
+    "c00460c6f8607524c07f0b506fb232256e1dded2",
+    [null, null, [2, 17]]
+  ],
+  "streamlit/streamlit": [
+    "4cb44c5edf18b3e64a3c20e1fe621522ff203c26",
+    [null, null, [0, 97]]
+  ],
+  "coqui-ai/TTS": [
+    "fa28f99f1508b5b5366539b2149963edcb80ba62",
+    [null, null, [0, 284]]
+  ],
+  "gradio-app/gradio": [
+    "9482133f6e64dfa87af9af30e16c01a877c60395",
+    [null, null, [0, 62]]
+  ],
+  "deepspeedai/DeepSpeed": [
+    "9c9d227f7e301cfc26c3dfd12979e2f1f8116fc0",
+    [null, null, [0, 171]]
+  ],
+  "psf/black": [
+    "d90b523343f036139c25bec90a5f3cc13945b33f",
+    [null, null, [0, 60]]
+  ],
+  "datalab-to/marker": [
+    "32c374bfa01fb74e7ded42fa09f80f1a3e7f8a29",
+    [null, null, [0, 205]]
+  ],
+  "google/langextract": [
+    "004ce2197b72d068fda8eafe94da3b10a32181fd",
+    [null, null, [0, 72]]
+  ],
+  "Textualize/textual": [
+    "1d99508b928a771b51e1a527319c6b87dcff9e05",
+    [null, null, [0, 148]]
+  ],
+  "agentscope-ai/agentscope": [
+    "2a736ad65c8be91f59717bb6093af0d8f7633a98",
+    [null, null, [0, 141]]
+  ],
+  "explosion/spaCy": [
+    "cb8edd4394654eaa430ad217d5a6beed189e34cd",
+    [null, null, [0, 216]]
+  ],
+  "JaidedAI/EasyOCR": [
+    "c4f3cd7225efd4f85451bd8b4a7646ae9a092420",
+    [null, null, [0, 57]]
+  ],
+  "mlflow/mlflow": [
+    "07ebabf4878426771cb360ca7febdf2b6ad497a3",
+    [null, null, [0, 66]]
+  ],
+  "lucidrains/vit-pytorch": [
+    "27d491b722c2189dd96a60ddb34280425fbfd975",
+    [null, null, [0, 72]]
+  ],
+  "modelcontextprotocol/python-sdk": [
+    "8472c8a24364fe3015cae5948de5f58904edd708",
+    [null, null, [0, 58]]
+  ],
+  "marimo-team/marimo": [
+    "9fcf34d611ce4dcd3bac728fdef514499f0e1fe0",
+    [null, null, [0, 156]]
+  ],
+  "huggingface/datasets": [
+    "e45c5b38100d0a39f7d29e31431075051b97485b",
+    [null, null, [0, 180]]
+  ],
+  "onnx/onnx": [
+    "1cdc48478a72bc507b0a1efce4188383ce28b22e",
+    [null, null, [2, 14]]
+  ],
+  "fastapi/typer": [
+    "301cc98fec57a3a35b22eab93ae15d52b976791b",
+    [null, null, [0, 126]]
+  ],
+  "kivy/kivy": [
+    "ec09ee880c666e70de42501f36dbc43e349e3712",
+    [null, null, [2, 1]]
+  ],
+  "camel-ai/camel": [
+    "deb286f36702ab15a2cb890c6e223a79e4ce4284",
+    [null, null, [0, 268]]
+  ],
+  "pallets/click": [
+    "656c391b60c93f2cb052967f7e9c66a8d678900d",
+    [
+      [2, 11],
+      [0, 39]
+    ]
+  ],
+  "flet-dev/flet": [
+    "3bd87665dfe103ebcaceb88fa8b6d460e516a492",
+    [null, null, [0, 78]]
+  ],
+  "lukas-blecher/LaTeX-OCR": [
+    "5c1ac929bd19a7ecf86d5fb8d94771c8969fcb80",
+    [null, null, [0, 52]]
+  ],
+  "zauberzeug/nicegui": [
+    "68f79ee3fcd5f357e55501d97b589bc6f2d73c4f",
+    [null, null, [0, 77]]
+  ],
+  "encode/httpx": [
+    "e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+    [
+      [0, 23],
+      [0, 29],
+      [0, 30],
+      [0, 33]
+    ]
+  ],
+  "scipy/scipy": [
+    "e4e854eaa8f18d807cd3496028e257e36caa93cc",
+    [null, null, [2, 76]]
+  ],
+  "optuna/optuna": [
+    "b4450efc8239f1d180c023c9cee92cf675932bee",
+    [null, null, [2, 22]]
+  ],
+  "nltk/nltk": [
+    "5c41fc04a45e95577a83f3914acda211a994be00",
+    [null, null, [2, 28]]
+  ],
+  "aleju/imgaug": [
+    "14b85e2209de0107c250e4d9dd6507dec1eae826",
+    [null, null, [0, 712]]
+  ],
+  "gunthercox/ChatterBot": [
+    "d79d9ebb155e9827fbf974e1204c3fbef886b55f",
+    [null, null, [0, 44]]
+  ],
+  "DLR-RM/stable-baselines3": [
+    "0cdcd200deef06b9ad0af72f6ddfb07c06c6df39",
+    [null, null, [0, 135]]
+  ],
+  "Lightning-AI/litgpt": [
+    "26857050fe3ff627cd714fe92f5838f51a3d5efa",
+    [null, null, [0, 70]]
+  ],
+  "dbcli/pgcli": [
+    "101e523eb2987ada87231c4533f0ab701c4c3124",
+    [null, null, [0, 72]]
+  ],
+  "jacobgil/pytorch-grad-cam": [
+    "1be7f1c9622aae430c970921377eea569b159100",
+    [null, null, [0, 114]]
+  ],
+  "kornia/kornia": [
+    "0de67ad8f09aa3146ff2fcae57c5ff2970f774bd",
+    [null, null, [0, 223]]
+  ],
+  "nerfstudio-project/nerfstudio": [
+    "6b60855003011b2ca23c2fe3f8e2ca6314c69924",
+    [null, null, [0, 164], [0, 166]]
+  ],
+  "streamlink/streamlink": [
+    "a685512a746a99a429b2678e2718c1ee85ba9f6c",
+    [null, null, [0, 45]]
+  ],
+  "tadata-org/fastapi_mcp": [
+    "4cd0c0a884bcefa80ccb173e19345c3f545805bf",
+    [null, null, [0, 67]]
+  ],
+  "dbcli/mycli": [
+    "ef98fe4d8b1567c9a0b6aea56cd5affd949b5b8e",
+    [null, null, [0, 118]]
+  ],
+  "cleanlab/cleanlab": [
+    "750625747de1b26d8530954f51f0530bd0b51d3c",
+    [null, null, [2, 41]]
+  ],
+  "ludwig-ai/ludwig": [
+    "2967960883f948dad96dc249f1e952c0ea36c42b",
+    [null, null, [2, 12]]
+  ],
+  "wandb/wandb": [
+    "b00f70ceaab6921b021c309c229053e09a244e8d",
+    [null, null, [0, 51]]
+  ],
+  "lucidrains/DALLE2-pytorch": [
+    "dab2f7465092fa8d9aad171ded29182943e6c1ca",
+    [null, null, [0, 72]]
+  ],
+  "autogluon/autogluon": [
+    "b4476e368aa6ee5165bbb4cc653ed748a3d11d42",
+    [null, null, [0, 42]]
+  ],
+  "lucidrains/denoising-diffusion-pytorch": [
+    "c8155b1dc622e3f1ef0d53dc6e5a570ca105bcec",
+    [null, null, [0, 31]]
+  ],
+  "Netflix/metaflow": [
+    "76ad41d72a28b2caa4ed2fed80f5a8f9c1503bb7",
+    [null, null, [2, 1]]
+  ],
+  "drivendataorg/cookiecutter-data-science": [
+    "0f6b163cdbe3918a2c65ab57ad9fefda93976d9e",
+    [null, null, [0, 14]]
+  ],
+  "sktime/sktime": [
+    "e5409fed396fffeb4f046817c298d4740548c210",
+    [null, null, [0, 171]]
+  ],
+  "yzhao062/pyod": [
+    "5bccebf5083ec3ffdbd10cffbd726037316d1066",
+    [null, null, [0, 128]]
+  ],
+  "unit8co/darts": [
+    "dcdde2414f07f13b3bbb095428d9c6cc41492588",
+    [null, null, [0, 73]]
+  ],
+  "saulpw/visidata": [
+    "1ae5da7a4d395f53e7502a06709785e82c107178",
+    [null, null, [0, 58]]
+  ],
+  "keras-team/autokeras": [
+    "205af5baea0519e6709a6e1c3aca9a1f9ff1874d",
+    [null, null, [0, 22]]
+  ],
+  "modelscope/modelscope": [
+    "53525f503f795e6d7d941b42c075b48824b497d9",
+    [null, null, [0, 138]]
+  ],
+  "jdepoix/youtube-transcript-api": [
+    "4658ea5d76baad8f302d7c4d03ea0b235852886e",
+    [null, null, [0, 128]]
+  ],
+  "kellyjonbrazil/jc": [
+    "c1c44c421938631c8f1de172a9b6afe6f670c314",
+    [null, null, [0, 38]]
+  ],
+  "lucidrains/imagen-pytorch": [
+    "192f8b924ba8ebd7b5d2b02422d6b2755e123b1d",
+    [null, null, [0, 59]]
+  ],
+  "alirezamika/autoscraper": [
+    "26bc6bf78a14753f5dca6856999d96d5374dc64d",
+    [null, null, [0, 35]]
+  ],
+  "jrnl-org/jrnl": [
+    "1179c703e31c6c04d7219e7da845dc59e3923414",
+    [null, null, [0, 12]]
+  ],
+  "jarun/buku": [
+    "9f7064d042e736da5fc517468674256e706eae36",
+    [null, null, [0, 378]]
+  ],
+  "amoffat/sh": [
+    "21217a039115c86c527290d0e6e7b790fd7216ad",
+    [null, null, [0, 25]]
+  ],
+  "clearml/clearml": [
+    "08621b9953545d5bdc3eeac713068dd9db6510ec",
+    [null, null, [0, 149]]
+  ],
+  "PyCQA/isort": [
+    "9f905615631c545f5aea2516508109350d1d2f7d",
+    [null, null, [0, 112]]
+  ],
+  "tconbeer/harlequin": [
+    "96c2b011247b1a9a011b21c3cb7afe9e358353e5",
+    [null, null, [0, 83], [0, 93]]
+  ],
+  "rsalmei/alive-progress": [
+    "71bfcb230bc3765aeca3719cf486ac9aca1b2f97",
+    [null, null, [0, 359]]
+  ],
+  "JerBouma/FinanceToolkit": [
+    "b84000ceccbd6f10ead132c9b28a75cf9f41ecb8",
+    [null, null, [0, 71]]
+  ],
+  "mangiucugna/json_repair": [
+    "27a20f73a6c05d4910f9f4e412aad3235bc465f6",
+    [null, null, [0, 87]]
+  ],
+  "amanusk/s-tui": [
+    "a10e661e05f8c0855507d191203ad664683ae9f0",
+    [null, null, [0, 52]]
+  ],
+  "tmux-python/tmuxp": [
+    "e2502186f7ca5dd343c917d57300d1a95dd8f129",
+    [null, null, [0, 117]]
+  ],
+  "build123d/build123d": [
+    "a57e0e9de57b6760ffa71b47b57fbf4bb48a6002",
+    [null, null, [0, 52]]
+  ],
+  "schemathesis/schemathesis": [
+    "f4fa60971962d6e25fb2e7d90812718e2cd1e582",
+    [null, null, [0, 100]]
+  ],
+  "lightly-ai/lightly": [
+    "81a722ab883b37f30df4bcff88a8aebea9bef2ab",
+    [null, null, [0, 164]]
+  ],
+  "petercorke/robotics-toolbox-python": [
+    "60bbba29476f659c5fc7a6dc73feed9800e6dcd8",
+    [null, null, [0, 222]]
+  ],
+  "jarun/ddgr": [
+    "dd78453b54134feafa9b58eadb3a7f569930ee37",
+    [null, null, [0, 208]]
+  ],
+  "sloria/doitlive": [
+    "a06d8a2738aed5a131c6f36f723495ee501e4abf",
+    [null, null, [0, 47]]
+  ],
+  "kislyuk/yq": [
+    "a98d746b96d3e6e60d3cc6e9e38a57e5005482c6",
+    [null, null, [0, 24]]
+  ],
+  "EnhancedJax/Bagels": [
+    "557a648f69fde06f779734a5057df91e822416aa",
+    [null, null, [0, 104]]
+  ],
+  "sergree/matchering": [
+    "e30c4bb55d4d3e04c81dc1884919c2bca5fc1fdd",
+    [null, null, [0, 102]]
+  ],
+  "pndurette/gTTS": [
+    "5007fa454d296ab77249ab706af4bc299e500401",
+    [null, null, [0, 28]]
+  ],
+  "jmaupetit/Watson": [
+    "0868149806633862dda6e5fafe90a342e5d71101",
+    [null, null, [0, 48], [0, 57], [0, 65]]
+  ],
+  "dosisod/refurb": [
+    "0dbb127465ca9398b6c89c32a7fd86d78ca755c4",
+    [null, null, [0, 29]]
+  ],
+  "deepcharles/ruptures": [
+    "a3f8c437edf7d54c1a8f90aaa72638363a011765",
+    [null, null, [0, 54]]
+  ]
+}

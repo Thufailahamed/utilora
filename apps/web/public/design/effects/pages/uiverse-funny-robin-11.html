@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Double ring button</title>
+<!--
+Double ring button by linkb15, from Uiverse
+https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/linkb15_funny-robin-11.html
+Demo pictures were replaced with public domain ones.
+
+MIT License
+
+Copyright (c) 2023 Uiverse.io
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+html { background: #212121; color: #111; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; overflow-x: hidden; }
+@media (min-width: 600px) { body { zoom: 2.00; min-height: 50.00vh; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+button {
+  --min-width: 180px;
+  --min-height: 42px;
+  --ring-min-size: 20px;
+  --ring-max-size: 150px;
+  --ring-width: 3px;
+  --main-bg-color: #814fd1;
+  --gradient-bg-color-1: rgb(222, 203, 226);
+  --gradient-bg-color-2: rgb(79, 131, 209);
+  --ring-color: #6f00ff;
+  --shadow-color: rgba(79, 99, 209, 0.64);
+  --hover-shadow-color: rgba(79, 99, 209, 0.64);
+  --main-fg-color: #313133;
+  --hover-fg-color: rgb(38, 11, 53);
+  min-width: var(--min-width);
+  min-height: var(--min-height);
+  font-size: 17px;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--main-fg-color);
+  background: var(--main-bg-color);
+  background: linear-gradient(
+    66deg,
+    var(--gradient-bg-color-1) 0%,
+    var(--gradient-bg-color-2) 100%
+  );
+  border: none;
+  border-radius: 999px;
+  box-shadow: 12px 2px 24px var(--shadow-color);
+  transition: all 0.3s ease-in-out 0s;
+  cursor: pointer;
+  outline: none;
+  position: relative;
+  padding: 10px;
+}
+
+button::before {
+  content: "";
+  border-radius: 999px;
+  min-width: calc(var(--min-width) + 12px);
+  min-height: calc(var(--min-height) + 12px);
+  border: var(--ring-width) solid var(--ring-color);
+  box-shadow: 0 0 60px var(--hover-shadow-color);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  transition: all 0.3s ease-in-out 0s;
+}
+
+button:hover,
+.button:focus {
+  color: var(--hover-fg-color);
+  transform: translateY(-6px);
+}
+
+button:active {
+  color: var(--main-fg-color);
+  transform: scale(0.95);
+}
+
+button:active::before {
+  border: 0px solid var(--ring-color);
+}
+
+button:hover::before,
+button:focus::before {
+  opacity: 1;
+}
+
+/* ring */
+button::after {
+  content: "";
+  width: var(--ring-min-size);
+  height: var(--ring-min-size);
+  border-radius: 100%;
+  border: var(--ring-width) solid var(--ring-color);
+  position: absolute;
+  z-index: -1;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: ring 1.5s infinite;
+}
+
+button:hover::after,
+button:focus::after {
+  animation: none;
+  display: none;
+}
+
+@keyframes ring {
+  0% {
+    width: var(--ring-min-size);
+    height: var(--ring-min-size);
+    opacity: 0.5;
+  }
+
+  100% {
+    width: var(--ring-max-size);
+    height: var(--ring-max-size);
+    opacity: 0;
+  }
+}
+</style>
+</head>
+<body>
+<button>Button</button>
+</body>
+</html>

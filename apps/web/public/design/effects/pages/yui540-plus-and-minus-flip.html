@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Plus and minus flip</title>
+<!--
+Plus and minus flip by yui540, from yui540
+https://github.com/yui540/css-animations/blob/e30edfcfcc3e0f7a3bd44f3d5566ee23c9aaa186/2026-04-25/tips-3.html
+Demo pictures were replaced with public domain ones. The markup was formatted and drawings were embedded.
+
+MIT License
+
+Copyright (c) 2026 yui540
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+body { margin: 0; }
+@media (min-width: 600px) { body { zoom: 1.35; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+html {
+  background-color: #fff;
+}
+
+.container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  max-width: 320px;
+  width: 100%;
+  aspect-ratio: 1;
+  background-color: #f1f1f1;
+  transform: translate(-50%, -50%);
+  overflow: hidden;
+}
+
+.box {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 120px;
+  aspect-ratio: 1;
+}
+
+.plus,
+.minus {
+  position: absolute;
+  inset: 0;
+  border-radius: 25%;
+
+  &::before,
+  &::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 45%;
+    aspect-ratio: 100/18;
+    border-radius: 999px;
+    background-color: currentColor;
+    transform: translate(-50%, -50%);
+  }
+}
+.plus {
+  color: #fff;
+  background-color: #999;
+  transform-origin: right bottom;
+  animation:
+    change 0.6s ease-in-out 0.2s both,
+    change 0.6s ease-in-out 1.4s reverse forwards;
+
+  &::before {
+    transform: translate(-50%, -50%) rotate(90deg);
+  }
+}
+.minus {
+  color: #999;
+  background-color: #fff;
+  z-index: 1;
+}
+@keyframes change {
+  from,
+  50% {
+    z-index: 2;
+  }
+  50.1%,
+  to {
+    z-index: 0;
+  }
+
+  from,
+  to {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(90deg);
+  }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="box">
+    <div class="plus"></div>
+    <div class="minus"></div>
+  </div>
+</div>
+</body>
+</html>

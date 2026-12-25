@@ -1,0 +1,19 @@
+{
+  "name": "@utilora/deals-desk",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./desk.tsx",
+    "./desk.css": "./desk.css"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@utilora/deals-engine": "workspace:*",
+    "react": "catalog:"
+  },
+  "devDependencies": {
+    "@types/react": "catalog:"
+  }
+}

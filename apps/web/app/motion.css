@@ -1,0 +1,150 @@
+.word {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.letters .word > span {
+  display: inline-block;
+}
+
+.signature .letters {
+  display: inline-block;
+}
+
+.signature .word > span {
+  color: color-mix(in srgb, var(--text) 16%, transparent);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .studio-intro .letters .word > span {
+    animation: letter-rise 0.58s cubic-bezier(0.2, 0.75, 0.25, 1) backwards;
+    animation-delay: calc(var(--step, 0) * 0.5s);
+  }
+
+  .signature .letters .word > span {
+    animation: signature-ink linear both;
+    animation-timeline: view();
+    animation-range: entry 10% cover 70%;
+  }
+
+  .signature .word > span {
+    animation-delay: calc(var(--step, 0) * 0.16s);
+  }
+
+  .tool-icon {
+    transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1.15);
+  }
+
+  :is(.category-card, .tool-card):is(:hover, :focus-within) .tool-icon {
+    position: relative;
+    transform: translateY(-2px) rotate(-5deg);
+  }
+}
+
+@keyframes letter-rise {
+  from {
+    opacity: 0;
+    transform: translateY(0.34em) rotate(2deg);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) rotate(0);
+  }
+}
+
+@keyframes signature-ink {
+  from {
+    color: color-mix(in srgb, var(--text) 12%, transparent);
+  }
+  to {
+    color: var(--text);
+  }
+}
+
+@supports not (animation-timeline: view()) {
+  .signature .word > span {
+    color: var(--text);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+  .signature .word > span {
+    color: var(--text);
+  }
+}
+
+[data-reduce-motion="true"] *,
+[data-reduce-motion="true"] *::before,
+[data-reduce-motion="true"] *::after {
+  animation: none !important;
+  transition: none !important;
+  scroll-behavior: auto !important;
+}
+
+[data-reduce-motion="true"] html {
+  scroll-behavior: auto;
+}
+
+/* Keep the tile stable in the layout while the symbol draws itself. */
+:is(.tool-card, .category-card):is(:hover, :focus-within) {
+  border-color: color-mix(in srgb, var(--tone) 46%, var(--line));
+  background-color: color-mix(in srgb, var(--tone) 5%, var(--surface));
+}
+@media (prefers-reduced-motion: no-preference) {
+  :is(.tool-card, .category-card):is(:hover, :focus-within) .tool-icon svg,
+  .orbit-link:is(:hover, :focus-visible) svg {
+    animation: draw-symbol 0.62s ease-out;
+  }
+  :is(.tool-card, .category-card):is(:hover, :focus-within) .tool-icon::after {
+    content: "";
+    position: absolute;
+    top: -6px;
+    right: -9px;
+    width: 16px;
+    height: 16px;
+    background: var(--tone);
+    clip-path: polygon(
+      50% 0,
+      63% 37%,
+      100% 50%,
+      63% 63%,
+      50% 100%,
+      37% 63%,
+      0 50%,
+      37% 37%
+    );
+    animation: symbol-spark 0.65s ease-out both;
+    pointer-events: none;
+  }
+}
+@keyframes draw-symbol {
+  from {
+    stroke-dasharray: 54;
+    stroke-dashoffset: 46;
+  }
+  to {
+    stroke-dasharray: 54;
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes symbol-spark {
+  from {
+    transform: scale(0) rotate(-45deg);
+  }
+  50% {
+    transform: scale(1);
+  }
+  to {
+    transform: translate(3px, -4px) scale(0) rotate(45deg);
+  }
+}

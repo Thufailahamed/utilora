@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Gathered</title>
+<!-- Gathered by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+html {
+  background: #17171a;
+}
+.track {
+  height: 360vh;
+}
+.pin {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow: hidden;
+  perspective: 1000px;
+  display: grid;
+  place-items: center;
+}
+.board {
+  position: relative;
+  width: min(84vw, 136vh);
+  aspect-ratio: 16/10;
+  transform-style: preserve-3d;
+}
+.board i {
+  position: absolute;
+  width: 12.6%;
+  height: 20.1%;
+  will-change: transform;
+}
+</style>
+</head>
+<body>
+<section class="track">
+  <div class="pin">
+    <div class="board" role="img" aria-label="Picture"></div>
+  </div>
+</section>
+<script>
+const lerp = (a, b, t) => a + (b - a) * t;
+
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+
+// Part of a 0-1 progress, stretched back to 0-1.
+const span = (p, a, b) => clamp((p - a) / (b - a));
+
+const smooth = (t) => t * t * (3 - 2 * t);
+
+const one = (s, root = document) => root.querySelector(s);
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Calls fn(seconds, delta) on every frame. Time stands still for people who
+// prefer reduced motion; input still works.
+const frame = (fn) => {
+  let last = performance.now();
+  let time = 0;
+  const step = (now) => {
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    if (!still) time += dt;
+    fn(time, dt);
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+};
+
+// Eased scroll progress (0-1) through a section taller than the screen.
+const scrub = (section, fn, soft = 0.12) => {
+  let p = 0;
+  frame(() => {
+    const box = section.getBoundingClientRect();
+    const goal = clamp(-box.top / (box.height - innerHeight));
+    const was = p;
+    p = still ? goal : lerp(p, goal, soft);
+    fn(p, p - was);
+  });
+};
+
+const [src] = ["/design/effects/img/range.webp"];
+const cols = 8;
+const rows = 5;
+const tiles = Array.from({ length: cols * rows }, (_, i) => {
+  const x = i % cols;
+  const y = Math.floor(i / cols);
+  const el = document.createElement("i");
+  el.style.cssText = `left:${(x / cols) * 100}%;top:${(y / rows) * 100}%;background:url("${src}") ${(x / (cols - 1)) * 100}% ${(y / (rows - 1)) * 100}% / ${cols * 100}% ${rows * 100}%`;
+  one(".board").append(el);
+  const r = (n) => Math.sin(i * 57.3 * n + n);
+  return {
+    el,
+    x: r(1) * 70,
+    y: r(2) * 90,
+    z: r(3) * 700,
+    a: r(4) * 200,
+    b: r(5) * 140,
+    late: (r(6) + 1) * 0.16,
+  };
+});
+scrub(one(".track"), (p) => {
+  for (const t of tiles) {
+    const k = 1 - smooth(span(p, t.late, t.late + 0.55));
+    t.el.style.transform = `translate3d(${t.x * k}vw, ${t.y * k}vh, ${t.z * k}px) rotateX(${t.a * k}deg) rotateY(${t.b * k}deg)`;
+  }
+});
+</script>
+</body>
+</html>

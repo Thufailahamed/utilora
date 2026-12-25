@@ -1,0 +1,50 @@
+<!--
+name: Height lines
+summary: A map of a landscape that slowly rises and sinks, drawn in contour lines.
+triggers: loop, pointer
+subject: background
+tech: WebGL
+tags: contour, map, noise, lines, shader
+auto: pointer
+-->
+<style>
+  canvas {
+    display: block;
+    width: 100%;
+    height: 100vh;
+  }
+</style>
+<canvas></canvas>
+<script>
+  const el = one("canvas");
+  const draw = shader(
+    el,
+    `
+uniform vec2 at; uniform float px;
+vec2 g(vec2 p){float a=6.2831*fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);return vec2(cos(a),sin(a));}
+float n(vec2 p){vec2 i=floor(p),f=fract(p),u=f*f*f*(f*(f*6.-15.)+10.);
+  return mix(mix(dot(g(i),f),dot(g(i+vec2(1,0)),f-vec2(1,0)),u.x),mix(dot(g(i+vec2(0,1)),f-vec2(0,1)),dot(g(i+vec2(1,1)),f-vec2(1,1)),u.x),u.y);}
+float land(vec2 p){
+  float hill=exp(-dot(p-at,p-at)*9.)*.42;
+  return n(p*1.9+vec2(time*.04,0.))+n(p*4.1-time*.03)*.32+hill;
+}
+void main(){
+  vec2 p=vec2(uv.x*ratio,uv.y);
+  float h=land(p)*13.;
+  // The slope keeps every line equally thick, on hills and on plains.
+  float e=.0022, slope=length(vec2(land(p+vec2(e,0.))-land(p-vec2(e,0.)),land(p+vec2(0.,e))-land(p-vec2(0.,e))))*13./(2.*e);
+  float d=abs(fract(h+.5)-.5)/max(slope,.6), wide=mod(floor(h+.5),4.)<.5?2.1:.95;
+  float line=1.-smoothstep(px*wide*.5,px*(wide*.5+1.1),d);
+  vec3 paper=mix(vec3(.937,.933,.914),vec3(.827,.98,.447),smoothstep(1.8,6.5,h));
+  gl_FragColor=vec4(mix(paper,vec3(.07),line*.92),1.);
+}`,
+  );
+  const m = pointer(0.05);
+  frame((time) =>
+    draw({
+      time,
+      px: 1 / el.clientHeight,
+      at: [m.x / innerHeight, 1 - m.y / innerHeight],
+    }),
+  );
+</script>

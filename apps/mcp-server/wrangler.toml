@@ -1,0 +1,21 @@
+name = "utilora-mcp"
+main = "remote.ts"
+compatibility_date = "2025-12-01"
+compatibility_flags = ["nodejs_compat"]
+[vars]
+API_URL = "http://localhost:8787"
+WEB_ORIGIN = "http://localhost:3000"
+
+[env.staging]
+name = "utilora-mcp-staging"
+[env.staging.vars]
+API_URL = "https://api-staging.utilora.com"
+ALLOWED_ORIGIN = "https://staging.utilora.com"
+WEB_ORIGIN = "https://staging.utilora.com"
+
+[env.production]
+name = "utilora-mcp-production"
+[env.production.vars]
+API_URL = "https://api.utilora.com"
+ALLOWED_ORIGIN = "https://utilora.com"
+WEB_ORIGIN = "https://utilora-web-production.thufailahamed627.workers.dev"

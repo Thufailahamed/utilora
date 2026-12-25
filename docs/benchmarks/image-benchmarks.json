@@ -1,0 +1,147 @@
+{
+  "measuredAt": "2026-12-21T23:50:07.218Z",
+  "runtime": "v24.16.0",
+  "platform": "darwin",
+  "arch": "arm64",
+  "note": "Single-run local timings (no warm-up) on this machine; values vary with system load and are not SLA targets.",
+  "heapUsedDeltaMB": 6.71,
+  "rows": [
+    {
+      "workload": "PNG encode",
+      "detail": "1024×768 gradient photo",
+      "ms": 146.76
+    },
+    {
+      "workload": "PNG decode",
+      "detail": "331102 bytes",
+      "ms": 4.42
+    },
+    {
+      "workload": "JPEG encode",
+      "detail": "1024×768 q85",
+      "ms": 8.06
+    },
+    {
+      "workload": "JPEG decode",
+      "detail": "154481 bytes",
+      "ms": 2.75
+    },
+    {
+      "workload": "WebP encode",
+      "detail": "1024×768 q82",
+      "ms": 44.14
+    },
+    {
+      "workload": "WebP decode",
+      "detail": "168616 bytes",
+      "ms": 7.37
+    },
+    {
+      "workload": "Resize Lanczos3",
+      "detail": "1024×768 → 512×384",
+      "ms": 26.29
+    },
+    {
+      "workload": "Crop",
+      "detail": "800×600 from 1024×768",
+      "ms": 0.18
+    },
+    {
+      "workload": "Color adjustments",
+      "detail": "brightness + contrast + saturation 1024×768",
+      "ms": 14.11
+    },
+    {
+      "workload": "Blur",
+      "detail": "1024×768 radius 4",
+      "ms": 131.35
+    },
+    {
+      "workload": "Sharpen",
+      "detail": "1024×768 amount 120 radius 1",
+      "ms": 93.85
+    },
+    {
+      "workload": "Palette extraction",
+      "detail": "1024×768, 8 colors",
+      "ms": 17.69
+    },
+    {
+      "workload": "Image comparison",
+      "detail": "800×600 identical pair + diff image",
+      "ms": 9.45
+    },
+    {
+      "workload": "Target-size compression",
+      "detail": "800×600 noise JPEG → 50% of original (max 18 attempts)",
+      "ms": 47.04
+    },
+    {
+      "workload": "Progressive JPEG encode",
+      "detail": "256×256 q80 via MozJPEG WASM",
+      "ms": 35.37
+    },
+    {
+      "workload": "AVIF encode",
+      "detail": "256×256 q55 via Skia",
+      "ms": 59.99
+    },
+    {
+      "workload": "Animated GIF compress",
+      "detail": "fixture 2 frames → 8×8, 16 colors",
+      "ms": 5.35
+    },
+    {
+      "workload": "Metadata read",
+      "detail": "EXIF+GPS JPEG fixture (1165 B)",
+      "ms": 0.56
+    },
+    {
+      "workload": "Metadata strip (lossless)",
+      "detail": "EXIF JPEG fixture",
+      "ms": 0.16
+    },
+    {
+      "workload": "OCR",
+      "detail": "520×160 fixture, eng, grayscale",
+      "ms": 212.08
+    },
+    {
+      "workload": "OCR + OSD orientation detection",
+      "detail": "520×160 fixture, eng, OSD legacy core",
+      "ms": 197.19
+    },
+    {
+      "workload": "HEIC decode (libheif WASM)",
+      "detail": "64×48 8-bit example.heic",
+      "ms": 13.44
+    },
+    {
+      "workload": "Neural background removal (U²-Netp)",
+      "detail": "256×256 synthetic raster, ORT WASM session load included",
+      "ms": 975.49
+    },
+    {
+      "workload": "Neural inpainting (MI-GAN)",
+      "detail": "128×128 synthetic raster, one 32×32 region",
+      "ms": 885.14
+    },
+    {
+      "workload": "Neural 2× super-resolution (Swin2SR)",
+      "detail": "64×64 synthetic raster → 128×128",
+      "ms": 3403.17
+    }
+  ],
+  "targetSize": {
+    "targetMet": true,
+    "attemptsUsed": 7,
+    "resultSize": 194625,
+    "targetBytes": 210988
+  },
+  "sizes": {
+    "pngBytes": 331102,
+    "jpegBytes": 154481,
+    "webpBytes": 168616,
+    "noisyJpegBytes": 421975
+  }
+}

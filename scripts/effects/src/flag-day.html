@@ -1,0 +1,65 @@
+<!--
+name: Flag day
+summary: A word printed on cloth waves in a steady breeze.
+triggers: loop
+subject: text
+tech: Canvas
+tags: wave, flag, text, cloth
+auto: none
+-->
+<style>
+  html {
+    background: #ff6a3d;
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: 100vh;
+  }
+</style>
+<canvas role="img" aria-label="Summer"></canvas>
+<script>
+  const c = canvas2d(one("canvas"));
+  const print = document.createElement("canvas");
+  const make = () => {
+    print.width = c.w * 2;
+    print.height = c.h * 2;
+    const p = print.getContext("2d");
+    p.fillStyle = "#fff4e4";
+    p.textAlign = "center";
+    p.textBaseline = "middle";
+    p.font = `700 ${print.width * 0.215}px "Helvetica Neue",Arial,sans-serif`;
+    p.fillText("SUMMER", print.width / 2, print.height / 2, print.width * 0.86);
+  };
+  make();
+  addEventListener("resize", make);
+  frame((time) => {
+    c.clearRect(0, 0, c.w, c.h);
+    const step = 3;
+    for (let x = 0; x < c.w; x += step) {
+      const far = x / c.w;
+      const phase = far * 9 - time * 3.2;
+      const y =
+        Math.sin(phase) * 46 * (0.25 + far) +
+        Math.sin(phase * 0.47 + 1) * 24 * far;
+      const slope = Math.cos(phase);
+      c.drawImage(
+        print,
+        x * 2,
+        0,
+        step * 2,
+        print.height,
+        x,
+        y,
+        step + 0.6,
+        c.h * (1 + slope * 0.05),
+      );
+      // Folds that face away from the light are darker.
+      c.fillStyle =
+        slope > 0
+          ? `rgba(120,20,0,${slope * 0.2 * (0.3 + far)})`
+          : `rgba(255,255,255,${-slope * 0.09 * (0.3 + far)})`;
+      c.fillRect(x, 0, step + 0.6, c.h);
+    }
+  });
+</script>

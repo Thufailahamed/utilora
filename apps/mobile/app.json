@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "Utilora",
+    "slug": "utilora",
+    "version": "0.0.1",
+    "scheme": "utilora",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "com.utilora.app",
+      "supportsTablet": true,
+      "associatedDomains": ["applinks:utilora.com"]
+    },
+    "android": {
+      "package": "com.utilora.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#f7f7f7"
+      },
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "data": [
+            {
+              "scheme": "https",
+              "host": "utilora.com",
+              "pathPrefix": "/"
+            }
+          ],
+          "category": ["BROWSABLE", "DEFAULT"]
+        }
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-secure-store",
+      "expo-document-picker"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "platforms": ["ios", "android"],
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#f7f7f7"
+    }
+  }
+}

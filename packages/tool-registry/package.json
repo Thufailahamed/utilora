@@ -1,0 +1,62 @@
+{
+  "name": "@utilora/tool-registry",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./index.ts",
+    "./discover": "./discover/index.ts",
+    "./discover/design": "./discover/design.ts",
+    "./opensource": "./opensource/index.ts",
+    "./opensource/model": "./opensource/model.ts",
+    "./opensource/images": "./opensource/images.ts",
+    "./opensource/setup": "./opensource/setup.ts",
+    "./templates": "./templates.ts",
+    "./official-forms": "./official-forms.json",
+    "./templates-catalog": "./templates-catalog.ts",
+    "./community-templates": "./community-templates.ts",
+    "./catalog": "./catalog.ts",
+    "./gradients": "./gradients/index.ts",
+    "./gradients/studio": "./gradients/studio.ts",
+    "./gradients/server": "./gradients/server.ts",
+    "./gradients/catalog.json": "./gradients/catalog.json",
+    "./gradients/report.json": "./gradients/report.json",
+    "./folders": "./folders/index.ts",
+    "./effects": "./effects/index.ts",
+    "./effects/transition": "./effects/transition.ts",
+    "./effects/autoplay": "./effects/autoplay.ts",
+    "./effects/catalog.json": "./effects/catalog.json",
+    "./effects/files.json": "./effects/files.json",
+    "./effects/sources.json": "./effects/sources.json",
+    "./design": "./design/index.ts",
+    "./design/svg": "./design/svg.ts",
+    "./design/server": "./design/server.ts",
+    "./design/*.json": "./design/*.json",
+    "./home": "./home/index.ts",
+    "./home/collections": "./home/collections.ts",
+    "./home/plan": "./home/plan.ts",
+    "./home/server": "./home/server.ts",
+    "./home/*.json": "./home/*.json"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "zod": "catalog:",
+    "@noble/hashes": "^2.0.0",
+    "qrcode": "^1.5.4",
+    "papaparse": "^5.5.3",
+    "diff": "^8.0.2",
+    "@utilora/pdf-engine": "workspace:*",
+    "@utilora/image-engine": "workspace:*",
+    "@utilora/archive-engine": "workspace:*",
+    "@utilora/data-engine": "workspace:*",
+    "@utilora/text-engine": "workspace:*",
+    "@utilora/media-engine": "workspace:*",
+    "@utilora/file-core": "workspace:*",
+    "@utilora/calculator-engine": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/qrcode": "^1.5.5",
+    "@types/papaparse": "^5.3.16"
+  }
+}

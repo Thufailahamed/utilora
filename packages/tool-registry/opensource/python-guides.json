@@ -1,0 +1,2682 @@
+{
+  "yt-dlp/yt-dlp": {
+    "sha": "86991dfea6bcfd83eb25c29579026f60460aed13",
+    "release": {
+      "name": "yt-dlp",
+      "version": "2026.12.12",
+      "runtime": ">=3.11",
+      "dependencies": [],
+      "tagged": true
+    },
+    "summary": "Embed a media downloader in a Python job that needs control over format selection.",
+    "assessment": "Use a short clip you own and compare available streams before committing storage.",
+    "flow": ["Media links", "Format selection", "Local file"],
+    "configuration": "Start with the README’s metadata extraction example and disable downloading there. Keep browser cookies out of examples. Check FFmpeg availability before combining audio and video.",
+    "expect": "Inspect the title and formats before saving anything.",
+    "fix": "If a merged file lacks audio, check the selected streams and the FFmpeg path separately.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the format selection example.",
+        "from yt_dlp import YoutubeDL"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "huggingface/transformers": {
+    "sha": "7c10499824af65dad91c0f7e0122ab6282d5994c",
+    "release": {
+      "name": "transformers",
+      "version": "5.27.1",
+      "runtime": ">=3.11.0",
+      "dependencies": [
+        "huggingface-hub<3.0,>=2.4.0",
+        "numpy>=1.17",
+        "packaging>=20.0",
+        "pyyaml>=5.1",
+        "regex>=2025.10.22"
+      ],
+      "tagged": true
+    },
+    "summary": "Try a pretrained text classifier before writing a training loop.",
+    "assessment": "Compare the same sentence with and without negation to reveal brittle predictions.",
+    "flow": ["Text", "Tokenizer and model", "Prediction"],
+    "configuration": "Select a compatible PyTorch build first. Use the pipeline example with a small, explicitly named checkpoint. Review its terms and download size before loading weights.",
+    "expect": "Look for a label and score per input in the classification example.",
+    "fix": "If loading fails, separate backend import errors from checkpoint access errors. Confirm the tokenizer belongs to that checkpoint.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the tokenizer and model example.",
+        "from transformers import pipeline"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "browser-use/browser-use": {
+    "sha": "6cc0b70b6d20d43d41d20fd9c30e4e4888c78feb",
+    "release": {
+      "name": "browser-use",
+      "version": "1.0.12",
+      "runtime": "<4.0,>=3.11",
+      "dependencies": [
+        "browser-harness==0.1.16",
+        "genai-prices==0.2.1",
+        "google-genai==2.34.0",
+        "idna==3.20",
+        "mcp==2.3.0"
+      ],
+      "tagged": true
+    },
+    "summary": "Evaluate browser automation on a disposable test page.",
+    "assessment": "A good first task reads a heading without submitting a form or changing data.",
+    "flow": ["Task", "Browser agent", "Page interaction"],
+    "configuration": "Keep the browser profile empty and restrict access to a test site. The README includes hosted services. Stop at the import unless you have separately authorized a provider and its data access.",
+    "expect": "The Agent class should load without starting a browsing task.",
+    "fix": "If an agent later sees a login screen, inspect the test profile and target URL before changing model settings.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the browser agent example.",
+        "from browser_use import Agent"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "D4Vinci/Scrapling": {
+    "sha": "47eb841fe5c8873d629f9dc5b5a09dddedc0f259",
+    "release": {
+      "name": "scrapling",
+      "version": "0.5.4",
+      "runtime": ">=3.10",
+      "dependencies": [
+        "lxml>=6.2.0",
+        "cssselect>=1.5.0",
+        "msgspec>=0.23.0",
+        "tld>=0.13.2",
+        "w3lib>=2.5.0"
+      ],
+      "tagged": true,
+      "extra": "fetchers"
+    },
+    "summary": "Collect a heading from a page you control.",
+    "assessment": "Check a saved sample first so that layout changes are easy to distinguish from transport failures.",
+    "flow": ["Page", "Fetcher", "Selected text"],
+    "configuration": "Use the fetchers extra. Follow the static fetch example before considering a browser installation. Choose a selector that matches one visible heading and respect site access rules.",
+    "expect": "Check the selected text against the heading in the source HTML.",
+    "fix": "An empty result can mean the page adds content after loading. Inspect the initial response before changing selectors.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the fetcher example.",
+        "from scrapling.fetchers import Fetcher"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "django/django": {
+    "sha": "839abf0081a919cce3b73c11830df1a3482f2443",
+    "release": {
+      "name": "Django",
+      "version": "6.1.4",
+      "runtime": ">=3.12",
+      "dependencies": [
+        "asgiref>=3.9.1",
+        "sqlparse>=0.5.0",
+        "tzdata; sys_platform == \"win32\""
+      ],
+      "tagged": true
+    },
+    "summary": "Build a small website with named routes and reusable views.",
+    "assessment": "A poll with one question is enough to trace routing independently of the database.",
+    "flow": ["URL pattern", "View", "HTTP response"],
+    "configuration": "Follow tutorial 1 in a new writable folder. Create its outer directory before running startproject. Define the polls view, include its URL configuration and use the tutorial’s development server locally.",
+    "expect": "The version should match the release below. The polls route should then return the tutorial greeting.",
+    "fix": "For a missing route, compare both URL prefixes. Run management commands beside manage.py and keep the development server private.",
+    "steps": [
+      [
+        "In the project terminal, try the documented command after reviewing the setup notes.",
+        "python -m django --version"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate",
+    "source": "docs/intro/tutorial01.txt"
+  },
+  "unclecode/crawl4ai": {
+    "sha": "7fc14a5a715636cebb0cb1620be55b292f3db910",
+    "release": {
+      "name": "Crawl4AI",
+      "version": "0.9.6",
+      "runtime": ">=3.10",
+      "dependencies": [
+        "aiofiles>=24.1.0",
+        "aiohttp>=3.11.11",
+        "aiosqlite~=0.20",
+        "anyio>=4.0.0",
+        "lxml<7,>=5.3"
+      ],
+      "tagged": true
+    },
+    "summary": "Turn an authorized web page into readable Markdown for a local search index.",
+    "assessment": "Compare the extracted article with the page before processing a collection.",
+    "flow": ["Page", "Browser session", "Markdown"],
+    "configuration": "Choose the self-hosted Python path. The first command installs browser components and the second checks the installation. Review download and browser permissions first. Skip the hosted API example.",
+    "expect": "The diagnostic should finish without browser setup errors. Next try the AsyncWebCrawler example on a permitted page.",
+    "fix": "If launch fails, check browser system libraries and whether setup ran under the same user as the crawler.",
+    "steps": [
+      [
+        "In the project terminal, install browser components.",
+        "crawl4ai-setup"
+      ],
+      ["In the project terminal, check browser readiness.", "crawl4ai-doctor"]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "hiyouga/LlamaFactory": {
+    "sha": "7af909522a951e3ad9f022ea6f88b6755257eaa5",
+    "release": {
+      "name": "llamafactory",
+      "version": "0.9.5",
+      "runtime": ">=3.11.0",
+      "dependencies": [
+        "accelerate<=1.11.0,>=1.3.0",
+        "av<=16.0.0,>=10.0.0",
+        "datasets<=4.0.0,>=2.16.0",
+        "einops",
+        "fastapi"
+      ],
+      "tagged": true
+    },
+    "summary": "Evaluate a fine-tuning workflow before reserving accelerator time.",
+    "assessment": "Trace one example dataset through its recipe and check how the base model is identified.",
+    "flow": ["Dataset", "Training recipe", "Model adapter"],
+    "configuration": "Inspect the documented LoRA configuration files at the cited tag. Verify the accelerator-specific PyTorch build, dataset rights and local output directory before training. Keep the web UI private.",
+    "expect": "The command should list available actions without launching training.",
+    "fix": "If the CLI loads but training cannot start, compare the configured model path and dataset registration with the example recipe.",
+    "steps": [
+      [
+        "In the project terminal, try the documented command after reviewing the setup notes.",
+        "llamafactory-cli help"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "scikit-learn/scikit-learn": {
+    "sha": "6bc0bbcca5e0d30fec68ec4be8363e5a1a787516",
+    "release": {
+      "name": "scikit-learn",
+      "version": "1.10.0",
+      "runtime": ">=3.12",
+      "dependencies": [
+        "numpy>=1.26.3",
+        "scipy>=1.12.0",
+        "joblib>=1.4.0",
+        "narwhals>=2.0.1",
+        "threadpoolctl>=3.5.0"
+      ],
+      "tagged": true
+    },
+    "summary": "Build a baseline classifier on a small labeled table.",
+    "assessment": "Reserve some rows before fitting so that evaluation measures behavior on unseen examples.",
+    "flow": ["Feature matrix", "Fitted forest", "Class labels"],
+    "configuration": "Use the getting-started example with numeric features. Keep target labels separate and preserve column order when predicting. Set a fixed random state for comparisons.",
+    "expect": "After fitting, check for one prediction per held-out row and compare it with the known label.",
+    "fix": "A feature-count error usually means training and prediction applied different preprocessing. Put both transformations in one pipeline.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the fitted forest example.",
+        "from sklearn.ensemble import RandomForestClassifier"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate",
+    "source": "doc/getting_started.rst"
+  },
+  "scrapy/scrapy": {
+    "sha": "4a421e451845ac0b3047402e43dc285a37ca7664",
+    "release": {
+      "name": "Scrapy",
+      "version": "2.20.0",
+      "runtime": ">=3.11",
+      "dependencies": [
+        "aiodns>=3.3.0",
+        "aioftp>=0.26.1",
+        "aiohttp>=3.13.3",
+        "backports-zstd>=1.3.0; python_version < \"3.14\"",
+        "brotli>=1.2.0"
+      ],
+      "tagged": true
+    },
+    "summary": "Collect structured records across several pages you are allowed to crawl.",
+    "assessment": "Begin with one page and check its output before following pagination links.",
+    "flow": ["Start URL", "Spider callbacks", "Items"],
+    "configuration": "Work in a clean directory. Add the quotes spider from the linked tutorial under the generated spiders directory. Check the permitted domain and request scope before starting a crawl.",
+    "expect": "Look for scrapy.cfg and the tutorial package. The tutorial’s spider should then produce quote records.",
+    "fix": "If the spider cannot be found, check its declared name and run the crawl from the project directory.",
+    "steps": [
+      [
+        "In the project terminal, try the documented command after reviewing the setup notes.",
+        "scrapy startproject tutorial"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate",
+    "source": "docs/intro/tutorial.rst"
+  },
+  "ultralytics/ultralytics": {
+    "sha": "3633e0106344e57d294c49d76a50f2506bb137d0",
+    "release": {
+      "name": "ultralytics",
+      "version": "8.4.254",
+      "runtime": ">=3.8",
+      "dependencies": [
+        "numpy>=1.23.0; platform_system != \"Darwin\"",
+        "numpy!=2.0.*,!=2.1.*,!=2.2.*,!=2.3.0,!=2.3.1,!=2.3.2,!=2.3.3,!=2.3.4,>=1.23.0; platform_system == \"Darwin\"",
+        "opencv-python!=4.13.0.90,>=4.7.0",
+        "pillow>=7.1.2",
+        "requests>=2.23.0"
+      ],
+      "tagged": true
+    },
+    "summary": "Prototype object detection on a small set of licensed images.",
+    "assessment": "Include an image without the target object to check false detections.",
+    "flow": ["Image", "Detection model", "Bounding boxes"],
+    "configuration": "Use the prediction example with a trusted model file and one local image. Check model download size and licensing before use. Keep the original image for visual comparison.",
+    "expect": "Compare the returned boxes, labels and confidence values with the objects you marked by hand.",
+    "fix": "If boxes are missing, check the checkpoint’s class list and the confidence threshold before retraining.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the detection model example.",
+        "from ultralytics import YOLO"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "keras-team/keras": {
+    "sha": "fc7249af7e57c4046aae39f0ac2edd3983ebe441",
+    "release": {
+      "name": "keras",
+      "version": "3.16.0",
+      "runtime": ">=3.11",
+      "dependencies": ["absl-py", "numpy", "rich", "namex", "h5py"],
+      "tagged": true
+    },
+    "summary": "Experiment with the same neural network interface across supported backends.",
+    "assessment": "Start with one dense layer and a tiny synthetic batch.",
+    "flow": ["Input tensors", "Backend layers", "Predictions"],
+    "configuration": "Install a compatible backend separately. For the README’s JAX path set KERAS_BACKEND to jax before importing Keras. Restart an existing interpreter after changing the backend.",
+    "expect": "The import should load the selected backend. Compare the first layer’s output width with its unit count.",
+    "fix": "If the wrong backend loads, inspect the environment and ~/.keras/keras.json before starting a fresh interpreter.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the backend layers example.",
+        "import keras"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "Textualize/rich": {
+    "sha": "6ac483cbea39cab124dfd3483bba70ffafb71050",
+    "release": {
+      "name": "rich",
+      "version": "15.0.0",
+      "runtime": ">=3.9.0",
+      "dependencies": ["markdown-it-py>=2.2.0", "pygments<3.0.0,>=2.13.0"],
+      "tagged": true
+    },
+    "summary": "Improve a terminal report with readable tables and highlighted values.",
+    "assessment": "Test long column labels in a narrow window before adopting a layout.",
+    "flow": ["Python values", "Console renderer", "Styled output"],
+    "configuration": "Run the included demonstration in an interactive terminal. Then use the table example to give a small report explicit column names. Keep a plain-text sample for redirected output.",
+    "expect": "The demo should display formatted samples. Check that table borders and wrapped lines remain aligned.",
+    "fix": "For broken alignment, compare the terminal font and window width. If colors disappear, check whether output was redirected.",
+    "steps": [
+      [
+        "In the project terminal, try the documented command after reviewing the setup notes.",
+        "python -m rich"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Beginner"
+  },
+  "roboflow/supervision": {
+    "sha": "85ce398650fbe437d837d0fd7ac5a171d627077a",
+    "release": {
+      "name": "supervision",
+      "version": "0.34.2",
+      "runtime": ">=3.10",
+      "dependencies": [
+        "av>=15.1",
+        "defusedxml>=0.7.1",
+        "matplotlib>=3.6",
+        "numpy>=1.21.2",
+        "pillow>=10.4"
+      ],
+      "tagged": true
+    },
+    "summary": "Compare object detector outputs using a common annotation pipeline.",
+    "assessment": "Use one still frame to isolate coordinate issues before processing video.",
+    "flow": ["Detector output", "Detections", "Annotated frame"],
+    "configuration": "Choose the README adapter for the detector you already use. Pass its predictions and the matching image to the annotator. Keep resizing and coordinate conversion together.",
+    "expect": "The resulting overlay should place each box on its corresponding object.",
+    "fix": "If boxes drift, compare the inference dimensions with the original frame dimensions and check coordinate order.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the detections example.",
+        "import supervision as sv"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "pandas-dev/pandas": {
+    "sha": "c00460c6f8607524c07f0b506fb232256e1dded2",
+    "release": {
+      "name": "pandas",
+      "version": "3.1.2",
+      "runtime": ">=3.11",
+      "dependencies": [
+        "numpy>=2.0.2; python_version < \"3.14\"",
+        "numpy>=2.3.3; python_version >= \"3.14\"",
+        "python-dateutil>=2.9.0",
+        "tzdata; sys_platform == \"win32\"",
+        "tzdata; sys_platform == \"emscripten\""
+      ],
+      "tagged": true
+    },
+    "summary": "Explore a table with missing values and repeated labels.",
+    "assessment": "Reconcile grouped totals against a hand calculation before charting them.",
+    "flow": ["Rows", "DataFrame", "Grouped totals"],
+    "configuration": "Start with the small DataFrame in the ten-minute tutorial. Inspect column types and the index before combining frames. Choose a missing-value policy explicitly.",
+    "expect": "Check the table shape and labels, then compare a selected column with its original values.",
+    "fix": "Unexpected missing entries after arithmetic often come from label alignment. Compare both indexes before filling gaps.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the dataframe example.",
+        "import pandas as pd"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Beginner",
+    "source": "doc/source/user_guide/10min.rst"
+  },
+  "streamlit/streamlit": {
+    "sha": "4cb44c5edf18b3e64a3c20e1fe621522ff203c26",
+    "release": {
+      "name": "streamlit",
+      "version": "1.69.0",
+      "runtime": ">=3.11",
+      "dependencies": [
+        "altair!=5.4.0,!=5.4.1,<7,>=5.0.0",
+        "click<9,>=7.0",
+        "numpy<3,>=1.25.0",
+        "packaging>=20",
+        "pandas<4,>=1.5.3"
+      ],
+      "tagged": true
+    },
+    "summary": "Turn an analysis script into an interactive dashboard.",
+    "assessment": "A single filter and summary table make reruns easy to inspect.",
+    "flow": ["Widget", "Python script", "Browser view"],
+    "configuration": "Save the linked example as streamlit_app.py in a project folder. Review its data sources, use sample data and run from that folder. Keep the development session local.",
+    "expect": "Open the address printed by Streamlit and change a widget. Check that the displayed result follows the selection.",
+    "fix": "If a widget resets, check how state is initialized on each script run. For file errors, verify the working directory.",
+    "steps": [
+      [
+        "In the project terminal, try the documented command after reviewing the setup notes.",
+        "streamlit run streamlit_app.py"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "coqui-ai/TTS": {
+    "sha": "fa28f99f1508b5b5366539b2149963edcb80ba62",
+    "release": {
+      "name": "TTS",
+      "version": "0.22.0",
+      "runtime": ">=3.9.0, <3.12",
+      "dependencies": [
+        "cython >=0.29.30",
+        "scipy >=1.11.2",
+        "torch >=2.1",
+        "torchaudio",
+        "soundfile >=0.12.0"
+      ],
+      "tagged": true
+    },
+    "summary": "Explore speech synthesis using a short original sentence.",
+    "assessment": "Compare pronunciation across languages before generating long recordings.",
+    "flow": ["Text", "Speech model", "Audio"],
+    "configuration": "Choose a model whose language and usage terms fit the project. Check the matching vocoder and a writable output location in the CLI examples. Avoid personal voice samples.",
+    "expect": "The command should list model identifiers without synthesizing speech. Use one exact identifier in the model information example.",
+    "fix": "For a missing model, check the full identifier and local cache. For poor pronunciation, verify language selection first.",
+    "steps": [
+      [
+        "In the project terminal, try the documented command after reviewing the setup notes.",
+        "tts --list_models"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "gradio-app/gradio": {
+    "sha": "9482133f6e64dfa87af9af30e16c01a877c60395",
+    "release": {
+      "name": "gradio",
+      "version": "6.34.0",
+      "runtime": ">=3.10",
+      "dependencies": [
+        "anyio<5.0,>=3.0",
+        "audioop-lts<=0.2.2; python_version >= \"3.13\"",
+        "brotli>=1.2.1",
+        "fastapi<1.0,>=0.115.2",
+        "gradio-client==2.7.2"
+      ],
+      "tagged": false
+    },
+    "summary": "Wrap a Python function in a form for quick local feedback.",
+    "assessment": "A greeting function isolates interface behavior from model inference.",
+    "flow": ["Input widget", "Python callback", "Output widget"],
+    "configuration": "Follow the Interface example with a textbox on each side. Match the function parameters to the input order and keep public sharing disabled.",
+    "expect": "Entering a name should produce a greeting after submission in the local demo.",
+    "fix": "If submission fails, call the function separately with the same value and compare its return type with the output component.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the python callback example.",
+        "import gradio as gr"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "deepspeedai/DeepSpeed": {
+    "sha": "9c9d227f7e301cfc26c3dfd12979e2f1f8116fc0",
+    "release": {
+      "name": "deepspeed",
+      "version": "0.20.4",
+      "runtime": "",
+      "dependencies": ["einops", "hjson", "msgpack", "ninja", "numpy"],
+      "tagged": true
+    },
+    "summary": "Assess whether an existing PyTorch environment can use DeepSpeed before changing a training loop.",
+    "assessment": "Record a baseline with a single device.",
+    "flow": ["Training loop", "Runtime extensions", "Device execution"],
+    "configuration": "Check the project’s PyTorch and compiler prerequisites before installation. Run the environment report on the intended machine before selecting any optional operators.",
+    "expect": "Inspect the compatibility and installation results for the specific operators your recipe uses.",
+    "fix": "If an extension fails to build, compare the compiler and accelerator toolkit versions against the installed PyTorch build.",
+    "steps": [
+      [
+        "In the project terminal, try the documented command after reviewing the setup notes.",
+        "ds_report"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "psf/black": {
+    "sha": "d90b523343f036139c25bec90a5f3cc13945b33f",
+    "release": {
+      "name": "black",
+      "version": "26.12.0",
+      "runtime": ">=3.11",
+      "dependencies": [
+        "click>=8.0.0",
+        "mypy-extensions>=0.4.3",
+        "packaging>=22.0",
+        "pathspec>=1.0.0",
+        "platformdirs>=2"
+      ],
+      "tagged": true
+    },
+    "summary": "Standardize Python formatting in a team repository.",
+    "assessment": "Try one disposable file and review the diff before changing a whole directory.",
+    "flow": ["Source file", "Formatter", "Rewritten source"],
+    "configuration": "Replace the brace placeholder with a copy of a Python file. The command edits files in place. Check project formatting options before applying it to shared code.",
+    "expect": "Review the changed lines. Repeating with the same settings should leave the formatted file unchanged.",
+    "fix": "For parse failures, check syntax and target Python version. If editor output differs, compare formatter versions.",
+    "steps": [
+      [
+        "In the project terminal, try the documented command after reviewing the setup notes.",
+        "python -m black {source_file_or_directory}"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Beginner"
+  },
+  "datalab-to/marker": {
+    "sha": "32c374bfa01fb74e7ded42fa09f80f1a3e7f8a29",
+    "release": {
+      "name": "marker-pdf",
+      "version": "2.2.1",
+      "runtime": "<4,>=3.10",
+      "dependencies": [
+        "anthropic<1,>=0.69.0",
+        "click<9,>=8.2.0",
+        "filetype<2,>=1.2.0",
+        "ftfy<7,>=6.1.1",
+        "google-genai<3,>=1.40.0"
+      ],
+      "tagged": true
+    },
+    "summary": "Evaluate document conversion on one non-sensitive page with a heading and table.",
+    "assessment": "Compare reading order before indexing larger documents.",
+    "flow": ["PDF pages", "Layout analysis", "Structured text"],
+    "configuration": "Follow the PDF converter example with the model dictionary and a local input path. Plan storage for model downloads and leave external language-model processing off.",
+    "expect": "Check converted text against the source page, especially columns, captions and table cells.",
+    "fix": "If text is duplicated or absent, inspect the PDF’s text layer and compare with a clean single-column sample.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the layout analysis example.",
+        "from marker.converters.pdf import PdfConverter"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "google/langextract": {
+    "sha": "004ce2197b72d068fda8eafe94da3b10a32181fd",
+    "release": {
+      "name": "langextract",
+      "version": "1.7.3",
+      "runtime": ">=3.10",
+      "dependencies": [
+        "absl-py>=1.0.0",
+        "aiohttp>=3.8.0",
+        "async_timeout>=4.0.0",
+        "exceptiongroup>=1.1.0",
+        "google-genai>=1.39.0"
+      ],
+      "tagged": true
+    },
+    "summary": "Extract named fields from prose while preserving the passages that support them.",
+    "assessment": "Start with a short paragraph whose answers you know.",
+    "flow": ["Source text", "Extraction examples", "Grounded spans"],
+    "configuration": "Prepare a prompt and labeled examples with exact excerpts. Select the documented local model path if available. Hosted examples require separate credentials and authorization.",
+    "expect": "Compare each extracted value and its highlighted span with the original paragraph.",
+    "fix": "If spans fail to align, check punctuation and whitespace in the examples and avoid paraphrasing the desired values.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the extraction examples example.",
+        "import langextract as lx"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "Textualize/textual": {
+    "sha": "1d99508b928a771b51e1a527319c6b87dcff9e05",
+    "release": {
+      "name": "textual",
+      "version": "8.2.8",
+      "runtime": "<4.0,>=3.9",
+      "dependencies": [
+        "markdown-it-py[linkify]>=2.1.0",
+        "mdit-py-plugins",
+        "platformdirs<5,>=3.6.0",
+        "pygments<3.0.0,>=2.19.2",
+        "rich>=14.2.0"
+      ],
+      "tagged": true
+    },
+    "summary": "Prototype a keyboard-driven terminal application.",
+    "assessment": "Check navigation in a small terminal before adding panes or custom shortcuts.",
+    "flow": ["Key event", "Widget state", "Terminal view"],
+    "configuration": "Open the built-in demonstration locally. Then recreate the clock example using a Digits widget and periodic updates. Test resizing with the clock visible.",
+    "expect": "The demonstration should respond to input. In the clock example the displayed time should advance.",
+    "fix": "If the clock stays fixed, inspect the update callback and timer registration. Check terminal capabilities for rendering problems.",
+    "steps": [
+      [
+        "In the project terminal, try the documented command after reviewing the setup notes.",
+        "python -m textual"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Beginner"
+  },
+  "agentscope-ai/agentscope": {
+    "sha": "2a736ad65c8be91f59717bb6093af0d8f7633a98",
+    "release": {
+      "name": "agentscope",
+      "version": "2.0.13",
+      "runtime": ">=3.11",
+      "dependencies": [
+        "aioitertools",
+        "anthropic",
+        "certifi>=2026.10.19",
+        "dashscope>=1.20.0",
+        "docstring_parser"
+      ],
+      "tagged": true
+    },
+    "summary": "Study how a conversational agent handles a small exchange before granting it tools.",
+    "assessment": "Compare two turns with a known input.",
+    "flow": ["Message", "Agent", "Response"],
+    "configuration": "Inspect the agent example and its model configuration. Keep shell, filesystem and network tools disabled. Stop at import unless a model is explicitly configured and approved.",
+    "expect": "The class should be available without executing a task. For a configured model, check whether a second turn retains context.",
+    "fix": "For missing context, check session reuse and message history before changing the model.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the agent example.",
+        "from agentscope.agent import Agent"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "explosion/spaCy": {
+    "sha": "cb8edd4394654eaa430ad217d5a6beed189e34cd",
+    "release": {
+      "name": "spacy",
+      "version": "3.8.21",
+      "runtime": "<3.16,>=3.10",
+      "dependencies": [
+        "spacy-legacy<3.1.0,>=3.0.11",
+        "spacy-loggers<2.0.0,>=1.0.0",
+        "murmurhash<1.1.0,>=0.28.0",
+        "cymem<2.1.0,>=2.0.2",
+        "preshed!=3.0.14,<3.1.0,>=3.0.2"
+      ],
+      "tagged": false
+    },
+    "summary": "Split sentences into tokens and inspect annotations.",
+    "assessment": "Test an abbreviation and a hyphenated name to see how token boundaries affect later rules.",
+    "flow": ["Text", "Language pipeline", "Tokens"],
+    "configuration": "Pick the correct language. The README shows how to install the English pipeline separately and validate model compatibility. Review that download before loading it.",
+    "expect": "Inspect token text in order, then check whether the chosen pipeline supplies the annotations you need.",
+    "fix": "If a model cannot be loaded, verify it was installed in the active environment and matches the spaCy release.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the language pipeline example.",
+        "import spacy"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "JaidedAI/EasyOCR": {
+    "sha": "c4f3cd7225efd4f85451bd8b4a7646ae9a092420",
+    "release": {
+      "name": "easyocr",
+      "version": "1.7.2",
+      "runtime": "",
+      "dependencies": [
+        "torch",
+        "torchvision>=0.5",
+        "opencv-python-headless",
+        "scipy",
+        "numpy"
+      ],
+      "tagged": true
+    },
+    "summary": "Read a small photographed sign and compare recognition against a manual transcript.",
+    "assessment": "Keep private documents out of the first experiment.",
+    "flow": ["Image", "Language reader", "Detected text"],
+    "configuration": "Follow the Reader example with compatible language codes. Review model downloads first and choose the CPU option when appropriate. Start with one high-contrast crop.",
+    "expect": "Look for text regions, recognized strings and confidence values. Compare each region with the original sign.",
+    "fix": "If a script is missing, verify language combinations before increasing image resolution or changing contrast.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the language reader example.",
+        "import easyocr"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "mlflow/mlflow": {
+    "sha": "07ebabf4878426771cb360ca7febdf2b6ad497a3",
+    "release": {
+      "name": "mlflow",
+      "version": "3.19.0",
+      "runtime": ">=3.11",
+      "dependencies": [
+        "mlflow-skinny==3.19.0",
+        "mlflow-tracing==3.19.0",
+        "Flask-CORS<7",
+        "Flask<4",
+        "aiohttp<4,>=3.7.0"
+      ],
+      "tagged": true
+    },
+    "summary": "Compare two training runs with one changed parameter.",
+    "assessment": "Keeping the dataset fixed makes differences in the logged metric easier to interpret.",
+    "flow": ["Experiment", "Tracked run", "Metrics"],
+    "configuration": "Decide where tracking data and artifacts may be written before logging. Use a disposable local experiment and exclude credentials, private prompts and production traces.",
+    "expect": "Check that two distinct runs share an experiment and expose the metric under the same name.",
+    "fix": "If runs appear missing, compare the tracking destination and experiment selected by the writer and viewer.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the tracked run example.",
+        "import mlflow"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "lucidrains/vit-pytorch": {
+    "sha": "27d491b722c2189dd96a60ddb34280425fbfd975",
+    "release": {
+      "name": "vit-pytorch",
+      "version": "1.27.5",
+      "runtime": ">=3.8",
+      "dependencies": ["einops>=0.8.2", "torch>=2.5", "torchvision"],
+      "tagged": false
+    },
+    "summary": "Explore how patch size affects a vision transformer.",
+    "assessment": "Use synthetic images to check shapes without collecting a training dataset.",
+    "flow": ["Image patches", "Transformer", "Class scores"],
+    "configuration": "Adapt the ViT example with an image side divisible by the patch side. Keep channel count, class count and batch size explicit.",
+    "expect": "A forward pass should produce a row of class scores for each input image.",
+    "fix": "For a reshape error, check spatial divisibility and whether channels precede height and width.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the transformer example.",
+        "from vit_pytorch import ViT"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "modelcontextprotocol/python-sdk": {
+    "sha": "8472c8a24364fe3015cae5948de5f58904edd708",
+    "release": {
+      "name": "mcp",
+      "version": "2.4.1",
+      "runtime": ">=3.11",
+      "dependencies": [
+        "anyio>=4.10; python_version >= \"3.14\"",
+        "anyio>=4.9; python_version < \"3.14\"",
+        "httpx2>=2.10.0",
+        "jsonschema>=4.20.0",
+        "mcp-types==2.4.1"
+      ],
+      "tagged": true,
+      "extra": "cli"
+    },
+    "summary": "Expose a small deterministic function to an MCP client.",
+    "assessment": "An addition tool makes argument mapping and return values easy to verify.",
+    "flow": ["Client request", "Registered tool", "Typed result"],
+    "configuration": "Recreate the local server example with only the addition tool. Use the CLI extra for the documented development inspector. Avoid exposing a network transport during setup.",
+    "expect": "In the inspector, confirm the tool lists two numbers and returns their sum for a known pair.",
+    "fix": "If discovery is empty, check that the client starts the intended file and the tool is registered on the served instance.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the registered tool example.",
+        "from mcp.server import MCPServer"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "marimo-team/marimo": {
+    "sha": "9fcf34d611ce4dcd3bac728fdef514499f0e1fe0",
+    "release": {
+      "name": "marimo",
+      "version": "0.26.1",
+      "runtime": ">=3.11",
+      "dependencies": [
+        "click<9,>=8.0; sys_platform != \"emscripten\"",
+        "jedi<0.21.0,>=0.18.0",
+        "markdown<4,>=3.6",
+        "pymdown-extensions<12,>=10.21.2",
+        "pygments<3,>=2.19"
+      ],
+      "tagged": true
+    },
+    "summary": "Explore a reactive notebook where changes propagate between cells.",
+    "assessment": "Compare the effect of editing an upstream value with rerunning an isolated calculation.",
+    "flow": ["Cell definitions", "Dependency graph", "Reactive output"],
+    "configuration": "Launch the introductory tutorial in a writable local workspace. Use two dependent cells and keep each variable definition in one place. Open only trusted notebooks.",
+    "expect": "The tutorial should open locally. Changing the first value should refresh its dependent output.",
+    "fix": "If a cell stays blocked, inspect the dependency graph for duplicate definitions or circular references.",
+    "steps": [
+      [
+        "In the project terminal, try the documented command after reviewing the setup notes.",
+        "marimo tutorial intro"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Beginner"
+  },
+  "huggingface/datasets": {
+    "sha": "e45c5b38100d0a39f7d29e31431075051b97485b",
+    "release": {
+      "name": "datasets",
+      "version": "5.2.0",
+      "runtime": ">=3.10.0",
+      "dependencies": [
+        "filelock",
+        "numpy>=1.17",
+        "pyarrow>=24.0.0",
+        "dill<0.4.2,>=0.3.0",
+        "pandas"
+      ],
+      "tagged": true
+    },
+    "summary": "Prepare a small labeled dataset before adding remote sources.",
+    "assessment": "Begin with a few in-memory examples to check schema and row order.",
+    "flow": ["Column values", "Dataset", "Transformed rows"],
+    "configuration": "Use the local construction example and give each column the same number of entries. Keep an ID column when testing a transformation.",
+    "expect": "Inspect the resulting features and row count, then compare the first ID before and after mapping.",
+    "fix": "If construction fails, check column lengths and mixed types. For a row mismatch, inspect filters and splits.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the dataset example.",
+        "from datasets import Dataset"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "onnx/onnx": {
+    "sha": "1cdc48478a72bc507b0a1efce4188383ce28b22e",
+    "release": {
+      "name": "onnx",
+      "version": "1.24.0",
+      "runtime": ">=3.11",
+      "dependencies": ["numpy>=1.26", "protobuf>=6.31.1", "ml_dtypes>=0.5.4"],
+      "tagged": true
+    },
+    "summary": "Inspect a portable model graph before choosing an inference runtime.",
+    "assessment": "Compare its declared inputs with the preprocessing code.",
+    "flow": ["Model file", "Graph", "Validation"],
+    "configuration": "Follow the Python API overview with a trusted small model. Keep any external tensor files beside the graph and run the checker before conversion.",
+    "expect": "Inspect graph inputs and outputs and confirm the checker accepts the model. Validation alone does not establish prediction accuracy.",
+    "fix": "For missing external data, verify paths relative to the model file. Check operator-set support separately.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the graph example.",
+        "import onnx"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate",
+    "source": "docs/PythonAPIOverview.md"
+  },
+  "fastapi/typer": {
+    "sha": "301cc98fec57a3a35b22eab93ae15d52b976791b",
+    "release": {
+      "name": "typer",
+      "version": "0.29.5",
+      "runtime": ">=3.11",
+      "dependencies": [
+        "pydantic>=2.5.3",
+        "shellingham>=1.3.0",
+        "rich>=13.8.0",
+        "annotated-doc>=0.0.2",
+        "colorama; platform_system == \"Windows\""
+      ],
+      "tagged": true
+    },
+    "summary": "Turn a Python function into a command-line tool with discoverable arguments.",
+    "assessment": "Start with a greeting and add one optional value.",
+    "flow": ["Typed function", "CLI parser", "Terminal result"],
+    "configuration": "Copy the first application example into a new script. Use annotations and defaults to distinguish required input from optional switches. Run its help example first.",
+    "expect": "Compare generated help with the function signature, then check the greeting with a sample name.",
+    "fix": "If an option is rejected, inspect its spelling in help and check whether the parameter is positional.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the cli parser example.",
+        "import typer"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Beginner"
+  },
+  "camel-ai/camel": {
+    "sha": "deb286f36702ab15a2cb890c6e223a79e4ce4284",
+    "release": {
+      "name": "camel-ai",
+      "version": "0.2.90",
+      "runtime": "<3.15,>=3.10",
+      "dependencies": [
+        "astor>=0.8.1",
+        "colorama<0.5,>=0.4.6",
+        "docstring-parser<0.18,>=0.17.0",
+        "google-search-results>=2.4.2",
+        "httpx<1.0.0dev,>=0.28.0"
+      ],
+      "tagged": true
+    },
+    "summary": "Prototype a role-based conversation before adding a multi-agent workflow.",
+    "assessment": "A single question makes it easier to trace the source of an answer.",
+    "flow": ["Role prompt", "Chat agent", "Reply"],
+    "configuration": "Review the model factory settings in the example. Avoid search tools and hosted calls until a model and data policy are approved. Use synthetic prompts only.",
+    "expect": "The class should import without initiating a conversation. With a configured backend, inspect the first reply before adding another role.",
+    "fix": "If the first request fails, check the selected model platform and credentials without printing secrets.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the chat agent example.",
+        "from camel.agents import ChatAgent"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "kivy/kivy": {
+    "sha": "ec09ee880c666e70de42501f36dbc43e349e3712",
+    "release": {
+      "name": "Kivy",
+      "version": "2.3.2",
+      "runtime": ">=3.8",
+      "dependencies": [
+        "Kivy-Garden>=0.1.4",
+        "docutils",
+        "pygments",
+        "requests",
+        "filetype"
+      ],
+      "tagged": true
+    },
+    "summary": "Prototype a graphical interface that responds to touch or pointer input.",
+    "assessment": "Begin with an empty widget before working on game logic.",
+    "flow": ["Input event", "Widget tree", "Display"],
+    "configuration": "Use a graphical desktop session. Follow the first widget skeleton and have the application build one root widget before adding event handlers.",
+    "expect": "The skeleton should open a window. A blank widget is expected until you add drawing or child controls.",
+    "fix": "If the window closes immediately, check the application run call and the graphics provider messages in the terminal.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the widget tree example.",
+        "from kivy.app import App"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate",
+    "source": "examples/guide/firstwidget/1_skeleton.py"
+  },
+  "flet-dev/flet": {
+    "sha": "3bd87665dfe103ebcaceb88fa8b6d460e516a492",
+    "release": {
+      "name": "flet",
+      "version": "1.1.4",
+      "runtime": ">=3.10",
+      "dependencies": [
+        "oauthlib>=3.2.2; platform_system != \"Emscripten\"",
+        "httpx>=0.28.1; platform_system != \"Emscripten\"",
+        "repath>=0.9.0",
+        "msgpack>=1.1.0",
+        "typing-extensions; python_version < \"3.11\""
+      ],
+      "tagged": true
+    },
+    "summary": "Build a small interface in Python with a button and a counter.",
+    "assessment": "Use it to compare local state changes with what the user actually sees.",
+    "flow": ["Page", "Control event", "Updated view"],
+    "configuration": "Copy the page function from the README, add the controls inside it and keep the final run call after the definition. Choose a supported local display environment.",
+    "expect": "A page should appear and the button should change the displayed value once per click.",
+    "fix": "If the value changes only in memory, check the handler binding and how the example updates the page.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the control event example.",
+        "import flet as ft"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "lukas-blecher/LaTeX-OCR": {
+    "sha": "5c1ac929bd19a7ecf86d5fb8d94771c8969fcb80",
+    "release": {
+      "name": "pix2tex",
+      "version": "0.1.4",
+      "runtime": "",
+      "dependencies": [
+        "tqdm>=4.47.0",
+        "munch>=2.5.0",
+        "torch>=1.7.1",
+        "opencv-python-headless>=4.1.1.26",
+        "requests>=2.22.0"
+      ],
+      "tagged": false
+    },
+    "summary": "Transcribe a typeset equation from an image.",
+    "assessment": "Use a simple fraction with a superscript to check grouping and symbol placement.",
+    "flow": ["Equation image", "Recognition", "LaTeX expression"],
+    "configuration": "Review the PyTorch prerequisite and model downloads. Crop to one expression, load it with Pillow and follow the Python example. Treat generated markup as untrusted text.",
+    "expect": "Compare the expression with the image, paying close attention to braces, subscripts and minus signs.",
+    "fix": "For merged symbols, remove surrounding text and try a sharper crop before adjusting the model.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the recognition example.",
+        "from pix2tex.cli import LatexOCR"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "zauberzeug/nicegui": {
+    "sha": "68f79ee3fcd5f357e55501d97b589bc6f2d73c4f",
+    "release": {
+      "name": "nicegui",
+      "version": "4.2.0",
+      "runtime": "<4,>=3.11",
+      "dependencies": [
+        "Pygments<3.0.0,>=2.20.0",
+        "aiofiles>=23.1.0",
+        "aiohttp>=3.14.4",
+        "anyio>=4.14.2",
+        "docutils>=0.19.0"
+      ],
+      "tagged": true
+    },
+    "summary": "Create a compact control panel for a local Python script.",
+    "assessment": "Try a single button with a visible acknowledgement before connecting any real operations.",
+    "flow": ["Browser event", "Python handler", "UI update"],
+    "configuration": "Define the controls before the README’s run call. Use a private development environment and check the listening address before allowing network access.",
+    "expect": "The page should show the controls and clicking the example button should produce feedback.",
+    "fix": "If clicks stall the interface, replace the handler with a simple notification and isolate any blocking work.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the python handler example.",
+        "from nicegui import ui"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "scipy/scipy": {
+    "sha": "e4e854eaa8f18d807cd3496028e257e36caa93cc",
+    "release": {
+      "name": "scipy",
+      "version": "1.18.1",
+      "runtime": ">=3.12",
+      "dependencies": ["numpy<2.8,>=2.0.0"],
+      "tagged": true
+    },
+    "summary": "Estimate a definite integral and examine the uncertainty reported by the algorithm.",
+    "assessment": "Pick a function with a known antiderivative for comparison.",
+    "flow": ["Function", "Numerical quadrature", "Estimate and error"],
+    "configuration": "Use the integration tutorial’s scalar example. Supply a callable and explicit bounds. Record both elements of the returned pair before changing tolerances.",
+    "expect": "Compare the computed integral with the analytic answer and inspect the reported absolute error estimate.",
+    "fix": "For warnings or unstable values, check endpoint singularities and split the integration range around known discontinuities.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the numerical quadrature example.",
+        "from scipy.integrate import quad"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate",
+    "source": "doc/source/tutorial/integrate.rst"
+  },
+  "optuna/optuna": {
+    "sha": "b4450efc8239f1d180c023c9cee92cf675932bee",
+    "release": {
+      "name": "optuna",
+      "version": "5.1.0",
+      "runtime": ">=3.10",
+      "dependencies": [
+        "alembic>=1.5.0",
+        "colorlog",
+        "numpy",
+        "packaging>=20.0",
+        "sqlalchemy>=1.4.2"
+      ],
+      "tagged": false
+    },
+    "summary": "Search a small parameter range without building a full training pipeline.",
+    "assessment": "A quadratic function makes it easy to spot a mistaken optimization direction.",
+    "flow": ["Trial parameters", "Objective", "Study result"],
+    "configuration": "Use the introductory objective and start with a short trial budget. Decide whether a lower or higher score is desirable before creating a study.",
+    "expect": "Inspect completed trials and compare the best score with the known optimum. A short search can miss the exact answer.",
+    "fix": "If the best result moves away from the optimum, check the objective sign and the study direction.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the objective example.",
+        "import optuna"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate",
+    "source": "tutorial/10_key_features/001_first.py"
+  },
+  "nltk/nltk": {
+    "sha": "5c41fc04a45e95577a83f3914acda211a994be00",
+    "release": {
+      "name": "nltk",
+      "version": "3.10.4",
+      "runtime": ">=3.10",
+      "dependencies": [
+        "defusedxml",
+        "click",
+        "joblib",
+        "regex>=2021.8.3",
+        "tqdm"
+      ],
+      "tagged": true
+    },
+    "summary": "Examine token boundaries without starting with a large corpus.",
+    "assessment": "Use contractions and decimal numbers to see how punctuation affects word counts.",
+    "flow": ["Sentence", "Word and punctuation rules", "Tokens"],
+    "configuration": "Use the tokenizer module’s word-punctuation example in an interactive session. Keep the original string and compare with its whitespace-only split.",
+    "expect": "Inspect punctuation as separate tokens and check how the decimal separator is treated.",
+    "fix": "If a different tokenizer requests a corpus resource, confirm the selected function before downloading additional data.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the word and punctuation rules example.",
+        "from nltk.tokenize import wordpunct_tokenize"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Beginner",
+    "source": "nltk/tokenize/__init__.py"
+  },
+  "aleju/imgaug": {
+    "sha": "14b85e2209de0107c250e4d9dd6507dec1eae826",
+    "release": {
+      "name": "imgaug",
+      "version": "0.4.0",
+      "runtime": "",
+      "dependencies": [
+        "six",
+        "numpy (>=1.15)",
+        "scipy",
+        "Pillow",
+        "matplotlib"
+      ],
+      "tagged": true
+    },
+    "summary": "Test how changes in orientation and brightness affect a training sample.",
+    "assessment": "Include a labeled point so alignment mistakes are visible.",
+    "flow": ["Image batch", "Random transforms", "Augmented batch"],
+    "configuration": "Use the small augmentation sequence from the README with copies of your images. Keep matching annotations in the same transformation and check library compatibility in this older release.",
+    "expect": "Compare input and output dimensions and confirm that labels still refer to the right image regions.",
+    "fix": "For import errors, check the installed NumPy version against the release era. For shifted labels, check that both paths share the sampled transform.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the random transforms example.",
+        "import imgaug.augmenters as iaa"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "gunthercox/ChatterBot": {
+    "sha": "d79d9ebb155e9827fbf974e1204c3fbef886b55f",
+    "release": {
+      "name": "ChatterBot",
+      "version": "1.2.19",
+      "runtime": "<3.15,>=3.10",
+      "dependencies": [
+        "mathparse<0.3,>=0.2",
+        "python-dateutil<2.10,>=2.9",
+        "sqlalchemy<2.1,>=2.0",
+        "spacy<3.9,>=3.8",
+        "tqdm"
+      ],
+      "tagged": true
+    },
+    "summary": "Experiment with a conversation system built around stored example exchanges.",
+    "assessment": "Use a tiny synthetic corpus with a greeting and a known answer.",
+    "flow": ["Training pairs", "Statement matching", "Reply"],
+    "configuration": "Choose a disposable writable storage location. Follow the trainer example and check corpus availability. Avoid private conversations because statements may be retained.",
+    "expect": "After training, compare the greeting response with an unrelated question to see where the matcher struggles.",
+    "fix": "If every response is unfamiliar, confirm training and inference use the same storage and language corpus.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the statement matching example.",
+        "from chatterbot import ChatBot"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "DLR-RM/stable-baselines3": {
+    "sha": "0cdcd200deef06b9ad0af72f6ddfb07c06c6df39",
+    "release": {
+      "name": "stable-baselines3",
+      "version": "2.9.2",
+      "runtime": ">=3.10",
+      "dependencies": [
+        "gymnasium<2.0,>=0.29.1",
+        "numpy<3.0,>=1.20",
+        "torch<3.0,>=2.8",
+        "cloudpickle"
+      ],
+      "tagged": true
+    },
+    "summary": "Learn reinforcement learning through a simulated control task.",
+    "assessment": "Observe the initial policy before comparing it with a short training run.",
+    "flow": ["Environment", "Policy update", "Action"],
+    "configuration": "Use the Gymnasium environment in the example and a matching policy type. Bound the training steps, keep rendering optional and reset the simulation between episodes.",
+    "expect": "Inspect the predicted action and confirm the environment accepts it. Compare episode rewards across several resets.",
+    "fix": "For shape errors, compare the observation and action spaces with the chosen policy and check vectorized batch dimensions.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the policy update example.",
+        "from stable_baselines3 import PPO"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "Lightning-AI/litgpt": {
+    "sha": "26857050fe3ff627cd714fe92f5838f51a3d5efa",
+    "release": {
+      "name": "litgpt",
+      "version": "0.5.13",
+      "runtime": ">=3.10",
+      "dependencies": [
+        "huggingface-hub<1.4,>=0.30",
+        "jsonargparse[signatures]<=4.41,>=4.37; python_version >= \"3.10\"",
+        "lightning>=2.6.1",
+        "psutil==7.2.2",
+        "safetensors>=0.4.3"
+      ],
+      "tagged": true
+    },
+    "summary": "Evaluate a local language model on a short completion task.",
+    "assessment": "Keep a fixed prompt so changes in sampling are visible.",
+    "flow": ["Prompt", "Local checkpoint", "Generated tokens"],
+    "configuration": "Review checkpoint terms and storage before choosing a small supported model. Follow the Python loading example only after verifying the selected device has enough memory.",
+    "expect": "With weights available, check whether the returned text continues the input and respects the generation limit.",
+    "fix": "If loading stops before generation, check checkpoint completeness and device capacity before changing sampling parameters.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the local checkpoint example.",
+        "from litgpt import LLM"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "dbcli/pgcli": {
+    "sha": "101e523eb2987ada87231c4533f0ab701c4c3124",
+    "release": {
+      "name": "pgcli",
+      "version": "4.7.1",
+      "runtime": ">=3.10",
+      "dependencies": [
+        "pgspecial>=2.0.0",
+        "click!=8.1.8,!=8.2.*,!=8.3.0,<9,>=4.1",
+        "Pygments>=2.0",
+        "prompt_toolkit<4.0.0,>=2.0.6",
+        "psycopg>=3.0.14; sys_platform != \"win32\""
+      ],
+      "tagged": true
+    },
+    "summary": "Explore a PostgreSQL schema with interactive completion.",
+    "assessment": "A small read-only database is enough to practice table and column discovery.",
+    "flow": ["SQL input", "PostgreSQL session", "Result rows"],
+    "configuration": "Start a local PostgreSQL instance separately. Replace local_database with an authorized test database name. Use a restricted role and keep passwords out of command history.",
+    "expect": "A database prompt should appear. Try a read-only query against a known small table and compare suggested column names.",
+    "fix": "For a refused connection, check the server and socket first. For missing tables, check the selected database, schema and role.",
+    "steps": [
+      [
+        "In the project terminal, try the documented command after reviewing the setup notes.",
+        "pgcli local_database"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "jacobgil/pytorch-grad-cam": {
+    "sha": "1be7f1c9622aae430c970921377eea569b159100",
+    "release": {
+      "name": "grad-cam",
+      "version": "1.5.7",
+      "runtime": ">=3.8",
+      "dependencies": [
+        "numpy",
+        "Pillow",
+        "torch>=1.7.1",
+        "torchvision>=0.13",
+        "ttach"
+      ],
+      "tagged": false
+    },
+    "summary": "Inspect which image regions influence a classifier score.",
+    "assessment": "Compare two target classes on the same image before drawing conclusions.",
+    "flow": ["Image and class", "Target layer", "Activation map"],
+    "configuration": "Follow the GradCAM example with a trusted classifier in evaluation mode. Match preprocessing to the weights and choose a layer retaining spatial information.",
+    "expect": "Inspect the heatmap overlay against the original image. Treat highlighted regions as diagnostic clues rather than causal proof.",
+    "fix": "A uniform map can result from a poor layer choice. Verify the class index and gradients for the selected layer.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the target layer example.",
+        "from pytorch_grad_cam.utils.model_targets import ClassifierOutputTarget"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "kornia/kornia": {
+    "sha": "0de67ad8f09aa3146ff2fcae57c5ff2970f774bd",
+    "release": {
+      "name": "kornia",
+      "version": "0.9.2",
+      "runtime": ">=3.11",
+      "dependencies": ["kornia-rs>=0.2.0", "numpy>=1.21", "torch>=2.5.1"],
+      "tagged": true
+    },
+    "summary": "Apply differentiable image transforms to batches of tensors.",
+    "assessment": "Compare geometric changes with brightness changes on a simple grid.",
+    "flow": ["Tensor batch", "Augmentation sequence", "Transformed tensors"],
+    "configuration": "Prepare a small batch with explicit channel order and value range. Configure the affine and brightness transforms from the example and keep inputs on the same device.",
+    "expect": "Check the batch shape and compare grid positions and intensity ranges after transformation.",
+    "fix": "If colors look wrong, inspect scaling and channel order. For device errors, compare tensor and module placement.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the augmentation sequence example.",
+        "from kornia.augmentation import AugmentationSequential, RandomAffine, RandomBrightness"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "nerfstudio-project/nerfstudio": {
+    "sha": "6b60855003011b2ca23c2fe3f8e2ca6314c69924",
+    "release": {
+      "name": "nerfstudio",
+      "version": "1.1.5",
+      "runtime": ">=3.8.0",
+      "dependencies": [
+        "appdirs>=1.4",
+        "av>=9.2.0",
+        "comet-ml>=3.33.8",
+        "cryptography>=38",
+        "tyro>=0.6.6"
+      ],
+      "tagged": true
+    },
+    "summary": "Explore reconstruction of a scene from several camera views.",
+    "assessment": "The poster sample helps separate software setup from problems in your own captures.",
+    "flow": ["Calibrated images", "Radiance field", "Rendered view"],
+    "configuration": "Review the CUDA, PyTorch and native extension instructions before installing. Only proceed with suitable local hardware and disk space. Download the sample first, then train from the same directory. Keep the viewer private.",
+    "expect": "Training should locate the poster capture and report progress. Compare a rendered view with a nearby source image.",
+    "fix": "If data is missing, check the relative path. For extension failures, compare toolkit and PyTorch builds before repeating training.",
+    "steps": [
+      [
+        "In the project terminal, download the poster sample.",
+        "ns-download-data nerfstudio --capture-name=poster"
+      ],
+      [
+        "In the project terminal, start local training.",
+        "ns-train nerfacto --data data/nerfstudio/poster"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "streamlink/streamlink": {
+    "sha": "a685512a746a99a429b2678e2718c1ee85ba9f6c",
+    "release": {
+      "name": "streamlink",
+      "version": "8.6.3",
+      "runtime": ">=3.10",
+      "dependencies": [
+        "certifi",
+        "exceptiongroup; python_version < \"3.11\"",
+        "isodate",
+        "lxml<8,>=5.0.0",
+        "pycountry"
+      ],
+      "tagged": true
+    },
+    "summary": "Watch an authorized live stream through a local player.",
+    "assessment": "Use a source you control to check the player independently of a browser.",
+    "flow": ["Stream address", "Quality selection", "Media player"],
+    "configuration": "Install a supported player and replace STREAMURL with a permitted public stream address. Avoid signed URLs and credentials. The best selector can consume substantial bandwidth.",
+    "expect": "The CLI should choose an available stream and open the player if the URL is supported.",
+    "fix": "If streams are detected but nothing plays, check the player executable. If none are detected, verify the site plugin and stream availability.",
+    "steps": [
+      [
+        "In the project terminal, try the documented command after reviewing the setup notes.",
+        "streamlink \"STREAMURL\" best"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "tadata-org/fastapi_mcp": {
+    "sha": "4cd0c0a884bcefa80ccb173e19345c3f545805bf",
+    "release": {
+      "name": "fastapi-mcp",
+      "version": "0.4.0",
+      "runtime": ">=3.10",
+      "dependencies": [
+        "fastapi>=0.100.0",
+        "httpx>=0.24.0",
+        "mcp>=1.12.0",
+        "pydantic-settings>=2.5.2",
+        "pydantic>=2.0.0"
+      ],
+      "tagged": true
+    },
+    "summary": "Offer selected API operations to an MCP client.",
+    "assessment": "Start with one read-only route returning a constant value so input mapping is easy to audit.",
+    "flow": ["FastAPI operation", "MCP mapping", "Tool call"],
+    "configuration": "Create a local FastAPI application and follow the mount example. Limit exposed operations, retain authorization checks and inspect the generated tool list before connecting clients.",
+    "expect": "Confirm the intended operation appears with the expected parameters and no administrative routes are exposed.",
+    "fix": "For a missing tool, check route registration order and operation identifiers before adjusting transport settings.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the mcp mapping example.",
+        "from fastapi_mcp import FastApiMCP"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "dbcli/mycli": {
+    "sha": "ef98fe4d8b1567c9a0b6aea56cd5affd949b5b8e",
+    "release": {
+      "name": "mycli",
+      "version": "2.34.0",
+      "runtime": ">=3.11",
+      "dependencies": [
+        "click~=8.5.0",
+        "clickdc~=0.1.1",
+        "cryptography~=51.0.1",
+        "Pygments~=2.21.0",
+        "prompt_toolkit~=3.0.53"
+      ],
+      "tagged": true
+    },
+    "summary": "Explore a MySQL-compatible test database with interactive completion.",
+    "assessment": "Use a read-only account while learning the schema.",
+    "flow": ["SQL prompt", "MySQL connection", "Result table"],
+    "configuration": "Inspect the available connection options first. Choose a local test server, database and restricted user. Use a password prompt and avoid embedding credentials in a shell command.",
+    "expect": "Help should list connection choices. After connecting, compare suggested table names with the schema you selected.",
+    "fix": "If completion is empty, check the current database and permissions. Distinguish login errors from an unavailable server.",
+    "steps": [
+      [
+        "In the project terminal, try the documented command after reviewing the setup notes.",
+        "mycli --help"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "cleanlab/cleanlab": {
+    "sha": "750625747de1b26d8530954f51f0530bd0b51d3c",
+    "release": {
+      "name": "cleanlab",
+      "version": "2.9.0",
+      "runtime": ">=3.10",
+      "dependencies": [
+        "numpy>=1.22",
+        "scikit-learn>=1.1",
+        "tqdm>=4.53.0",
+        "pandas>=1.4.0",
+        "termcolor>=2.4.0"
+      ],
+      "tagged": true
+    },
+    "summary": "Prioritize potentially mislabeled examples for human review.",
+    "assessment": "Seed a small dataset with a known label swap and check its ranking.",
+    "flow": [
+      "Labels and features",
+      "Out-of-sample scores",
+      "Review candidates"
+    ],
+    "configuration": "Use the classification example with a compatible estimator. Keep class encodings consistent and enough samples per class for the selected validation folds.",
+    "expect": "Inspect flagged rows alongside their original labels. A low confidence score is a reason to investigate, not permission to delete data.",
+    "fix": "If fitting fails on a rare class, compare its count with the fold count and inspect the split strategy.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the out-of-sample scores example.",
+        "from cleanlab.classification import CleanLearning"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate",
+    "source": "cleanlab/classification.py"
+  },
+  "ludwig-ai/ludwig": {
+    "sha": "2967960883f948dad96dc249f1e952c0ea36c42b",
+    "release": {
+      "name": "ludwig",
+      "version": "0.18.3",
+      "runtime": ">=3.12",
+      "dependencies": [
+        "absl-py",
+        "bitsandbytes>=0.44.0",
+        "dataclasses-json",
+        "datasets",
+        "filelock"
+      ],
+      "tagged": true
+    },
+    "summary": "Describe a training experiment through configuration.",
+    "assessment": "Begin with one target so a schema error is easy to distinguish from a modeling problem.",
+    "flow": ["Feature config", "Model training", "Evaluation"],
+    "configuration": "Read the linked MNIST example before running any code. Match input and output feature names to the data and choose a fresh output folder. Avoid executing file cleanup from sample scripts.",
+    "expect": "Compare evaluation results with a simple baseline and inspect predictions on a handful of held-out examples.",
+    "fix": "When training fails at preprocessing, inspect missing columns, feature types and label encoding before modifying the model.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the model training example.",
+        "from ludwig.api import LudwigModel"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate",
+    "source": "examples/mnist/simple_model_training.py"
+  },
+  "wandb/wandb": {
+    "sha": "b00f70ceaab6921b021c309c229053e09a244e8d",
+    "release": {
+      "name": "wandb",
+      "version": "0.32.0",
+      "runtime": ">=3.10",
+      "dependencies": [
+        "click>=8.2.0",
+        "cwevals==0.0.1b3",
+        "opentelemetry-api>=1.43.0",
+        "opentelemetry-exporter-otlp-proto-common>=1.43.0",
+        "opentelemetry-sdk>=1.43.0"
+      ],
+      "tagged": true
+    },
+    "summary": "Plan an experiment log with consistent metric names across runs.",
+    "assessment": "Separate configuration values from measurements that change each step.",
+    "flow": ["Run settings", "Logged metrics", "Experiment history"],
+    "configuration": "Inspect the initialization example without signing in. Decide whether any data may leave the machine and exclude private files, tokens and source snapshots. Stop before starting a hosted run.",
+    "expect": "The import should complete without submitting a training run. For an approved experiment, verify step order against local logs.",
+    "fix": "If charts seem incomplete, compare metric names, step numbering and run boundaries before retrying a sync.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the logged metrics example.",
+        "import wandb"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "lucidrains/DALLE2-pytorch": {
+    "sha": "dab2f7465092fa8d9aad171ded29182943e6c1ca",
+    "release": {
+      "name": "dalle2-pytorch",
+      "version": "1.15.6",
+      "runtime": "",
+      "dependencies": [
+        "accelerate",
+        "click",
+        "open-clip-torch <3.0.0,>=2.0.0",
+        "clip-anytorch >=2.5.2",
+        "coca-pytorch >=0.0.5"
+      ],
+      "tagged": true
+    },
+    "summary": "Study how image and text representations are aligned.",
+    "assessment": "Use small synthetic inputs to understand tensor dimensions before considering training.",
+    "flow": ["Image and caption", "Paired encoders", "Embeddings"],
+    "configuration": "Review the CLIP example and specify image resolution, vocabulary bounds and latent dimensions together. Use a small batch and avoid downloading unreviewed weights.",
+    "expect": "Compare the image and text embedding batch sizes and shared feature width. Untrained scores have no semantic interpretation.",
+    "fix": "For matrix shape failures, inspect the projection dimensions and sequence length before changing batch size.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the paired encoders example.",
+        "from dalle2_pytorch import CLIP"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "autogluon/autogluon": {
+    "sha": "b4476e368aa6ee5165bbb4cc653ed748a3d11d42",
+    "release": {
+      "name": "autogluon",
+      "version": "1.6.4",
+      "runtime": "<3.14,>=3.10",
+      "dependencies": [
+        "autogluon.core[all]==1.6.4",
+        "autogluon.features==1.6.4",
+        "autogluon.tabular[all]==1.6.4",
+        "autogluon.multimodal==1.6.4",
+        "autogluon.timeseries[all]==1.6.4"
+      ],
+      "tagged": true
+    },
+    "summary": "Compare tabular models on a small classification problem.",
+    "assessment": "Use a fixed held-out set to check whether the top-ranked model generalizes.",
+    "flow": ["Labeled table", "Candidate models", "Leaderboard"],
+    "configuration": "Use the tabular quickstart and name one label column. Remove identifiers that reveal the target. Set a short training budget and choose a new output directory.",
+    "expect": "Compare validation scores in the leaderboard, then evaluate separately on rows withheld from fitting.",
+    "fix": "If scores look implausibly high, inspect duplicates and target leakage before increasing the training budget.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the candidate models example.",
+        "from autogluon.tabular import TabularPredictor"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate",
+    "os": ["Linux", "macOS", "Windows"]
+  },
+  "lucidrains/denoising-diffusion-pytorch": {
+    "sha": "c8155b1dc622e3f1ef0d53dc6e5a570ca105bcec",
+    "release": {
+      "name": "denoising-diffusion-pytorch",
+      "version": "2.3.4",
+      "runtime": ">=3.8",
+      "dependencies": [
+        "accelerate",
+        "einops",
+        "ema-pytorch>=0.4.2",
+        "numpy",
+        "pillow"
+      ],
+      "tagged": false
+    },
+    "summary": "Trace a diffusion training step using synthetic images.",
+    "assessment": "Inspect tensor shapes and loss before attempting a long generation experiment.",
+    "flow": ["Training images", "Noise schedule", "Reverse sampling"],
+    "configuration": "Follow the basic U-Net example. Match the image size and channel count to the input tensor and choose a small batch for the first forward pass.",
+    "expect": "Check that the loss is finite and sampled tensors have the requested dimensions. Untrained samples should not be judged for quality.",
+    "fix": "If dimensions fail during downsampling, compare the input resolution with the number of network stages.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the noise schedule example.",
+        "from denoising_diffusion_pytorch import Unet, GaussianDiffusion"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "Netflix/metaflow": {
+    "sha": "76ad41d72a28b2caa4ed2fed80f5a8f9c1503bb7",
+    "release": {
+      "name": "metaflow",
+      "version": "2.19.41",
+      "runtime": "",
+      "dependencies": ["requests", "boto3"],
+      "tagged": true
+    },
+    "summary": "Split a short Python task into named stages so that data handoff is visible.",
+    "assessment": "Start with a greeting passed between two steps.",
+    "flow": ["Start step", "Stored artifacts", "End step"],
+    "configuration": "Read the linked hello-world flow and reproduce its start and end transitions in a local writable folder. Leave external compute and cloud storage unconfigured.",
+    "expect": "Follow the step order in local output and verify the final step can access the earlier artifact.",
+    "fix": "For a missing artifact, check whether the earlier step stored it on the flow instance and reached the intended transition.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the stored artifacts example.",
+        "from metaflow import FlowSpec, step"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate",
+    "source": "metaflow/tutorials/00-helloworld/helloworld.py"
+  },
+  "drivendataorg/cookiecutter-data-science": {
+    "sha": "0f6b163cdbe3918a2c65ab57ad9fefda93976d9e",
+    "release": {
+      "name": "cookiecutter-data-science",
+      "version": "2.3.0",
+      "runtime": ">=3.9",
+      "dependencies": ["click", "cookiecutter", "tomlkit"],
+      "tagged": true
+    },
+    "summary": "Create a consistent folder structure for a data science project.",
+    "assessment": "Compare the generated separation of raw inputs, code and reports with your team’s workflow.",
+    "flow": ["Template prompts", "Project layout", "Working directory"],
+    "configuration": "Review the template source before generation. Start in a fresh parent folder and choose a unique project name. Read every prompt before accepting dependencies or hooks.",
+    "expect": "Inspect the created project tree and confirm the generated names match the answers before adding data.",
+    "fix": "If generation stops, check network access to the template and whether a directory already uses the chosen name.",
+    "steps": [
+      [
+        "In the project terminal, try the documented command after reviewing the setup notes.",
+        "ccds"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "sktime/sktime": {
+    "sha": "e5409fed396fffeb4f046817c298d4740548c210",
+    "release": {
+      "name": "sktime",
+      "version": "1.3.0",
+      "runtime": "<3.16,>=3.11",
+      "dependencies": [
+        "joblib<1.7,>=1.2.0",
+        "numpy<2.6,>=1.21",
+        "packaging",
+        "pandas<3.2.0,>=1.5",
+        "scikit-base<1.3.0,>=1.0.0"
+      ],
+      "tagged": true
+    },
+    "summary": "Forecast monthly passenger counts while preserving time order.",
+    "assessment": "Hold back the most recent observations to evaluate a genuine future horizon.",
+    "flow": ["Time series", "Temporal split", "Forecast"],
+    "configuration": "Load the example airline data, use a temporal split and build a forecast horizon matching the held-out dates. Keep the seasonal period consistent with monthly observations.",
+    "expect": "Compare predicted and actual date indexes before computing the example error metric.",
+    "fix": "If dates shift by one period, check relative versus absolute horizons and the training cutoff.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the temporal split example.",
+        "from sktime.datasets import load_airline"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "yzhao062/pyod": {
+    "sha": "5bccebf5083ec3ffdbd10cffbd726037316d1066",
+    "release": {
+      "name": "pyod",
+      "version": "3.6.10",
+      "runtime": ">=3.9",
+      "dependencies": [
+        "joblib>=1.5",
+        "matplotlib",
+        "numpy>=1.19",
+        "numba>=0.51",
+        "scipy>=1.5.1"
+      ],
+      "tagged": true
+    },
+    "summary": "Rank unusual rows in a table for inspection.",
+    "assessment": "Add a few synthetic extremes to check score ordering before reviewing real records.",
+    "flow": ["Numeric rows", "Isolation trees", "Outlier scores"],
+    "configuration": "Start with a finite numeric feature matrix. Choose a contamination estimate deliberately and reserve untouched rows to inspect threshold behavior.",
+    "expect": "Compare the largest scores with the seeded extremes. Investigate flagged points before treating them as errors.",
+    "fix": "If one column dominates results, inspect units, missing-value codes and feature distributions before tuning the threshold.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the isolation trees example.",
+        "from pyod.models.iforest import IForest"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "unit8co/darts": {
+    "sha": "dcdde2414f07f13b3bbb095428d9c6cc41492588",
+    "release": {
+      "name": "darts",
+      "version": "0.48.1",
+      "runtime": ">=3.11",
+      "dependencies": [
+        "holidays>=0.11.1",
+        "joblib>=0.16.0",
+        "matplotlib>=3.3.0",
+        "narwhals>=1.25.1",
+        "nfoursid>=1.0.0"
+      ],
+      "tagged": true
+    },
+    "summary": "Compare a simple time-series forecast with the last observed value.",
+    "assessment": "Pick a series with a regular cadence and a visible seasonal pattern.",
+    "flow": ["Timestamped values", "Forecasting model", "Future values"],
+    "configuration": "Follow the DataFrame conversion example. Identify the timestamp and value columns, sort observations and keep a final block for evaluation.",
+    "expect": "Check the forecast starts after the last training timestamp and covers the intended number of periods.",
+    "fix": "If conversion cannot infer frequency, inspect duplicate timestamps and gaps before filling any missing periods.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the forecasting model example.",
+        "from darts import TimeSeries"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "saulpw/visidata": {
+    "sha": "1ae5da7a4d395f53e7502a06709785e82c107178",
+    "release": {
+      "name": "visidata",
+      "version": "3.5.1",
+      "runtime": ">=3.8",
+      "dependencies": [
+        "python-dateutil",
+        "importlib_resources; python_version < \"3.9\"",
+        "standard-mailcap; python_version >= \"3.13\"",
+        "windows-curses>=2.4.1; platform_system == \"Windows\""
+      ],
+      "tagged": true
+    },
+    "summary": "Inspect a delimited file without building an analysis script.",
+    "assessment": "Start with a copy so that sorting and filtering can be explored safely.",
+    "flow": ["Local table", "Interactive sheet", "Selected rows"],
+    "configuration": "Replace the entire angle-bracket placeholder with a quoted local CSV path before running. Use the keyboard help to find column types and sorting commands. Save edits separately.",
+    "expect": "The terminal sheet should display the expected headers and rows. Compare a numeric sort with the original file.",
+    "fix": "If all fields occupy one column, verify delimiter and file type. If numbers sort alphabetically, inspect the assigned column type.",
+    "steps": [
+      [
+        "In the project terminal, try the documented command after reviewing the setup notes.",
+        "vd <input>"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Beginner"
+  },
+  "keras-team/autokeras": {
+    "sha": "205af5baea0519e6709a6e1c3aca9a1f9ff1874d",
+    "release": {
+      "name": "autokeras",
+      "version": "3.0.0",
+      "runtime": ">=3.8",
+      "dependencies": [
+        "packaging",
+        "keras-tuner>=1.4.0",
+        "keras>=3.0.0",
+        "dm-tree"
+      ],
+      "tagged": true
+    },
+    "summary": "Explore neural architecture search with a small labeled dataset.",
+    "assessment": "Compare a constrained search with a fixed baseline before expanding it.",
+    "flow": ["Training examples", "Architecture search", "Selected model"],
+    "configuration": "Follow the classifier example and bound the trial count and epochs. Check the underlying Keras environment and reserve a separate validation set.",
+    "expect": "Inspect the selected model and compare its predictions on withheld examples with the baseline.",
+    "fix": "If a trial fails immediately, check input rank and label shape. For exhausted memory, reduce batch size and trial scope.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the architecture search example.",
+        "import autokeras as ak"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "modelscope/modelscope": {
+    "sha": "53525f503f795e6d7d941b42c075b48824b497d9",
+    "release": {
+      "name": "modelscope",
+      "version": "1.40.3",
+      "runtime": ">=3.10",
+      "dependencies": [
+        "filelock",
+        "modelscope-hub>=0.7.0",
+        "packaging",
+        "requests>=2.25",
+        "setuptools"
+      ],
+      "tagged": true
+    },
+    "summary": "Explore a task-specific inference pipeline before integrating a model into an application.",
+    "assessment": "Start with one small, non-sensitive sample.",
+    "flow": ["Task selection", "Model pipeline", "Prediction"],
+    "configuration": "Choose a task and compatible model from the same example. Review model code, weights and required extras before downloads. Keep remote execution disabled unless separately authorized.",
+    "expect": "Inspect the result keys for the chosen task and compare their values with the example output format.",
+    "fix": "For missing operators or imports, verify task-specific dependencies and the selected backend before changing the input.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the model pipeline example.",
+        "from modelscope.pipelines import pipeline"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "jdepoix/youtube-transcript-api": {
+    "sha": "4658ea5d76baad8f302d7c4d03ea0b235852886e",
+    "release": {
+      "name": "youtube-transcript-api",
+      "version": "1.2.6",
+      "runtime": "<3.16,>=3.8",
+      "dependencies": ["requests", "defusedxml<0.8.0,>=0.7.1"],
+      "tagged": true
+    },
+    "summary": "Read captions for a video you own or have permission to process.",
+    "assessment": "Check one segment against playback before building a searchable transcript.",
+    "flow": ["Video ID", "Caption track", "Timed segments"],
+    "configuration": "Use the video ID from a permitted video with captions. Select the desired language and distinguish generated tracks from manually authored ones. Requests contact YouTube.",
+    "expect": "Inspect text, start time and duration for the first few segments and compare them with the player.",
+    "fix": "If a language is missing, inspect available tracks and caption permissions. Respect disabled transcripts and access restrictions.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the caption track example.",
+        "from youtube_transcript_api import YouTubeTranscriptApi"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "kellyjonbrazil/jc": {
+    "sha": "c1c44c421938631c8f1de172a9b6afe6f670c314",
+    "release": {
+      "name": "jc",
+      "version": "1.27.0",
+      "runtime": ">=3.6",
+      "dependencies": [
+        "ruamel.yaml>=0.15.0",
+        "xmltodict>=0.12.0",
+        "Pygments>=2.3.0"
+      ],
+      "tagged": true
+    },
+    "summary": "Convert text from a command-line tool into structured records for a local report.",
+    "assessment": "Keep a short saved sample to test parsing independently.",
+    "flow": ["Command output", "Format parser", "JSON records"],
+    "configuration": "Choose the parser matching the original command and supply its plain text output using the Python example. Remove terminal color sequences and private machine details.",
+    "expect": "Compare field names, numeric types and row counts with the saved text before passing results downstream.",
+    "fix": "If fields are misplaced, check the command version, locale and selected parser against the captured layout.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the format parser example.",
+        "import jc"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "lucidrains/imagen-pytorch": {
+    "sha": "192f8b924ba8ebd7b5d2b02422d6b2755e123b1d",
+    "release": {
+      "name": "imagen-pytorch",
+      "version": "2.1.0",
+      "runtime": "",
+      "dependencies": [
+        "accelerate>=0.23.0",
+        "beartype",
+        "click",
+        "datasets",
+        "einops>=0.7.0"
+      ],
+      "tagged": true
+    },
+    "summary": "Explore how cascaded image models connect low-resolution outputs to later stages.",
+    "assessment": "Use synthetic tensors to check the interfaces first.",
+    "flow": ["Text conditioning", "Diffusion stages", "Image tensor"],
+    "configuration": "Read the single-stage example before adding a super-resolution network. Align image sizes and text embedding dimensions and check local capacity before model downloads.",
+    "expect": "Inspect the training loss and output tensor dimensions for one stage before testing the cascade.",
+    "fix": "If a later stage rejects its input, compare the resolution sequence and conditioning dimensions across networks.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the diffusion stages example.",
+        "from imagen_pytorch import Unet, Imagen"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "alirezamika/autoscraper": {
+    "sha": "26bc6bf78a14753f5dca6856999d96d5374dc64d",
+    "release": {
+      "name": "autoscraper",
+      "version": "1.1.14",
+      "runtime": ">=3.6",
+      "dependencies": ["requests", "bs4", "lxml"],
+      "tagged": true
+    },
+    "summary": "Extract repeated labels from an authorized HTML page by supplying one example.",
+    "assessment": "Test on a second page with the same structure.",
+    "flow": ["Example value", "Learned page pattern", "Matching fields"],
+    "configuration": "Choose a distinctive value from a fixture you control and follow the build example. Check the learned rules before applying them to other permitted pages.",
+    "expect": "Compare matched labels with manually selected values, including a page where the target is absent.",
+    "fix": "If unrelated elements appear, choose a less ambiguous example and check whether the layout changed.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the learned page pattern example.",
+        "from autoscraper import AutoScraper"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "jrnl-org/jrnl": {
+    "sha": "1179c703e31c6c04d7219e7da845dc59e3923414",
+    "release": {
+      "name": "jrnl",
+      "version": "4.6",
+      "runtime": "<3.15,>=3.11.0",
+      "dependencies": [
+        "colorama>=0.4",
+        "cryptography>=3.0",
+        "keyring>=21.0",
+        "parsedatetime>=2.6",
+        "python-dateutil<3.0,>=2.8"
+      ],
+      "tagged": true
+    },
+    "summary": "Keep dated work notes in a terminal.",
+    "assessment": "Start with a fictional entry and retrieve it by date before entrusting the journal with personal writing.",
+    "flow": ["Entry text", "Local journal", "Time-based lookup"],
+    "configuration": "Review first-run storage prompts and choose a private location. Use interactive input to avoid leaving entry text in shell history. Decide how to back up the journal.",
+    "expect": "After saving the test entry, confirm its timestamp and text appear in the selected journal.",
+    "fix": "If an entry seems missing, verify which journal is active and check date filters and local time.",
+    "steps": [
+      [
+        "In the project terminal, try the documented command after reviewing the setup notes.",
+        "jrnl"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Beginner"
+  },
+  "jarun/buku": {
+    "sha": "9f7064d042e736da5fc517468674256e706eae36",
+    "release": {
+      "name": "buku",
+      "version": "5.1",
+      "runtime": ">=3.10",
+      "dependencies": [
+        "beautifulsoup4>=4.4.1",
+        "certifi",
+        "cryptography>=1.2.3",
+        "html5lib>=1.0.1",
+        "urllib3<3,>=1.23"
+      ],
+      "tagged": true
+    },
+    "summary": "Maintain searchable bookmarks from the terminal.",
+    "assessment": "Try a public documentation URL with two tags and retrieve it by either tag.",
+    "flow": ["URL and tags", "Bookmark database", "Search results"],
+    "configuration": "Check the default editor and local database location before opening the editor workflow. Avoid private or signed links because metadata retrieval may contact the destination.",
+    "expect": "Save one bookmark and check that the stored URL, description and tags match your input.",
+    "fix": "If editing fails, check the configured editor and its wait behavior. If a title is empty, verify the page is accessible.",
+    "steps": [
+      [
+        "In the project terminal, try the documented command after reviewing the setup notes.",
+        "buku -w"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "amoffat/sh": {
+    "sha": "21217a039115c86c527290d0e6e7b790fd7216ad",
+    "release": {
+      "name": "sh",
+      "version": "2.4.0",
+      "runtime": "<4.0,>=3.10",
+      "dependencies": [],
+      "tagged": true
+    },
+    "summary": "Call an installed command from a Python script without assembling shell strings.",
+    "assessment": "Start with a read-only Git query in a disposable repository.",
+    "flow": ["Python call", "Local executable", "Captured output"],
+    "configuration": "Use a Unix-like environment with Git on the executable path. Keep arguments separate, review them before execution and avoid commands supplied by untrusted input.",
+    "expect": "The import should resolve the Git executable. Compare the example’s output with the equivalent local Git operation.",
+    "fix": "If command lookup fails, compare the Python process environment with your interactive shell and check the executable name.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the local executable example.",
+        "from sh import git"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate",
+    "os": ["Linux", "macOS", "BSD"]
+  },
+  "clearml/clearml": {
+    "sha": "08621b9953545d5bdc3eeac713068dd9db6510ec",
+    "release": {
+      "name": "clearml",
+      "version": "2.4.2",
+      "runtime": "",
+      "dependencies": [
+        "attrs>=18.0",
+        "furl>=2.0.0",
+        "jsonschema>=2.6.0",
+        "pathlib2>=2.3.0",
+        "psutil>=3.4.2"
+      ],
+      "tagged": true
+    },
+    "summary": "Plan how to associate training parameters and metrics with one experiment.",
+    "assessment": "Begin by identifying which files and values may be recorded.",
+    "flow": ["Training job", "Experiment task", "Recorded metrics"],
+    "configuration": "Stop at the import until a tracking destination and data policy are approved. Read the initialization example, exclude secrets and avoid automatic capture of private datasets.",
+    "expect": "The Task class should load. In a configured test, compare the experiment name and recorded parameters with a local run sheet.",
+    "fix": "If records appear in the wrong project, check initialization settings and the selected server without exposing credentials.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the experiment task example.",
+        "from clearml import Task"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "PyCQA/isort": {
+    "sha": "9f905615631c545f5aea2516508109350d1d2f7d",
+    "release": {
+      "name": "isort",
+      "version": "9.0.2",
+      "runtime": ">=3.10.0",
+      "dependencies": ["mypy-extensions>=1.1.0"],
+      "tagged": true
+    },
+    "summary": "Preview how a Python module’s imports would be grouped.",
+    "assessment": "Use a file containing standard-library, third-party and local imports.",
+    "flow": ["Import statements", "Grouping rules", "Proposed diff"],
+    "configuration": "Save a disposable example as mypythonfile.py. Check project configuration and the compatibility settings for any other formatter. Start in diff mode.",
+    "expect": "Inspect proposed changes without rewriting the file. Already sorted imports may produce no diff.",
+    "fix": "If local packages appear in the wrong section, check source paths and first-party package settings.",
+    "steps": [
+      [
+        "In the project terminal, try the documented command after reviewing the setup notes.",
+        "isort mypythonfile.py --diff"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Beginner"
+  },
+  "tconbeer/harlequin": {
+    "sha": "96c2b011247b1a9a011b21c3cb7afe9e358353e5",
+    "release": {
+      "name": "harlequin",
+      "version": "2.18.0",
+      "runtime": ">=3.10",
+      "dependencies": [
+        "click==8.5.1",
+        "duckdb>=1.1.1; python_version < \"3.14\"",
+        "duckdb>=1.4.2; python_version >= \"3.14\"",
+        "msgspec<1,>=0.19",
+        "platformdirs<5.0,>=3.10"
+      ],
+      "tagged": true
+    },
+    "summary": "Explore SQL in a terminal editor without starting a desktop database client.",
+    "assessment": "A constant expression makes a useful first query.",
+    "flow": ["SQL editor", "Database adapter", "Result grid"],
+    "configuration": "Inspect available adapters with the first command. Launch the default session with the second and use sample values before connecting to a persistent database.",
+    "expect": "The editor should open with a query area. Execute a read-only expression and inspect the returned cell.",
+    "fix": "If a connection type is missing, check its adapter installation. For clipped panels, enlarge the terminal before changing database options.",
+    "steps": [
+      [
+        "In the project terminal, inspect connection options.",
+        "harlequin --help"
+      ],
+      ["In the project terminal, open the SQL editor.", "harlequin"]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "rsalmei/alive-progress": {
+    "sha": "71bfcb230bc3765aeca3719cf486ac9aca1b2f97",
+    "release": {
+      "name": "alive-progress",
+      "version": "3.3.0",
+      "runtime": "<4,>=3.9",
+      "dependencies": ["about-time==4.2.1", "graphemeu==0.7.2"],
+      "tagged": true
+    },
+    "summary": "Give a long local loop a visible completion estimate.",
+    "assessment": "Try a small known batch before instrumenting a real job.",
+    "flow": ["Loop iterations", "Progress counter", "Terminal display"],
+    "configuration": "Use the context manager example and pass the total number of items. Advance the bar once per completed item and keep nested output to a minimum.",
+    "expect": "Compare the final count with the number of finished iterations and check that the display closes cleanly.",
+    "fix": "If progress exceeds the total, check for duplicate updates on retries and compare the total with filtered items.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the progress counter example.",
+        "from alive_progress import alive_bar"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Beginner"
+  },
+  "JerBouma/FinanceToolkit": {
+    "sha": "b84000ceccbd6f10ead132c9b28a75cf9f41ecb8",
+    "release": {
+      "name": "financetoolkit",
+      "version": "2.4.5",
+      "runtime": "<3.16,>=3.11",
+      "dependencies": [
+        "numpy>=1.26",
+        "openpyxl>=3.1",
+        "pandas>=3.0",
+        "python-calamine>=0.3.0; python_full_version < \"3.15\"",
+        "pyyaml>=6.0"
+      ],
+      "tagged": true
+    },
+    "summary": "Reconcile a historical ratio with a hand calculation using public sample figures.",
+    "assessment": "Keep the reporting period and currency constant.",
+    "flow": ["Statement data", "Ratio calculations", "Comparison table"],
+    "configuration": "Inspect the data-source example before initializing the toolkit. Use authorized sample data and skip provider requests that require credentials or a subscription.",
+    "expect": "Compare the reported ratio with the same period’s numerator and denominator. Record missing values separately.",
+    "fix": "For a discrepancy, check quarterly versus annual aggregation, units and reporting dates before comparing companies.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the ratio calculations example.",
+        "from financetoolkit import Toolkit"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "mangiucugna/json_repair": {
+    "sha": "27a20f73a6c05d4910f9f4e412aad3235bc465f6",
+    "release": {
+      "name": "json-repair",
+      "version": "0.64.10",
+      "runtime": ">=3.10",
+      "dependencies": [],
+      "tagged": true
+    },
+    "summary": "Recover a draft JSON record with a missing delimiter.",
+    "assessment": "Keep the source alongside the repaired value so changes remain auditable.",
+    "flow": ["Malformed text", "Repair pass", "Parsed structure"],
+    "configuration": "Use a short local fixture with one known error. Follow the repair example and apply an independent schema check before using any recovered field.",
+    "expect": "Compare the keys and types with a hand-written valid fixture. Syntactic recovery cannot establish the intended values.",
+    "fix": "If fields disappear or change type, inspect the first ambiguous quote or separator and reject uncertain repairs.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the repair pass example.",
+        "from json_repair import repair_json"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Beginner"
+  },
+  "amanusk/s-tui": {
+    "sha": "a10e661e05f8c0855507d191203ad664683ae9f0",
+    "release": {
+      "name": "s-tui",
+      "version": "1.5.1",
+      "runtime": "",
+      "dependencies": ["urwid>=3.0.2", "psutil>=7.0.0"],
+      "tagged": true
+    },
+    "summary": "Observe CPU behavior during normal work.",
+    "assessment": "Start at idle and compare with a familiar application while keeping stress testing disabled.",
+    "flow": ["Hardware sensors", "Sampling", "Terminal charts"],
+    "configuration": "Use the monitoring view on a machine with accessible sensors. Leave load generation off and note which measurements the system actually exposes.",
+    "expect": "Look for changing frequency and utilization plots. Treat unavailable sensor values as unknown.",
+    "fix": "If temperature is missing, check platform sensor support and access permissions before interpreting the graph.",
+    "steps": [
+      [
+        "In the project terminal, try the documented command after reviewing the setup notes.",
+        "s-tui"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "tmux-python/tmuxp": {
+    "sha": "e2502186f7ca5dd343c917d57300d1a95dd8f129",
+    "release": {
+      "name": "tmuxp",
+      "version": "1.84.0",
+      "runtime": "<4.0,>=3.11",
+      "dependencies": ["libtmux~=0.70.0", "pyyaml>=6.0"],
+      "tagged": true
+    },
+    "summary": "Recreate a terminal workspace from a reviewed configuration.",
+    "assessment": "Begin with two empty panes before adding startup actions.",
+    "flow": ["Session file", "tmux windows", "Panes"],
+    "configuration": "Install tmux separately. Save a minimal session definition as mysession.yaml with a unique name and existing directories. Remove all untrusted shell commands before loading it.",
+    "expect": "Inspect the created windows and panes and compare their working directories with the configuration.",
+    "fix": "If the layout fails to load, check YAML indentation, directory paths and whether the session name is already taken.",
+    "steps": [
+      [
+        "In the project terminal, try the documented command after reviewing the setup notes.",
+        "tmuxp load ./mysession.yaml"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "build123d/build123d": {
+    "sha": "a57e0e9de57b6760ffa71b47b57fbf4bb48a6002",
+    "release": {
+      "name": "build123d",
+      "version": "0.15.0",
+      "runtime": ">=3.12",
+      "dependencies": [
+        "nanocct<8.1,>=8.0.2.1",
+        "typing_extensions<5,>=4.16.0",
+        "numpy<3,>=2",
+        "svgpathtools<2,>=1.5.1",
+        "anytree<3,>=2.8.0"
+      ],
+      "tagged": true
+    },
+    "summary": "Construct a simple solid from Python and inspect how a hole changes its geometry.",
+    "assessment": "Work in a scratch script to isolate the tutorial imports.",
+    "flow": ["Sketch", "Solid operations", "CAD part"],
+    "configuration": "Follow the builder example with one box and a clearly positioned cut. Use consistent units and inspect the part before exporting anything.",
+    "expect": "Check the bounding dimensions and verify that the cut intersects the intended face.",
+    "fix": "If a feature disappears, inspect the active workplane, operation order and extrusion direction.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the solid operations example.",
+        "from build123d import *"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "schemathesis/schemathesis": {
+    "sha": "f4fa60971962d6e25fb2e7d90812718e2cd1e582",
+    "release": {
+      "name": "schemathesis",
+      "version": "4.36.5",
+      "runtime": ">=3.11",
+      "dependencies": [
+        "anyio<5,>=4.5",
+        "click<9,>=8.0",
+        "harfile<1.0,>=0.6.0",
+        "hypothesis-graphql<1,>=0.13.6",
+        "hypothesis<7,>=6.130.12"
+      ],
+      "tagged": true
+    },
+    "summary": "Check whether a toy local API returns the response shape its schema promises.",
+    "assessment": "Begin with a single read-only operation and synthetic data.",
+    "flow": ["API schema", "Generated examples", "Contract checks"],
+    "configuration": "Use an isolated fixture with an explicit local base URL. Review the schema and exclude write operations. Keep production services and credentials out of the test.",
+    "expect": "Inspect the response status and schema checks for the selected operation and compare them with the fixture contract.",
+    "fix": "If the wrong endpoint is selected, compare the schema’s base path and operation filters with the local application.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the generated examples example.",
+        "import schemathesis"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "lightly-ai/lightly": {
+    "sha": "81a722ab883b37f30df4bcff88a8aebea9bef2ab",
+    "release": {
+      "name": "lightly",
+      "version": "1.6.1",
+      "runtime": ">=3.8",
+      "dependencies": [
+        "hydra-core>=1.0.0",
+        "numpy>=1.18.1",
+        "tqdm>=4.44",
+        "torch",
+        "torchvision"
+      ],
+      "tagged": true
+    },
+    "summary": "Prepare image pairs for self-supervised learning.",
+    "assessment": "Inspect two views of the same sample before spending time training an encoder.",
+    "flow": ["Image folder", "Augmented views", "Learned representation"],
+    "configuration": "Use a small folder of licensed images and the example dataset wrapper. Choose transforms that preserve the meaning of your images and check the expected batch structure.",
+    "expect": "Visualize two transformed views and confirm they trace back to the same source image.",
+    "fix": "For inconsistent batches, check image modes, final crop sizes and the number of views produced per sample.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the augmented views example.",
+        "from lightly.data import LightlyDataset"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "petercorke/robotics-toolbox-python": {
+    "sha": "60bbba29476f659c5fc7a6dc73feed9800e6dcd8",
+    "release": {
+      "name": "roboticstoolbox-python",
+      "version": "1.6.0",
+      "runtime": ">=3.11",
+      "dependencies": [
+        "numpy",
+        "spatialmath-python>=1.1.19",
+        "spatialgeometry>=1.4.0",
+        "pgraph-python>=1.1.0",
+        "scipy"
+      ],
+      "tagged": true
+    },
+    "summary": "Explore forward kinematics in simulation.",
+    "assessment": "Compare the reference pose with a small change to one joint, keeping physical controllers disconnected.",
+    "flow": ["Joint coordinates", "Kinematic model", "End pose"],
+    "configuration": "Select the documented robot model and start from its supplied joint configuration. Verify joint ordering, angle units and reference frames before changing one coordinate.",
+    "expect": "Compare the two end-effector transformations and inspect translation separately from orientation.",
+    "fix": "If motion seems reversed, check frame conventions, joint signs and radians versus degrees before interpreting the result.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the kinematic model example.",
+        "import roboticstoolbox as rtb"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "jarun/ddgr": {
+    "sha": "dd78453b54134feafa9b58eadb3a7f569930ee37",
+    "release": {
+      "name": "ddgr",
+      "version": "2.2",
+      "runtime": ">=3.8",
+      "dependencies": [],
+      "tagged": true
+    },
+    "summary": "Look up public documentation from a terminal and review result titles before opening a browser.",
+    "assessment": "Keep sensitive terms out of searches.",
+    "flow": ["Search terms", "Search provider", "Terminal results"],
+    "configuration": "Use the harmless example only if you permit a network request to the search provider. Check browser-opening preferences and avoid automatic navigation.",
+    "expect": "A numbered set of results should appear when the provider accepts the query. Titles and ordering can change.",
+    "fix": "For an empty response, check connectivity and provider availability. Respect throttling and avoid repeated requests.",
+    "steps": [
+      [
+        "In the project terminal, try the documented command after reviewing the setup notes.",
+        "ddgr hello world"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "sloria/doitlive": {
+    "sha": "a06d8a2738aed5a131c6f36f723495ee501e4abf",
+    "release": {
+      "name": "doitlive",
+      "version": "5.2.1",
+      "runtime": ">=3.10",
+      "dependencies": [
+        "click<9,>=8.0",
+        "click-completion>=0.3.1",
+        "click-didyoumean>=0.0.3"
+      ],
+      "tagged": true
+    },
+    "summary": "Rehearse a terminal demonstration without retyping every command.",
+    "assessment": "Start with a short sequence that only prints sample text.",
+    "flow": ["Script lines", "Interactive playback", "Shell output"],
+    "configuration": "Create session.sh yourself in an empty folder. Review every line because playback executes commands. Exclude credentials, network operations and filesystem changes.",
+    "expect": "Typing during playback should reveal the prepared commands in order and show their actual output.",
+    "fix": "If a command behaves differently, compare the selected shell and current directory with the rehearsal environment.",
+    "steps": [
+      [
+        "In the project terminal, try the documented command after reviewing the setup notes.",
+        "doitlive play session.sh"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "kislyuk/yq": {
+    "sha": "a98d746b96d3e6e60d3cc6e9e38a57e5005482c6",
+    "release": {
+      "name": "yq",
+      "version": "4.4.5",
+      "runtime": ">=3.8",
+      "dependencies": [
+        "argcomplete>=1.8.1",
+        "pyyaml>=5.3.1",
+        "tomlkit>=0.11.6",
+        "xmltodict>=0.11.0"
+      ],
+      "tagged": true
+    },
+    "summary": "Extract a nested setting from YAML without editing the source.",
+    "assessment": "Start with a two-level mapping so the expected result is obvious.",
+    "flow": ["YAML input", "jq filter", "Selected value"],
+    "configuration": "Install jq separately. Create input.yml with a top-level foo mapping and a bar key inside it. Use this Python wrapper’s syntax and leave in-place editing off.",
+    "expect": "The output should be the value at the nested key in JSON form. Compare it with the original YAML scalar.",
+    "fix": "If the result is null, check indentation and spelling. If flags differ, confirm which yq executable is on the path.",
+    "steps": [
+      [
+        "In the project terminal, try the documented command after reviewing the setup notes.",
+        "yq .foo.bar input.yml"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "EnhancedJax/Bagels": {
+    "sha": "557a648f69fde06f779734a5057df91e822416aa",
+    "release": {
+      "name": "Bagels",
+      "version": "0.3.12",
+      "runtime": ">=3.13",
+      "dependencies": [
+        "aiohappyeyeballs<3.0,>=2.0",
+        "aiohttp-jinja2<2.0,>=1.0",
+        "aiohttp<4.0,>=3.0",
+        "aiosignal<2.0,>=1.0",
+        "annotated-types<1.0,>=0.0"
+      ],
+      "tagged": true
+    },
+    "summary": "Try a terminal expense journal with fictional purchases.",
+    "assessment": "Compare two entries in different categories before importing any personal information.",
+    "flow": ["Expense entry", "Local data", "Spending view"],
+    "configuration": "Run in a new private directory because this example stores data there. Choose consistent currency and date settings and keep the folder out of shared source control.",
+    "expect": "Reopen the same directory and check whether the sample entries and totals persist.",
+    "fix": "If records seem missing, compare the working directory and active date range before creating replacements.",
+    "steps": [
+      [
+        "In the project terminal, try the documented command after reviewing the setup notes.",
+        "bagels --at \"./\""
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "sergree/matchering": {
+    "sha": "e30c4bb55d4d3e04c81dc1884919c2bca5fc1fdd",
+    "release": {
+      "name": "matchering",
+      "version": "2.0.6",
+      "runtime": ">=3.8",
+      "dependencies": [
+        "numpy (>=1.23.4)",
+        "scipy (>=1.9.2)",
+        "soundfile (>=0.11.0)",
+        "resampy (>=0.4.2)",
+        "statsmodels (>=0.13.2)"
+      ],
+      "tagged": true
+    },
+    "summary": "Compare a mix with a reference recording you own.",
+    "assessment": "Level-match playback when judging the result so loudness alone does not determine your preference.",
+    "flow": ["Target and reference", "Audio matching", "New master"],
+    "configuration": "Verify libsndfile on Linux and review optional FFmpeg support. Follow the example with separate target and reference paths and a fresh WAV output path.",
+    "expect": "Check the rendered file’s duration and listen for changes in tonal balance while preserving both originals.",
+    "fix": "For decoding errors, test simple PCM WAV copies and verify the sound library is available to the interpreter.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the audio matching example.",
+        "import matchering as mg"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate",
+    "os": ["Linux", "macOS", "Windows"]
+  },
+  "pndurette/gTTS": {
+    "sha": "5007fa454d296ab77249ab706af4bc299e500401",
+    "release": {
+      "name": "gTTS",
+      "version": "2.5.4",
+      "runtime": ">=3.7",
+      "dependencies": ["requests<3,>=2.27", "click<8.2,>=7.1"],
+      "tagged": true
+    },
+    "summary": "Generate a short spoken example from public text.",
+    "assessment": "Use the greeting to check language and playback before trying a longer phrase.",
+    "flow": ["Text", "Online synthesis", "MP3 file"],
+    "configuration": "This command sends text to an external speech service. Run only with permission and a network connection in a folder without an existing hello.mp3. Avoid private input.",
+    "expect": "Play the newly created MP3 and check the spoken word against the supplied greeting.",
+    "fix": "If the output is absent, check service availability and write permissions. If present but silent, verify playback with another MP3.",
+    "steps": [
+      [
+        "In the project terminal, try the documented command after reviewing the setup notes.",
+        "gtts-cli 'hello' --output hello.mp3"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  },
+  "jmaupetit/Watson": {
+    "sha": "0868149806633862dda6e5fafe90a342e5d71101",
+    "release": {
+      "name": "td-watson",
+      "version": "3.0.2",
+      "runtime": "<4.0.0,>=3.11",
+      "dependencies": [
+        "arrow>=1.4.0",
+        "click-didyoumean>=0.3.1",
+        "click>=8.3.1",
+        "colorama>=0.4.6",
+        "requests>=2.32.5"
+      ],
+      "tagged": true
+    },
+    "summary": "Track a short work interval from the terminal.",
+    "assessment": "Use the example project and tag to see how a session appears in the log.",
+    "flow": ["Project and tag", "Timed interval", "Activity log"],
+    "configuration": "Make sure no other timer is running. The first command begins a sample interval, the second ends it and the last displays recorded work. Leave a short pause before stopping.",
+    "expect": "Look for one completed interval with the sample project, tag and plausible duration.",
+    "fix": "If the interval is missing, verify the timer was stopped and check date filters and the system clock.",
+    "steps": [
+      [
+        "In the project terminal, start the sample timer.",
+        "watson start world-domination +cats"
+      ],
+      ["In the project terminal, end the interval.", "watson stop"],
+      ["In the project terminal, show recorded sessions.", "watson log"]
+    ],
+    "method": "pip",
+    "difficulty": "Beginner"
+  },
+  "dosisod/refurb": {
+    "sha": "0dbb127465ca9398b6c89c32a7fd86d78ca755c4",
+    "release": {
+      "name": "refurb",
+      "version": "2.3.1",
+      "runtime": ">=3.10",
+      "dependencies": [
+        "mypy!=1.11.0,>=1.10.0",
+        "tomli<3.0.0,>=2.0.1; python_version < \"3.11\""
+      ],
+      "tagged": true
+    },
+    "summary": "Find opportunities to simplify a Python module.",
+    "assessment": "Start with the project’s own example so each suggestion has a known context.",
+    "flow": ["Python source", "Static analysis", "Suggested edits"],
+    "configuration": "Save the README sample as main.py in a scratch directory. Check the project’s Python target before accepting any suggestion and review behavior with tests.",
+    "expect": "Compare reported line numbers and rule identifiers with the sample, including its file-reading suggestion.",
+    "fix": "If expected findings are absent, compare the exact source, active rules and target language version.",
+    "steps": [
+      [
+        "In the project terminal, try the documented command after reviewing the setup notes.",
+        "refurb main.py"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Beginner"
+  },
+  "deepcharles/ruptures": {
+    "sha": "a3f8c437edf7d54c1a8f90aaa72638363a011765",
+    "release": {
+      "name": "ruptures",
+      "version": "1.1.10",
+      "runtime": "<3.14,>=3.9",
+      "dependencies": ["numpy", "scipy"],
+      "tagged": true
+    },
+    "summary": "Locate abrupt shifts in a time series after collection.",
+    "assessment": "Create a signal with two known level changes to measure detection accuracy.",
+    "flow": ["Signal", "Segmentation", "Change points"],
+    "configuration": "Follow the synthetic signal example and select a cost model appropriate for a level shift. Compare a few penalties while holding the signal fixed.",
+    "expect": "Plot estimated boundaries against known transitions and distinguish the final endpoint from interior changes.",
+    "fix": "Too many segments can indicate a low penalty. For missed short events, inspect the minimum segment length and sampling interval.",
+    "steps": [
+      [
+        "At the Python prompt, load the entry point for the segmentation example.",
+        "import ruptures as rpt"
+      ]
+    ],
+    "method": "pip",
+    "difficulty": "Intermediate"
+  }
+}

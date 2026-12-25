@@ -1,0 +1,5 @@
+# Mobile Builds
+
+> **Deferred:** Native iOS and Android development, including store builds and publication, is deferred until explicitly authorized. The record below documents the preserved Phase 1 foundation. See [FUTURE_MOBILE_DEVELOPMENT.md](FUTURE_MOBILE_DEVELOPMENT.md).
+
+Expo config uses provisional `com.utilora.app`. EAS profiles are development/internal, preview/internal and production with auto-increment. Verify identifiers, permissions, icons/splash, link association and native compatibility before publication. Run `pnpm --filter @utilora/mobile build` for bundle verification and EAS build after configuring authorized credentials. Both iOS and Android Hermes exports passed. The local Xcode Release build succeeded with zero errors and installed on an iPhone 17 Pro running iOS 26.5. Maestro verified the percentage tool, favorite and saved-result persistence across a full stop and relaunch. Android installed-device verification and App Store/Play publication remain unconfigured.

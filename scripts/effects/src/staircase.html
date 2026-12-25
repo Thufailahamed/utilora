@@ -1,0 +1,43 @@
+<!--
+name: Staircase
+summary: Pictures climb a diagonal stair, growing as they reach the middle step.
+triggers: scroll
+subject: images
+tags: diagonal, scale, steps, gallery
+auto: scroll
+-->
+<style>
+  .track {
+    height: 480vh;
+  }
+  .pin {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: hidden;
+  }
+  .pin img {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 30vw;
+    height: 20vw;
+    margin: -10vw -15vw;
+    border-radius: 5px;
+    will-change: transform;
+  }
+</style>
+<section class="track"><div class="pin">{{imgs:11}}</div></section>
+<script>
+  const cards = all(".pin img");
+  scrub(one(".track"), (p) => {
+    const at = p * (cards.length - 1);
+    cards.forEach((card, i) => {
+      const d = i - at;
+      const near = Math.max(0, 1 - Math.abs(d));
+      card.style.transform = `translate(${d * 27}vw, ${-d * 19}vw) scale(${0.72 + near * 0.95})`;
+      card.style.zIndex = Math.round(near * 10);
+      card.style.filter = `brightness(${0.5 + near * 0.5})`;
+    });
+  });
+</script>

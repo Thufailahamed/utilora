@@ -1,0 +1,55 @@
+<!--
+name: Venetian strips
+summary: A picture arrives in vertical strips from above and below and locks together.
+triggers: scroll
+subject: images
+tags: strips, slices, assemble, reveal
+auto: scroll
+-->
+<style>
+  .track {
+    height: 420vh;
+  }
+  .pin {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: hidden;
+  }
+  .layer {
+    position: absolute;
+    inset: 0;
+    display: flex;
+  }
+  .strip {
+    flex: 1;
+    margin-right: -1px;
+    overflow: hidden;
+    will-change: transform;
+  }
+  .strip img {
+    width: 100vw;
+    max-width: none;
+  }
+</style>
+<section class="track"><div class="pin"></div></section>
+<script>
+  const count = 12;
+  const layers = {{list:3:6}}.map((src, n) => {
+    const layer = document.createElement("div");
+    layer.className = "layer";
+    layer.innerHTML = Array.from({ length: count }, (_, i) =>
+      `<div class="strip"><img src="${src}" alt="" style="margin-left:${(-100 * i) / count}vw"></div>`).join("");
+    one(".pin").append(layer);
+    return [...layer.children];
+  });
+  scrub(one(".track"), (p) => {
+    layers.forEach((strips, n) => {
+      strips.forEach((strip, i) => {
+        const k = n ? out(span(p * 2 - n + 1, (i / count) * 0.45, (i / count) * 0.45 + 0.5)) : 1;
+        strip.style.transform = `translateY(${(1 - k) * (i % 2 ? 102 : -102)}%)`;
+        strip.firstChild.style.transform = `scale(${1.25 - 0.25 * k})`;
+      });
+    });
+  });
+</script>

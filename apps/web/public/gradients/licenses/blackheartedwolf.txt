@@ -1,0 +1,23 @@
+Blackheartedwolf by Blackheartedwolf
+Licence: CC BY 3.0
+Published in the cpt-city archive with the author's permission.
+https://gitlab.com/jjg/cpt-city/-/tree/320373d09bb302446faf424889fa35c3a6f9bbdb/src/0/bhw
+The colours are unchanged. Utilora converted the files to CSS.
+
+Licence record in the archive:
+
+copying:
+  author:
+    - name: Blackheartedwolf
+  licence:
+    informal: Creative Commons Attribution 3.0
+    year:
+      - 2011
+    text:
+      href: https://creativecommons.org/licenses/by/3.0/
+  src:
+    format: PaintShop Pro gradients
+    remark:
+      - Formerly at DeviantArt, account now disactivated
+
+Art gradients by Blackheartedwolf, formerly of DeviantArt

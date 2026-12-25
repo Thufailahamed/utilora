@@ -1,0 +1,3 @@
+# Not uploaded with the Worker: the site reads these files from the R2 bucket
+# utilora-design-library. See apps/web/lib/design-media.ts.
+/design/

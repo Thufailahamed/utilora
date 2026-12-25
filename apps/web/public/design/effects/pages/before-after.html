@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Before and after</title>
+<!-- Before and after by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+main {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  touch-action: none;
+  cursor: ew-resize;
+  user-select: none;
+}
+main img {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+main img:first-child {
+  filter: grayscale(1) contrast(1.15) brightness(0.75);
+}
+.bar {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 2px;
+  margin-left: -1px;
+  background: #fff;
+}
+.bar button {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 68px;
+  height: 68px;
+  margin: -34px;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  color: #121212;
+  font-size: 22px;
+}
+.bar button:focus-visible {
+  outline: 4px solid #d3fa72;
+}
+</style>
+</head>
+<body>
+<main>
+  <img src="/design/effects/img/surf.webp" alt="" /><img
+    src="/design/effects/img/surf.webp"
+    alt=""
+  />
+  <div class="bar">
+    <button
+      role="slider"
+      aria-label="Divider"
+      aria-valuemin="0"
+      aria-valuemax="100"
+      aria-valuenow="50"
+    >
+      ‹ ›
+    </button>
+  </div>
+</main>
+<script>
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+
+const one = (s, root = document) => root.querySelector(s);
+
+const all = (s, root = document) => [...root.querySelectorAll(s)];
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Calls fn(seconds, delta) on every frame. Time stands still for people who
+// prefer reduced motion; input still works.
+const frame = (fn) => {
+  let last = performance.now();
+  let time = 0;
+  const step = (now) => {
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    if (!still) time += dt;
+    fn(time, dt);
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+};
+
+const main = one("main");
+const knob = one("button");
+const after = all("img")[1];
+let goal = 0.5;
+let x = 0.5;
+let v = 0;
+let down = false;
+const set = (value) => {
+  goal = clamp(value, 0.02, 0.98);
+  knob.setAttribute("aria-valuenow", Math.round(goal * 100));
+};
+main.addEventListener("pointerdown", (e) => {
+  down = true;
+  set(e.clientX / innerWidth);
+});
+addEventListener("pointermove", (e) => down && set(e.clientX / innerWidth));
+addEventListener("pointerup", () => (down = false));
+knob.addEventListener("keydown", (e) => {
+  if (e.key === "ArrowLeft") set(goal - 0.05);
+  if (e.key === "ArrowRight") set(goal + 0.05);
+});
+frame(() => {
+  v = (v + (goal - x) * 0.1) * 0.74;
+  x += v;
+  after.style.clipPath = `inset(0 0 0 ${x * 100}%)`;
+  one(".bar").style.left = `${x * 100}%`;
+  knob.style.transform = `scaleX(${1 + Math.abs(v) * 9})`;
+});
+</script>
+</body>
+</html>

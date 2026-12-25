@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Orange bar wave</title>
+<!--
+Orange bar wave by Nadabasuony, from Uiverse
+https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/Nadabasuony_cowardly-lionfish-57.html
+Demo pictures were replaced with public domain ones.
+
+MIT License
+
+Copyright (c) 2023 Uiverse.io
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+html { background: #e8e8e8; color: #111; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; overflow-x: hidden; }
+@media (min-width: 600px) { body { zoom: 3.00; min-height: 33.33vh; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+.loader {
+  display: flex;
+}
+
+.l,
+.l:nth-child(9) {
+  margin: 0.15em;
+  border-radius: 5em;
+  width: 0.4em;
+  background-color: #f12711;
+  height: 3em;
+  box-shadow: 1px 1px 4px black;
+  animation: load_5186 cubic-bezier(0.41, 0.44, 0.72, 0.69) 2s infinite;
+}
+
+.l:nth-child(2),
+.l:nth-child(8) {
+  background-color: #f24e13;
+  animation-delay: 0.25s;
+}
+
+.l:nth-child(3),
+.l:nth-child(7) {
+  background-color: #f36915;
+  animation-delay: 0.5s;
+}
+
+.l:nth-child(4),
+.l:nth-child(6) {
+  background-color: #f48c17;
+  animation-delay: 0.75s;
+}
+
+.l:nth-child(5) {
+  background-color: #f5af19;
+  animation-delay: 1s;
+}
+
+@keyframes load_5186 {
+  0% {
+    transform: scaleY(1);
+  }
+
+  100% {
+    transform: scaleY(-1);
+  }
+}
+</style>
+</head>
+<body>
+<div class="loader">
+  <div class="l"></div>
+  <div class="l"></div>
+  <div class="l"></div>
+  <div class="l"></div>
+  <div class="l"></div>
+  <div class="l"></div>
+  <div class="l"></div>
+  <div class="l"></div>
+  <div class="l"></div>
+</div>
+</body>
+</html>

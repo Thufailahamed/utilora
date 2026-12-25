@@ -1,0 +1,77 @@
+<!--
+name: Book spines
+summary: Narrow strips open like books on a shelf when you move along them.
+triggers: pointer, click
+subject: images
+tags: accordion, expand, strips, gallery
+auto: pointer
+-->
+<style>
+  main {
+    height: 100vh;
+    display: flex;
+    gap: 0.8vw;
+    padding: 7vh 3vw;
+  }
+  button {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 10px;
+    overflow: hidden;
+    background: none;
+    transition: flex 0.9s cubic-bezier(0.2, 0.9, 0.2, 1);
+  }
+  button img {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    width: 52vw;
+    max-width: none;
+    transform: translateX(-50%);
+    filter: brightness(0.55);
+    transition: filter 0.7s;
+  }
+  button b {
+    position: absolute;
+    left: 18px;
+    bottom: 16px;
+    font-size: clamp(18px, 2.4vw, 36px);
+    letter-spacing: -0.03em;
+    opacity: 0;
+    transform: translateY(12px);
+    transition: 0.5s;
+  }
+  button.on {
+    flex: 7;
+  }
+  button.on img {
+    filter: none;
+  }
+  button.on b {
+    opacity: 1;
+    transform: none;
+    transition-delay: 0.25s;
+  }
+  button:focus-visible {
+    outline: 3px solid #d3fa72;
+  }
+</style>
+<main>
+  <button class="on">{{img:0}}<b>Aurora</b></button
+  ><button>{{img:1}}<b>Savanna</b></button><button>{{img:2}}<b>Coast</b></button
+  ><button>{{img:3}}<b>Terminus</b></button
+  ><button>{{img:4}}<b>Petal</b></button><button>{{img:5}}<b>Summit</b></button
+  ><button>{{img:6}}<b>Meadow</b></button>
+</main>
+<script>
+  const books = all("button");
+  const open = (book) =>
+    books.forEach((b) => b.classList.toggle("on", b === book));
+  for (const book of books) {
+    book.addEventListener("pointerenter", () => open(book));
+    book.addEventListener("focus", () => open(book));
+  }
+</script>

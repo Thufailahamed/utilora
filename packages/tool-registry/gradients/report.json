@@ -1,0 +1,2682 @@
+{
+  "generatedAt": "2026-12-24T10:48:14.783Z",
+  "totals": {
+    "discovered": 2072,
+    "published": 1961,
+    "rich": 1239,
+    "plainLinear": 722,
+    "raster": 208,
+    "duplicates": 70,
+    "rejected": 362,
+    "originalBytes": 263001766
+  },
+  "sources": [
+    {
+      "id": "utilora",
+      "name": "Utilora Studio",
+      "repo": "",
+      "commit": "",
+      "creator": "Utilora",
+      "license": "MIT",
+      "licenseFile": "",
+      "note": "Original procedural artwork rendered by scripts/gradients/studio.ts.",
+      "discovered": 144,
+      "published": 144,
+      "rejected": 0
+    },
+    {
+      "id": "aura",
+      "name": "Aura",
+      "repo": "CristianOlivera1/Aura",
+      "commit": "5ac9db6d3d7c3031f216f25a6c8dc756075daef6",
+      "creator": "CristianOlivera1",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "discovered": 206,
+      "published": 200,
+      "rejected": 0
+    },
+    {
+      "id": "okaybabe",
+      "name": "okaybabe gradient pack",
+      "repo": "Okay-Babe/okaybabe-gradient-pack",
+      "commit": "9b5dfea8f092fc5b7d4e4209e38fb4c7b55b0caa",
+      "creator": "Okay Babe, LLC",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "note": "Publisher states some colour values were extracted from separately licensed textures; no texture pixels are redistributed.",
+      "discovered": 41,
+      "published": 31,
+      "rejected": 0
+    },
+    {
+      "id": "pattern-craft",
+      "name": "PatternCraft",
+      "repo": "megh-bari/pattern-craft",
+      "commit": "1550af7903f50b4f19a1b44786f27ca01f3ef6ab",
+      "creator": "Megh Bari",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "discovered": 140,
+      "published": 89,
+      "rejected": 152
+    },
+    {
+      "id": "webgradients",
+      "name": "WebGradients",
+      "repo": "itmeo/webgradients",
+      "commit": "0157829a0069756083abd3bfa81bef7117e14dfd",
+      "creator": "itmeo",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "discovered": 172,
+      "published": 167,
+      "rejected": 10
+    },
+    {
+      "id": "open-props",
+      "name": "Open Props",
+      "repo": "argyleink/open-props",
+      "commit": "f39ab7c377a0e047f930982e3611bbc95254a260",
+      "creator": "Adam Argyle",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "discovered": 30,
+      "published": 29,
+      "rejected": 1
+    },
+    {
+      "id": "hypercolor",
+      "name": "Hypercolor",
+      "repo": "jordihales/hypercolor",
+      "commit": "53fda9cb6ed72935590bd94af2b365e592ba1ed7",
+      "creator": "Jordi Hales",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "note": "Tailwind CSS v3.4 palette values (MIT) resolve the published class names.",
+      "discovered": 86,
+      "published": 86,
+      "rejected": 1
+    },
+    {
+      "id": "coolhue",
+      "name": "CoolHue",
+      "repo": "webkul/coolhue",
+      "commit": "926ecb2cb7f38e3aa44b248437ded500890ccde5",
+      "creator": "Webkul",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "discovered": 60,
+      "published": 60,
+      "rejected": 0
+    },
+    {
+      "id": "uigradients",
+      "name": "uiGradients",
+      "repo": "Ghosh/uiGradients",
+      "commit": "afb018418e92c3fa4048daa88eb6525a78f5486e",
+      "creator": "Indrashish Ghosh and contributors",
+      "license": "MIT",
+      "licenseFile": "LICENSE.md",
+      "discovered": 382,
+      "published": 377,
+      "rejected": 0
+    },
+    {
+      "id": "collectable-colors",
+      "name": "Collectable Colors",
+      "repo": "itsnazaretdev/collectable-colors",
+      "commit": "e8fc53b4254fd1f045223e7d7e8ced2493ac24e6",
+      "creator": "Nazaret",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "discovered": 17,
+      "published": 15,
+      "rejected": 19
+    },
+    {
+      "id": "tailwind-gradient-presets",
+      "name": "Tailwind Gradient Presets",
+      "repo": "RanaAhmar/tailwind-gradient-presets",
+      "commit": "84f6e90ba6ea5913266a198a455b8fe89c8137c7",
+      "creator": "Ahmar Hussain (Stackaura)",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "discovered": 7,
+      "published": 6,
+      "rejected": 0
+    },
+    {
+      "id": "cmasher",
+      "name": "CMasher",
+      "repo": "1313e/CMasher",
+      "commit": "819b230338fcffd9b961ee81688eabc20f5fe2ac",
+      "creator": "Ellert van der Velden",
+      "license": "BSD-3-Clause",
+      "licenseFile": "LICENSE",
+      "discovered": 53,
+      "published": 53,
+      "rejected": 0
+    },
+    {
+      "id": "blackheartedwolf",
+      "name": "Blackheartedwolf",
+      "repo": "jjg/cpt-city",
+      "host": "https://gitlab.com",
+      "commit": "320373d09bb302446faf424889fa35c3a6f9bbdb",
+      "folder": "src/0/bhw",
+      "creator": "Blackheartedwolf",
+      "license": "CC BY 3.0",
+      "licenseFile": "src/0/bhw/COPYING.yaml",
+      "discovered": 293,
+      "published": 293,
+      "rejected": 1
+    },
+    {
+      "id": "open-clip-art",
+      "name": "SVG Gradient Collection",
+      "repo": "jjg/cpt-city",
+      "host": "https://gitlab.com",
+      "commit": "320373d09bb302446faf424889fa35c3a6f9bbdb",
+      "folder": "src/0/ocal",
+      "creator": "Alan Horkan",
+      "license": "Public domain",
+      "licenseFile": "src/0/ocal/COPYING.yaml",
+      "discovered": 73,
+      "published": 68,
+      "rejected": 47
+    },
+    {
+      "id": "piecrust-design",
+      "name": "Piecrust Design gradients",
+      "repo": "jjg/cpt-city",
+      "host": "https://gitlab.com",
+      "commit": "320373d09bb302446faf424889fa35c3a6f9bbdb",
+      "folder": "src/0/pd",
+      "creator": "Piecrust Design",
+      "license": "Public domain",
+      "licenseFile": "src/0/pd/COPYING.yaml",
+      "discovered": 53,
+      "published": 53,
+      "rejected": 3
+    },
+    {
+      "id": "crameri",
+      "name": "Scientific colour maps",
+      "repo": "jjg/cpt-city",
+      "host": "https://gitlab.com",
+      "commit": "320373d09bb302446faf424889fa35c3a6f9bbdb",
+      "folder": "src/0/fc",
+      "creator": "Fabio Crameri",
+      "license": "MIT",
+      "licenseFile": "src/0/fc/COPYING.yaml",
+      "discovered": 41,
+      "published": 41,
+      "rejected": 2
+    },
+    {
+      "id": "kovesi",
+      "name": "CET colour maps",
+      "repo": "jjg/cpt-city",
+      "host": "https://gitlab.com",
+      "commit": "320373d09bb302446faf424889fa35c3a6f9bbdb",
+      "folder": "src/0/pk",
+      "creator": "Peter Kovesi",
+      "license": "CC BY 4.0",
+      "licenseFile": "src/0/pk/COPYING.yaml",
+      "discovered": 58,
+      "published": 58,
+      "rejected": 1
+    },
+    {
+      "id": "cmocean",
+      "name": "cmocean",
+      "repo": "jjg/cpt-city",
+      "host": "https://gitlab.com",
+      "commit": "320373d09bb302446faf424889fa35c3a6f9bbdb",
+      "folder": "src/0/cmocean",
+      "creator": "Kristen M. Thyng",
+      "license": "MIT",
+      "licenseFile": "src/0/cmocean/COPYING.yaml",
+      "discovered": 21,
+      "published": 20,
+      "rejected": 1
+    },
+    {
+      "id": "imagej",
+      "name": "ImageJ lookup tables",
+      "repo": "jjg/cpt-city",
+      "host": "https://gitlab.com",
+      "commit": "320373d09bb302446faf424889fa35c3a6f9bbdb",
+      "folder": "src/0/imagej",
+      "creator": "Wayne Rasband",
+      "license": "Public domain",
+      "licenseFile": "src/0/imagej/COPYING.yaml",
+      "discovered": 35,
+      "published": 34,
+      "rejected": 33
+    },
+    {
+      "id": "moreland",
+      "name": "Diverging colour maps",
+      "repo": "jjg/cpt-city",
+      "host": "https://gitlab.com",
+      "commit": "320373d09bb302446faf424889fa35c3a6f9bbdb",
+      "folder": "src/0/km",
+      "creator": "Kenneth Moreland",
+      "license": "Public domain",
+      "licenseFile": "src/0/km/COPYING.yaml",
+      "discovered": 7,
+      "published": 7,
+      "rejected": 77
+    },
+    {
+      "id": "agnew",
+      "name": "Seismic colour maps",
+      "repo": "jjg/cpt-city",
+      "host": "https://gitlab.com",
+      "commit": "320373d09bb302446faf424889fa35c3a6f9bbdb",
+      "folder": "src/0/dca",
+      "creator": "Duncan Agnew",
+      "license": "Public domain",
+      "licenseFile": "src/0/dca/COPYING.yaml",
+      "discovered": 60,
+      "published": 46,
+      "rejected": 0
+    },
+    {
+      "id": "patterson",
+      "name": "Shaded Relief palettes",
+      "repo": "jjg/cpt-city",
+      "host": "https://gitlab.com",
+      "commit": "320373d09bb302446faf424889fa35c3a6f9bbdb",
+      "folder": "src/0/tp",
+      "creator": "Tom Patterson",
+      "license": "Public domain",
+      "licenseFile": "src/0/tp/COPYING.yaml",
+      "discovered": 12,
+      "published": 3,
+      "rejected": 2
+    },
+    {
+      "id": "matplotlib",
+      "name": "Matplotlib colour maps",
+      "repo": "jjg/cpt-city",
+      "host": "https://gitlab.com",
+      "commit": "320373d09bb302446faf424889fa35c3a6f9bbdb",
+      "folder": "src/0/mpl",
+      "creator": "Nathaniel J. Smith and Stefan van der Walt",
+      "license": "CC0 1.0",
+      "licenseFile": "src/0/mpl/COPYING.yaml",
+      "discovered": 4,
+      "published": 4,
+      "rejected": 0
+    },
+    {
+      "id": "hayden-james",
+      "name": "Hayden James gradients",
+      "repo": "jjg/cpt-city",
+      "host": "https://gitlab.com",
+      "commit": "320373d09bb302446faf424889fa35c3a6f9bbdb",
+      "folder": "src/0/hj",
+      "creator": "Hayden James",
+      "license": "CC BY 4.0",
+      "licenseFile": "src/0/hj/COPYING.yaml",
+      "discovered": 6,
+      "published": 6,
+      "rejected": 0
+    },
+    {
+      "id": "kate-morley",
+      "name": "Kate Morley palette",
+      "repo": "jjg/cpt-city",
+      "host": "https://gitlab.com",
+      "commit": "320373d09bb302446faf424889fa35c3a6f9bbdb",
+      "folder": "src/0/kmo",
+      "creator": "Kate Morley",
+      "license": "CC0 1.0",
+      "licenseFile": "src/0/kmo/COPYING.yaml",
+      "discovered": 0,
+      "published": 0,
+      "rejected": 1
+    },
+    {
+      "id": "green-dem",
+      "name": "Terrain gradients",
+      "repo": "jjg/cpt-city",
+      "host": "https://gitlab.com",
+      "commit": "320373d09bb302446faf424889fa35c3a6f9bbdb",
+      "folder": "src/0/jjg/dem",
+      "creator": "J.J. Green",
+      "license": "Public domain",
+      "licenseFile": "src/0/jjg/dem/COPYING.yaml",
+      "discovered": 3,
+      "published": 3,
+      "rejected": 7
+    },
+    {
+      "id": "green-misc",
+      "name": "cpt-city miscellany",
+      "repo": "jjg/cpt-city",
+      "host": "https://gitlab.com",
+      "commit": "320373d09bb302446faf424889fa35c3a6f9bbdb",
+      "folder": "src/0/jjg/misc",
+      "creator": "J.J. Green",
+      "license": "Public domain",
+      "licenseFile": "src/0/jjg/misc/COPYING.yaml",
+      "discovered": 2,
+      "published": 2,
+      "rejected": 4
+    },
+    {
+      "id": "green-physics",
+      "name": "Physics gradients",
+      "repo": "jjg/cpt-city",
+      "host": "https://gitlab.com",
+      "commit": "320373d09bb302446faf424889fa35c3a6f9bbdb",
+      "folder": "src/0/jjg/physics",
+      "creator": "J.J. Green",
+      "license": "Public domain",
+      "licenseFile": "src/0/jjg/physics/COPYING.yaml",
+      "discovered": 2,
+      "published": 2,
+      "rejected": 0
+    },
+    {
+      "id": "rayst",
+      "name": "Rayst Gradients",
+      "repo": "rayst-inc/gradients",
+      "commit": "39192eeece1ee7c7599e905e38f3e574e7e3c871",
+      "creator": "Rayst",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "note": "The publisher states these images were generated by AI. Imported unmodified; copyright status of AI output varies by jurisdiction.",
+      "discovered": 64,
+      "published": 64,
+      "rejected": 0
+    }
+  ],
+  "external": [
+    {
+      "name": "Grainient",
+      "url": "https://grainient.supply/",
+      "reason": "Paid/subscription library; redistribution in a competing resource library is not granted."
+    },
+    {
+      "name": "Gradient Hunt",
+      "url": "https://gradienthunt.com/",
+      "reason": "No licence granting redistribution was found; site sets content-use signals."
+    },
+    {
+      "name": "Gradient Magic",
+      "url": "https://gradientmagic.com/",
+      "reason": "No licence granting redistribution was verified."
+    },
+    {
+      "name": "Grabient",
+      "url": "https://www.grabient.com/",
+      "reason": "No asset licence verified; primarily a generator."
+    },
+    {
+      "name": "SVGBackgrounds",
+      "url": "https://www.svgbackgrounds.com/",
+      "reason": "Site licence restricts redistribution of the assets."
+    },
+    {
+      "name": "Haikei",
+      "url": "https://haikei.app/",
+      "reason": "Generator. Using it would create new designs, which is out of scope."
+    },
+    {
+      "name": "Gradient Animator",
+      "url": "https://www.gradient-animator.com/",
+      "reason": "Generator, no design collection to import."
+    },
+    {
+      "name": "ShaderGradient",
+      "url": "https://www.shadergradient.co/",
+      "reason": "Repository declares no licence."
+    },
+    {
+      "name": "Figma Community",
+      "url": "https://www.figma.com/community",
+      "reason": "Per-file terms and account-gated downloads; needs manual review per file."
+    },
+    {
+      "name": "Behance",
+      "url": "https://www.behance.net/",
+      "reason": "All rights reserved by default."
+    },
+    {
+      "name": "Dribbble",
+      "url": "https://dribbble.com/",
+      "reason": "All rights reserved by default."
+    }
+  ],
+  "rejectedSources": [
+    {
+      "name": "evankarageorgos/hue",
+      "reason": "No licence."
+    },
+    {
+      "name": "cjimmy/grainy-gradients",
+      "reason": "No licence; generator."
+    },
+    {
+      "name": "Hlomatsimaxwell/Free-Gradient-Wallpapers",
+      "reason": "No licence despite the title."
+    },
+    {
+      "name": "saviomartin/gradientking",
+      "reason": "MIT, but unnamed two-colour pairs: low value, largely repeats other sets."
+    },
+    {
+      "name": "bennettfeely/gradients",
+      "reason": "MIT, but a small blend-mode demo tied to page script; not a discrete preset set."
+    },
+    {
+      "name": "Gradients/Gradients, JonathanMonga/flutter_gradients",
+      "reason": "Ports of WebGradients into other languages; duplicates."
+    },
+    {
+      "name": "hazeglow/hazeglow",
+      "reason": "MIT seeded renderer; presets need its shader runtime. Deferred until a sandboxed shader renderer exists."
+    },
+    {
+      "name": "Okaybabe GLSL shaders and texture filters",
+      "reason": "Shader and filter code is not executed without a sandboxed shader renderer. Deferred."
+    },
+    {
+      "name": "Hypercolor flag, mesh and grainy pages",
+      "reason": "Flags are not gradient backgrounds; mesh and grainy pages generate random output."
+    },
+    {
+      "name": "cpt-city collections marked \"Free to use\"",
+      "reason": "Free to use, but the archive says they may not be redistributed."
+    },
+    {
+      "name": "cpt-city collections under GPL, GNU Free Documentation, CC BY-SA or non-commercial terms",
+      "reason": "Copyleft or non-commercial terms do not fit reuse inside customer documents. This includes the 996 gradients in the \"nd\" set."
+    },
+    {
+      "name": "ColorBrewer and its cpt-city variants",
+      "reason": "Almost all are stepped colour scales, not gradients."
+    },
+    {
+      "name": "brandonhimpfen/css-gradients",
+      "reason": "MIT, but repeats WebGradients and uiGradients at another angle."
+    },
+    {
+      "name": "Nicholas Rougeux colour lists in cpt-city",
+      "reason": "CC0 colour swatches. Making gradients from them would create new designs."
+    },
+    {
+      "name": "meshgrad, MeshingKit and other mesh gradient tools",
+      "reason": "Generators or app code. They hold no finished gradients that CSS can show."
+    }
+  ],
+  "rejected": [
+    {
+      "source": "pattern-craft",
+      "name": "Purple Gradient Grid Right",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Purple Gradient Grid Left",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Dual Gradient Overlay",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Dual Gradient Overlay Swapped",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Dual Gradient Overlay (Top)",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Dual Gradient Overlay (Bottom)",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Purple Corner Grid",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Grid Dual Purple Glow",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Grid Quad Purple Glow",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Top Fade Grid",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Bottom Fade Grid",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Diagonal Fade Grid Left",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Diagonal Fade Grid Right",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Diagonal Fade Bottom Grid Left",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Diagonal Fade Bottom Grid Right",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Diagonal Fade Center Grid",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Diagonal Cross Grid",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Diagonal Cross Grid Top",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Diagonal Cross Grid Bottom",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Diagonal Cross Top Right Fade Grid",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Diagonal Cross Top Left Fade Grid",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Diagonal Cross Bottom Right Fade Grid",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Diagonal Cross Bottom Left Fade Grid",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Diagonal Cross Center Fade Grid",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Dashed Grid Light",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Dashed Top Fade Grid",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Dashed Bottom Fade Grid",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Dashed Top Left Fade Grid",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Dashed Top Right Fade Grid",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Dashed Bottom Right Fade Grid",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Dashed Bottom Left Fade Grid",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Dashed Center Fade Grid",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Left Masked Basic Grid",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Right Masked Basic Grid",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Left Masked Diagonal Cross Grid",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Right Masked Diagonal Cross Grid",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Left Masked Dashed Grid Light",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Right Masked Dashed Grid Light",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Left Masked Concentric Squares - Light",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Right Masked Concentric Squares - Light",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Left Masked Circuit Board - Light",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Right Masked Circuit Board - Light",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Left Masked Circuit Board",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Right Masked Circuit Board",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Left Masked White Grid with Dots",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Right Masked White Grid with Dots",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Left Masked Noise Texture (Darker Dots)",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Right Masked Noise Texture (Darker Dots)",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Aurora Waves",
+      "reason": "Uses backgroundBlendMode, animation"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Soft Yellow Glow",
+      "reason": "Uses opacity, mixBlendMode"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Soft Dark Yellow Glow",
+      "reason": "Uses opacity, mixBlendMode"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Orange Soft Glow",
+      "reason": "Uses opacity, mixBlendMode"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Purple Glow Right",
+      "reason": "Uses filter"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Teal Glow Right",
+      "reason": "Uses filter"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Warm Orange Glow Right",
+      "reason": "Uses filter"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Cool Blue Glow Right",
+      "reason": "Uses filter"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Purple Glow Left",
+      "reason": "Uses filter"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Teal Glow Left",
+      "reason": "Uses filter"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Warm Orange Glow Left",
+      "reason": "Uses filter"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Cool Blue Glow Left",
+      "reason": "Uses filter"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Purple Glow Top",
+      "reason": "Uses filter"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Teal Glow Top",
+      "reason": "Uses filter"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Warm Orange Glow Top",
+      "reason": "Uses filter"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Cool Blue Glow Top",
+      "reason": "Uses filter"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Paper Texture",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Diagonal Stripes",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Diagonal Grid - Light",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Diagonal Grid - Electric",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Zigzag Lightning - Light",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Circuit Board - Light",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Concentric Squares - Light",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Woven Fabric - Light",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Crosshatch Art - Light",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "White Grid with Dots",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Noise Texture (Darker Dots)",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Circuit Board",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Basic Grid",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "White Sphere Grid",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Magenta Orb Grid Light",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Dark Sphere Grid",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Magenta Orb Grid",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Dark Basic Grid",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Dark Basic Grid (Faded)",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Black Basic Grid",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Vercel Grid Subtle",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Dark Grid Lines",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Pixel Grid Pattern",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Neon Vertical Lines",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Dark Dot Matrix",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Small Grid",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Black Grid with White Dots",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Dark Grid with White Dots",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Dark Dotted Grid",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Dark White Dotted Grid",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Dark Noise Colored",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Matrix Green",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Diagonal Grid - Green Glow",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Diagonal Grid - Red/Blue Glow",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Diagonal Grid - Electric Orange",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Complex Multiplier",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Hexagonal Lines",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Diagonal Grid - Synthwave",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Gradient Left Diagonal Lines",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Gradient Right Diagonal Lines",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Cross Diagonal Lines",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Multi Cross Diagonal Lines",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Variable Spacing",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Circuit Board Vibes",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Zigzag Lightning - Dark",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Circuit Board - Dark",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Dark Circuit Board",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Concentric Squares - Dark",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Crosshatch Art - Dark",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Crystal Maze",
+      "reason": "Uses backgroundBlendMode, animation"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Moonlit Fog",
+      "reason": "Uses backgroundBlendMode, filter"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Cosmic Sparkle",
+      "reason": "Uses backgroundBlendMode, boxShadow, filter"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Striped Dark",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Diagonal Striped Grid",
+      "reason": "Tiling pattern"
+    },
+    {
+      "source": "webgradients",
+      "name": "Coup de Grace",
+      "reason": "No background-image declaration"
+    },
+    {
+      "source": "webgradients",
+      "name": "Loon Crest",
+      "reason": "No background-image declaration"
+    },
+    {
+      "source": "webgradients",
+      "name": "Sharp Glass",
+      "reason": "No background-image declaration"
+    },
+    {
+      "source": "webgradients",
+      "name": "Raccoon Back",
+      "reason": "No background-image declaration"
+    },
+    {
+      "source": "webgradients",
+      "name": "Chemic Aqua",
+      "reason": "No background-image declaration"
+    },
+    {
+      "source": "webgradients",
+      "name": "Full Metal",
+      "reason": "No background-image declaration"
+    },
+    {
+      "source": "webgradients",
+      "name": "Slick Carbon",
+      "reason": "No background-image declaration"
+    },
+    {
+      "source": "webgradients",
+      "name": "Earl Gray",
+      "reason": "No background-image declaration"
+    },
+    {
+      "source": "hypercolor",
+      "name": "Space",
+      "reason": "Unparsed classes: Unknown Tailwind colour bg-gradient-to-r"
+    },
+    {
+      "source": "collectable-colors",
+      "name": "Beacon",
+      "reason": "Tiling pattern or unread layer"
+    },
+    {
+      "source": "collectable-colors",
+      "name": "Beacon",
+      "reason": "Tiling pattern or unread layer"
+    },
+    {
+      "source": "collectable-colors",
+      "name": "Ember",
+      "reason": "Tiling pattern or unread layer"
+    },
+    {
+      "source": "collectable-colors",
+      "name": "Ember",
+      "reason": "Tiling pattern or unread layer"
+    },
+    {
+      "source": "collectable-colors",
+      "name": "Monolith",
+      "reason": "Tiling pattern or unread layer"
+    },
+    {
+      "source": "collectable-colors",
+      "name": "Monolith",
+      "reason": "Tiling pattern or unread layer"
+    },
+    {
+      "source": "collectable-colors",
+      "name": "Petal",
+      "reason": "Tiling pattern or unread layer"
+    },
+    {
+      "source": "collectable-colors",
+      "name": "Petal",
+      "reason": "Tiling pattern or unread layer"
+    },
+    {
+      "source": "collectable-colors",
+      "name": "Ash",
+      "reason": "Tiling pattern or unread layer"
+    },
+    {
+      "source": "collectable-colors",
+      "name": "Ash",
+      "reason": "Tiling pattern or unread layer"
+    },
+    {
+      "source": "collectable-colors",
+      "name": "Plasma",
+      "reason": "Tiling pattern or unread layer"
+    },
+    {
+      "source": "collectable-colors",
+      "name": "Plasma",
+      "reason": "Tiling pattern or unread layer"
+    },
+    {
+      "source": "collectable-colors",
+      "name": "Mirage",
+      "reason": "Tiling pattern or unread layer"
+    },
+    {
+      "source": "collectable-colors",
+      "name": "Signal",
+      "reason": "Tiling pattern or unread layer"
+    },
+    {
+      "source": "collectable-colors",
+      "name": "Overdrive",
+      "reason": "Tiling pattern or unread layer"
+    },
+    {
+      "source": "collectable-colors",
+      "name": "Horizon",
+      "reason": "Tiling pattern or unread layer"
+    },
+    {
+      "source": "collectable-colors",
+      "name": "Sunset",
+      "reason": "Tiling pattern or unread layer"
+    },
+    {
+      "source": "blackheartedwolf",
+      "name": "Blackheartedwolf 3 41",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Americana",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Aqua Blue Blue",
+      "reason": "Unreadable colour"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Beer Stout",
+      "reason": "Unreadable colour"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Bruce Lee Game Of Death",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Canadian Flag Smooth",
+      "reason": "Flag, not a background"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Canadian Flag",
+      "reason": "Flag, not a background"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "French Flag Smooth",
+      "reason": "Flag, not a background"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "French Flag",
+      "reason": "Flag, not a background"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "German Flag Smooth",
+      "reason": "Flag, not a background"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "German Flag",
+      "reason": "Flag, not a background"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Golden Yellow",
+      "reason": "Unreadable colour"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Irish Flag Smooth",
+      "reason": "Flag, not a background"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Irish Flag",
+      "reason": "Flag, not a background"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Mexican Flag Smooth",
+      "reason": "Flag, not a background"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Mexican Flag",
+      "reason": "Flag, not a background"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Polish Flag Smooth",
+      "reason": "Flag, not a background"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Polish Flag",
+      "reason": "Flag, not a background"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Portugese Flag",
+      "reason": "Flag, not a background"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Romanian Flag Smooth",
+      "reason": "Flag, not a background"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Romanian Flag",
+      "reason": "Flag, not a background"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Russian Flag Smooth",
+      "reason": "Flag, not a background"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Russian Flag",
+      "reason": "Flag, not a background"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Spanish Flag",
+      "reason": "Flag, not a background"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Spectrums Rainbow",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Square Picture Frame Wood",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Stripes Eight",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Stripes Five",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Stripes Four",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Stripes Six",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Stripes Solid Eight",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Stripes Solid Five",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Stripes Solid Four",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Stripes Solid Six",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Stripes Solid Ten",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Stripes Solid Three",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Stripes Solid Twelve",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Stripes Solid Two",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Stripes Ten",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Stripes Three",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Stripes Twelve",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Stripes Two",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Thai Flag Smooth",
+      "reason": "Flag, not a background"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Thai Flag",
+      "reason": "Flag, not a background"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Ukranian Flag Smooth",
+      "reason": "Flag, not a background"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Ukranian Flag",
+      "reason": "Flag, not a background"
+    },
+    {
+      "source": "piecrust-design",
+      "name": "Feb Sunrise",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "piecrust-design",
+      "name": "Jan Sunrise",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "piecrust-design",
+      "name": "Nov Sunrise",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "crameri",
+      "name": "Fes",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "crameri",
+      "name": "Oleron",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "kovesi",
+      "name": "CET L03",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "cmocean",
+      "name": "Oxy",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "imagej",
+      "name": "Random",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "imagej",
+      "name": "16 Colors",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "imagej",
+      "name": "16 Equal",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "imagej",
+      "name": "16 Ramps",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "imagej",
+      "name": "20 Colors",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "imagej",
+      "name": "32 Colors",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "imagej",
+      "name": "5 Ramps",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "imagej",
+      "name": "6 Reserved",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "imagej",
+      "name": "Brain",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "imagej",
+      "name": "Brgbcmyw",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "imagej",
+      "name": "Cells",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "imagej",
+      "name": "Cmy",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "imagej",
+      "name": "Cti Ras",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "imagej",
+      "name": "Edges",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "imagej",
+      "name": "Gem 16",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "imagej",
+      "name": "Hue Ramps 08",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "imagej",
+      "name": "Hue Ramps 16",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "imagej",
+      "name": "Isocontour",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "imagej",
+      "name": "Mixed",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "imagej",
+      "name": "Pastel",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "imagej",
+      "name": "Royal",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "imagej",
+      "name": "Sepia",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "imagej",
+      "name": "Siemens",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "imagej",
+      "name": "Split Bkbl Rdwt",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "imagej",
+      "name": "Split Bkwh Ge",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "imagej",
+      "name": "Split Bkwt Warmmetal",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "imagej",
+      "name": "Split Blrd Warmmetal",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "imagej",
+      "name": "System Lut",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "imagej",
+      "name": "Thal 16",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "imagej",
+      "name": "Thal 256",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "imagej",
+      "name": "Topography",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "imagej",
+      "name": "Vivid",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "imagej",
+      "name": "Warhol",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Blue Tan D05",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Blue Tan D06",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Blue Tan D07",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Blue Tan D08",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Blue Tan D09",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Blue Tan D10",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Blue Tan D11",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Blue Tan D12",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Blue Tan D13",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Blue Tan D14",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Blue Tan D15",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Blue Yellow D05",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Blue Yellow D06",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Blue Yellow D07",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Blue Yellow D08",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Blue Yellow D09",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Blue Yellow D10",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Blue Yellow D11",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Blue Yellow D12",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Blue Yellow D13",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Blue Yellow D14",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Blue Yellow D15",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Cool Warm D05",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Cool Warm D06",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Cool Warm D07",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Cool Warm D08",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Cool Warm D09",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Cool Warm D10",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Cool Warm D11",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Cool Warm D12",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Cool Warm D13",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Cool Warm D14",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Cool Warm D15",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Cyan Mauve D05",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Cyan Mauve D06",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Cyan Mauve D07",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Cyan Mauve D08",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Cyan Mauve D09",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Cyan Mauve D10",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Cyan Mauve D11",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Cyan Mauve D12",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Cyan Mauve D13",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Cyan Mauve D14",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Cyan Mauve D15",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Green Purple D05",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Green Purple D06",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Green Purple D07",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Green Purple D08",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Green Purple D09",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Green Purple D10",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Green Purple D11",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Green Purple D12",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Green Purple D13",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Green Purple D14",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Green Purple D15",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Green Red D05",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Green Red D06",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Green Red D07",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Green Red D08",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Green Red D09",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Green Red D10",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Green Red D11",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Green Red D12",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Green Red D13",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Green Red D14",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Green Red D15",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Purple Orange D05",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Purple Orange D06",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Purple Orange D07",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Purple Orange D08",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Purple Orange D09",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Purple Orange D10",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Purple Orange D11",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Purple Orange D12",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Purple Orange D13",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Purple Orange D14",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "moreland",
+      "name": "Purple Orange D15",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "patterson",
+      "name": "Tpsfhf",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "patterson",
+      "name": "Tpsfhm",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "kate-morley",
+      "name": "Rainbow 12",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "green-dem",
+      "name": "Terrain gradients C3t1",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "green-dem",
+      "name": "Terrain gradients C3t2",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "green-dem",
+      "name": "Terrain gradients C3t3",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "green-dem",
+      "name": "Garish14",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "green-dem",
+      "name": "Garish7",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "green-dem",
+      "name": "Gebco Shelf",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "green-dem",
+      "name": "Ukdem",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "green-misc",
+      "name": "Rainfall",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "green-misc",
+      "name": "Seminf Haxby",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "green-misc",
+      "name": "Temperature",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "green-misc",
+      "name": "Voxpop",
+      "reason": "Stepped colour scale, not a gradient"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Dreamy Sky Pink Glow",
+      "reason": "Failed safe CSS validation"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Soft Warm Pastel",
+      "reason": "Failed safe CSS validation"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Warm Light Apricot & Coral",
+      "reason": "Failed safe CSS validation"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Warm Soft Coral & Cream",
+      "reason": "Failed safe CSS validation"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Aurora Midnight Glow",
+      "reason": "Browser rejects the CSS definition"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Crimson Shadow Glow",
+      "reason": "Browser rejects the CSS definition"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Emerald Depths Glow",
+      "reason": "Browser rejects the CSS definition"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Violet Storm Glow",
+      "reason": "Browser rejects the CSS definition"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Golden Horizon Glow",
+      "reason": "Browser rejects the CSS definition"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Ocean Abyss Glow",
+      "reason": "Browser rejects the CSS definition"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Rose Twilight Glow",
+      "reason": "Browser rejects the CSS definition"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Copper Forge Glow",
+      "reason": "Browser rejects the CSS definition"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Arctic Lights Glow",
+      "reason": "Browser rejects the CSS definition"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Indigo Cosmos Glow",
+      "reason": "Browser rejects the CSS definition"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Pearl Mist Glow",
+      "reason": "Browser rejects the CSS definition"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Magenta Nebula Glow",
+      "reason": "Browser rejects the CSS definition"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Tropical Dusk Glow",
+      "reason": "Failed safe CSS validation"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Ember Glow",
+      "reason": "Failed safe CSS validation"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Volcanic Ember",
+      "reason": "Browser rejects the CSS definition"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Crimson Core Glow",
+      "reason": "Browser rejects the CSS definition"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Northern Aurora",
+      "reason": "Browser rejects the CSS definition"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Midnight Aurora Glow",
+      "reason": "Failed safe CSS validation"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Purple Corner Less",
+      "reason": "Flat or blank render"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Blue Corner Glow",
+      "reason": "Flat or blank render"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Green Corner Soft",
+      "reason": "Flat or blank render"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Pink Corner Dream",
+      "reason": "Flat or blank render"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Orange Corner Warm",
+      "reason": "Flat or blank render"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Teal Corner Cool",
+      "reason": "Flat or blank render"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Yellow Corner Bright",
+      "reason": "Flat or blank render"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Indigo Corner Deep",
+      "reason": "Flat or blank render"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Soft Rose Glow Dual Corners",
+      "reason": "Flat or blank render"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Prismatic Aurora Burst",
+      "reason": "Browser rejects the CSS definition"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Cosmic Nebula",
+      "reason": "Browser rejects the CSS definition"
+    },
+    {
+      "source": "pattern-craft",
+      "name": "Stellar Mist",
+      "reason": "Browser rejects the CSS definition"
+    },
+    {
+      "source": "webgradients",
+      "name": "Snow Again",
+      "reason": "Flat or blank render"
+    },
+    {
+      "source": "webgradients",
+      "name": "Elegance",
+      "reason": "Flat or blank render"
+    },
+    {
+      "source": "open-props",
+      "name": "Open Props 08",
+      "reason": "Flat or blank render"
+    },
+    {
+      "source": "collectable-colors",
+      "name": "Obsidian dark",
+      "reason": "Flat or blank render"
+    },
+    {
+      "source": "collectable-colors",
+      "name": "Obsidian light",
+      "reason": "Flat or blank render"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Other City By Night",
+      "reason": "Flat or blank render"
+    },
+    {
+      "source": "open-clip-art",
+      "name": "Other Polar Bear In Snowstorm",
+      "reason": "Flat or blank render"
+    }
+  ],
+  "duplicates": [
+    {
+      "id": "quiet-glow",
+      "of": "greenflare",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "moonlit",
+      "of": "eclipse-bloom",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "boreal",
+      "of": "eclipse-bloom",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "sand-dunes",
+      "of": "peach-velvet",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "constellation",
+      "of": "star-grid",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "celestial-lattice",
+      "of": "star-grid",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "sienna",
+      "of": "russet",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "cartridge",
+      "of": "bone-paper",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "onionskin",
+      "of": "bristol",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "linen",
+      "of": "bristol",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "mulberry",
+      "of": "bond",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "eggshell",
+      "of": "bond",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "pulp",
+      "of": "cotton",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "tracing",
+      "of": "bristol",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "glassine",
+      "of": "bristol",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "veil",
+      "of": "mist",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "top-emerald-glow",
+      "of": "top-teal-glow",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "bottom-emerald-glow",
+      "of": "bottom-teal-glow",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "violet-abyss",
+      "of": "dark-horizon-glow",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "azure-depths",
+      "of": "dark-horizon-glow",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "violet-abyss-top",
+      "of": "dark-horizon-glow-top",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "azure-depths-top",
+      "of": "dark-horizon-glow-top",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "forest-emerald",
+      "of": "deep-navy-gold",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "copper-bronze",
+      "of": "rich-burgundy",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "blue-spotlight",
+      "of": "white-spotlight",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "emerald-spotlight",
+      "of": "white-spotlight",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "crimson-spotlight",
+      "of": "white-spotlight",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "violet-spotlight",
+      "of": "white-spotlight",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "amber-spotlight",
+      "of": "white-spotlight",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "cyan-spotlight",
+      "of": "white-spotlight",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "rose-spotlight",
+      "of": "white-spotlight",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "center-spotlight",
+      "of": "white-spotlight",
+      "reason": "identical definition"
+    },
+    {
+      "id": "top-spotlight",
+      "of": "pink-aurora-top",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "cochiti-lake",
+      "of": "clean-mirror",
+      "reason": "identical definition"
+    },
+    {
+      "id": "river-city",
+      "of": "party-bliss",
+      "reason": "identical definition"
+    },
+    {
+      "id": "royal-garden",
+      "of": "colorful-peach",
+      "reason": "identical definition"
+    },
+    {
+      "id": "bupe",
+      "of": "blu",
+      "reason": "identical definition"
+    },
+    {
+      "id": "rea",
+      "of": "ver",
+      "reason": "identical definition"
+    },
+    {
+      "id": "cool-blues",
+      "of": "sexy-blue",
+      "reason": "identical definition"
+    },
+    {
+      "id": "piggy-pink",
+      "of": "piglet",
+      "reason": "identical definition"
+    },
+    {
+      "id": "grade-grey",
+      "of": "50-shades-of-grey",
+      "reason": "identical definition"
+    },
+    {
+      "id": "aurora-tailwind-gradient-presets",
+      "of": "oceanic",
+      "reason": "identical definition"
+    },
+    {
+      "id": "black-to-white",
+      "of": "black-fade-out",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "blue",
+      "of": "blue-fade-out",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "yellow",
+      "of": "snapchat",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "gray",
+      "of": "neutral",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "gray",
+      "of": "black-fade-out",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "alarm-p2-4-0",
+      "of": "alarm-p1-4-0",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "alarm-p4-0-1",
+      "of": "alarm-p1-0-1",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "alarm-p4-0-2",
+      "of": "alarm-p1-0-2",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "alarm-p4-0-3",
+      "of": "alarm-p1-0-3",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "alarm-p4-0-5",
+      "of": "alarm-p1-0-5",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "alarm-p5-0-1",
+      "of": "alarm-p2-0-1",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "alarm-p5-0-2",
+      "of": "alarm-p2-0-2",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "alarm-p5-0-3",
+      "of": "alarm-p2-0-3",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "alarm-p5-0-5",
+      "of": "alarm-p2-0-5",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "alarm-p5-4-0",
+      "of": "alarm-p4-4-0",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "alarm-p6-0-1",
+      "of": "alarm-p3-0-1",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "alarm-p6-0-2",
+      "of": "alarm-p3-0-2",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "alarm-p6-0-3",
+      "of": "alarm-p3-0-3",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "alarm-p6-0-5",
+      "of": "alarm-p3-0-5",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "arm",
+      "of": "arf",
+      "reason": "identical definition"
+    },
+    {
+      "id": "hcf",
+      "of": "arf",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "hcm",
+      "of": "arf",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "hwf",
+      "of": "arf",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "hwm",
+      "of": "arf",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "pom",
+      "of": "pof",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "tpusarm",
+      "of": "tpusarf",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "tpushuf",
+      "of": "tpusarf",
+      "reason": "near-identical render"
+    },
+    {
+      "id": "tpushum",
+      "of": "tpusarf",
+      "reason": "near-identical render"
+    }
+  ]
+}

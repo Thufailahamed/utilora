@@ -1,0 +1,7 @@
+# Api Authentication
+
+Development operator endpoints require `ADMIN_ACCESS_TOKEN` as a Wrangler secret. Create an account via `POST /api/v1/admin/accounts` with UUID, dailyLimit, monthlyLimit, minuteLimit and credits. Create a key via `/api/v1/admin/api-keys` with accountId, name and expiresAt, and revoke via `/api/v1/admin/api-keys/:id/revoke`. Keys support named scopes, metadata listing, last-used timestamps and rotation via `/api/v1/admin/api-keys/:id/rotate`. Raw keys returned once; SHA-256 digests stored. Keys contain 256 bits of random material plus prefix. Do not store keys in source control. Full self-service OAuth, role separation, key rotation and audit lifecycle remain pending.
+
+## Account and OAuth integration evaluation
+
+Better Auth's documented [Expo integration](https://better-auth.com/docs/integrations/expo) supports native deep links and credential storage. Its [MCP OAuth provider](https://better-auth.com/docs/plugins/mcp) supports resource-bound authorization, PKCE, discovery and client registration with a version-2 MCP protocol implementation. The verified Phase 0 server currently uses the SDK v1 transport. Adopt the provider and SDK v2 together after verifying identifier ownership, external provider credentials, callback URLs and resource audiences. A working scoped API-key path exists for local staging; authorization-server discovery and social login remain pending.

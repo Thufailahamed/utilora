@@ -1,0 +1,52 @@
+<!--
+name: Bent sheet
+summary: Pictures scroll on a flexible sheet that bends outward as you go faster.
+triggers: scroll
+subject: images
+tech: WebGL
+tags: shader, velocity, bend, curve
+auto: scroll
+-->
+<style>
+  .track {
+    height: 640vh;
+  }
+  canvas {
+    position: sticky;
+    top: 0;
+    display: block;
+    width: 100%;
+    height: 100vh;
+  }
+</style>
+<section class="track"><canvas></canvas></section>
+<script>
+  const draw = shader(one("canvas"), `
+  uniform float p, bend;
+  vec4 pick(float n, vec2 c){
+    n=mod(n,4.);
+    if(n<.5) return cover(tex0,ratio0,c);
+    if(n<1.5) return cover(tex1,ratio1,c);
+    if(n<2.5) return cover(tex2,ratio2,c);
+    return cover(tex3,ratio3,c);
+  }
+  void main(){
+    vec2 c=uv-.5;
+    // Pull the middle towards the viewer and curl the edges back.
+    c*=1.+abs(bend)*(dot(c,c)*2.2-.35);
+    c.y+=bend*c.x*c.x*.9;
+    vec2 s=vec2(c.x*1.45,c.y*1.35-p);
+    float row=floor(s.y+.5), y=fract(s.y+.5);
+    vec2 inside=vec2(s.x+.5,(y-.5)*1.07+.5);
+    vec2 edge=step(0.,inside)*step(inside,vec2(1.));
+    float split=abs(bend)*.012;
+    vec4 a=pick(-row,inside+vec2(split,0.)), b=pick(-row,inside), d=pick(-row,inside-vec2(split,0.));
+    vec3 col=vec3(a.r,b.g,d.b);
+    gl_FragColor=vec4(mix(vec3(.043,.043,.047),col,edge.x*edge.y),1.);
+  }`, {{list:4:9}});
+  let bend = 0;
+  scrub(one(".track"), (p, speed) => {
+    bend = lerp(bend, clamp(speed * 90, -1, 1), 0.12);
+    draw({ p: p * 5, bend });
+  }, 0.09);
+</script>

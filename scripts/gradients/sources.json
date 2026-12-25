@@ -1,0 +1,410 @@
+{
+  "approved": [
+    {
+      "id": "aura",
+      "name": "Aura",
+      "repo": "CristianOlivera1/Aura",
+      "commit": "5ac9db6d3d7c3031f216f25a6c8dc756075daef6",
+      "creator": "CristianOlivera1",
+      "license": "MIT",
+      "licenseFile": "LICENSE"
+    },
+    {
+      "id": "okaybabe",
+      "name": "okaybabe gradient pack",
+      "repo": "Okay-Babe/okaybabe-gradient-pack",
+      "commit": "9b5dfea8f092fc5b7d4e4209e38fb4c7b55b0caa",
+      "creator": "Okay Babe, LLC",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "note": "Publisher states some colour values were extracted from separately licensed textures; no texture pixels are redistributed."
+    },
+    {
+      "id": "pattern-craft",
+      "name": "PatternCraft",
+      "repo": "megh-bari/pattern-craft",
+      "commit": "1550af7903f50b4f19a1b44786f27ca01f3ef6ab",
+      "creator": "Megh Bari",
+      "license": "MIT",
+      "licenseFile": "LICENSE"
+    },
+    {
+      "id": "webgradients",
+      "name": "WebGradients",
+      "repo": "itmeo/webgradients",
+      "commit": "0157829a0069756083abd3bfa81bef7117e14dfd",
+      "creator": "itmeo",
+      "license": "MIT",
+      "licenseFile": "LICENSE"
+    },
+    {
+      "id": "open-props",
+      "name": "Open Props",
+      "repo": "argyleink/open-props",
+      "commit": "f39ab7c377a0e047f930982e3611bbc95254a260",
+      "creator": "Adam Argyle",
+      "license": "MIT",
+      "licenseFile": "LICENSE"
+    },
+    {
+      "id": "hypercolor",
+      "name": "Hypercolor",
+      "repo": "jordihales/hypercolor",
+      "commit": "53fda9cb6ed72935590bd94af2b365e592ba1ed7",
+      "creator": "Jordi Hales",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "note": "Tailwind CSS v3.4 palette values (MIT) resolve the published class names."
+    },
+    {
+      "id": "coolhue",
+      "name": "CoolHue",
+      "repo": "webkul/coolhue",
+      "commit": "926ecb2cb7f38e3aa44b248437ded500890ccde5",
+      "creator": "Webkul",
+      "license": "MIT",
+      "licenseFile": "LICENSE"
+    },
+    {
+      "id": "uigradients",
+      "name": "uiGradients",
+      "repo": "Ghosh/uiGradients",
+      "commit": "afb018418e92c3fa4048daa88eb6525a78f5486e",
+      "creator": "Indrashish Ghosh and contributors",
+      "license": "MIT",
+      "licenseFile": "LICENSE.md"
+    },
+    {
+      "id": "collectable-colors",
+      "name": "Collectable Colors",
+      "repo": "itsnazaretdev/collectable-colors",
+      "commit": "e8fc53b4254fd1f045223e7d7e8ced2493ac24e6",
+      "creator": "Nazaret",
+      "license": "MIT",
+      "licenseFile": "LICENSE"
+    },
+    {
+      "id": "tailwind-gradient-presets",
+      "name": "Tailwind Gradient Presets",
+      "repo": "RanaAhmar/tailwind-gradient-presets",
+      "commit": "84f6e90ba6ea5913266a198a455b8fe89c8137c7",
+      "creator": "Ahmar Hussain (Stackaura)",
+      "license": "MIT",
+      "licenseFile": "LICENSE"
+    },
+    {
+      "id": "cmasher",
+      "name": "CMasher",
+      "repo": "1313e/CMasher",
+      "commit": "819b230338fcffd9b961ee81688eabc20f5fe2ac",
+      "creator": "Ellert van der Velden",
+      "license": "BSD-3-Clause",
+      "licenseFile": "LICENSE"
+    },
+    {
+      "id": "blackheartedwolf",
+      "name": "Blackheartedwolf",
+      "repo": "jjg/cpt-city",
+      "host": "https://gitlab.com",
+      "commit": "320373d09bb302446faf424889fa35c3a6f9bbdb",
+      "folder": "src/0/bhw",
+      "creator": "Blackheartedwolf",
+      "license": "CC BY 3.0",
+      "licenseFile": "src/0/bhw/COPYING.yaml"
+    },
+    {
+      "id": "open-clip-art",
+      "name": "SVG Gradient Collection",
+      "repo": "jjg/cpt-city",
+      "host": "https://gitlab.com",
+      "commit": "320373d09bb302446faf424889fa35c3a6f9bbdb",
+      "folder": "src/0/ocal",
+      "creator": "Alan Horkan",
+      "license": "Public domain",
+      "licenseFile": "src/0/ocal/COPYING.yaml"
+    },
+    {
+      "id": "piecrust-design",
+      "name": "Piecrust Design gradients",
+      "repo": "jjg/cpt-city",
+      "host": "https://gitlab.com",
+      "commit": "320373d09bb302446faf424889fa35c3a6f9bbdb",
+      "folder": "src/0/pd",
+      "creator": "Piecrust Design",
+      "license": "Public domain",
+      "licenseFile": "src/0/pd/COPYING.yaml"
+    },
+    {
+      "id": "crameri",
+      "name": "Scientific colour maps",
+      "repo": "jjg/cpt-city",
+      "host": "https://gitlab.com",
+      "commit": "320373d09bb302446faf424889fa35c3a6f9bbdb",
+      "folder": "src/0/fc",
+      "creator": "Fabio Crameri",
+      "license": "MIT",
+      "licenseFile": "src/0/fc/COPYING.yaml"
+    },
+    {
+      "id": "kovesi",
+      "name": "CET colour maps",
+      "repo": "jjg/cpt-city",
+      "host": "https://gitlab.com",
+      "commit": "320373d09bb302446faf424889fa35c3a6f9bbdb",
+      "folder": "src/0/pk",
+      "creator": "Peter Kovesi",
+      "license": "CC BY 4.0",
+      "licenseFile": "src/0/pk/COPYING.yaml"
+    },
+    {
+      "id": "cmocean",
+      "name": "cmocean",
+      "repo": "jjg/cpt-city",
+      "host": "https://gitlab.com",
+      "commit": "320373d09bb302446faf424889fa35c3a6f9bbdb",
+      "folder": "src/0/cmocean",
+      "creator": "Kristen M. Thyng",
+      "license": "MIT",
+      "licenseFile": "src/0/cmocean/COPYING.yaml"
+    },
+    {
+      "id": "imagej",
+      "name": "ImageJ lookup tables",
+      "repo": "jjg/cpt-city",
+      "host": "https://gitlab.com",
+      "commit": "320373d09bb302446faf424889fa35c3a6f9bbdb",
+      "folder": "src/0/imagej",
+      "creator": "Wayne Rasband",
+      "license": "Public domain",
+      "licenseFile": "src/0/imagej/COPYING.yaml"
+    },
+    {
+      "id": "moreland",
+      "name": "Diverging colour maps",
+      "repo": "jjg/cpt-city",
+      "host": "https://gitlab.com",
+      "commit": "320373d09bb302446faf424889fa35c3a6f9bbdb",
+      "folder": "src/0/km",
+      "creator": "Kenneth Moreland",
+      "license": "Public domain",
+      "licenseFile": "src/0/km/COPYING.yaml"
+    },
+    {
+      "id": "agnew",
+      "name": "Seismic colour maps",
+      "repo": "jjg/cpt-city",
+      "host": "https://gitlab.com",
+      "commit": "320373d09bb302446faf424889fa35c3a6f9bbdb",
+      "folder": "src/0/dca",
+      "creator": "Duncan Agnew",
+      "license": "Public domain",
+      "licenseFile": "src/0/dca/COPYING.yaml"
+    },
+    {
+      "id": "patterson",
+      "name": "Shaded Relief palettes",
+      "repo": "jjg/cpt-city",
+      "host": "https://gitlab.com",
+      "commit": "320373d09bb302446faf424889fa35c3a6f9bbdb",
+      "folder": "src/0/tp",
+      "creator": "Tom Patterson",
+      "license": "Public domain",
+      "licenseFile": "src/0/tp/COPYING.yaml"
+    },
+    {
+      "id": "matplotlib",
+      "name": "Matplotlib colour maps",
+      "repo": "jjg/cpt-city",
+      "host": "https://gitlab.com",
+      "commit": "320373d09bb302446faf424889fa35c3a6f9bbdb",
+      "folder": "src/0/mpl",
+      "creator": "Nathaniel J. Smith and Stefan van der Walt",
+      "license": "CC0 1.0",
+      "licenseFile": "src/0/mpl/COPYING.yaml"
+    },
+    {
+      "id": "hayden-james",
+      "name": "Hayden James gradients",
+      "repo": "jjg/cpt-city",
+      "host": "https://gitlab.com",
+      "commit": "320373d09bb302446faf424889fa35c3a6f9bbdb",
+      "folder": "src/0/hj",
+      "creator": "Hayden James",
+      "license": "CC BY 4.0",
+      "licenseFile": "src/0/hj/COPYING.yaml"
+    },
+    {
+      "id": "kate-morley",
+      "name": "Kate Morley palette",
+      "repo": "jjg/cpt-city",
+      "host": "https://gitlab.com",
+      "commit": "320373d09bb302446faf424889fa35c3a6f9bbdb",
+      "folder": "src/0/kmo",
+      "creator": "Kate Morley",
+      "license": "CC0 1.0",
+      "licenseFile": "src/0/kmo/COPYING.yaml"
+    },
+    {
+      "id": "green-dem",
+      "name": "Terrain gradients",
+      "repo": "jjg/cpt-city",
+      "host": "https://gitlab.com",
+      "commit": "320373d09bb302446faf424889fa35c3a6f9bbdb",
+      "folder": "src/0/jjg/dem",
+      "creator": "J.J. Green",
+      "license": "Public domain",
+      "licenseFile": "src/0/jjg/dem/COPYING.yaml"
+    },
+    {
+      "id": "green-misc",
+      "name": "cpt-city miscellany",
+      "repo": "jjg/cpt-city",
+      "host": "https://gitlab.com",
+      "commit": "320373d09bb302446faf424889fa35c3a6f9bbdb",
+      "folder": "src/0/jjg/misc",
+      "creator": "J.J. Green",
+      "license": "Public domain",
+      "licenseFile": "src/0/jjg/misc/COPYING.yaml"
+    },
+    {
+      "id": "green-physics",
+      "name": "Physics gradients",
+      "repo": "jjg/cpt-city",
+      "host": "https://gitlab.com",
+      "commit": "320373d09bb302446faf424889fa35c3a6f9bbdb",
+      "folder": "src/0/jjg/physics",
+      "creator": "J.J. Green",
+      "license": "Public domain",
+      "licenseFile": "src/0/jjg/physics/COPYING.yaml"
+    },
+    {
+      "id": "rayst",
+      "name": "Rayst Gradients",
+      "repo": "rayst-inc/gradients",
+      "commit": "39192eeece1ee7c7599e905e38f3e574e7e3c871",
+      "creator": "Rayst",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "note": "The publisher states these images were generated by AI. Imported unmodified; copyright status of AI output varies by jurisdiction."
+    }
+  ],
+  "external": [
+    {
+      "name": "Grainient",
+      "url": "https://grainient.supply/",
+      "reason": "Paid/subscription library; redistribution in a competing resource library is not granted."
+    },
+    {
+      "name": "Gradient Hunt",
+      "url": "https://gradienthunt.com/",
+      "reason": "No licence granting redistribution was found; site sets content-use signals."
+    },
+    {
+      "name": "Gradient Magic",
+      "url": "https://gradientmagic.com/",
+      "reason": "No licence granting redistribution was verified."
+    },
+    {
+      "name": "Grabient",
+      "url": "https://www.grabient.com/",
+      "reason": "No asset licence verified; primarily a generator."
+    },
+    {
+      "name": "SVGBackgrounds",
+      "url": "https://www.svgbackgrounds.com/",
+      "reason": "Site licence restricts redistribution of the assets."
+    },
+    {
+      "name": "Haikei",
+      "url": "https://haikei.app/",
+      "reason": "Generator. Using it would create new designs, which is out of scope."
+    },
+    {
+      "name": "Gradient Animator",
+      "url": "https://www.gradient-animator.com/",
+      "reason": "Generator, no design collection to import."
+    },
+    {
+      "name": "ShaderGradient",
+      "url": "https://www.shadergradient.co/",
+      "reason": "Repository declares no licence."
+    },
+    {
+      "name": "Figma Community",
+      "url": "https://www.figma.com/community",
+      "reason": "Per-file terms and account-gated downloads; needs manual review per file."
+    },
+    {
+      "name": "Behance",
+      "url": "https://www.behance.net/",
+      "reason": "All rights reserved by default."
+    },
+    {
+      "name": "Dribbble",
+      "url": "https://dribbble.com/",
+      "reason": "All rights reserved by default."
+    }
+  ],
+  "rejected": [
+    {
+      "name": "evankarageorgos/hue",
+      "reason": "No licence."
+    },
+    {
+      "name": "cjimmy/grainy-gradients",
+      "reason": "No licence; generator."
+    },
+    {
+      "name": "Hlomatsimaxwell/Free-Gradient-Wallpapers",
+      "reason": "No licence despite the title."
+    },
+    {
+      "name": "saviomartin/gradientking",
+      "reason": "MIT, but unnamed two-colour pairs: low value, largely repeats other sets."
+    },
+    {
+      "name": "bennettfeely/gradients",
+      "reason": "MIT, but a small blend-mode demo tied to page script; not a discrete preset set."
+    },
+    {
+      "name": "Gradients/Gradients, JonathanMonga/flutter_gradients",
+      "reason": "Ports of WebGradients into other languages; duplicates."
+    },
+    {
+      "name": "hazeglow/hazeglow",
+      "reason": "MIT seeded renderer; presets need its shader runtime. Deferred until a sandboxed shader renderer exists."
+    },
+    {
+      "name": "Okaybabe GLSL shaders and texture filters",
+      "reason": "Shader and filter code is not executed without a sandboxed shader renderer. Deferred."
+    },
+    {
+      "name": "Hypercolor flag, mesh and grainy pages",
+      "reason": "Flags are not gradient backgrounds; mesh and grainy pages generate random output."
+    },
+    {
+      "name": "cpt-city collections marked \"Free to use\"",
+      "reason": "Free to use, but the archive says they may not be redistributed."
+    },
+    {
+      "name": "cpt-city collections under GPL, GNU Free Documentation, CC BY-SA or non-commercial terms",
+      "reason": "Copyleft or non-commercial terms do not fit reuse inside customer documents. This includes the 996 gradients in the \"nd\" set."
+    },
+    {
+      "name": "ColorBrewer and its cpt-city variants",
+      "reason": "Almost all are stepped colour scales, not gradients."
+    },
+    {
+      "name": "brandonhimpfen/css-gradients",
+      "reason": "MIT, but repeats WebGradients and uiGradients at another angle."
+    },
+    {
+      "name": "Nicholas Rougeux colour lists in cpt-city",
+      "reason": "CC0 colour swatches. Making gradients from them would create new designs."
+    },
+    {
+      "name": "meshgrad, MeshingKit and other mesh gradient tools",
+      "reason": "Generators or app code. They hold no finished gradients that CSS can show."
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Merging ink</title>
+<!-- Merging ink by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+html {
+  background: #efeee9;
+  color: #121212;
+}
+main {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+}
+.ink {
+  position: absolute;
+  inset: 0;
+  filter: url(#goo);
+}
+.ink i {
+  position: absolute;
+  left: 0;
+  top: 0;
+  border-radius: 50%;
+  background: #121212;
+  will-change: transform;
+}
+h1 {
+  z-index: 1;
+  font-size: clamp(40px, 11vw, 180px);
+  color: #fff;
+  mix-blend-mode: difference;
+}
+</style>
+</head>
+<body>
+<main>
+  <svg style="position: absolute" width="0" height="0" aria-hidden="true">
+    <filter id="goo">
+      <feGaussianBlur stdDeviation="16" />
+      <feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 26 -11" />
+    </filter>
+  </svg>
+  <div class="ink"></div>
+  <h1>Spill</h1>
+</main>
+<script>
+const lerp = (a, b, t) => a + (b - a) * t;
+
+const one = (s, root = document) => root.querySelector(s);
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Calls fn(seconds, delta) on every frame. Time stands still for people who
+// prefer reduced motion; input still works.
+const frame = (fn) => {
+  let last = performance.now();
+  let time = 0;
+  const step = (now) => {
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    if (!still) time += dt;
+    fn(time, dt);
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+};
+
+// Smoothed pointer: x and y in pixels, nx and ny from -1 to 1.
+const pointer = (soft = 0.12) => {
+  const m = {
+    x: innerWidth / 2,
+    y: innerHeight / 2,
+    nx: 0,
+    ny: 0,
+    vx: 0,
+    vy: 0,
+    tx: innerWidth / 2,
+    ty: innerHeight / 2,
+    moved: false,
+  };
+  addEventListener("pointermove", (e) => {
+    m.tx = e.clientX;
+    m.ty = e.clientY;
+    m.moved = true;
+  });
+  frame(() => {
+    m.vx = (m.tx - m.x) * soft;
+    m.vy = (m.ty - m.y) * soft;
+    m.x += m.vx;
+    m.y += m.vy;
+    m.nx = (m.x / innerWidth) * 2 - 1;
+    m.ny = (m.y / innerHeight) * 2 - 1;
+  });
+  return m;
+};
+
+const m = pointer(0.2);
+const blobs = Array.from({ length: 9 }, (_, i) => {
+  const el = document.createElement("i");
+  const size = innerWidth * (0.17 - i * 0.013);
+  el.style.cssText = `width:${size}px;height:${size}px;margin:${-size / 2}px`;
+  one(".ink").append(el);
+  return { el, x: innerWidth / 2, y: innerHeight / 2 };
+});
+// A few drops stay where they are, so there is something to melt into.
+[
+  [18, 26, 9],
+  [80, 22, 13],
+  [73, 78, 10],
+  [26, 76, 14],
+  [50, 14, 6],
+].forEach(([x, y, s]) => {
+  const el = document.createElement("i");
+  el.style.cssText = `left:${x}vw;top:${y}vh;width:${s}vw;height:${s}vw;margin:${-s / 2}vw`;
+  one(".ink").append(el);
+});
+frame(() => {
+  blobs.forEach((b, i) => {
+    const ahead = i ? blobs[i - 1] : m;
+    b.x = lerp(b.x, ahead.x, 0.24);
+    b.y = lerp(b.y, ahead.y, 0.24);
+    b.el.style.transform = `translate(${b.x}px, ${b.y}px)`;
+  });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "name": "@utilora/calculator-engine",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./index.ts",
+    "./catalog": "./catalog.ts",
+    "./conversion": "./conversion/index.ts",
+    "./home": "./groups/home.ts",
+    "./tech": "./tech/index.ts",
+    "./finance": "./finance/index.ts",
+    "./finance/catalog": "./finance/catalog.ts",
+    "./daily": "./daily/index.ts",
+    "./daily/catalog": "./daily/catalog.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  }
+}

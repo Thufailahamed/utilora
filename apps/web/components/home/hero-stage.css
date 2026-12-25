@@ -1,0 +1,700 @@
+/* Hero and card board. Sizes follow --u, one unit of a 1440px-wide frame. */
+.hm {
+  --hm-violet: #8656f5;
+  --hm-sky: #8cc6ff;
+  --hm-yellow: #ffc62e;
+  --hm-orange: #ff6937;
+  --hm-green: #0eac81;
+  --hm-tile: color-mix(in srgb, var(--text) 8%, var(--bg));
+}
+.hm-stage {
+  position: relative;
+}
+
+/* ---------- Cursor ---------- */
+.hm-cursor {
+  position: fixed;
+  inset: 0 auto auto 0;
+  width: 24px;
+  height: 24px;
+  z-index: 1000;
+  pointer-events: none;
+  will-change: transform;
+}
+.hm-cursor[hidden] {
+  display: none !important;
+}
+html[data-hm-cursor],
+html[data-hm-cursor] * {
+  cursor: none !important;
+}
+.hm-cursor-swing {
+  transform: translateY(var(--lift, 0)) rotate(var(--tilt, 0));
+}
+.hm-cursor-layer {
+  position: absolute;
+  display: none;
+  color: #fff;
+  transition: scale 0.14s var(--hm-out, ease-out);
+}
+.hm-cursor[data-mode="pointer"] [data-layer="pointer"],
+.hm-cursor[data-mode="hover"] [data-layer="hover"],
+.hm-cursor[data-mode="palm"] [data-layer="palm"],
+.hm-cursor[data-mode="grab"] [data-layer="grab"],
+.hm-cursor[data-mode="text"] [data-layer="text"] {
+  display: block;
+}
+.hm-cursor[data-pressed="true"] .hm-cursor-layer {
+  scale: 0.86;
+}
+.hm-cursor-layer svg {
+  position: relative;
+  display: block;
+  overflow: visible;
+  fill: #1a1a19;
+}
+.hm-cursor-layer .hm-cursor-halo {
+  position: absolute;
+  color: #1a1a19;
+}
+.hm-cursor-layer[data-layer="pointer"] svg:last-child {
+  fill: var(--accent);
+  color: #1a1a19;
+}
+.hm-cursor-layer[data-layer="pointer"] .hm-cursor-halo {
+  color: #fff;
+}
+.hm-cursor-chip {
+  position: absolute;
+  top: 34px;
+  left: 14px;
+  padding: 5px 12px 6px;
+  border-radius: 9px;
+  background: #1a1a19;
+  color: #fafaf8;
+  font-size: 17px;
+  font-weight: 520;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+.hm-cursor.is-flipped .hm-cursor-chip {
+  left: auto;
+  right: 10px;
+}
+[data-theme="dark"] :is(.hm-cursor-chip, .hm-cursor-layer svg) {
+  filter: drop-shadow(0 0 0.7px #fffa);
+}
+
+/* Striped outline */
+.hm-stripes {
+  --band: calc(9 * var(--u));
+  --round: calc(26 * var(--u));
+  position: relative;
+  display: block;
+  padding: var(--band);
+}
+.hm-stripes > svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+.hm-stripes rect {
+  x: calc(var(--band) / 2);
+  y: calc(var(--band) / 2);
+  width: calc(100% - var(--band));
+  height: calc(100% - var(--band));
+  rx: calc(var(--round) - var(--band) / 2);
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: var(--band);
+}
+.hm-stripes .is-dash {
+  stroke: #1f8f4e;
+  stroke-dasharray: 13 13;
+  animation: hm-march 1.3s linear infinite;
+}
+.hm-stripes > :not(svg) {
+  position: relative;
+  border-radius: calc(var(--round) - var(--band));
+}
+@keyframes hm-march {
+  to {
+    stroke-dashoffset: -52;
+  }
+}
+
+.hm-arrow {
+  position: absolute;
+  width: calc(88 * var(--b));
+  height: calc(91.5 * var(--b));
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  overflow: visible;
+}
+.hm-arrow .is-halo {
+  stroke: var(--bg);
+  stroke-width: 14;
+}
+.hm-arrow .is-ink {
+  stroke: var(--text);
+  stroke-width: 4.5;
+}
+.hm-arrow path {
+  stroke-dasharray: 1.02;
+  animation: hm-draw 0.5s ease-out var(--at) backwards;
+}
+.hm-arrow path + path {
+  animation-duration: 0.2s;
+  animation-delay: calc(var(--at) + 0.42s);
+}
+
+.hm-arrow.is-1 {
+  --at: 1.5s;
+  left: calc(440 * var(--b));
+  top: calc(250 * var(--b));
+}
+.hm-arrow.is-2 {
+  --at: 1.65s;
+  left: calc(392 * var(--b));
+  top: calc(362 * var(--b));
+}
+.hm-arrow.is-3 {
+  --at: 2.1s;
+  left: calc(1054 * var(--b));
+  top: calc(250 * var(--b));
+  rotate: -8deg;
+}
+.hm-arrow.is-4 {
+  --at: 2.3s;
+  left: calc(1184 * var(--b));
+  top: calc(478 * var(--b));
+  rotate: 170deg;
+}
+@keyframes hm-draw {
+  from {
+    stroke-dashoffset: 1.05;
+    opacity: 0;
+  }
+  1% {
+    opacity: 1;
+  }
+}
+
+/* ---------- Scrambling letters ---------- */
+.hm-word {
+  display: inline-block;
+  white-space: nowrap;
+}
+.hm-ch,
+.hm-ch > span {
+  display: inline-block;
+}
+
+/* ---------- Hero ---------- */
+.hm-hero {
+  padding-top: calc(var(--header-height) + 52 * var(--u));
+  text-align: center;
+}
+.hm-hero h1 {
+  font-size: calc(114 * var(--u));
+  font-weight: 540;
+  line-height: 0.93;
+  letter-spacing: -0.058em;
+  white-space: nowrap;
+}
+.hm-hero > p {
+  max-width: 31em;
+  margin: calc(26 * var(--u)) auto calc(26 * var(--u));
+  color: var(--muted);
+  font-size: max(17px, calc(18.5 * var(--u)));
+  line-height: 1.42;
+  text-wrap: balance;
+}
+.hm-hero-actions {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+.hm-btn {
+  display: inline-flex;
+  align-items: center;
+  flex: none;
+  gap: 8px;
+  min-height: 46px;
+  padding: 0 17px;
+  border: 2px solid var(--text);
+  border-radius: 13px;
+  font-size: 16.5px;
+  font-weight: 540;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  transition:
+    background 0.18s var(--hm-out),
+    color 0.18s var(--hm-out),
+    translate 0.32s var(--hm-spring);
+}
+.hm-btn:hover {
+  translate: 0 -4px;
+}
+.hm-btn:active {
+  translate: 0 0;
+  transition-duration: 0.08s;
+}
+.hm-btn svg {
+  transition: rotate 0.3s var(--hm-spring);
+}
+.hm-btn:hover > svg {
+  rotate: 45deg;
+}
+.hm-btn.is-solid,
+.hm-btn.is-outline:hover {
+  background: var(--text);
+  color: var(--bg);
+}
+/* The magnifier slides out when the button is pointed at. */
+.hm-btn.is-outline {
+  gap: 0;
+  padding-inline: 27px;
+}
+.hm-btn.is-outline > span {
+  width: 0;
+  overflow: hidden;
+  transition: width 0.4s var(--hm-out);
+}
+.hm-btn.is-outline:is(:hover, :focus-visible) {
+  padding-inline: 14px;
+}
+.hm-btn.is-outline {
+  transition:
+    background 0.18s var(--hm-out),
+    color 0.18s var(--hm-out),
+    translate 0.32s var(--hm-spring),
+    padding 0.4s var(--hm-out);
+}
+.hm-btn.is-outline:is(:hover, :focus-visible) > span {
+  width: 26px;
+}
+.hm-strip {
+  width: min(100%, calc(1140 * var(--u)));
+  margin: calc(42 * var(--u)) auto 0;
+  overflow: hidden;
+  mask: linear-gradient(90deg, transparent, #000 9% 91%, transparent);
+}
+.hm-strip ul {
+  display: flex;
+  width: max-content;
+  animation: hm-slide 52s linear infinite;
+}
+.hm-strip:is(:hover, :focus-within) ul {
+  animation-play-state: paused;
+}
+@keyframes hm-slide {
+  to {
+    translate: -50% 0;
+  }
+}
+.hm-strip a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 17px;
+  color: var(--muted);
+  font-size: 21px;
+  font-weight: 660;
+  letter-spacing: -0.045em;
+  white-space: nowrap;
+  transition: color 0.18s;
+}
+.hm-strip a:hover {
+  color: var(--text);
+}
+
+/* ---------- Floor ---------- */
+.hm-tiles {
+  --tile-x: calc(84.5 * var(--u));
+  --tile-y: calc(46 * var(--u));
+  position: absolute;
+  inset: calc(24 * var(--u)) 0 0;
+  pointer-events: none;
+}
+.hm-tiles span {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+.hm-tiles span::before {
+  content: "";
+  position: absolute;
+  width: calc(59 * var(--u));
+  height: calc(59 * var(--u));
+  border-radius: calc(12 * var(--u));
+  background: color-mix(
+    in srgb,
+    var(--accent) calc(var(--lift, 0) * 100%),
+    var(--hm-tile)
+  );
+  transform: translate(-50%, calc(-50% - var(--lift, 0) * 13px)) scaleY(0.545)
+    rotate(45deg);
+  transition:
+    transform 0.4s var(--hm-out),
+    background 0.4s;
+}
+
+/* ---------- Board ---------- */
+.hm-board {
+  --b: var(--u);
+  position: relative;
+  height: calc(790 * var(--b));
+  margin-top: calc(4 * var(--u));
+  isolation: isolate;
+}
+.hm-board-frame {
+  position: absolute;
+  inset: 0 auto 0 50%;
+  width: calc(1440 * var(--b));
+  translate: -50% 0;
+}
+.hm-card {
+  position: absolute;
+  left: calc((var(--x) - var(--w) / 2) * var(--b));
+  top: calc((var(--y) - var(--h) / 2) * var(--b));
+  z-index: var(--i);
+  width: calc(var(--w) * var(--b));
+  height: calc(var(--h) * var(--b));
+  transform: translate(
+      calc(var(--mx, 0) * var(--depth) * -11px),
+      calc(var(--my, 0) * var(--depth) * -7px)
+    )
+    rotate(calc(var(--r) + var(--swing, 0deg)));
+  animation: hm-land 0.6s var(--hm-out) calc(0.15s + var(--i) * 0.06s) backwards;
+  touch-action: pan-y;
+}
+.hm-card-face {
+  position: relative;
+  display: block;
+  height: 100%;
+  overflow: hidden;
+  border-radius: calc(13 * var(--b));
+  background: var(--soft);
+  transition:
+    scale 0.35s var(--hm-spring),
+    box-shadow 0.25s;
+}
+.hm-card:is(:hover, :focus-visible) .hm-card-face {
+  scale: 1.035;
+}
+.hm-card.is-dragging .hm-card-face {
+  scale: 1.06;
+  box-shadow: 0 26px 34px #18140e38;
+}
+.hm-card :is(img, video) {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  user-select: none;
+}
+@keyframes hm-land {
+  from {
+    scale: 0;
+    rotate: -14deg;
+    translate: 0 calc(90 * var(--b));
+  }
+}
+/* One card is a printed poster in a paper frame. */
+.hm-card[data-poster] .hm-card-face {
+  padding: calc(9 * var(--b)) calc(9 * var(--b)) calc(26 * var(--b));
+  background: #efe9de;
+}
+.hm-card[data-poster] :is(img, video) {
+  border-radius: calc(8 * var(--b));
+}
+.hm-print {
+  position: absolute;
+  inset: calc(9 * var(--b)) calc(9 * var(--b)) calc(26 * var(--b));
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: calc(12 * var(--b)) calc(14 * var(--b));
+  color: #fff;
+  background: linear-gradient(#0009, transparent 34% 72%, #0009);
+  border-radius: calc(8 * var(--b));
+  font-size: calc(21 * var(--b));
+  font-weight: 560;
+  line-height: 1.05;
+  letter-spacing: -0.045em;
+}
+.hm-print span:last-child {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  gap: 3px;
+  font-size: calc(16 * var(--b));
+}
+.hm-print svg {
+  width: 1em;
+  height: 1em;
+  rotate: 14deg;
+}
+
+.hm-board-notes {
+  position: absolute;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+}
+.hm-note {
+  position: absolute;
+  padding: calc(6 * var(--b)) calc(12 * var(--b)) calc(7 * var(--b));
+  border-radius: calc(7 * var(--b));
+  background: var(--hm-yellow);
+  color: #3b2a02;
+  font-size: calc(20 * var(--b));
+  font-weight: 540;
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+  rotate: 4deg;
+  animation: hm-pop 0.5s var(--hm-spring) 1.7s backwards;
+}
+.hm-note.is-yellow {
+  left: calc(1060 * var(--b));
+  top: calc(88 * var(--b));
+}
+.hm-note.is-sky {
+  left: calc(1126 * var(--b));
+  top: calc(390 * var(--b));
+  background: var(--hm-sky);
+  color: #10233d;
+  rotate: 2deg;
+  animation-delay: 1.9s;
+}
+/* New words wipe in from the left. */
+.hm-note > span {
+  display: block;
+  animation: hm-wipe 0.6s cubic-bezier(0.33, 0, 0.2, 1);
+}
+@keyframes hm-wipe {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+.hm-board-cta {
+  position: absolute;
+  left: 50%;
+  top: calc(384 * var(--b));
+  z-index: 70;
+  translate: -50% -50%;
+  transition: scale 0.4s var(--hm-spring);
+  animation: hm-pop 0.6s var(--hm-spring) 1s backwards;
+}
+.hm-board-cta:hover {
+  scale: 1.05;
+}
+.hm-board-cta a {
+  display: block;
+  padding: calc(14 * var(--b)) calc(28 * var(--b)) calc(18 * var(--b));
+  background: var(--hm-night);
+  color: #fafaf8;
+  font-size: calc(52 * var(--b));
+  font-weight: 540;
+  line-height: 1;
+  letter-spacing: -0.05em;
+  white-space: nowrap;
+}
+.hm-swatches {
+  position: absolute;
+  left: 50%;
+  top: calc(446 * var(--b));
+  z-index: 71;
+  display: flex;
+  translate: -50% 0;
+}
+.hm-swatches button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+}
+.hm-swatches button:not(.hm-swatch-pause) {
+  margin-inline: -7px;
+}
+.hm-swatches button:not(.hm-swatch-pause)::before {
+  content: "";
+  width: 16px;
+  height: 16px;
+  border: 3px solid var(--bg);
+  border-radius: 50%;
+  background: var(--swatch);
+  box-sizing: content-box;
+  transition:
+    scale 0.35s var(--hm-spring),
+    box-shadow 0.25s;
+}
+.hm-swatches button:hover::before {
+  scale: 1.2;
+}
+.hm-swatches button[aria-pressed="true"]::before {
+  box-shadow: 0 0 0 2px var(--text);
+}
+
+/* The page dissolves at the sides of the board, and at the lower edge of the
+   window while the hero is on screen. */
+.hm-sides i {
+  position: absolute;
+  inset: 0 auto 0 0;
+  z-index: 90;
+  width: calc(110 * var(--u));
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--bg) 55%, transparent),
+    transparent
+  );
+  backdrop-filter: blur(14px);
+  mask: linear-gradient(90deg, #000 10%, transparent);
+}
+.hm-sides i:last-child {
+  inset: 0 0 0 auto;
+  scale: -1 1;
+}
+.hm-melt {
+  position: sticky;
+  bottom: 0;
+  z-index: 95;
+  height: 150px;
+  margin-top: -150px;
+  pointer-events: none;
+}
+.hm-melt i {
+  position: absolute;
+  inset: 0;
+  backdrop-filter: blur(3px);
+  mask: linear-gradient(transparent, #000 40%);
+}
+.hm-melt i:nth-child(2) {
+  top: 30%;
+  backdrop-filter: blur(10px);
+}
+.hm-melt i:nth-child(3) {
+  top: 50%;
+  background: linear-gradient(
+    transparent,
+    color-mix(in srgb, var(--bg) 80%, transparent)
+  );
+  backdrop-filter: blur(24px);
+}
+
+/* ---------- Phones ---------- */
+@media (max-width: 860px) {
+  .hm-arrow:is(.is-2, .is-3),
+  .hm-sides {
+    display: none;
+  }
+  .hm-stage {
+    --u: clamp(0.72px, calc(100vw / 430), 1.6px);
+  }
+  .hm-hero {
+    padding-top: calc(var(--header-height) + 48 * var(--u));
+  }
+  .hm-hero h1 {
+    font-size: calc(55 * var(--u));
+    line-height: 0.98;
+  }
+  .hm-hero > p {
+    margin-block: 18px 22px;
+    padding-inline: 20px;
+  }
+  .hm-strip {
+    margin-top: 30px;
+  }
+  .hm-board {
+    height: calc(640 * var(--b));
+    margin-top: calc(16 * var(--u));
+  }
+  .hm-board-frame {
+    width: calc(430 * var(--b));
+  }
+  .hm-card:not([data-phone]) {
+    display: none;
+  }
+  .hm-card {
+    left: calc((var(--px) - var(--pw) / 2) * var(--b));
+    top: calc((var(--py) - var(--ph) / 2) * var(--b));
+    width: calc(var(--pw) * var(--b));
+    height: calc(var(--ph) * var(--b));
+    transform: rotate(calc(var(--pr) + var(--swing, 0deg)));
+  }
+  .hm-print {
+    padding: calc(9 * var(--b));
+    font-size: calc(16 * var(--b));
+  }
+  .hm-print span:last-child {
+    font-size: calc(13 * var(--b));
+  }
+  .hm-board-cta {
+    top: calc(284 * var(--b));
+  }
+  .hm-board-cta a {
+    padding: calc(12 * var(--b)) calc(20 * var(--b)) calc(15 * var(--b));
+    font-size: calc(35 * var(--b));
+  }
+  .hm-swatches {
+    top: calc(322 * var(--b));
+  }
+  .hm-stripes {
+    --band: calc(7 * var(--u));
+    --round: calc(20 * var(--u));
+  }
+  .hm-note {
+    font-size: calc(16 * var(--b));
+  }
+  .hm-note.is-yellow {
+    left: calc(156 * var(--b));
+    top: calc(158 * var(--b));
+  }
+  .hm-note.is-sky {
+    left: calc(14 * var(--b));
+    top: calc(530 * var(--b));
+  }
+  .hm-arrow {
+    scale: 0.7;
+  }
+  .hm-arrow.is-1 {
+    left: calc(8 * var(--b));
+    top: calc(214 * var(--b));
+  }
+  .hm-arrow.is-4 {
+    left: calc(276 * var(--b));
+    top: calc(468 * var(--b));
+  }
+  .hm-tiles {
+    --tile-x: calc(66 * var(--u));
+    --tile-y: calc(36 * var(--u));
+  }
+  .hm-tiles span::before {
+    width: calc(42 * var(--u));
+    height: calc(42 * var(--u));
+    border-radius: calc(8 * var(--u));
+  }
+  .hm-melt {
+    height: 90px;
+    margin-top: -90px;
+  }
+}
+@media (max-width: 370px) {
+  .hm-btn,
+  .hm-btn.is-outline {
+    padding-inline: 13px;
+    font-size: 15.5px;
+  }
+}

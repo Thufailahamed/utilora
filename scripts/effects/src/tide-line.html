@@ -1,0 +1,45 @@
+<!--
+name: Tide line
+summary: A sentence rides a wave that rolls through its letters as the page moves.
+triggers: scroll
+subject: text
+tags: wave, letters, horizontal, sentence
+auto: scroll
+-->
+<style>
+  html {
+    background: #efeee9;
+    color: #121212;
+  }
+  .track {
+    height: 520vh;
+  }
+  .pin {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+  }
+  h1 {
+    white-space: nowrap;
+    font-size: 23vw;
+    padding: 0 100vw 0 60vw;
+    will-change: transform;
+  }
+</style>
+<section class="track">
+  <div class="pin"><h1>The sea keeps its own time</h1></div>
+</section>
+<script>
+  const title = one("h1");
+  const letters = split(title);
+  scrub(one(".track"), (p) => {
+    title.style.transform = `translateX(${-p * (title.scrollWidth - innerWidth * 0.7)}px)`;
+    letters.forEach((el, i) => {
+      const phase = i * 0.55 - p * 26;
+      el.style.transform = `translateY(${Math.sin(phase) * 0.24}em) rotate(${Math.cos(phase) * 13}deg)`;
+    });
+  });
+</script>

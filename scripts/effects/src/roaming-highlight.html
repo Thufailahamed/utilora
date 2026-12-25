@@ -1,0 +1,224 @@
+<!--
+name: Roaming highlight
+summary: One highlight travels between feature cards. It squeezes on the way and changes colour on arrival.
+triggers: pointer
+subject: components
+tags: feature cards, hover, highlight, grid, bento
+auto: pointer
+-->
+<style>
+  html {
+    background: #f7f7f7;
+    color: #121212;
+  }
+  main {
+    min-height: 100vh;
+    display: grid;
+    place-content: center;
+    padding: 1em 0;
+    font-size: max(min(2vw, 3vh, 24px), min(3.6vw, 1.9vh), 10px);
+  }
+  ul {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: min(52em, 94vw);
+    padding: 0;
+    list-style: none;
+  }
+  li {
+    position: relative;
+  }
+  li button {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    height: 100%;
+    min-height: 12em;
+    padding: 1.4em;
+    border: 0;
+    background: none;
+    text-align: left;
+    transition: color 0.25s;
+  }
+  li button:focus-visible {
+    outline: 0;
+  }
+  li button.on {
+    color: #fff;
+  }
+  svg {
+    display: block;
+    width: 1.5em;
+    height: 1.5em;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  svg {
+    width: 2em;
+    height: 2em;
+    margin-bottom: 3.2em;
+    transition: transform 0.5s cubic-bezier(0.3, 1.5, 0.5, 1);
+  }
+  .on svg {
+    transform: translateY(-0.2em) scale(1.15) rotate(-6deg);
+  }
+  strong {
+    display: block;
+    font-size: 1.35em;
+    font-weight: 560;
+    letter-spacing: -0.04em;
+  }
+  p {
+    margin-top: 0.35em;
+    color: #626260;
+    line-height: 1.3;
+    transition: color 0.25s;
+  }
+  .on p {
+    color: #fff;
+  }
+  .glow {
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-radius: 1.6em;
+    background: var(--c);
+    opacity: 0;
+    transition:
+      background 0.35s,
+      opacity 0.3s;
+  }
+  ul.lit .glow {
+    opacity: 1;
+  }
+  @media (max-width: 600px) {
+    ul {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    svg {
+      margin-bottom: 1.6em;
+    }
+    li button {
+      min-height: 9em;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      transition-duration: 0.01s !important;
+      animation: none !important;
+    }
+  }
+</style>
+<main>
+  <ul>
+    <li class="glow" aria-hidden="true"></li>
+    <li>
+      <button data-c="#425bff">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M5 20V10" />
+          <path d="M12 20V4" />
+          <path d="M19 20v-7" /></svg
+        ><strong>Reports</strong>
+        <p>Numbers that explain themselves</p>
+      </button>
+    </li>
+    <li>
+      <button data-c="#c2410c">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 6h16v14H4z" />
+          <path d="M4 10h16" />
+          <path d="M8 3v4" />
+          <path d="M16 3v4" /></svg
+        ><strong>Calendar</strong>
+        <p>One week at a glance</p>
+      </button>
+    </li>
+    <li>
+      <button data-c="#0b7d5e">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 6h18v12H3z" />
+          <path d="M3 7l9 7 9-7" /></svg
+        ><strong>Letters</strong>
+        <p>Write now, send later</p>
+      </button>
+    </li>
+    <li>
+      <button data-c="#8656f5">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 6h6l2 3h10v10H3z" /></svg
+        ><strong>Archive</strong>
+        <p>Everything keeps its place</p>
+      </button>
+    </li>
+    <li>
+      <button data-c="#c2347d">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z" />
+          <path d="M10 21h4" /></svg
+        ><strong>Reminders</strong>
+        <p>Only when it matters</p>
+      </button>
+    </li>
+    <li>
+      <button data-c="#121212">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6" />
+          <path d="M12 3v3" />
+          <path d="M12 18v3" />
+          <path d="M3 12h3" />
+          <path d="M18 12h3" />
+          <path d="M5.6 5.6l2.2 2.2" />
+          <path d="M16.2 16.2l2.2 2.2" />
+          <path d="M5.6 18.4l2.2-2.2" />
+          <path d="M16.2 7.8l2.2-2.2" /></svg
+        ><strong>Controls</strong>
+        <p>Set once, then forget</p>
+      </button>
+    </li>
+  </ul>
+</main>
+<script>
+  const list = one("ul");
+  const glow = one(".glow");
+  let goal = null;
+  // Left, top, right and bottom edge, each on its own spring.
+  let edges = null;
+  const speed = [0, 0, 0, 0];
+  all("button").forEach((card) =>
+    hover(card, (on) => {
+      list.classList.toggle("lit", on);
+      if (!on) return;
+      goal = card.parentElement;
+      glow.style.setProperty("--c", card.dataset.c);
+    }),
+  );
+  frame(() => {
+    if (!goal) return;
+    const {
+      offsetLeft: x,
+      offsetTop: y,
+      offsetWidth: w,
+      offsetHeight: h,
+    } = goal;
+    const to = [x, y, x + w, y + h];
+    edges ??= [...to];
+    edges.forEach((edge, i) => {
+      // The edge in front hurries, the one behind trails.
+      const ahead = i < 2 ? to[i] < edge : to[i] > edge;
+      speed[i] = still
+        ? to[i] - edge
+        : (speed[i] + (to[i] - edge) * (ahead ? 0.16 : 0.07)) * 0.68;
+      edges[i] += speed[i];
+    });
+    glow.style.transform = `translate(${edges[0]}px, ${edges[1]}px)`;
+    glow.style.width = `${Math.max(0, edges[2] - edges[0])}px`;
+    glow.style.height = `${Math.max(0, edges[3] - edges[1])}px`;
+  });
+</script>

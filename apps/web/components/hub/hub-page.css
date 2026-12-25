@@ -1,0 +1,100 @@
+/* Shared by /text, /files, /generators and /developer. Builds on image-page.css. */
+
+/* ---------- Index ---------- */
+.hb-index .ut-head {
+  align-items: end;
+}
+.hb-find {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 68px;
+  margin-bottom: calc(34 * var(--u));
+  padding: 0 12px 0 24px;
+  border-radius: 22px;
+  background: var(--surface);
+  box-shadow: inset 0 0 0 1px var(--line-strong);
+}
+.hb-find:focus-within {
+  box-shadow: inset 0 0 0 2px var(--text);
+}
+.hb-find > svg {
+  flex: none;
+  width: 21px;
+  height: 21px;
+}
+.hb-find input {
+  flex: 1;
+  min-width: 0;
+  height: 66px;
+  border: 0;
+  outline: 0;
+  background: none;
+  color: var(--text);
+  font: inherit;
+  font-size: 19px;
+  letter-spacing: -0.02em;
+}
+.hb-find input::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+.hb-find input::-webkit-search-cancel-button {
+  display: none;
+}
+.hb-find > span {
+  flex: none;
+  padding-right: 12px;
+  color: var(--muted);
+  font-size: 15px;
+  white-space: nowrap;
+}
+.hb-find button {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 13px;
+}
+.hb-find button:hover {
+  background: var(--soft);
+}
+.hb-find button svg {
+  width: 18px;
+  height: 18px;
+}
+.hb-index ul[data-plain] .im-tool {
+  min-height: 48px;
+  padding: 6px 14px;
+  border-radius: 14px;
+}
+.hb-index ul[data-plain] {
+  margin: -6px -14px 0;
+}
+.hb-none {
+  padding: 34px 0;
+  border-top: 1px solid var(--line-strong);
+  font-size: 18px;
+}
+.hb-none a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.hb .im-problem a {
+  text-decoration: underline;
+}
+@media (max-width: 860px) {
+  .hb-find {
+    gap: 10px;
+    min-height: 60px;
+    padding-left: 18px;
+  }
+  .hb-find input {
+    height: 58px;
+    font-size: 17px;
+  }
+  .hb-find > span {
+    display: none;
+  }
+}

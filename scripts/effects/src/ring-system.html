@@ -1,0 +1,56 @@
+<!--
+name: Ring system
+summary: A wide ring of pictures tips over and spins around the headline like a planet's ring.
+triggers: scroll
+subject: images
+tags: 3d, orbit, ring, planet
+auto: scroll
+-->
+<style>
+  .track {
+    height: 440vh;
+  }
+  .pin {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: hidden;
+    perspective: 1300px;
+    display: grid;
+    place-items: center;
+  }
+  .pin > div {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform-style: preserve-3d;
+  }
+  .ring img {
+    position: absolute;
+    width: 12vw;
+    height: 15vw;
+    margin: -7.5vw -6vw;
+    border-radius: 4px;
+  }
+  h1 {
+    font-size: clamp(50px, 15vw, 240px);
+  }
+</style>
+<section class="track">
+  <div class="pin">
+    <div class="ring">{{imgs:16}}</div>
+    <h1>Orbit</h1>
+  </div>
+</section>
+<script>
+  const ring = one(".ring");
+  const cards = all("img", ring);
+  cards.forEach(
+    (card, i) =>
+      (card.style.transform = `rotateY(${(i * 360) / cards.length}deg) translateZ(38vw)`),
+  );
+  scrub(one(".track"), (p) => {
+    const tip = smooth(span(p, 0, 0.5));
+    ring.style.transform = `translateZ(-12vw) rotateZ(${-16 * tip}deg) rotateX(${-6 - 26 * Math.sin(p * Math.PI)}deg) rotateY(${p * 420}deg)`;
+  });
+</script>

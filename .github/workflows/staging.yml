@@ -1,0 +1,41 @@
+name: Deploy staging
+on:
+  workflow_dispatch:
+    inputs:
+      deploy:
+        description: Deploy configured staging resources
+        type: boolean
+        required: true
+        default: false
+jobs:
+  staging:
+    if: inputs.deploy
+    runs-on: ubuntu-latest
+    environment: staging
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm test && pnpm typecheck
+      - name: Verify staging database configured
+        run: |
+          if grep -q '00000000-0000-0000-0000-000000000001' apps/api/wrangler.toml; then
+            echo 'Configure the verified staging D1 database ID first.'
+            exit 1
+          fi
+      - run: pnpm --filter @utilora/api exec wrangler d1 migrations apply utilora-staging --env staging --remote
+      - run: pnpm --filter @utilora/api exec wrangler deploy --env staging
+      - run: pnpm --filter @utilora/api exec wrangler deploy --config ../mcp-server/wrangler.toml --env staging
+      - name: Check that the design files are in R2
+        run: node --experimental-strip-types scripts/design/upload.ts --check
+      - run: pnpm --filter @utilora/web build:worker
+      - run: pnpm --filter @utilora/web exec opennextjs-cloudflare deploy --env staging
+      - run: pnpm --filter @utilora/admin build:worker
+      - run: pnpm --filter @utilora/admin exec opennextjs-cloudflare deploy --env staging

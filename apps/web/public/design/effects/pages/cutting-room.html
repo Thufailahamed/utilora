@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Cutting room</title>
+<!-- Cutting room by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+main {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+.view img {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+.strip {
+  position: absolute;
+  left: 50%;
+  bottom: 5vh;
+  display: flex;
+  padding: 14px 0;
+  background: #000;
+  pointer-events: none;
+  will-change: transform;
+}
+.strip::before,
+.strip::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 6px;
+  background: repeating-linear-gradient(90deg, #fff 0 9px, #0000 9px 20px);
+}
+.strip::before {
+  top: 4px;
+}
+.strip::after {
+  bottom: 4px;
+}
+.strip img {
+  flex: none;
+  width: 15vw;
+  height: 10vw;
+  margin: 0 3px;
+}
+.gate {
+  position: absolute;
+  left: 50%;
+  bottom: calc(5vh + 14px);
+  width: calc(15vw + 6px);
+  height: 10vw;
+  margin-left: calc(-7.5vw - 3px);
+  border: 4px solid #d3fa72;
+  border-radius: 4px;
+  pointer-events: none;
+}
+</style>
+</head>
+<body>
+<main tabindex="0" aria-label="Drag to shuttle">
+  <div class="view">
+    <img src="/design/effects/img/aurora.webp" alt="" />
+    <img src="/design/effects/img/savanna.webp" alt="" />
+    <img src="/design/effects/img/surf.webp" alt="" />
+    <img src="/design/effects/img/bus.webp" alt="" />
+    <img src="/design/effects/img/petals.webp" alt="" />
+    <img src="/design/effects/img/train.webp" alt="" />
+    <img src="/design/effects/img/fog.webp" alt="" />
+    <img src="/design/effects/img/branch.webp" alt="" />
+    <img src="/design/effects/img/balloon.webp" alt="" />
+  </div>
+  <div class="strip">
+    <img src="/design/effects/img/aurora.webp" alt="" />
+    <img src="/design/effects/img/savanna.webp" alt="" />
+    <img src="/design/effects/img/surf.webp" alt="" />
+    <img src="/design/effects/img/bus.webp" alt="" />
+    <img src="/design/effects/img/petals.webp" alt="" />
+    <img src="/design/effects/img/train.webp" alt="" />
+    <img src="/design/effects/img/fog.webp" alt="" />
+    <img src="/design/effects/img/branch.webp" alt="" />
+    <img src="/design/effects/img/balloon.webp" alt="" />
+  </div>
+  <div class="gate"></div>
+</main>
+<script>
+const lerp = (a, b, t) => a + (b - a) * t;
+
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+
+const one = (s, root = document) => root.querySelector(s);
+
+const all = (s, root = document) => [...root.querySelectorAll(s)];
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Calls fn(seconds, delta) on every frame. Time stands still for people who
+// prefer reduced motion; input still works.
+const frame = (fn) => {
+  let last = performance.now();
+  let time = 0;
+  const step = (now) => {
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    if (!still) time += dt;
+    fn(time, dt);
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+};
+
+// Drag with inertia. x and y grow without limit; vx and vy are the speed.
+// Arrow keys move it too.
+const drag = (area, friction = 0.94) => {
+  const d = { x: 0, y: 0, vx: 0, vy: 0, down: false };
+  let px = 0;
+  let py = 0;
+  area.style.cursor = "grab";
+  area.style.touchAction = "none";
+  area.style.userSelect = "none";
+  area.addEventListener("dragstart", (e) => e.preventDefault());
+  area.addEventListener("pointerdown", (e) => {
+    d.down = true;
+    px = e.clientX;
+    py = e.clientY;
+    area.style.cursor = "grabbing";
+  });
+  addEventListener("pointermove", (e) => {
+    if (!d.down) return;
+    d.vx = e.clientX - px;
+    d.vy = e.clientY - py;
+    d.x += d.vx;
+    d.y += d.vy;
+    px = e.clientX;
+    py = e.clientY;
+  });
+  const up = () => {
+    d.down = false;
+    area.style.cursor = "grab";
+  };
+  addEventListener("pointerup", up);
+  addEventListener("pointercancel", up);
+  addEventListener("keydown", (e) => {
+    const step = {
+      ArrowLeft: [22, 0],
+      ArrowRight: [-22, 0],
+      ArrowUp: [0, 22],
+      ArrowDown: [0, -22],
+    }[e.key];
+    if (!step) return;
+    e.preventDefault();
+    [d.vx, d.vy] = step;
+  });
+  frame(() => {
+    if (d.down) return;
+    d.x += d.vx;
+    d.y += d.vy;
+    d.vx *= friction;
+    d.vy *= friction;
+  });
+  return d;
+};
+
+const views = all(".view img");
+const strip = one(".strip");
+const d = drag(one("main"), 0.93);
+let x = -2;
+d.x = -innerWidth * 0.3;
+frame(() => {
+  const w = innerWidth * 0.15 + 6;
+  if (!d.down)
+    d.x = lerp(
+      d.x,
+      -clamp(Math.round(-d.x / w), 0, views.length - 1) * w,
+      0.09,
+    );
+  x = lerp(x, d.x, 0.2);
+  const at = -x / w;
+  strip.style.transform = `translateX(${x - w / 2}px)`;
+  views.forEach((img, i) => {
+    const near = clamp(1.5 - Math.abs(i - at) * 1.5);
+    img.style.opacity = near;
+    img.style.transform = `scale(${1 + Math.abs(i - at) * 0.12})`;
+  });
+});
+</script>
+</body>
+</html>

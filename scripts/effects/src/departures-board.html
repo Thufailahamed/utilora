@@ -1,0 +1,62 @@
+<!--
+name: Departures board
+summary: A board of tiles flips over in a wave and shows a second picture on the back.
+triggers: scroll
+subject: images
+tags: 3d, flip, tiles, board
+auto: scroll
+-->
+<style>
+  .track {
+    height: 340vh;
+  }
+  .pin {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: hidden;
+    perspective: 1600px;
+    display: grid;
+    grid-template: repeat(6, 1fr) / repeat(10, 1fr);
+  }
+  .tile {
+    position: relative;
+    transform-style: preserve-3d;
+    will-change: transform;
+  }
+  .tile i {
+    position: absolute;
+    inset: -0.5px;
+    backface-visibility: hidden;
+  }
+  .tile i:last-child {
+    transform: rotateX(180deg);
+  }
+</style>
+<section class="track"><div class="pin"></div></section>
+<script>
+  const [front, back] = {{list:2:4}};
+  const cols = 10;
+  const rows = 6;
+  const pin = one(".pin");
+  const tiles = Array.from({ length: cols * rows }, (_, i) => {
+    const x = i % cols;
+    const y = Math.floor(i / cols);
+    const tile = document.createElement("div");
+    tile.className = "tile";
+    for (const src of [front, back]) {
+      const face = document.createElement("i");
+      // A 100vw by 100vh layer keeps the picture in one piece across the tiles.
+      face.style.background = `url("${src}") ${(x / (cols - 1)) * 100}% ${(y / (rows - 1)) * 100}% / ${cols * 100}% ${rows * 100}%`;
+      tile.append(face);
+    }
+    pin.append(tile);
+    return { tile, delay: (x / cols + y / rows) / 2 };
+  });
+  scrub(one(".track"), (p) => {
+    for (const { tile, delay } of tiles) {
+      const k = smooth(span(p, 0.05 + delay * 0.55, 0.4 + delay * 0.55));
+      tile.style.transform = `translateZ(${Math.sin(k * Math.PI) * 90}px) rotateX(${k * 180}deg)`;
+    }
+  });
+</script>

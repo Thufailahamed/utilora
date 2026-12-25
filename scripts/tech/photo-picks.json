@@ -1,0 +1,2423 @@
+{
+  "examples": [
+    {
+      "category": "laptops",
+      "id": "laptops-1",
+      "title": "Lenovo ThinkPad T490",
+      "brand": "Lenovo",
+      "words": ["thinkpad"],
+      "commons": "Lenovo ThinkPad T490.jpg",
+      "author": "P2u111",
+      "license": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Lenovo_ThinkPad_T490.jpg"
+    },
+    {
+      "category": "laptops",
+      "id": "laptops-2",
+      "title": "Dell XPS 13 and XPS 15",
+      "brand": "Dell",
+      "words": ["xps"],
+      "commons": "DELL XPS 13 and 15 (37080596413).jpg",
+      "author": "Tinh tế Photo",
+      "license": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:DELL_XPS_13_and_15_(37080596413).jpg"
+    },
+    {
+      "category": "laptops",
+      "id": "laptops-3",
+      "title": "Dell XPS 15 beside a Microsoft Surface Pro",
+      "brand": "Dell",
+      "words": [],
+      "commons": "Dell XPS 15 and Microsoft Surface Pro - 2020.jpg",
+      "author": "Tom Page",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Dell_XPS_15_and_Microsoft_Surface_Pro_-_2020.jpg"
+    },
+    {
+      "category": "laptops",
+      "id": "laptops-4",
+      "title": "Lenovo ThinkPad T510",
+      "brand": "Lenovo",
+      "words": [],
+      "commons": "ThinkPad T510 keyboard.jpg",
+      "author": "Robert",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:ThinkPad_T510_keyboard.jpg"
+    },
+    {
+      "category": "laptops",
+      "id": "laptops-5",
+      "title": "Laptop at Tokyo Game Show 2023",
+      "words": [],
+      "commons": "Tokyo-Game-Show-2023-Day3-2023-09-23 366.jpg",
+      "author": "RuinDig/Yuki Uchida",
+      "license": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Tokyo-Game-Show-2023-Day3-2023-09-23_366.jpg"
+    },
+    {
+      "category": "desktops",
+      "id": "desktops-1",
+      "title": "HP Compaq Elite 8000 SFF",
+      "brand": "HP",
+      "words": [],
+      "commons": "HP Compaq Elite 8000 SFF Desktop front.jpg",
+      "author": "Bungle",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:HP_Compaq_Elite_8000_SFF_Desktop_front.jpg"
+    },
+    {
+      "category": "desktops",
+      "id": "desktops-2",
+      "title": "HP Compaq Elite 8000",
+      "brand": "HP",
+      "words": [],
+      "commons": "HP Compaq Elite 8000.jpg",
+      "author": "Robert",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:HP_Compaq_Elite_8000.jpg"
+    },
+    {
+      "category": "desktops",
+      "id": "desktops-3",
+      "title": "Two Dell OptiPlex desktops",
+      "brand": "Dell",
+      "words": [],
+      "commons": "Optiplex SFF and Midtower.jpg",
+      "author": "RTtechPA",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Optiplex_SFF_and_Midtower.jpg"
+    },
+    {
+      "category": "desktops",
+      "id": "desktops-4",
+      "title": "Dell OptiPlex 790",
+      "brand": "Dell",
+      "words": [],
+      "commons": "DELL OPTIPLEX 790.JPG",
+      "author": "Tokumeigakarinoaoshima",
+      "license": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:DELL_OPTIPLEX_790.JPG"
+    },
+    {
+      "category": "desktops",
+      "id": "desktops-5",
+      "title": "Dell OptiPlex 745",
+      "brand": "Dell",
+      "words": [],
+      "commons": "Dell Optiplex 745 flat.JPG",
+      "author": "BrokenSphere",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Dell_Optiplex_745_flat.JPG"
+    },
+    {
+      "category": "desktops",
+      "id": "desktops-6",
+      "title": "Dell OptiPlex 9020",
+      "brand": "Dell",
+      "words": [],
+      "commons": "Dell OptiPlex 9020 Desktop (14246675643).png",
+      "author": "Azriena Azman",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Dell_OptiPlex_9020_Desktop_(14246675643).png"
+    },
+    {
+      "category": "servers",
+      "id": "servers-1",
+      "title": "Dell PowerEdge servers in a rack",
+      "brand": "Dell",
+      "words": [],
+      "commons": "Wikimedia Foundation Servers-8055 42.jpg",
+      "author": "Victorgrigas",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_42.jpg"
+    },
+    {
+      "category": "servers",
+      "id": "servers-2",
+      "title": "Dell PowerEdge servers",
+      "brand": "Dell",
+      "words": [],
+      "commons": "Dell PowerEdge Servers.jpg",
+      "author": "Dsv",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Dell_PowerEdge_Servers.jpg"
+    },
+    {
+      "category": "servers",
+      "id": "servers-3",
+      "title": "Rack servers in a data centre",
+      "words": [],
+      "commons": "Wikimedia Servers-0001 03.jpg",
+      "author": "Helpameout",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Wikimedia_Servers-0001_03.jpg"
+    },
+    {
+      "category": "servers",
+      "id": "servers-4",
+      "title": "Dell PowerEdge R610 servers",
+      "brand": "Dell",
+      "words": [],
+      "commons": "Wikimedia Foundation Servers-8055 43.jpg",
+      "author": "Victorgrigas",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_43.jpg"
+    },
+    {
+      "category": "servers",
+      "id": "servers-5",
+      "title": "HPE ProLiant DL360 Gen10 servers",
+      "brand": "HPE",
+      "words": [],
+      "commons": "HPE ProLiant DL360 Gen10 nodes in MAM cluster.jpg",
+      "author": "Btrs",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:HPE_ProLiant_DL360_Gen10_nodes_in_MAM_cluster.jpg"
+    },
+    {
+      "category": "servers",
+      "id": "servers-6",
+      "title": "Dell PowerScale F600 nodes",
+      "brand": "Dell Emc",
+      "words": [],
+      "commons": "Dell PowerScale F600 nodes in storage cluster.jpg",
+      "author": "Btrs",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Dell_PowerScale_F600_nodes_in_storage_cluster.jpg"
+    },
+    {
+      "category": "case-fans",
+      "id": "case-fans-1",
+      "title": "Noctua NF-P12",
+      "brand": "Noctua",
+      "words": [],
+      "commons": "Noctua NF-P12 (4568757779).jpg",
+      "author": "Forrestal_PL from Gliwice, Poland",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Noctua_NF-P12_(4568757779).jpg"
+    },
+    {
+      "category": "case-fans",
+      "id": "case-fans-2",
+      "title": "Noctua NF-P12, side view",
+      "brand": "Noctua",
+      "words": [],
+      "commons": "Noctua NF-P12 (4568757263).jpg",
+      "author": "Forrestal_PL from Gliwice, Poland",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Noctua_NF-P12_(4568757263).jpg"
+    },
+    {
+      "category": "case-fans",
+      "id": "case-fans-3",
+      "title": "Noctua NF-P12, front view",
+      "brand": "Noctua",
+      "words": [],
+      "commons": "Noctua NF-P12 (4568756757).jpg",
+      "author": "Forrestal_PL from Gliwice, Poland",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Noctua_NF-P12_(4568756757).jpg"
+    },
+    {
+      "category": "case-fans",
+      "id": "case-fans-4",
+      "title": "Noctua NF-A12x25 G2",
+      "brand": "Noctua",
+      "words": ["nf", "a12x25", "g2"],
+      "commons": "Noctua NF-A12x25 G2 fans at Computex 2025.jpg",
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Noctua_NF-A12x25_G2_fans_at_Computex_2025.jpg"
+    },
+    {
+      "category": "printers",
+      "id": "printers-1",
+      "title": "HP LaserJet 1020",
+      "brand": "HP",
+      "words": ["laserjet"],
+      "loose": true,
+      "commons": "HP LaserJet 1020 printer.jpg",
+      "author": "Joydeep",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:HP_LaserJet_1020_printer.jpg"
+    },
+    {
+      "category": "printers",
+      "id": "printers-2",
+      "title": "Canon PIXMA TS5380",
+      "brand": "Canon",
+      "words": [],
+      "commons": "Canon PIXMA TS 5380 Multifunction ink-jet Printer.jpg",
+      "author": "Dinkun Chen",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Canon_PIXMA_TS_5380_Multifunction_ink-jet_Printer.jpg"
+    },
+    {
+      "category": "printers",
+      "id": "printers-3",
+      "title": "Canon MAXIFY GX6080",
+      "brand": "Canon",
+      "words": [],
+      "commons": "Canon MAXIFY GX 6080 Multifunction ink-jet Printer.jpg",
+      "author": "Dinkun Chen",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Canon_MAXIFY_GX_6080_Multifunction_ink-jet_Printer.jpg"
+    },
+    {
+      "category": "printers",
+      "id": "printers-4",
+      "title": "Canon PIXMA TS9580",
+      "brand": "Canon",
+      "words": [],
+      "commons": "Canon PIXMA TS 9580 Multifunction ink-jet Printer.jpg",
+      "author": "Dinkun Chen",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Canon_PIXMA_TS_9580_Multifunction_ink-jet_Printer.jpg"
+    },
+    {
+      "category": "printers",
+      "id": "printers-5",
+      "title": "Canon PIXMA G3872",
+      "brand": "Canon",
+      "words": [],
+      "commons": "Canon PIXMA G 3872 Multifunction ink-jet Printer.jpg",
+      "author": "Dinkun Chen",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Canon_PIXMA_G_3872_Multifunction_ink-jet_Printer.jpg"
+    },
+    {
+      "category": "printers",
+      "id": "printers-6",
+      "title": "Epson Stylus D92",
+      "brand": "Epson",
+      "words": ["stylus"],
+      "loose": true,
+      "commons": "Epson Stylus D92-9945.jpg",
+      "author": "Raimond Spekking",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Epson_Stylus_D92-9945.jpg"
+    },
+    {
+      "category": "printers",
+      "id": "printers-7",
+      "title": "Canon PIXMA G3871",
+      "brand": "Canon",
+      "words": [],
+      "commons": "Canon PIXMA G 3871 Multifunction ink-jet Printer.jpg",
+      "author": "Dinkun Chen",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Canon_PIXMA_G_3871_Multifunction_ink-jet_Printer.jpg"
+    },
+    {
+      "category": "printers",
+      "id": "printers-8",
+      "title": "Canon PIXMA MP470",
+      "brand": "Canon",
+      "words": [],
+      "commons": "Canon MP470 - New printer. (3070338631).jpg",
+      "author": "MIKI Yoshihito from Sapporo City,Hokkaido., JAPAN",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Canon_MP470_-_New_printer._(3070338631).jpg"
+    },
+    {
+      "category": "printers",
+      "id": "printers-9",
+      "title": "Epson L1218",
+      "brand": "Epson",
+      "words": [],
+      "commons": "EPSON L1218 Multifunction ink-jet Printer.jpg",
+      "author": "Dinkun Chen",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:EPSON_L1218_Multifunction_ink-jet_Printer.jpg"
+    },
+    {
+      "category": "printers",
+      "id": "printers-10",
+      "title": "Canon imagePROGRAF TX-5310",
+      "brand": "Canon",
+      "words": ["imageprograf"],
+      "loose": true,
+      "commons": "Canon imagePROGRAF TX-5310 LARGE FORMAT PRINTER.jpg",
+      "author": "Dinkun Chen",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Canon_imagePROGRAF_TX-5310_LARGE_FORMAT_PRINTER.jpg"
+    },
+    {
+      "category": "scanners",
+      "id": "scanners-1",
+      "title": "Epson Perfection V330 Photo",
+      "brand": "Epson",
+      "words": ["perfection"],
+      "loose": true,
+      "commons": "Epson Perfection V330 Photo-7858.jpg",
+      "author": "Raimond Spekking",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Epson_Perfection_V330_Photo-7858.jpg"
+    },
+    {
+      "category": "scanners",
+      "id": "scanners-2",
+      "title": "Epson Perfection 4990 Photo",
+      "brand": "Epson",
+      "words": [],
+      "commons": "Epson Perfection 4990 Photo scanner 6012.jpg",
+      "author": "Gunnar Creutz",
+      "license": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Epson_Perfection_4990_Photo_scanner_6012.jpg"
+    },
+    {
+      "category": "scanners",
+      "id": "scanners-3",
+      "title": "Epson Perfection V330 Photo, front view",
+      "brand": "Epson",
+      "words": [],
+      "commons": "Epson Perfection V330 Photo-7860.jpg",
+      "author": "Raimond Spekking",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Epson_Perfection_V330_Photo-7860.jpg"
+    },
+    {
+      "category": "scanners",
+      "id": "scanners-4",
+      "title": "Epson Perfection 660",
+      "brand": "Epson",
+      "words": [],
+      "commons": "Epson Perfection 660 Scanner-0545.jpg",
+      "author": "Raimond Spekking",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Epson_Perfection_660_Scanner-0545.jpg"
+    },
+    {
+      "category": "scanners",
+      "id": "scanners-5",
+      "title": "PFU ScanSnap SV600",
+      "brand": "Fujitsu",
+      "words": [],
+      "commons": "PFU ScanSnap SV600.jpg",
+      "author": "Milicevic01",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:PFU_ScanSnap_SV600.jpg"
+    },
+    {
+      "category": "ups-systems",
+      "id": "ups-systems-1",
+      "title": "APC Back-UPS RS 500, front view",
+      "brand": "APC",
+      "words": [],
+      "commons": "Apc ups rs500 02.jpg",
+      "author": "Hundehalter",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Apc_ups_rs500_02.jpg"
+    },
+    {
+      "category": "ups-systems",
+      "id": "ups-systems-2",
+      "title": "APC Back-UPS RS 500, side view",
+      "brand": "APC",
+      "words": [],
+      "commons": "Apc ups rs500 12.jpg",
+      "author": "Hundehalter",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Apc_ups_rs500_12.jpg"
+    },
+    {
+      "category": "ups-systems",
+      "id": "ups-systems-3",
+      "title": "APC Back-UPS RS 500, with its battery",
+      "brand": "APC",
+      "words": [],
+      "commons": "Apc ups rs500 08.jpg",
+      "author": "Hundehalter",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Apc_ups_rs500_08.jpg"
+    },
+    {
+      "category": "ups-systems",
+      "id": "ups-systems-4",
+      "title": "APC Back-UPS RS 500, rear view",
+      "brand": "APC",
+      "words": [],
+      "commons": "Apc ups rs500 05.jpg",
+      "author": "Hundehalter",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Apc_ups_rs500_05.jpg"
+    },
+    {
+      "category": "ev-chargers",
+      "id": "ev-chargers-1",
+      "title": "ChargePoint fast chargers",
+      "brand": "ChargePoint",
+      "words": [],
+      "commons": "VTA Cerone ChargePoint station.jpg",
+      "author": "Santa Clara Valley Transportation Authority",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:VTA_Cerone_ChargePoint_station.jpg"
+    },
+    {
+      "category": "ev-chargers",
+      "id": "ev-chargers-2",
+      "title": "Sunnic wall charger",
+      "words": [],
+      "commons": "Sunnic SKBAC022-400 EV Charging Point.jpg",
+      "author": "PinTweaks",
+      "license": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Sunnic_SKBAC022-400_EV_Charging_Point.jpg"
+    },
+    {
+      "category": "ev-chargers",
+      "id": "ev-chargers-3",
+      "title": "Charger in Santo Domingo",
+      "words": [],
+      "commons": "EV charger IDB SDQ 03 2020 2798.jpg",
+      "author": "Mariordo (Mario Roberto Durán Ortiz)",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:EV_charger_IDB_SDQ_03_2020_2798.jpg"
+    },
+    {
+      "category": "ev-chargers",
+      "id": "ev-chargers-4",
+      "title": "ChargePoint Express charger",
+      "brand": "ChargePoint",
+      "words": [],
+      "commons": "ChargePoint Express EV Charging Station in Gambier Ohio.jpg",
+      "author": "GA Kevin",
+      "license": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:ChargePoint_Express_EV_Charging_Station_in_Gambier_Ohio.jpg"
+    },
+    {
+      "category": "ev-chargers",
+      "id": "ev-chargers-5",
+      "title": "ChargePoint charger",
+      "brand": "ChargePoint",
+      "words": [],
+      "commons": "Charge Point charging station, Windsor, Ontario, 2025-07-30.jpg",
+      "author": "Chris Woodrich",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Charge_Point_charging_station,_Windsor,_Ontario,_2025-07-30.jpg"
+    },
+    {
+      "category": "ev-chargers",
+      "id": "ev-chargers-6",
+      "title": "ChargePoint charging station",
+      "brand": "ChargePoint",
+      "words": [],
+      "commons": "ChargePoint electric vehicle charging station.jpg",
+      "author": "Oleg Yunakov",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:ChargePoint_electric_vehicle_charging_station.jpg"
+    },
+    {
+      "category": "headphones",
+      "id": "headphones-1",
+      "title": "Sennheiser HD 540",
+      "brand": "Sennheiser",
+      "words": [],
+      "commons": "2023 Słuchawki Sennheiser HD 540.jpg",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_S%C5%82uchawki_Sennheiser_HD_540.jpg"
+    },
+    {
+      "category": "headphones",
+      "id": "headphones-2",
+      "title": "Sennheiser Momentum",
+      "brand": "Sennheiser",
+      "words": ["momentum"],
+      "commons": "Momentum1 0.jpg",
+      "author": "Joppewillems",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Momentum1_0.jpg"
+    },
+    {
+      "category": "headphones",
+      "id": "headphones-3",
+      "title": "Sennheiser HD 555",
+      "brand": "Sennheiser",
+      "words": [],
+      "commons": "Headphones-Sennheiser-HD555.jpg",
+      "author": "Adamantios",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Headphones-Sennheiser-HD555.jpg"
+    },
+    {
+      "category": "headphones",
+      "id": "headphones-4",
+      "title": "Sennheiser HD 700",
+      "brand": "Sennheiser",
+      "words": [],
+      "commons": "Kopfhörer-sennheiser-hd700 hg.jpg",
+      "author": "Hannes Grobe",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Kopfh%C3%B6rer-sennheiser-hd700_hg.jpg"
+    },
+    {
+      "category": "headphones",
+      "id": "headphones-5",
+      "title": "Sennheiser MM 450-X Travel",
+      "words": [],
+      "commons": "Sennheiser MM-450-X Travel.JPG",
+      "author": "User:Mattes",
+      "license": "CC BY 2.0 de",
+      "url": "https://commons.wikimedia.org/wiki/File:Sennheiser_MM-450-X_Travel.JPG"
+    },
+    {
+      "category": "headphones",
+      "id": "headphones-6",
+      "title": "Sennheiser PX 200",
+      "brand": "Sennheiser",
+      "words": [],
+      "commons": "Sennheiser PX-200.jpg",
+      "author": "Hector Blanco de Frutos (Hectorblanco)",
+      "license": "CC BY 2.5",
+      "url": "https://commons.wikimedia.org/wiki/File:Sennheiser_PX-200.jpg"
+    },
+    {
+      "category": "headphones",
+      "id": "headphones-7",
+      "title": "JBL wireless earbuds",
+      "brand": "JBL",
+      "words": [],
+      "commons": "2023 Słuchawki JBL TL0846 (2).jpg",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_S%C5%82uchawki_JBL_TL0846_(2).jpg"
+    },
+    {
+      "category": "headphones",
+      "id": "headphones-8",
+      "title": "Sony WI-XB400",
+      "brand": "Sony",
+      "words": ["earbuds"],
+      "loose": true,
+      "commons": "2023 Słuchawki Sony WI-XB400 (1).jpg",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_S%C5%82uchawki_Sony_WI-XB400_(1).jpg"
+    },
+    {
+      "category": "mice",
+      "id": "mice-1",
+      "title": "Logitech G903 Lightspeed",
+      "brand": "Logitech",
+      "words": ["g903"],
+      "commons": "2023 Mysz komputerowa Logitech G903 Lightspeed.jpg",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_Mysz_komputerowa_Logitech_G903_Lightspeed.jpg"
+    },
+    {
+      "category": "mice",
+      "id": "mice-2",
+      "title": "Razer DeathAdder Elite",
+      "brand": "Razer",
+      "words": ["deathadder"],
+      "commons": "Razer DeathAdder Elite-front oblique-ar 16to10-fs PNr°0465.jpg",
+      "author": "D-Kuru",
+      "license": "CC BY-SA 3.0 at",
+      "url": "https://commons.wikimedia.org/wiki/File:Razer_DeathAdder_Elite-front_oblique-ar_16to10-fs_PNr%C2%B00465.jpg"
+    },
+    {
+      "category": "mice",
+      "id": "mice-3",
+      "title": "Logitech MX Master",
+      "brand": "Logitech",
+      "words": ["mx", "master"],
+      "commons": "2017 Mysz komputerowa Logitech MX Master.jpg",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2017_Mysz_komputerowa_Logitech_MX_Master.jpg"
+    },
+    {
+      "category": "mice",
+      "id": "mice-4",
+      "title": "Logitech M705",
+      "brand": "Logitech",
+      "words": [],
+      "commons": "2023 Mysz komputerowa Logitech M705.jpg",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_Mysz_komputerowa_Logitech_M705.jpg"
+    },
+    {
+      "category": "mice",
+      "id": "mice-5",
+      "title": "Logitech wired mouse",
+      "brand": "Logitech",
+      "words": [],
+      "commons": "CreativeTools.se - PackshotCreator - Logitech Mouse (5077914311).jpg",
+      "author": "Creative Tools from Halmstad, Sweden (www.creativetools.se",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:CreativeTools.se_-_PackshotCreator_-_Logitech_Mouse_(5077914311).jpg"
+    },
+    {
+      "category": "mice",
+      "id": "mice-6",
+      "title": "Logitech M331",
+      "brand": "Logitech",
+      "words": [],
+      "commons": "Logitech M331 Silent Mouse.jpg",
+      "author": "Basana Saha",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Logitech_M331_Silent_Mouse.jpg"
+    },
+    {
+      "category": "mice",
+      "id": "mice-7",
+      "title": "Logitech M185",
+      "brand": "Logitech",
+      "words": [],
+      "commons": "Logitech M185 mouse HS05.jpg",
+      "author": "Hayden Schiff",
+      "license": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Logitech_M185_mouse_HS05.jpg"
+    },
+    {
+      "category": "mice",
+      "id": "mice-8",
+      "title": "Logitech M510",
+      "brand": "Logitech",
+      "words": [],
+      "commons": "Logitech M510 mouse HS2.jpg",
+      "author": "Hayden Schiff",
+      "license": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Logitech_M510_mouse_HS2.jpg"
+    },
+    {
+      "category": "mice",
+      "id": "mice-9",
+      "title": "Logitech Performance Mouse MX",
+      "brand": "Logitech",
+      "words": ["performance", "mx"],
+      "commons": "Logitech Performance Mouse MX IMG 0634 (4434986015).jpg",
+      "author": "seblinux78 from Sens, France",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Logitech_Performance_Mouse_MX_IMG_0634_(4434986015).jpg"
+    },
+    {
+      "category": "cpu-coolers",
+      "id": "cpu-coolers-1",
+      "title": "Noctua NH-D15",
+      "brand": "Noctua",
+      "words": ["nh", "d15"],
+      "commons": "NH-D15 with classic fans.jpg",
+      "author": "Kaleb Kloppe",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:NH-D15_with_classic_fans.jpg"
+    },
+    {
+      "category": "cpu-coolers",
+      "id": "cpu-coolers-2",
+      "title": "Noctua NH-D15 with black fans",
+      "brand": "Noctua",
+      "words": ["chromax.black"],
+      "commons": "NH-D15 with black fans.jpg",
+      "author": "Kaleb Kloppe",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:NH-D15_with_black_fans.jpg"
+    },
+    {
+      "category": "cpu-coolers",
+      "id": "cpu-coolers-3",
+      "title": "Noctua NH-U12P SE2",
+      "brand": "Noctua",
+      "words": [],
+      "commons": "Noctua NH-U12P SE2 CPU cooler.jpg",
+      "author": "Eric Gaba (Sting - fr:Sting)",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Noctua_NH-U12P_SE2_CPU_cooler.jpg"
+    },
+    {
+      "category": "cpu-coolers",
+      "id": "cpu-coolers-4",
+      "title": "Noctua NH-U14S TR5-SP6",
+      "brand": "Noctua",
+      "words": ["nh", "u14s"],
+      "commons": "Noctua NH-U14S TR5-SP6 20240405 HOF1533-HDR RAW-Export 000078.png",
+      "author": "PantheraLeo1359531",
+      "license": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Noctua_NH-U14S_TR5-SP6_20240405_HOF1533-HDR_RAW-Export_000078.png"
+    },
+    {
+      "category": "cpu-coolers",
+      "id": "cpu-coolers-5",
+      "title": "be quiet! Dark Rock TF",
+      "brand": "be quiet!",
+      "words": ["dark", "rock"],
+      "commons": "2023 Chłodzenie procesora be quiet! Dark Rock Top Flow (2).jpg",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_Ch%C5%82odzenie_procesora_be_quiet!_Dark_Rock_Top_Flow_(2).jpg"
+    },
+    {
+      "category": "cpu-coolers",
+      "id": "cpu-coolers-6",
+      "title": "be quiet! Dark Rock TF, front view",
+      "brand": "be quiet!",
+      "words": [],
+      "commons": "2023 Chłodzenie procesora be quiet! Dark Rock Top Flow (3).jpg",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_Ch%C5%82odzenie_procesora_be_quiet!_Dark_Rock_Top_Flow_(3).jpg"
+    },
+    {
+      "category": "cpu-coolers",
+      "id": "cpu-coolers-7",
+      "title": "Jonsbo CR-1100 ARGB",
+      "brand": "Jonsbo",
+      "words": [],
+      "commons": "2023 Chłodzenie procesora Jonsbo CR-1100 ARGB.jpg",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_Ch%C5%82odzenie_procesora_Jonsbo_CR-1100_ARGB.jpg"
+    },
+    {
+      "category": "cpu-coolers",
+      "id": "cpu-coolers-8",
+      "title": "Endorfy Fera 5 ARGB",
+      "brand": "Endorfy",
+      "words": ["fera", "5"],
+      "commons": "2023 Chłodzenie procesora Endorfy Fera 5 ARGB.jpg",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_Ch%C5%82odzenie_procesora_Endorfy_Fera_5_ARGB.jpg"
+    },
+    {
+      "category": "storage",
+      "id": "storage-1",
+      "title": "Samsung 840 EVO",
+      "brand": "Samsung",
+      "words": ["2.5"],
+      "loose": true,
+      "commons": "Samsung 840 EVO SSD-6 - top black.jpg",
+      "author": "Samsung Belgium",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Samsung_840_EVO_SSD-6_-_top_black.jpg"
+    },
+    {
+      "category": "storage",
+      "id": "storage-2",
+      "title": "Hikvision G4000",
+      "brand": "Hikvision",
+      "words": [],
+      "commons": "2023 Napęd SSD Hikvision G4000 2TB (3).jpg",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_Nap%C4%99d_SSD_Hikvision_G4000_2TB_(3).jpg"
+    },
+    {
+      "category": "storage",
+      "id": "storage-3",
+      "title": "PNY XLR8 CS3030",
+      "brand": "PNY",
+      "words": ["xlr8", "cs3030"],
+      "commons": "2023 Napęd PNY XLR8 CS3030 1TB (3).jpg",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_Nap%C4%99d_PNY_XLR8_CS3030_1TB_(3).jpg"
+    },
+    {
+      "category": "storage",
+      "id": "storage-4",
+      "title": "Patriot P210",
+      "brand": "Patriot",
+      "words": ["p210"],
+      "commons": "2023 Dysk SSD Patriot P210 1TB.jpg",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_Dysk_SSD_Patriot_P210_1TB.jpg"
+    },
+    {
+      "category": "storage",
+      "id": "storage-5",
+      "title": "Lexar NM620",
+      "brand": "Lexar",
+      "words": ["nm620"],
+      "commons": "2023 Napęd SSD Lexar NM620 1TB (3).jpg",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_Nap%C4%99d_SSD_Lexar_NM620_1TB_(3).jpg"
+    },
+    {
+      "category": "storage",
+      "id": "storage-6",
+      "title": "Samsung 990 PRO",
+      "brand": "Samsung",
+      "words": ["990", "pro"],
+      "commons": "SAMSUNG M.2 NVMe SSD 990 PRO 4TB.jpg",
+      "author": "Dinkun Chen",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:SAMSUNG_M.2_NVMe_SSD_990_PRO_4TB.jpg"
+    },
+    {
+      "category": "storage",
+      "id": "storage-7",
+      "title": "Toshiba M.2 drive",
+      "brand": "Toshiba",
+      "words": ["m.2"],
+      "loose": true,
+      "commons": "Toshiba M2 2280 256 GB SSD front.jpg",
+      "author": "-stk",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Toshiba_M2_2280_256_GB_SSD_front.jpg"
+    },
+    {
+      "category": "storage",
+      "id": "storage-8",
+      "title": "ADATA SE760",
+      "brand": "ADATA",
+      "words": [],
+      "commons": "2023 Dysk przenośny Adata Elite SE760.jpg",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_Dysk_przeno%C5%9Bny_Adata_Elite_SE760.jpg"
+    },
+    {
+      "category": "storage",
+      "id": "storage-9",
+      "title": "Samsung T7 Shield",
+      "brand": "Samsung",
+      "words": [],
+      "commons": "SAMSUNG PROTABLE SSD T7 SHIELD 4TB FRONT SIDE.jpg",
+      "author": "Dinkun Chen",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:SAMSUNG_PROTABLE_SSD_T7_SHIELD_4TB_FRONT_SIDE.jpg"
+    },
+    {
+      "category": "storage",
+      "id": "storage-10",
+      "title": "Samsung 840 EVO, front view",
+      "brand": "Samsung",
+      "words": ["840", "evo"],
+      "commons": "Samsung 840 EVO SSD-8 - front black.jpg",
+      "author": "Samsung Belgium",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Samsung_840_EVO_SSD-8_-_front_black.jpg"
+    },
+    {
+      "category": "motherboards",
+      "id": "motherboards-1",
+      "title": "ASUS ROG STRIX Z690-A GAMING WIFI",
+      "brand": "ASUS",
+      "words": ["z690"],
+      "loose": true,
+      "commons": "2023 Płyta główna Asus ROG STRIX Z690-A GAMING WIFI.jpg",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_P%C5%82yta_g%C5%82%C3%B3wna_Asus_ROG_STRIX_Z690-A_GAMING_WIFI.jpg"
+    },
+    {
+      "category": "motherboards",
+      "id": "motherboards-2",
+      "title": "ASUS ROG Strix Z390-H",
+      "brand": "ASUS",
+      "words": ["rog", "strix"],
+      "commons": "Asus ROG Strix Z390-H motherboard.JPG",
+      "author": "MKFI",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Asus_ROG_Strix_Z390-H_motherboard.JPG"
+    },
+    {
+      "category": "motherboards",
+      "id": "motherboards-3",
+      "title": "ASUS ROG STRIX Z390-F GAMING",
+      "brand": "ASUS",
+      "words": ["z390"],
+      "loose": true,
+      "commons": "Asus-ROG-Strix-Z390-F-Gaming-Motherboard 20201120 DSC6025.jpg",
+      "author": "PantheraLeo1359531",
+      "license": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Asus-ROG-Strix-Z390-F-Gaming-Motherboard_20201120_DSC6025.jpg"
+    },
+    {
+      "category": "motherboards",
+      "id": "motherboards-4",
+      "title": "ASUS TUF B450-PLUS GAMING",
+      "brand": "ASUS",
+      "words": ["tuf"],
+      "commons": "ASUS TUF B450-PLUS GAMING 20181221.jpg",
+      "author": "Tiia Monto",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:ASUS_TUF_B450-PLUS_GAMING_20181221.jpg"
+    },
+    {
+      "category": "motherboards",
+      "id": "motherboards-5",
+      "title": "ASRock A320M-DVS",
+      "brand": "ASRock",
+      "words": ["a320m"],
+      "commons": "2023 Płyta główna ASRock A320M-DVS.jpg",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_P%C5%82yta_g%C5%82%C3%B3wna_ASRock_A320M-DVS.jpg"
+    },
+    {
+      "category": "motherboards",
+      "id": "motherboards-6",
+      "title": "ASUS P8H61-MX USB3",
+      "brand": "ASUS",
+      "words": ["h61"],
+      "loose": true,
+      "commons": "Asus P8H61-MX USB3 - uATX motherboard-6069.jpg",
+      "author": "Raimond Spekking",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Asus_P8H61-MX_USB3_-_uATX_motherboard-6069.jpg"
+    },
+    {
+      "category": "motherboards",
+      "id": "motherboards-7",
+      "title": "ASUS ROG STRIX Z490-I GAMING",
+      "brand": "ASUS",
+      "words": ["z490"],
+      "loose": true,
+      "commons": "ASUS ROG STRIX Z490-I GAMING.png",
+      "author": "ASUS",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:ASUS_ROG_STRIX_Z490-I_GAMING.png"
+    },
+    {
+      "category": "gpus",
+      "id": "gpus-1",
+      "title": "Gigabyte GeForce RTX 4070 Aero OC",
+      "brand": "Gigabyte",
+      "words": ["4070"],
+      "commons": "2023 Gigabyte GeForce RTX 4070 Aero OC 12GB (3).jpg",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_Gigabyte_GeForce_RTX_4070_Aero_OC_12GB_(3).jpg"
+    },
+    {
+      "category": "gpus",
+      "id": "gpus-2",
+      "title": "MSI GeForce RTX 2080 Gaming X Trio",
+      "brand": "MSI",
+      "words": ["2080"],
+      "commons": "2023 MSI GeForce RTX 2080 Gaming X Trio (5).jpg",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_MSI_GeForce_RTX_2080_Gaming_X_Trio_(5).jpg"
+    },
+    {
+      "category": "gpus",
+      "id": "gpus-3",
+      "title": "ASUS Dual GeForce RTX 4060",
+      "brand": "ASUS",
+      "words": ["4060"],
+      "commons": "Video über die GeForce RTX 4060 (极客湾Geekerwan) 05.png",
+      "author": "极客湾Geekerwan",
+      "license": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Video_%C3%BCber_die_GeForce_RTX_4060_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_05.png"
+    },
+    {
+      "category": "gpus",
+      "id": "gpus-4",
+      "title": "NVIDIA GeForce RTX 4070 Founders Edition",
+      "brand": "NVIDIA",
+      "words": ["4070"],
+      "commons": "RTX4060TI评测：只比3060TI快10% (极客湾Geekerwan) 02.png",
+      "author": "极客湾Geekerwan",
+      "license": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:RTX4060TI%E8%AF%84%E6%B5%8B%EF%BC%9A%E5%8F%AA%E6%AF%943060TI%E5%BF%AB10%25_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_02.png"
+    },
+    {
+      "category": "gpus",
+      "id": "gpus-5",
+      "title": "ASUS ROG STRIX GeForce RTX 2070 Advanced",
+      "brand": "ASUS",
+      "words": ["2070"],
+      "commons": "ASUS GeForce RTX 2070 ROG STRIX Advanced - 8GB GDDR6 1632.jpg",
+      "author": "Michael Wolf (Webseite)",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:ASUS_GeForce_RTX_2070_ROG_STRIX_Advanced_-_8GB_GDDR6_1632.jpg"
+    },
+    {
+      "category": "gpus",
+      "id": "gpus-6",
+      "title": "MSI GeForce RTX 3070 VENTUS 3X OC",
+      "brand": "MSI",
+      "words": ["3070"],
+      "commons": "MSI GeForce RTX 3070 VENTUS 3X OC.jpg",
+      "author": "TheStriker",
+      "license": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:MSI_GeForce_RTX_3070_VENTUS_3X_OC.jpg"
+    },
+    {
+      "category": "gpus",
+      "id": "gpus-7",
+      "title": "Palit GeForce RTX 5090 GameRock",
+      "brand": "Palit",
+      "words": ["5090"],
+      "commons": "Palit GeForce RTX 5090 Gamerock 20250530 HOF4032.png",
+      "author": "PantheraLeo1359531",
+      "license": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Palit_GeForce_RTX_5090_Gamerock_20250530_HOF4032.png"
+    },
+    {
+      "category": "gpus",
+      "id": "gpus-8",
+      "title": "ZOTAC GeForce RTX 3060 12GB",
+      "brand": "ZOTAC",
+      "words": ["3060"],
+      "commons": "Zotac GeForce RTX 3060 12GB VRAM LHR video card.jpg",
+      "author": "Qurren",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Zotac_GeForce_RTX_3060_12GB_VRAM_LHR_video_card.jpg"
+    },
+    {
+      "category": "gpus",
+      "id": "gpus-9",
+      "title": "Gigabyte GeForce RTX 2080 SUPER",
+      "brand": "Gigabyte",
+      "words": ["2080", "super"],
+      "commons": "GeForce RTX 2080 Super Gigabyte Variant Front.jpg",
+      "author": "HiyoriX",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:GeForce_RTX_2080_Super_Gigabyte_Variant_Front.jpg"
+    },
+    {
+      "category": "gpus",
+      "id": "gpus-10",
+      "title": "Inno3D GeForce RTX 2060 Twin X2",
+      "brand": "Inno3D",
+      "words": ["2060"],
+      "commons": "Inno3D GeForce RTX 2060 Twin X2 6GB GDDR6 - side view.jpg",
+      "author": "ITEagle Europe - Sebastiaan Broekhoven",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Inno3D_GeForce_RTX_2060_Twin_X2_6GB_GDDR6_-_side_view.jpg"
+    },
+    {
+      "category": "gpus",
+      "id": "gpus-11",
+      "title": "Gigabyte GeForce RTX 3050 EAGLE OC",
+      "brand": "Gigabyte",
+      "words": ["3050"],
+      "commons": "Gigabyte GeForce RTX 3050 Eagle OC 6GB GV-N3050EAGLE OC-6GD Rev. 1.0 - front view.jpg",
+      "author": "ITEagle Europe - Sebastiaan Broekhoven",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Gigabyte_GeForce_RTX_3050_Eagle_OC_6GB_GV-N3050EAGLE_OC-6GD_Rev._1.0_-_front_view.jpg"
+    },
+    {
+      "category": "gpus",
+      "id": "gpus-12",
+      "title": "MSI GeForce GTX 970",
+      "brand": "MSI",
+      "words": ["970"],
+      "commons": "Geforce GTX 970.jpg",
+      "author": "MHansschmidt",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Geforce_GTX_970.jpg"
+    },
+    {
+      "category": "keyboards",
+      "id": "keyboards-1",
+      "title": "Keychron K8",
+      "brand": "Keychron",
+      "words": ["k8"],
+      "commons": "Keychron K8 Non-Backlight Wireless Mechanical Keyboard - 52766711146.jpg",
+      "author": "Triple-green",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Keychron_K8_Non-Backlight_Wireless_Mechanical_Keyboard_-_52766711146.jpg"
+    },
+    {
+      "category": "keyboards",
+      "id": "keyboards-2",
+      "title": "Keychron K4",
+      "brand": "Keychron",
+      "words": ["k4"],
+      "commons": "Keychron K4 mechanical keyboard.jpg",
+      "author": "iMoD Official YouTube channel",
+      "license": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Keychron_K4_mechanical_keyboard.jpg"
+    },
+    {
+      "category": "keyboards",
+      "id": "keyboards-3",
+      "title": "Filco Majestouch",
+      "brand": "Filco",
+      "words": ["majestouch"],
+      "commons": "Filco (40062822004).jpg",
+      "author": "Thomas Vogt from Paderborn, Deutschland",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Filco_(40062822004).jpg"
+    },
+    {
+      "category": "keyboards",
+      "id": "keyboards-4",
+      "title": "Mechanical keyboard with lighting",
+      "words": ["rgb"],
+      "loose": true,
+      "commons": "Lingbao JIGUANSHI Mechanical Gaming Keyboard.jpg",
+      "author": "Morn",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Lingbao_JIGUANSHI_Mechanical_Gaming_Keyboard.jpg"
+    },
+    {
+      "category": "keyboards",
+      "id": "keyboards-5",
+      "title": "Logitech mechanical keyboard",
+      "brand": "Logitech",
+      "words": [],
+      "commons": "Mechanical Logitech keyboard.jpg",
+      "author": "Hedelmätiski",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Mechanical_Logitech_keyboard.jpg"
+    },
+    {
+      "category": "keyboards",
+      "id": "keyboards-6",
+      "title": "Mechanical keyboard with round keys",
+      "words": [],
+      "commons": "Beautiful Mechanical Keyboard.jpg",
+      "author": "Anirban Saha",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Beautiful_Mechanical_Keyboard.jpg"
+    },
+    {
+      "category": "keyboards",
+      "id": "keyboards-7",
+      "title": "Filco Majestouch, full size",
+      "brand": "Filco",
+      "words": [],
+      "commons": "Filco (38962446410).jpg",
+      "author": "Thomas Vogt from Paderborn, Deutschland",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Filco_(38962446410).jpg"
+    },
+    {
+      "category": "keyboards",
+      "id": "keyboards-8",
+      "title": "Keyboard with purple lighting",
+      "words": ["rgb"],
+      "loose": true,
+      "commons": "Mechanical Keyboard.jpg",
+      "author": "SolarMainframe",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Mechanical_Keyboard.jpg"
+    },
+    {
+      "category": "ram",
+      "id": "ram-1",
+      "title": "Corsair Vengeance DDR5",
+      "brand": "Corsair",
+      "words": ["vengeance"],
+      "commons": "2023 Pamięci Corsair Vengeance RGB.jpg",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_Pami%C4%99ci_Corsair_Vengeance_RGB.jpg"
+    },
+    {
+      "category": "ram",
+      "id": "ram-2",
+      "title": "Corsair Vengeance LPX",
+      "brand": "Corsair",
+      "words": ["vengeance", "lpx"],
+      "commons": "2*8Go DDR4 Corsair - 2018-05-08.jpg",
+      "author": "Bretwa",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2*8Go_DDR4_Corsair_-_2018-05-08.jpg"
+    },
+    {
+      "category": "ram",
+      "id": "ram-3",
+      "title": "HyperX Fury DDR4",
+      "brand": "Kingston",
+      "words": ["fury"],
+      "commons": "HyperX HX432C16FB4AK2 32 Dsc00420 RAW 202107230552crop cens.jpg",
+      "author": "PantheraLeo1359531",
+      "license": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:HyperX_HX432C16FB4AK2_32_Dsc00420_RAW_202107230552crop_cens.jpg"
+    },
+    {
+      "category": "ram",
+      "id": "ram-4",
+      "title": "Corsair Dominator Platinum RGB",
+      "brand": "Corsair",
+      "words": ["dominator"],
+      "commons": "Ram-may-tinh-corsair-hoanghapc.jpg",
+      "author": "Hoanghapc",
+      "license": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ram-may-tinh-corsair-hoanghapc.jpg"
+    },
+    {
+      "category": "ram",
+      "id": "ram-5",
+      "title": "Patriot Viper DDR4",
+      "brand": "Patriot",
+      "words": ["viper"],
+      "commons": "Viper DDR4 Ram - 3004.png",
+      "author": "Amada44",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Viper_DDR4_Ram_-_3004.png"
+    },
+    {
+      "category": "ram",
+      "id": "ram-6",
+      "title": "Klevv DDR4",
+      "brand": "Klevv",
+      "words": [],
+      "commons": "Klevv DDR4-2400 CL 15-15-15 8GB 1.2V.jpg",
+      "author": "Qurren",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Klevv_DDR4-2400_CL_15-15-15_8GB_1.2V.jpg"
+    },
+    {
+      "category": "ram",
+      "id": "ram-7",
+      "title": "Crucial DDR4 laptop memory",
+      "brand": "Crucial",
+      "words": [],
+      "commons": "DDR 4 RAM SO-DIMM 16GB by Micron-top front PNr°0840.jpg",
+      "author": "D-Kuru",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:DDR_4_RAM_SO-DIMM_16GB_by_Micron-top_front_PNr%C2%B00840.jpg"
+    },
+    {
+      "category": "ram",
+      "id": "ram-8",
+      "title": "Crucial Ballistix Sport",
+      "brand": "Crucial",
+      "words": ["ballistix"],
+      "commons": "Crucial Ballistix Sport 8GB DDR4-2400 UDIMM BLS4G4D240FSA.jpg",
+      "author": "ITEagle Europe - Sebastiaan Broekhoven",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Crucial_Ballistix_Sport_8GB_DDR4-2400_UDIMM_BLS4G4D240FSA.jpg"
+    },
+    {
+      "category": "cases",
+      "id": "cases-1",
+      "title": "PC with lighting",
+      "words": [],
+      "commons": "2025 Wnętrze komputera PC.jpg",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2025_Wn%C4%99trze_komputera_PC.jpg"
+    },
+    {
+      "category": "cases",
+      "id": "cases-2",
+      "title": "Fractal Design Focus G",
+      "brand": "Fractal Design",
+      "words": ["focus", "g"],
+      "commons": "Fractal Design Focus G.jpg",
+      "author": "Tiia Monto",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Fractal_Design_Focus_G.jpg"
+    },
+    {
+      "category": "cases",
+      "id": "cases-3",
+      "title": "Kolink Observatory RGB",
+      "brand": "Kolink",
+      "words": ["observatory"],
+      "commons": "PC-Gehäuse Kolink Observatory RGB Midi-Tower 20201120 DSC6134.jpg",
+      "author": "PantheraLeo1359531",
+      "license": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:PC-Geh%C3%A4use_Kolink_Observatory_RGB_Midi-Tower_20201120_DSC6134.jpg"
+    },
+    {
+      "category": "cases",
+      "id": "cases-4",
+      "title": "Secumem Threx",
+      "words": ["itx"],
+      "loose": true,
+      "commons": "Secumem Threx.jpg",
+      "author": "Dirk8B",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Secumem_Threx.jpg"
+    },
+    {
+      "category": "cases",
+      "id": "cases-5",
+      "title": "Thermaltake Level 10",
+      "brand": "Thermaltake",
+      "words": ["level", "10"],
+      "commons": "IFA 2010 Internationale Funkausstellung Berlin 161.JPG",
+      "author": "Bin im Garten",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:IFA_2010_Internationale_Funkausstellung_Berlin_161.JPG"
+    },
+    {
+      "category": "cases",
+      "id": "cases-6",
+      "title": "Fractal Design case with a window",
+      "brand": "Fractal Design",
+      "words": [],
+      "commons": "ATX computer case.jpg",
+      "author": "Tiia Monto",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:ATX_computer_case.jpg"
+    },
+    {
+      "category": "cases",
+      "id": "cases-7",
+      "title": "Black PC case with an open side",
+      "words": [],
+      "commons": "Dllu skylake computer.jpg",
+      "author": "Dllu",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Dllu_skylake_computer.jpg"
+    },
+    {
+      "category": "power-supplies",
+      "id": "power-supplies-1",
+      "title": "OCZ 600 W",
+      "brand": "OCZ",
+      "words": [],
+      "commons": "OCZ 600W power supply unit.JPG",
+      "author": "Danrok",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:OCZ_600W_power_supply_unit.JPG"
+    },
+    {
+      "category": "power-supplies",
+      "id": "power-supplies-2",
+      "title": "Cooler Master MWE Gold 650 V2",
+      "brand": "Cooler Master",
+      "words": ["mwe"],
+      "commons": "Cooler Master MPE-6501-AFAAG 650W power supply - side view.jpg",
+      "author": "ITEagle Europe - Sebastiaan Broekhoven",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Cooler_Master_MPE-6501-AFAAG_650W_power_supply_-_side_view.jpg"
+    },
+    {
+      "category": "power-supplies",
+      "id": "power-supplies-3",
+      "title": "be quiet! Straight Power 12",
+      "brand": "be quiet!",
+      "words": ["straight", "power"],
+      "commons": "Be quiet! Straight Power 12 1200W 20240405 HOF1650-HDR RAW-Export 000105.png",
+      "author": "PantheraLeo1359531",
+      "license": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Be_quiet!_Straight_Power_12_1200W_20240405_HOF1650-HDR_RAW-Export_000105.png"
+    },
+    {
+      "category": "power-supplies",
+      "id": "power-supplies-4",
+      "title": "Corsair CX430",
+      "brand": "Corsair",
+      "words": [],
+      "commons": "Corsair CX430.JPG",
+      "author": "Santeri Viinamäki",
+      "license": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Corsair_CX430.JPG"
+    },
+    {
+      "category": "power-supplies",
+      "id": "power-supplies-5",
+      "title": "Enermax MODU82+",
+      "brand": "Enermax",
+      "words": [],
+      "commons": "Enermax Modu82+.jpg",
+      "author": "Lance Fisher",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Enermax_Modu82%2B.jpg"
+    },
+    {
+      "category": "power-supplies",
+      "id": "power-supplies-6",
+      "title": "ATX power supply",
+      "words": [],
+      "commons": "Computer power supply units 5399.jpg",
+      "author": "Henry Kellner",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Computer_power_supply_units_5399.jpg"
+    },
+    {
+      "category": "power-supplies",
+      "id": "power-supplies-7",
+      "title": "MS-Tech power supply",
+      "words": [],
+      "commons": "Fuente de alimentación MS-Tech MS-N520-VAL - 03.JPG",
+      "author": "This photography was taken by: Alan Lorenzo - (User talk) (Email) (Contributions) You can",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Fuente_de_alimentaci%C3%B3n_MS-Tech_MS-N520-VAL_-_03.JPG"
+    },
+    {
+      "category": "monitors",
+      "id": "monitors-1",
+      "title": "BenQ SW2700PT with a hood",
+      "brand": "BenQ",
+      "words": [],
+      "commons": "BenQ SW2700PT-52 (30365439472).jpg",
+      "author": "Unknown author",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:BenQ_SW2700PT-52_(30365439472).jpg"
+    },
+    {
+      "category": "monitors",
+      "id": "monitors-2",
+      "title": "BenQ XL2420T and XL2410T",
+      "brand": "BenQ",
+      "words": [],
+      "commons": "BenQ monitors (XL2420T XL2410T).jpg",
+      "author": "Laineema",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:BenQ_monitors_(XL2420T_XL2410T).jpg"
+    },
+    {
+      "category": "monitors",
+      "id": "monitors-3",
+      "title": "Dell 3008WFP",
+      "brand": "Dell",
+      "words": [],
+      "commons": "Dell 3008WFP.jpg",
+      "author": "Simbe90",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Dell_3008WFP.jpg"
+    },
+    {
+      "category": "monitors",
+      "id": "monitors-4",
+      "title": "Apple monitor on a desk",
+      "brand": "Apple",
+      "words": [],
+      "commons": "Monitor of mac.jpg",
+      "author": "Luke Chesser",
+      "license": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Monitor_of_mac.jpg"
+    },
+    {
+      "category": "monitors",
+      "id": "monitors-5",
+      "title": "LG L194WT",
+      "brand": "LG",
+      "words": [],
+      "commons": "LG L194WT-SF LCD monitor.jpg",
+      "author": "florisla from Mechelen, Belgium",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:LG_L194WT-SF_LCD_monitor.jpg"
+    },
+    {
+      "category": "monitors",
+      "id": "monitors-6",
+      "title": "BenQ SW2700PT",
+      "brand": "BenQ",
+      "words": [],
+      "commons": "BenQ SW2700PT-42 (30482110015).jpg",
+      "author": "Unknown author",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:BenQ_SW2700PT-42_(30482110015).jpg"
+    },
+    {
+      "category": "monitors",
+      "id": "monitors-7",
+      "title": "Compumax monitor",
+      "words": [],
+      "commons": "Monitor CM diagonal.jpeg",
+      "author": "EEIM",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Monitor_CM_diagonal.jpeg"
+    },
+    {
+      "category": "monitors",
+      "id": "monitors-8",
+      "title": "Dell monitor",
+      "brand": "Dell",
+      "words": [],
+      "commons": "Dell Computer Monitor.png",
+      "author": "IT Photography",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Dell_Computer_Monitor.png"
+    },
+    {
+      "category": "monitors",
+      "id": "monitors-9",
+      "title": "EIZO Foris FG2421",
+      "brand": "EIZO",
+      "words": [],
+      "commons": "EIZO Foris FG2421 VGA computer monitor displaying test pattern.png",
+      "author": "Lucasbosch",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:EIZO_Foris_FG2421_VGA_computer_monitor_displaying_test_pattern.png"
+    },
+    {
+      "category": "lenses",
+      "id": "lenses-1",
+      "title": "Nikon Nikkor AF-S 18-70mm",
+      "brand": "Nikon",
+      "words": ["18", "70mm"],
+      "commons": "Lens Nikkor 18-70mm.jpg",
+      "author": "André Karwath aka Aka",
+      "license": "CC BY-SA 2.5",
+      "url": "https://commons.wikimedia.org/wiki/File:Lens_Nikkor_18-70mm.jpg"
+    },
+    {
+      "category": "lenses",
+      "id": "lenses-2",
+      "title": "Nikon Nikkor AF 50mm f/1.8D",
+      "brand": "Nikon",
+      "words": ["50mm"],
+      "commons": "Lens Nikkor 50mm.jpg",
+      "author": "André Karwath aka Aka",
+      "license": "CC BY-SA 2.5",
+      "url": "https://commons.wikimedia.org/wiki/File:Lens_Nikkor_50mm.jpg"
+    },
+    {
+      "category": "lenses",
+      "id": "lenses-3",
+      "title": "Three lenses",
+      "words": [],
+      "commons": "Evan Wise 2015 (Unsplash).jpg",
+      "author": "Evan Wise yyguy",
+      "license": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Evan_Wise_2015_(Unsplash).jpg"
+    },
+    {
+      "category": "lenses",
+      "id": "lenses-4",
+      "title": "Nikon Nikkor AF 80-400mm",
+      "brand": "Nikon",
+      "words": ["80", "400mm"],
+      "commons": "Nikkor AF 80-400mm f-4.5-5.6 ED VR D lens 01.jpg",
+      "author": "ADwarf",
+      "license": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Nikkor_AF_80-400mm_f-4.5-5.6_ED_VR_D_lens_01.jpg"
+    },
+    {
+      "category": "lenses",
+      "id": "lenses-5",
+      "title": "Set of Canon lenses",
+      "brand": "Canon",
+      "words": [],
+      "commons": "Objektiv Skyline (12165096514).jpg",
+      "author": "Tim Reckmann from Hamm, Deutschland",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Objektiv_Skyline_(12165096514).jpg"
+    },
+    {
+      "category": "lenses",
+      "id": "lenses-6",
+      "title": "Canon lens collection",
+      "brand": "Canon",
+      "words": [],
+      "commons": "Lens collection.jpg",
+      "author": "pointnshoot from Castro Valley, California",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Lens_collection.jpg"
+    },
+    {
+      "category": "lenses",
+      "id": "lenses-7",
+      "title": "Nikon Nikkor AF 24-120mm",
+      "brand": "Nikon",
+      "words": ["24", "120mm"],
+      "commons": "Nikkor Lens 24-120mm - 8184.jpg",
+      "author": "Amada44",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Nikkor_Lens_24-120mm_-_8184.jpg"
+    },
+    {
+      "category": "lenses",
+      "id": "lenses-8",
+      "title": "Nikon Nikkor AF 35-70mm",
+      "brand": "Nikon",
+      "words": ["35", "70mm"],
+      "commons": "Nikon AF Nikkor 35-70 mm F3.3-4.5 (I) Lens.jpg",
+      "author": "paulclee",
+      "license": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Nikon_AF_Nikkor_35-70_mm_F3.3-4.5_(I)_Lens.jpg"
+    },
+    {
+      "category": "lenses",
+      "id": "lenses-9",
+      "title": "Nikon Nikkor AF-S 18-140mm",
+      "brand": "Nikon",
+      "words": ["18", "140mm"],
+      "commons": "Nikon Nikkor 18-140 lens.jpg",
+      "author": "Jud McCranie",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Nikon_Nikkor_18-140_lens.jpg"
+    },
+    {
+      "category": "tablets",
+      "id": "tablets-1",
+      "title": "Samsung Galaxy Tab S8 Ultra",
+      "brand": "Samsung",
+      "words": [],
+      "commons": "Samsung Galaxy Tab S8 Ultra.jpg",
+      "author": "Dylan240",
+      "license": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Tab_S8_Ultra.jpg"
+    },
+    {
+      "category": "tablets",
+      "id": "tablets-2",
+      "title": "Apple iPad with Magic Keyboard",
+      "words": [],
+      "commons": "A16 iPad with Magic Keyboard on display.png",
+      "author": "AzureSaturn",
+      "license": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:A16_iPad_with_Magic_Keyboard_on_display.png"
+    },
+    {
+      "category": "tablets",
+      "id": "tablets-3",
+      "title": "Samsung Galaxy Tab S6 Lite",
+      "brand": "Samsung",
+      "words": [],
+      "commons": "Samsung Galaxy Tab S6 Lite Blue.jpg",
+      "author": "Cookai1205",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Tab_S6_Lite_Blue.jpg"
+    },
+    {
+      "category": "tablets",
+      "id": "tablets-4",
+      "title": "Three Apple iPads",
+      "words": [],
+      "commons": "Ipads.jpeg",
+      "author": "KA KIT",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ipads.jpeg"
+    },
+    {
+      "category": "tablets",
+      "id": "tablets-5",
+      "title": "Samsung Galaxy Tab A9",
+      "brand": "Samsung",
+      "words": [],
+      "commons": "20251110 181454 - Samsung Galaxy Tab A9 Back.jpg",
+      "author": "Saimmx",
+      "license": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:20251110_181454_-_Samsung_Galaxy_Tab_A9_Back.jpg"
+    },
+    {
+      "category": "tablets",
+      "id": "tablets-6",
+      "title": "Samsung Galaxy Tab 4 10.1",
+      "brand": "Samsung",
+      "words": [],
+      "commons": "Samsung Galaxy Tab 4 10.1.png",
+      "author": "AnVuong1222004 (7)",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Tab_4_10.1.png"
+    },
+    {
+      "category": "tablets",
+      "id": "tablets-7",
+      "title": "Apple iPad 2018",
+      "words": [],
+      "commons": "Apple iPad 2018- 9.70 inch - 2956.jpg",
+      "author": "Amada44",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Apple_iPad_2018-_9.70_inch_-_2956.jpg"
+    },
+    {
+      "category": "tablets",
+      "id": "tablets-8",
+      "title": "Samsung Galaxy Tab 2 10.1",
+      "brand": "Samsung",
+      "words": [],
+      "commons": "Samsung Galaxy Tab 2 10.1-2758.jpg",
+      "author": "Raimond Spekking",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Tab_2_10.1-2758.jpg"
+    },
+    {
+      "category": "tablets",
+      "id": "tablets-9",
+      "title": "Samsung Galaxy TabPro S",
+      "brand": "Samsung",
+      "words": [],
+      "commons": "Samsung Galaxy TabPro S (23850808283).jpg",
+      "author": "Maurizio Pesce from Milan, Italia",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_TabPro_S_(23850808283).jpg"
+    },
+    {
+      "category": "televisions",
+      "id": "televisions-1",
+      "title": "LG curved OLED television",
+      "brand": "LG",
+      "words": [],
+      "commons": "LG 4K Curved OLED TV (15021278560).jpg",
+      "author": "Maurizio Pesce from Milan, Italia",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:LG_4K_Curved_OLED_TV_(15021278560).jpg"
+    },
+    {
+      "category": "televisions",
+      "id": "televisions-2",
+      "title": "LG OLED television",
+      "brand": "LG",
+      "words": [],
+      "commons": "LG OLED TV.jpg",
+      "author": "LG Electronics",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:LG_OLED_TV.jpg"
+    },
+    {
+      "category": "televisions",
+      "id": "televisions-3",
+      "title": "LG flexible OLED television",
+      "brand": "LG",
+      "words": [],
+      "commons": "LG 4K Flexible OLED TV (15021276350).jpg",
+      "author": "Maurizio Pesce from Milan, Italia",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:LG_4K_Flexible_OLED_TV_(15021276350).jpg"
+    },
+    {
+      "category": "televisions",
+      "id": "televisions-4",
+      "title": "LG 4K television with a soundbar",
+      "brand": "LG",
+      "words": [],
+      "commons": "LG IPS LCD 4K TV & SAMSUNG SOUNDBAR HW-J250 & LG GRAM 15Z970.jpg",
+      "author": "Dinkun Chen",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:LG_IPS_LCD_4K_TV_%26_SAMSUNG_SOUNDBAR_HW-J250_%26_LG_GRAM_15Z970.jpg"
+    },
+    {
+      "category": "televisions",
+      "id": "televisions-5",
+      "title": "LG 4K television",
+      "brand": "LG",
+      "words": [],
+      "commons": "LG IPS LCD 4K TV & SAMSUNG SOUNDBAR HW-J250 (2).jpg",
+      "author": "Dinkun Chen",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:LG_IPS_LCD_4K_TV_%26_SAMSUNG_SOUNDBAR_HW-J250_(2).jpg"
+    },
+    {
+      "category": "commercial-displays",
+      "id": "commercial-displays-1",
+      "title": "Digital sign in a hall",
+      "words": [],
+      "commons": "Digital Signage Infoterminal l Photo by Kriesten objekt design GmbH.jpg",
+      "author": "Kriesten objekt design GmbH",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Digital_Signage_Infoterminal_l_Photo_by_Kriesten_objekt_design_GmbH.jpg"
+    },
+    {
+      "category": "commercial-displays",
+      "id": "commercial-displays-2",
+      "title": "Video wall in a shop",
+      "words": [],
+      "commons": "Digital Signage im Handel.jpg",
+      "author": "IboMazari",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Digital_Signage_im_Handel.jpg"
+    },
+    {
+      "category": "commercial-displays",
+      "id": "commercial-displays-3",
+      "title": "Digital menu board",
+      "words": [],
+      "commons": "Digitale Speisekarte l Kriesten objekt design GmbH.jpg",
+      "author": "Kriesten objekt design GmbH",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Digitale_Speisekarte_l_Kriesten_objekt_design_GmbH.jpg"
+    },
+    {
+      "category": "commercial-displays",
+      "id": "commercial-displays-4",
+      "title": "Information screens in a museum",
+      "words": [],
+      "commons": "Höhenverstellbare Infoterminals im Museum .jpg",
+      "author": "Kriesten objekt design GmbH",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:H%C3%B6henverstellbare_Infoterminals_im_Museum_.jpg"
+    },
+    {
+      "category": "commercial-displays",
+      "id": "commercial-displays-5",
+      "title": "Digital sign at an entrance",
+      "words": [],
+      "commons": "2024-04-20 HCC Einweihungsfeier 052.jpg",
+      "author": "Ahmet Düz, Dreiländer- & Oberrheinfotograf",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2024-04-20_HCC_Einweihungsfeier_052.jpg"
+    },
+    {
+      "category": "commercial-displays",
+      "id": "commercial-displays-6",
+      "title": "Screen in a shopping centre",
+      "words": [],
+      "commons": "HK Causeway Bay Hysan Place mall shop Eslite Bookstore Aug-2012.JPG",
+      "author": "Elite S Moramels",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:HK_Causeway_Bay_Hysan_Place_mall_shop_Eslite_Bookstore_Aug-2012.JPG"
+    },
+    {
+      "category": "commercial-displays",
+      "id": "commercial-displays-7",
+      "title": "Digital sign at a station",
+      "words": [],
+      "commons": "A Pattison Outdoor Advertising digital sign at Brossard Station in Quebec, Canada.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:A_Pattison_Outdoor_Advertising_digital_sign_at_Brossard_Station_in_Quebec,_Canada.jpg"
+    },
+    {
+      "category": "cpus",
+      "id": "cpus-1",
+      "title": "AMD Ryzen processors",
+      "brand": "AMD",
+      "words": [],
+      "commons": "Выбираем лучший Ryzen Тест процессоров на AM4 и AM5-00.06.30.800 (Мой Компьютер).png",
+      "author": "Мой Компьютер",
+      "license": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%92%D1%8B%D0%B1%D0%B8%D1%80%D0%B0%D0%B5%D0%BC_%D0%BB%D1%83%D1%87%D1%88%D0%B8%D0%B9_Ryzen_%D0%A2%D0%B5%D1%81%D1%82_%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D0%BE%D1%80%D0%BE%D0%B2_%D0%BD%D0%B0_AM4_%D0%B8_AM5-00.06.30.800_(%D0%9C%D0%BE%D0%B9_%D0%9A%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80).png"
+    },
+    {
+      "category": "cpus",
+      "id": "cpus-2",
+      "title": "Intel processor on a stand",
+      "brand": "Intel",
+      "words": [],
+      "commons": "DSC08993 - Intel CPU-Stand (flying marvin via Thingiverse).jpg",
+      "author": "flying_marvin",
+      "license": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:DSC08993_-_Intel_CPU-Stand_(flying_marvin_via_Thingiverse).jpg"
+    },
+    {
+      "category": "cpus",
+      "id": "cpus-3",
+      "title": "AMD Ryzen processors on a stand",
+      "brand": "AMD",
+      "words": ["ryzen"],
+      "loose": true,
+      "commons": "Выбираем лучший Ryzen Тест процессоров на AM4 и AM5-00.01.24.800 (Мой Компьютер).png",
+      "author": "Мой Компьютер",
+      "license": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%92%D1%8B%D0%B1%D0%B8%D1%80%D0%B0%D0%B5%D0%BC_%D0%BB%D1%83%D1%87%D1%88%D0%B8%D0%B9_Ryzen_%D0%A2%D0%B5%D1%81%D1%82_%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D0%BE%D1%80%D0%BE%D0%B2_%D0%BD%D0%B0_AM4_%D0%B8_AM5-00.01.24.800_(%D0%9C%D0%BE%D0%B9_%D0%9A%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80).png"
+    },
+    {
+      "category": "cpus",
+      "id": "cpus-4",
+      "title": "Intel Core i3-2100",
+      "brand": "Intel",
+      "words": [],
+      "commons": "Intel Core i3-2100.jpg",
+      "author": "Monoklon",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Intel_Core_i3-2100.jpg"
+    },
+    {
+      "category": "cpus",
+      "id": "cpus-5",
+      "title": "Two AMD Ryzen processors",
+      "brand": "AMD",
+      "words": ["ryzen"],
+      "loose": true,
+      "commons": "Выбираем лучший Ryzen Тест процессоров на AM4 и AM5-00.02.05.200 (Мой Компьютер).png",
+      "author": "Мой Компьютер",
+      "license": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%92%D1%8B%D0%B1%D0%B8%D1%80%D0%B0%D0%B5%D0%BC_%D0%BB%D1%83%D1%87%D1%88%D0%B8%D0%B9_Ryzen_%D0%A2%D0%B5%D1%81%D1%82_%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D0%BE%D1%80%D0%BE%D0%B2_%D0%BD%D0%B0_AM4_%D0%B8_AM5-00.02.05.200_(%D0%9C%D0%BE%D0%B9_%D0%9A%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80).png"
+    },
+    {
+      "category": "cpus",
+      "id": "cpus-6",
+      "title": "Intel processor, contact side",
+      "brand": "Intel",
+      "words": [],
+      "commons": "DSC08994 - Intel CPU-Stand (flying marvin via Thingiverse).jpg",
+      "author": "flying_marvin",
+      "license": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:DSC08994_-_Intel_CPU-Stand_(flying_marvin_via_Thingiverse).jpg"
+    },
+    {
+      "category": "cpus",
+      "id": "cpus-7",
+      "title": "Intel processor in its socket",
+      "brand": "Intel",
+      "words": ["i9"],
+      "loose": true,
+      "commons": "14-ый провал Intel Зачем появились 14900K, 14700K и 14600K-00.02.02.955 (Мой Компьютер).png",
+      "author": "Мой Компьютер",
+      "license": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:14-%D1%8B%D0%B9_%D0%BF%D1%80%D0%BE%D0%B2%D0%B0%D0%BB_Intel_%D0%97%D0%B0%D1%87%D0%B5%D0%BC_%D0%BF%D0%BE%D1%8F%D0%B2%D0%B8%D0%BB%D0%B8%D1%81%D1%8C_14900K,_14700K_%D0%B8_14600K-00.02.02.955_(%D0%9C%D0%BE%D0%B9_%D0%9A%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80).png"
+    },
+    {
+      "category": "cpus",
+      "id": "cpus-8",
+      "title": "AMD Ryzen processor in its socket",
+      "brand": "AMD",
+      "words": ["ryzen"],
+      "loose": true,
+      "commons": "Выбираем лучший Ryzen Тест процессоров на AM4 и AM5-00.24.45.200 (Мой Компьютер).png",
+      "author": "Мой Компьютер",
+      "license": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%92%D1%8B%D0%B1%D0%B8%D1%80%D0%B0%D0%B5%D0%BC_%D0%BB%D1%83%D1%87%D1%88%D0%B8%D0%B9_Ryzen_%D0%A2%D0%B5%D1%81%D1%82_%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D0%BE%D1%80%D0%BE%D0%B2_%D0%BD%D0%B0_AM4_%D0%B8_AM5-00.24.45.200_(%D0%9C%D0%BE%D0%B9_%D0%9A%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80).png"
+    },
+    {
+      "category": "gpus",
+      "id": "gpus-13",
+      "title": "Sapphire PULSE Radeon RX 9070 XT",
+      "brand": "AMD",
+      "words": ["radeon"],
+      "loose": true,
+      "commons": "Sapphire Pulse Radeon RX 9070 XT - Lüfter 1.jpg",
+      "author": "Chaddy",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Sapphire_Pulse_Radeon_RX_9070_XT_-_L%C3%BCfter_1.jpg"
+    },
+    {
+      "category": "gpus",
+      "id": "gpus-14",
+      "title": "Sapphire PULSE Radeon RX 9070 XT, front view",
+      "brand": "AMD",
+      "words": ["radeon"],
+      "loose": true,
+      "commons": "Sapphire Pulse Radeon RX 9070 XT - Lüfter 2.jpg",
+      "author": "Chaddy",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Sapphire_Pulse_Radeon_RX_9070_XT_-_L%C3%BCfter_2.jpg"
+    },
+    {
+      "category": "gpus",
+      "id": "gpus-15",
+      "title": "Sapphire Radeon RX 560 4GB",
+      "brand": "AMD",
+      "words": ["radeon"],
+      "loose": true,
+      "commons": "Sapphire Radeon RX 560 4GB GDDR5 20250830 HOF4258-HDR RAW-Export.png",
+      "author": "PantheraLeo1359531",
+      "license": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Sapphire_Radeon_RX_560_4GB_GDDR5_20250830_HOF4258-HDR_RAW-Export.png"
+    },
+    {
+      "category": "gpus",
+      "id": "gpus-16",
+      "title": "Intel Arc A770",
+      "brand": "Intel",
+      "words": ["arc"],
+      "loose": true,
+      "commons": "Intel Arc A770 front.jpg",
+      "author": "Telaneo",
+      "license": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Intel_Arc_A770_front.jpg"
+    }
+  ],
+  "exact": [
+    {
+      "slug": "logitech-g903-optical-wireless-gaming-mouse",
+      "commons": "2023 Mysz komputerowa Logitech G903 Lightspeed.jpg",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_Mysz_komputerowa_Logitech_G903_Lightspeed.jpg"
+    },
+    {
+      "slug": "razer-deathadder-elite-wired-optical-gaming-mouse",
+      "commons": "Razer DeathAdder Elite-front oblique-ar 16to10-fs PNr°0465.jpg",
+      "author": "D-Kuru",
+      "license": "CC BY-SA 3.0 at",
+      "url": "https://commons.wikimedia.org/wiki/File:Razer_DeathAdder_Elite-front_oblique-ar_16to10-fs_PNr%C2%B00465.jpg"
+    },
+    {
+      "slug": "logitech-g703-optical-wireless-gaming-mouse",
+      "commons": "Logitech(G703) mouse.jpg",
+      "author": "Slackman12",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Logitech(G703)_mouse.jpg"
+    },
+    {
+      "slug": "patriot-p210-1tb-ssd-2-5-sata-6-0-gb-s",
+      "commons": "2023 Dysk SSD Patriot P210 1TB.jpg",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_Dysk_SSD_Patriot_P210_1TB.jpg"
+    },
+    {
+      "slug": "patriot-p210-2tb-ssd-2-5-sata-6-0-gb-s",
+      "commons": "2023 Dysk SSD Patriot P210 2TB.jpg",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_Dysk_SSD_Patriot_P210_2TB.jpg"
+    },
+    {
+      "slug": "lexar-nm620-1tb-ssd-m-2-2280-pcie-3-0-x4-nvme",
+      "commons": "2023 Napęd SSD Lexar NM620 1TB (3).jpg",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_Nap%C4%99d_SSD_Lexar_NM620_1TB_(3).jpg"
+    },
+    {
+      "slug": "pny-xlr8-cs3030-1tb-ssd-m-2-2280-pcie-3-0-x4-nvme",
+      "commons": "2023 Napęd PNY XLR8 CS3030 1TB (3).jpg",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_Nap%C4%99d_PNY_XLR8_CS3030_1TB_(3).jpg"
+    },
+    {
+      "slug": "samsung-990-pro-4tb-m-2-ssd-pcie-4-0-nvme",
+      "commons": "SAMSUNG M.2 NVMe SSD 990 PRO 4TB.jpg",
+      "author": "Dinkun Chen",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:SAMSUNG_M.2_NVMe_SSD_990_PRO_4TB.jpg"
+    },
+    {
+      "slug": "samsung-870-qvo-1tb-ssd-2-5-sata-6-0-gb-s",
+      "commons": "SAMSUNG SATA SSD 870 QVO 1TB REAR.jpg",
+      "author": "Dinkun Chen",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:SAMSUNG_SATA_SSD_870_QVO_1TB_REAR.jpg"
+    },
+    {
+      "slug": "samsung-840-evo-500gb-ssd-msata-msata",
+      "commons": "500GB Samsung 840 EVO mSATA SSD.jpg",
+      "author": "Knight2000",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:500GB_Samsung_840_EVO_mSATA_SSD.jpg"
+    },
+    {
+      "slug": "cooler-master-mwe-gold-650-v2-black-650w-fully-modular-80-plus-gold",
+      "commons": "Cooler Master MPE-6501-AFAAG 650W power supply - side view.jpg",
+      "author": "ITEagle Europe - Sebastiaan Broekhoven",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Cooler_Master_MPE-6501-AFAAG_650W_power_supply_-_side_view.jpg"
+    },
+    {
+      "slug": "cooler-master-mwe-gold-650-v2-fully-modular",
+      "commons": "Cooler Master MPE-6501-AFAAG 650W power supply - side view.jpg",
+      "author": "ITEagle Europe - Sebastiaan Broekhoven",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Cooler_Master_MPE-6501-AFAAG_650W_power_supply_-_side_view.jpg"
+    },
+    {
+      "slug": "corsair-cx430-430w-non-modular-80-plus-bronze",
+      "commons": "Corsair CX430.JPG",
+      "author": "Santeri Viinamäki",
+      "license": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Corsair_CX430.JPG"
+    },
+    {
+      "slug": "be-quiet-straight-power-12-black-1200w-fully-modular-80-plus-platinum-certified-atx",
+      "commons": "Be quiet! Straight Power 12 1200W 20240405 HOF1650-HDR RAW-Export 000105.png",
+      "author": "PantheraLeo1359531",
+      "license": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Be_quiet!_Straight_Power_12_1200W_20240405_HOF1650-HDR_RAW-Export_000105.png"
+    },
+    {
+      "slug": "endorfy-fera-5-argb-air-155mm-black-silver",
+      "commons": "2023 Chłodzenie procesora Endorfy Fera 5 ARGB.jpg",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_Ch%C5%82odzenie_procesora_Endorfy_Fera_5_ARGB.jpg"
+    },
+    {
+      "slug": "noctua-nh-d15-air-165mm-82-5-cfm",
+      "commons": "NH-D15 with classic fans.jpg",
+      "author": "Kaleb Kloppe",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:NH-D15_with_classic_fans.jpg"
+    },
+    {
+      "slug": "noctua-nh-u12p-se2-air-158mm-54-36-cfm",
+      "commons": "Noctua NH-U12P SE2 CPU cooler.jpg",
+      "author": "Eric Gaba (Sting - fr:Sting)",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Noctua_NH-U12P_SE2_CPU_cooler.jpg"
+    },
+    {
+      "slug": "asus-b450-plus-tuf-gaming-ddr4-atx",
+      "commons": "ASUS TUF B450-PLUS GAMING 20181221.jpg",
+      "author": "Tiia Monto",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:ASUS_TUF_B450-PLUS_GAMING_20181221.jpg"
+    },
+    {
+      "slug": "asus-rog-strix-b450-f-gaming",
+      "commons": "Asus ROG Strix B450-F Front and Back.jpg",
+      "author": "Oligopolism",
+      "license": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Asus_ROG_Strix_B450-F_Front_and_Back.jpg"
+    },
+    {
+      "slug": "asus-rog-strix-z490-i-gaming",
+      "commons": "ASUS ROG STRIX Z490-I GAMING.png",
+      "author": "ASUS",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:ASUS_ROG_STRIX_Z490-I_GAMING.png"
+    },
+    {
+      "slug": "asus-z390-rog-strix-z390-f-gaming-ddr4-atx",
+      "commons": "Asus-ROG-Strix-Z390-F-Gaming-Motherboard 20201120 DSC6025.jpg",
+      "author": "PantheraLeo1359531",
+      "license": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Asus-ROG-Strix-Z390-F-Gaming-Motherboard_20201120_DSC6025.jpg"
+    },
+    {
+      "slug": "gigabyte-aero-oc-geforce-rtx-4070-12gb-gddr6x-white-silver",
+      "commons": "2023 Gigabyte GeForce RTX 4070 Aero OC 12GB (3).jpg",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_Gigabyte_GeForce_RTX_4070_Aero_OC_12GB_(3).jpg"
+    },
+    {
+      "slug": "msi-gaming-x-trio-geforce-rtx-2080-8gb-gddr6-black",
+      "commons": "2023 MSI GeForce RTX 2080 Gaming X Trio (5).jpg",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_MSI_GeForce_RTX_2080_Gaming_X_Trio_(5).jpg"
+    },
+    {
+      "slug": "asus-strix-gaming-advanced-geforce-rtx-2070-8gb-gddr6-black",
+      "commons": "ASUS GeForce RTX 2070 ROG STRIX Advanced - 8GB GDDR6 1632.jpg",
+      "author": "Michael Wolf (Webseite)",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:ASUS_GeForce_RTX_2070_ROG_STRIX_Advanced_-_8GB_GDDR6_1632.jpg"
+    },
+    {
+      "slug": "inno3d-twin-x2-geforce-rtx-2060-6gb-gddr6-black",
+      "commons": "Inno3D GeForce RTX 2060 Twin X2 6GB GDDR6 - side view.jpg",
+      "author": "ITEagle Europe - Sebastiaan Broekhoven",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Inno3D_GeForce_RTX_2060_Twin_X2_6GB_GDDR6_-_side_view.jpg"
+    },
+    {
+      "slug": "benq-sw2700pt-27-1440p-60hz-ips-monitor",
+      "commons": "BenQ SW2700PT-42 (30482110015).jpg",
+      "author": "Unknown author",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:BenQ_SW2700PT-42_(30482110015).jpg"
+    },
+    {
+      "slug": "eizo-fg2421-bk-23-5-1080p-240hz-monitor",
+      "commons": "EIZO Foris FG2421 VGA computer monitor displaying test pattern.png",
+      "author": "Lucasbosch",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:EIZO_Foris_FG2421_VGA_computer_monitor_displaying_test_pattern.png"
+    },
+    {
+      "slug": "thermaltake-level-10-atx-full-tower-black",
+      "commons": "IFA 2010 Internationale Funkausstellung Berlin 161.JPG",
+      "author": "Bin im Garten",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:IFA_2010_Internationale_Funkausstellung_Berlin_161.JPG"
+    },
+    {
+      "slug": "fujitsu-sv600",
+      "commons": "PFU ScanSnap SV600.jpg",
+      "author": "Milicevic01",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:PFU_ScanSnap_SV600.jpg"
+    },
+    {
+      "slug": "samsung-galaxy-tab-pro-10-1",
+      "commons": "Samsung Galaxy Tab Pro 10.1.png",
+      "author": "AnVuong1222004 (11)",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Tab_Pro_10.1.png"
+    },
+    {
+      "slug": "samsung-galaxy-tab-s6-lite-wi-fi",
+      "commons": "Samsung Galaxy Tab S6 Lite Blue.jpg",
+      "author": "Cookai1205",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Tab_S6_Lite_Blue.jpg"
+    },
+    {
+      "slug": "samsung-galaxy-tab-s6-lite-lte",
+      "commons": "Samsung Galaxy Tab S6 Lite Blue.jpg",
+      "author": "Cookai1205",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Tab_S6_Lite_Blue.jpg"
+    },
+    {
+      "slug": "samsung-galaxy-tab-2-10-1-wi-fi",
+      "commons": "Samsung Galaxy Tab 2 10.1-2758.jpg",
+      "author": "Raimond Spekking",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Tab_2_10.1-2758.jpg"
+    },
+    {
+      "slug": "samsung-galaxy-tab-2-10-1-gsm",
+      "commons": "Samsung Galaxy Tab 2 10.1-2758.jpg",
+      "author": "Raimond Spekking",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Tab_2_10.1-2758.jpg"
+    },
+    {
+      "slug": "roccat-ryos-mk-pro-cherry-mx-blue-wired-gaming-keyboard",
+      "commons": "ROCCAT™ Ryos MK Pro – Mechanical Gaming Keyboard (11946666203).jpg",
+      "author": "Dāvis Mosāns from Salaspils, Latvia",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:ROCCAT%E2%84%A2_Ryos_MK_Pro_%E2%80%93_Mechanical_Gaming_Keyboard_(11946666203).jpg"
+    },
+    {
+      "slug": "roccat-ryos-mk-pro-wired-cherry-mx-red-gaming-keyboard",
+      "commons": "ROCCAT™ Ryos MK Pro – Mechanical Gaming Keyboard (11946666203).jpg",
+      "author": "Dāvis Mosāns from Salaspils, Latvia",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:ROCCAT%E2%84%A2_Ryos_MK_Pro_%E2%80%93_Mechanical_Gaming_Keyboard_(11946666203).jpg"
+    },
+    {
+      "slug": "nikon-nikkor-af-50mm-f-1-8d",
+      "commons": "Lens Nikkor 50mm.jpg",
+      "author": "André Karwath aka Aka",
+      "license": "CC BY-SA 2.5",
+      "url": "https://commons.wikimedia.org/wiki/File:Lens_Nikkor_50mm.jpg"
+    },
+    {
+      "slug": "nikon-nikkor-af-s-18-70mm-f-3-5-4-5g-dx-if-ed",
+      "commons": "Lens Nikkor 18-70mm.jpg",
+      "author": "André Karwath aka Aka",
+      "license": "CC BY-SA 2.5",
+      "url": "https://commons.wikimedia.org/wiki/File:Lens_Nikkor_18-70mm.jpg"
+    },
+    {
+      "slug": "nikon-nikkor-af-s-18-140mm-f-3-5-5-6g-dx-ed-vr",
+      "commons": "Nikon Nikkor 18-140 lens.jpg",
+      "author": "Jud McCranie",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Nikon_Nikkor_18-140_lens.jpg"
+    },
+    {
+      "slug": "nikon-nikkor-af-s-18-200mm-f-3-5-5-6g-dx-vr-if-ed-ii",
+      "commons": "AF-S DX Nikkor 18-200mm f 3.5-5.6G ED VR II Lens, -21 Mar. 2011 a.jpg",
+      "author": "slgckgc",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:AF-S_DX_Nikkor_18-200mm_f_3.5-5.6G_ED_VR_II_Lens,_-21_Mar._2011_a.jpg"
+    },
+    {
+      "slug": "nikon-nikkor-af-80-400mm-f-4-5-5-6d-ed-vr",
+      "commons": "Nikkor AF 80-400mm f-4.5-5.6 ED VR D lens 01.jpg",
+      "author": "ADwarf",
+      "license": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Nikkor_AF_80-400mm_f-4.5-5.6_ED_VR_D_lens_01.jpg"
+    },
+    {
+      "slug": "nikon-nikkor-af-60mm-f-2-8d-micro",
+      "commons": "Nikon AF Micro Nikkor 60mm f2.8D lens.jpg",
+      "author": "Shardayyy",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Nikon_AF_Micro_Nikkor_60mm_f2.8D_lens.jpg"
+    },
+    {
+      "slug": "nikon-nikkor-af-s-70-200mm-f-2-8g-ed-vr-ii",
+      "commons": "Nikon AF-S Nikkor 70-200mm f2.8G ED VR II lens.jpg",
+      "author": "Luke Ma from Taipei, Taiwan ROC",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Nikon_AF-S_Nikkor_70-200mm_f2.8G_ED_VR_II_lens.jpg"
+    },
+    {
+      "slug": "nikon-nikkor-af-s-80-400mm-f-4-5-5-6g-ed-vr",
+      "commons": "Nikon D800 with Nikon AF-S Nikkor 80–400 mm F4.5–5.6G ED VR lens.jpg",
+      "author": "Rob124 from Private, Germany",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Nikon_D800_with_Nikon_AF-S_Nikkor_80%E2%80%93400_mm_F4.5%E2%80%935.6G_ED_VR_lens.jpg"
+    },
+    {
+      "slug": "nikon-nikkor-af-s-35mm-f-1-8g-dx",
+      "commons": "Nikon D90 with Nikon AF-S DX Nikkor 35mm f1.8G lens.jpg",
+      "author": "Unknown author",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Nikon_D90_with_Nikon_AF-S_DX_Nikkor_35mm_f1.8G_lens.jpg"
+    },
+    {
+      "slug": "nikon-nikkor-af-s-85mm-f-1-4g",
+      "commons": "Nikon D700 with AF-S Nikkor 85mm F1.4G lens, Lens hood and Battery grip.jpg",
+      "author": "CHIN.DENG",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Nikon_D700_with_AF-S_Nikkor_85mm_F1.4G_lens,_Lens_hood_and_Battery_grip.jpg"
+    },
+    {
+      "slug": "intel-core-i7-6700k",
+      "commons": "Intel CPU Core i7 6700K Skylake bottom.jpg",
+      "author": "Eric Gaba (Sting - fr:Sting)",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Intel_CPU_Core_i7_6700K_Skylake_bottom.jpg"
+    },
+    {
+      "slug": "sapphire-pulse-radeon-rx-9070-xt-16gb-gddr6",
+      "commons": "Sapphire Pulse Radeon RX 9070 XT - Lüfter 1.jpg",
+      "author": "Chaddy",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Sapphire_Pulse_Radeon_RX_9070_XT_-_L%C3%BCfter_1.jpg"
+    },
+    {
+      "slug": "intel-limited-edition-arc-a770-16-gb",
+      "commons": "Intel Arc A770 front.jpg",
+      "author": "Telaneo",
+      "license": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Intel_Arc_A770_front.jpg"
+    }
+  ],
+  "own": [
+    {
+      "category": "cameras",
+      "slug": "fujifilm-x-e4"
+    },
+    {
+      "category": "cameras",
+      "slug": "sony-fx30"
+    },
+    {
+      "category": "cameras",
+      "slug": "canon-eos-r8"
+    },
+    {
+      "category": "cameras",
+      "slug": "olympus-e-620"
+    },
+    {
+      "category": "cameras",
+      "slug": "nikon-z-f"
+    },
+    {
+      "category": "cameras",
+      "slug": "canon-eos-r5-mark-ii"
+    },
+    {
+      "category": "cameras",
+      "slug": "fujifilm-x-s20"
+    },
+    {
+      "category": "cameras",
+      "slug": "pentax-k110d"
+    },
+    {
+      "category": "cameras",
+      "slug": "leica-sl2"
+    },
+    {
+      "category": "smartphones",
+      "slug": "lg-wing"
+    },
+    {
+      "category": "smartphones",
+      "slug": "oneplus-9-pro"
+    },
+    {
+      "category": "smartphones",
+      "slug": "xiaomi-mix-fold-2"
+    },
+    {
+      "category": "smartphones",
+      "slug": "samsung-galaxy-s23-ultra"
+    },
+    {
+      "category": "smartphones",
+      "slug": "xiaomi-mi-10"
+    },
+    {
+      "category": "smartphones",
+      "slug": "samsung-galaxy-a55-5g"
+    },
+    {
+      "category": "smartphones",
+      "slug": "oneplus-open"
+    },
+    {
+      "category": "smartphones",
+      "slug": "sony-xperia-1-iv"
+    },
+    {
+      "category": "smartwatches",
+      "slug": "lg-g-watch-r"
+    },
+    {
+      "category": "smartwatches",
+      "slug": "samsung-gear-live"
+    },
+    {
+      "category": "smartwatches",
+      "slug": "asus-zenwatch"
+    },
+    {
+      "category": "smartwatches",
+      "slug": "lg-g-watch"
+    }
+  ]
+}

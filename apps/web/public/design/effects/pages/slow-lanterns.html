@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Slow lanterns</title>
+<!-- Slow lanterns by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+html {
+  background: #0c0a12;
+}
+canvas {
+  display: block;
+  width: 100%;
+  height: 100vh;
+}
+</style>
+</head>
+<body>
+<canvas></canvas>
+<script>
+const one = (s, root = document) => root.querySelector(s);
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Calls fn(seconds, delta) on every frame. Time stands still for people who
+// prefer reduced motion; input still works.
+const frame = (fn) => {
+  let last = performance.now();
+  let time = 0;
+  const step = (now) => {
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    if (!still) time += dt;
+    fn(time, dt);
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+};
+
+// Full-size canvas that follows its element and the screen density.
+const canvas2d = (el) => {
+  const c = el.getContext("2d");
+  const fit = () => {
+    const ratio = Math.min(2, devicePixelRatio);
+    c.w = el.clientWidth;
+    c.h = el.clientHeight;
+    el.width = c.w * ratio;
+    el.height = c.h * ratio;
+    c.setTransform(ratio, 0, 0, ratio, 0, 0);
+  };
+  fit();
+  addEventListener("resize", fit);
+  return c;
+};
+
+const c = canvas2d(one("canvas"));
+const lights = Array.from({ length: 70 }, (_, i) => ({
+  x: (i * 0.618) % 1,
+  y: (i * 0.7549) % 1,
+  z: ((i * 7) % 10) / 10 + 0.1,
+  hue: 24 + ((i * 13) % 26),
+})).sort((a, b) => a.z - b.z);
+frame((time) => {
+  c.globalCompositeOperation = "source-over";
+  c.fillStyle = "#0c0a12";
+  c.fillRect(0, 0, c.w, c.h);
+  c.globalCompositeOperation = "lighter";
+  for (const l of lights) {
+    const y = ((((l.y - time * 0.018 * (0.4 + l.z)) % 1.3) + 1.3) % 1.3) - 0.15;
+    const x =
+      l.x * 1.1 - 0.05 + Math.sin(time * 0.5 + l.y * 20) * 0.012 * (1 + l.z);
+    const r = c.h * (0.012 + l.z ** 2 * 0.085);
+    const g = c.createRadialGradient(
+      x * c.w,
+      y * c.h,
+      0,
+      x * c.w,
+      y * c.h,
+      r * 1.25,
+    );
+    const light = 0.5 + 0.12 * Math.sin(time * 3 + l.x * 40);
+    g.addColorStop(0, `hsla(${l.hue + 14},100%,72%,${light})`);
+    g.addColorStop(0.62, `hsla(${l.hue},100%,56%,${light * 0.62})`);
+    g.addColorStop(1, `hsla(${l.hue},100%,45%,0)`);
+    c.fillStyle = g;
+    c.beginPath();
+    c.arc(x * c.w, y * c.h, r * 1.25, 0, 7);
+    c.fill();
+  }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,145 @@
+/* A row of vertical clips in one soft panel. Sizes follow --u. */
+.rl {
+  padding-top: calc(120 * var(--u));
+}
+.rl-head {
+  padding-inline: 24px;
+  text-align: center;
+}
+.rl-head p {
+  color: var(--muted);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 13.5px;
+  letter-spacing: 0.06em;
+}
+.rl-head h2 {
+  margin-top: 14px;
+  font-size: calc(54 * var(--u));
+  font-weight: 520;
+  line-height: 1.02;
+  letter-spacing: -0.055em;
+  text-wrap: balance;
+}
+.rl-panel {
+  position: relative;
+  width: min(100% - 48px, calc(1330 * var(--u)));
+  margin: calc(56 * var(--u)) auto 0;
+  overflow: clip;
+  border-radius: calc(36 * var(--u));
+  background: color-mix(in srgb, var(--text) 5%, var(--bg));
+}
+.rl-view {
+  padding-block: calc(42 * var(--u)) 0;
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+}
+.rl-view.is-dragging {
+  cursor: grabbing;
+}
+.rl-view ul {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+}
+.rl-view li {
+  flex: none;
+  padding-inline: calc(8 * var(--u));
+}
+.rl-view a {
+  display: block;
+  padding: calc(40 * var(--u)) calc(44 * var(--u)) calc(34 * var(--u));
+  border-radius: calc(24 * var(--u));
+  text-align: center;
+  transition: background 0.35s;
+}
+.rl-view a:is(:hover, :focus-visible) {
+  background: color-mix(in srgb, var(--text) 7%, transparent);
+}
+.rl-view a:focus-visible {
+  outline-offset: -4px;
+}
+.rl-clip {
+  display: block;
+  width: calc(232 * var(--u));
+  aspect-ratio: 9 / 16;
+  overflow: hidden;
+  border-radius: calc(20 * var(--u));
+  background: var(--soft);
+  transition: scale 0.5s var(--hm-out);
+}
+.rl-view a:hover .rl-clip {
+  scale: 1.025;
+}
+.rl-clip video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.rl-view strong {
+  display: block;
+  margin-top: 26px;
+  font-size: max(18px, calc(20 * var(--u)));
+  font-weight: 520;
+  letter-spacing: -0.035em;
+  white-space: nowrap;
+}
+.rl-tool {
+  display: block;
+  margin-top: 5px;
+  color: var(--muted);
+  font-size: 15.5px;
+  letter-spacing: -0.02em;
+}
+.rl-controls {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  padding: calc(14 * var(--u)) 0 calc(34 * var(--u));
+}
+.rl-controls button {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  transition: background 0.25s;
+}
+.rl-controls button:hover {
+  background: color-mix(in srgb, var(--text) 9%, transparent);
+}
+
+@media (max-width: 860px) {
+  .rl {
+    padding-top: 96px;
+  }
+  .rl-head h2 {
+    font-size: clamp(34px, 10vw, 58px);
+  }
+  .rl-panel {
+    width: calc(100% - 16px);
+    margin-top: 34px;
+    border-radius: 28px;
+  }
+  .rl-view {
+    padding-top: 16px;
+  }
+  .rl-view li {
+    padding-inline: 0;
+  }
+  .rl-view a {
+    padding: 14px 12px 20px;
+    border-radius: 22px;
+  }
+  .rl-clip {
+    width: 212px;
+    border-radius: 18px;
+  }
+  .rl-view strong {
+    margin-top: 18px;
+  }
+  .rl-controls {
+    padding: 2px 0 18px;
+  }
+}

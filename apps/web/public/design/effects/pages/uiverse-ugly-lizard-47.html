@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Glass clock</title>
+<!--
+Glass clock by Subaashbala, from Uiverse
+https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/Subaashbala_ugly-lizard-47.html
+Demo pictures were replaced with public domain ones.
+
+MIT License
+
+Copyright (c) 2023 Uiverse.io
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+html { background: #212121; color: #111; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; overflow-x: hidden; }
+@media (min-width: 600px) { body { zoom: 1.04; min-height: 96.00vh; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+.loader {
+  position: relative;
+  --duration: 1500ms; /* minute hand's rotation time duration */
+}
+.clockLoader {
+  width: 15em;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 0.25em solid black;
+  background: rgba(255, 255, 255, 0.5);
+  box-shadow: 0px 0px 25px rgba(0, 0, 0, 0.171);
+  backdrop-filter: blur(10px);
+  z-index: 100;
+  animation: floatEffect 15s linear infinite alternate;
+}
+.clockLoader::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -65%);
+  width: 0.5em;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background-color: black;
+}
+.clockHand {
+  position: absolute;
+  background-color: black;
+  border-radius: 5em;
+  width: 0.25em;
+  transform-origin: bottom;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -100%);
+}
+.hourHand {
+  height: 20%;
+  animation: rotateHand calc(12 * var(--duration)) linear infinite;
+}
+.minuteHand {
+  height: 30%;
+  animation: rotateHand var(--duration) linear infinite;
+}
+.decorativeElementContainer {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform-origin: center center;
+  animation: rotate calc(50 * var(--duration)) linear infinite;
+  z-index: -1;
+  transform: translate(-50%, -50%);
+}
+.decorativeElement {
+  position: relative;
+  width: 7em;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  z-index: -1;
+}
+.decorativeElement1 {
+  left: 50% !important;
+  background: orangered;
+  animation: floatEffect 16ss linear infinite;
+}
+.decorativeElement2 {
+  right: 55%;
+  background: hotpink;
+}
+@keyframes rotateHand {
+  to {
+    transform: translate(-50%, -100%) rotate(360deg);
+  }
+}
+@keyframes rotate {
+  to {
+    transform: translate(-50%, -50%) rotateZ(360deg);
+  }
+}
+@keyframes floatEffect {
+  0% {
+    transform: translate(0);
+  }
+  100% {
+    transform: translate(0, 2em);
+  }
+}
+</style>
+</head>
+<body>
+<div class="loader">
+  <div class="clockLoader">
+    <div class="clockHand minuteHand"></div>
+    <div class="clockHand hourHand"></div>
+  </div>
+  <div class="decorativeElementContainer">
+    <div class="decorativeElement decorativeElement1"></div>
+    <div class="decorativeElement decorativeElement2"></div>
+  </div>
+</div>
+</body>
+</html>

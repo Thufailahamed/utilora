@@ -1,0 +1,51 @@
+<!--
+name: Double helix
+summary: Two strands of pictures wind around a hidden pole and climb while you scroll.
+triggers: scroll
+subject: images
+tags: 3d, spiral, helix, gallery
+auto: scroll
+-->
+<style>
+  .track {
+    height: 520vh;
+  }
+  .pin {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: hidden;
+    perspective: 1200px;
+  }
+  .helix {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform-style: preserve-3d;
+  }
+  .helix img {
+    position: absolute;
+    width: 19vw;
+    height: 12.5vw;
+    margin: -6.25vw -9.5vw;
+    border-radius: 4px;
+  }
+</style>
+<section class="track">
+  <div class="pin"><div class="helix">{{imgs:30}}</div></div>
+</section>
+<script>
+  const cards = all(".helix img");
+  scrub(one(".track"), (p) => {
+    const turn = p * 760;
+    cards.forEach((card, i) => {
+      const strand = i % 2;
+      const n = (i - strand) / 2;
+      const angle = n * 42 + strand * 180 + turn;
+      const rise = (n - 1.5) * 24 - p * (cards.length / 2 - 4) * 24;
+      const near = Math.cos((angle * Math.PI) / 180);
+      card.style.transform = `translateY(${rise}vh) rotateY(${angle}deg) translateZ(25vw)`;
+      card.style.filter = `brightness(${0.42 + 0.58 * (near * 0.5 + 0.5)})`;
+    });
+  });
+</script>

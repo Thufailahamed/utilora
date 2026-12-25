@@ -1,0 +1,84 @@
+<!--
+name: Blown apart
+summary: Click a word and its letters burst out with gravity, then find their way home.
+triggers: click
+subject: text
+tags: explode, letters, physics, gravity
+auto: click
+-->
+<style>
+  html {
+    background: #d3fa72;
+    color: #121212;
+  }
+  main {
+    height: 100vh;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    cursor: pointer;
+  }
+  button {
+    border: 0;
+    background: none;
+    padding: 0;
+    font-size: clamp(60px, 19vw, 320px);
+    font-weight: 600;
+    letter-spacing: -0.06em;
+    line-height: 1;
+  }
+  button:focus-visible {
+    outline: 4px solid #121212;
+    outline-offset: 12px;
+  }
+  button span span span {
+    will-change: transform;
+  }
+</style>
+<main><button data-tap>Boom!</button></main>
+<script>
+  document.body.dataset.pace = 3.6;
+  const letters = split(one("button")).map((el) => ({
+    el,
+    x: 0,
+    y: 0,
+    a: 0,
+    vx: 0,
+    vy: 0,
+    va: 0,
+  }));
+  let since = 99;
+  one("button").addEventListener("click", (e) => {
+    since = 0;
+    letters.forEach((l) => {
+      const b = l.el.getBoundingClientRect();
+      const dx = b.left + b.width / 2 - (e.clientX || innerWidth / 2);
+      l.vx = dx * 0.045 + Math.random() * 8 - 4;
+      l.vy = -14 - Math.random() * 16;
+      l.va = Math.random() * 24 - 12;
+    });
+  });
+  frame((_, dt) => {
+    since += dt;
+    const floor = innerHeight * 0.34;
+    for (const l of letters) {
+      if (since < 2) {
+        l.vy += 0.95;
+        l.x += l.vx;
+        l.y += l.vy;
+        l.a += l.va;
+        if (l.y > floor) {
+          l.y = floor;
+          l.vy *= -0.55;
+          l.vx *= 0.86;
+          l.va *= 0.6;
+        }
+      } else {
+        l.x = lerp(l.x, 0, 0.1);
+        l.y = lerp(l.y, 0, 0.1);
+        l.a = lerp(l.a, Math.round(l.a / 360) * 360, 0.1);
+      }
+      l.el.style.transform = `translate(${l.x}px, ${l.y}px) rotate(${l.a}deg)`;
+    }
+  });
+</script>

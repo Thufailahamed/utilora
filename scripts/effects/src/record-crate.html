@@ -1,0 +1,52 @@
+<!--
+name: Record crate
+summary: Flick through covers. The one in front faces you, the others stand on edge.
+triggers: drag
+subject: images
+tags: 3d, coverflow, carousel, swipe
+auto: drag
+-->
+<style>
+  main {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+    perspective: 1100px;
+  }
+  main img {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 34vw;
+    height: 34vw;
+    max-width: 62vh;
+    max-height: 62vh;
+    translate: -50% -54%;
+    border-radius: 4px;
+    -webkit-box-reflect: below 6px linear-gradient(transparent 72%, #0004);
+    will-change: transform;
+  }
+</style>
+<main tabindex="0" aria-label="Drag to browse covers">{{imgs:11}}</main>
+<script>
+  const main = one("main");
+  const cards = all("img", main);
+  const d = drag(main, 0.92);
+  d.x = -innerWidth * 0.17 * 4;
+  let at = 4;
+  frame(() => {
+    const size = innerWidth * 0.17;
+    const max = cards.length - 1;
+    // Settle on the nearest cover, and pull back at both ends.
+    if (!d.down)
+      d.x = lerp(d.x, -clamp(Math.round(-d.x / size), 0, max) * size, 0.08);
+    at = lerp(at, -d.x / size, 0.16);
+    cards.forEach((card, i) => {
+      const o = i - at;
+      const side = clamp(o, -1, 1);
+      card.style.transform = `translateX(${side * 23 + (o - side) * 7.5}vw) translateZ(${-Math.abs(side) * 190}px) rotateY(${-side * 64}deg)`;
+      card.style.zIndex = 100 - Math.round(Math.abs(o) * 10);
+      card.style.filter = `brightness(${1 - Math.min(0.62, Math.abs(o) * 0.24)})`;
+    });
+  });
+</script>

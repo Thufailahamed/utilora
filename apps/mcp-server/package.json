@@ -1,0 +1,15 @@
+{
+  "name": "@utilora/mcp-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --experimental-strip-types index.ts",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "@utilora/tool-registry": "workspace:*",
+    "@utilora/tool-runtime": "workspace:*",
+    "zod": "catalog:"
+  }
+}

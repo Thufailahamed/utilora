@@ -1,0 +1,49 @@
+{
+  "name": "@utilora/web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build --webpack",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "build:worker": "opennextjs-cloudflare build",
+    "preview:worker": "opennextjs-cloudflare preview"
+  },
+  "dependencies": {
+    "@opennextjs/cloudflare": "catalog:",
+    "@utilora/archive-engine": "workspace:*",
+    "@utilora/batch-engine": "workspace:*",
+    "@utilora/calculator-engine": "workspace:*",
+    "@utilora/deals-desk": "workspace:*",
+    "@utilora/deals-engine": "workspace:*",
+    "@utilora/file-core": "workspace:*",
+    "@utilora/image-engine": "workspace:*",
+    "@utilora/media-engine": "workspace:*",
+    "@utilora/pdf-engine": "workspace:*",
+    "@utilora/processing-router": "workspace:*",
+    "@utilora/product-infrastructure": "workspace:*",
+    "@utilora/tech-engine": "workspace:*",
+    "@utilora/text-engine": "workspace:*",
+    "@utilora/tool-registry": "workspace:*",
+    "@utilora/tool-runtime": "workspace:*",
+    "@utilora/tool-transfer": "workspace:*",
+    "@utilora/worker-runtime": "workspace:*",
+    "@utilora/workflow-engine": "workspace:*",
+    "lucide-react": "^0.562.0",
+    "mediabunny": "1.66.8",
+    "next": "catalog:",
+    "pdfjs-dist": "6.5.438",
+    "react": "catalog:",
+    "react-dom": "catalog:",
+    "three": "^0.181.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "@types/three": "^0.181.0",
+    "tailwindcss": "^4.1.0",
+    "wrangler": "catalog:"
+  }
+}

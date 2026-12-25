@@ -1,0 +1,626 @@
+/* /audio. Builds on video-page.css (.vd) and image-page.css (.im). */
+
+/* ---------- Cassette ---------- */
+.au-shell {
+  --s: 1px;
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: calc(30 * var(--s));
+  background: var(--tape);
+  color: #1c2408;
+}
+.au-label {
+  position: absolute;
+  inset: calc(22 * var(--s)) calc(28 * var(--s)) calc(76 * var(--s));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: calc(18 * var(--s));
+  background: #fdfdf9;
+  color: #171716;
+  text-align: center;
+}
+.au-window {
+  position: absolute;
+  left: 50%;
+  bottom: calc(104 * var(--s));
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: calc(330 * var(--s));
+  height: calc(112 * var(--s));
+  padding: 0 calc(14 * var(--s));
+  overflow: hidden;
+  border-radius: calc(56 * var(--s));
+  background: #171716;
+  translate: -50% 0;
+}
+.au-window svg {
+  width: calc(100 * var(--s));
+  height: calc(100 * var(--s));
+  overflow: visible;
+}
+.au-pack {
+  fill: #3a3a37;
+}
+.au-reel {
+  animation: im-spin 7s linear infinite;
+}
+.au-reel circle {
+  fill: #fdfdf9;
+}
+.au-reel rect {
+  fill: #171716;
+}
+/* The plate where the heads would touch the tape. */
+.au-foot {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 62%;
+  height: calc(54 * var(--s));
+  background:
+    radial-gradient(circle, #171716 calc(7 * var(--s)), transparent 0) 22% 60% /
+      calc(18 * var(--s)) calc(18 * var(--s)) no-repeat,
+    radial-gradient(circle, #171716 calc(7 * var(--s)), transparent 0) 78% 60% /
+      calc(18 * var(--s)) calc(18 * var(--s)) no-repeat,
+    rgb(23 23 22 / 0.16);
+  clip-path: polygon(5% 0, 95% 0, 100% 100%, 0 100%);
+  translate: -50% 0;
+}
+
+/* ---------- Hero ---------- */
+.au-set {
+  --b: var(--u);
+  position: relative;
+  height: calc(580 * var(--b));
+  margin: calc(26 * var(--u)) calc(var(--side) * -1) 0;
+}
+.au-hero-wave {
+  position: absolute;
+  inset: calc(56 * var(--b)) 0 auto;
+  width: 100%;
+  height: calc(440 * var(--b));
+  color: var(--text);
+  animation: au-swell 0.9s var(--out) backwards;
+}
+@keyframes au-swell {
+  from {
+    transform: scaleY(0);
+  }
+}
+.au-tape {
+  --tape: var(--accent);
+  position: absolute;
+  z-index: 3;
+  left: 50%;
+  top: calc(34 * var(--b));
+  width: calc(660 * var(--b));
+  height: calc(466 * var(--b));
+  padding: 0;
+  border-radius: calc(30 * var(--b));
+  translate: -50% 0;
+  cursor: pointer;
+  animation: au-insert 0.8s var(--out) backwards;
+  transition: scale 0.5s var(--spring);
+}
+@keyframes au-insert {
+  from {
+    transform: translateY(60px) rotate(-2.5deg);
+  }
+}
+.au-tape .au-shell {
+  --s: var(--b);
+}
+.au-tape:hover {
+  scale: 1.012;
+}
+.au-hero[data-dragging] .au-tape {
+  scale: 1.05;
+}
+.au-tape:focus-visible {
+  outline-offset: 8px;
+}
+.au-tape .au-label {
+  padding-top: calc(28 * var(--b));
+}
+.au-tape strong {
+  font-size: max(28px, calc(48 * var(--b)));
+  font-weight: 580;
+  letter-spacing: -0.05em;
+  line-height: 1.1;
+}
+.au-tape .im-drop-cta {
+  margin-top: calc(16 * var(--b));
+}
+.au-tape:hover .im-drop-cta {
+  background: #000;
+}
+.au-tape .im-drop-note {
+  max-width: 30em;
+  margin-top: calc(14 * var(--b));
+  color: #4c4c48;
+}
+.au-tape:hover .au-reel {
+  animation-duration: 2.6s;
+}
+.au-hero:is([data-dragging], [data-opening]) .au-tape .au-reel {
+  animation-duration: 0.7s;
+}
+
+.au-mini {
+  position: absolute;
+  z-index: 2;
+  width: calc(286 * var(--b));
+  height: calc(182 * var(--b));
+  padding: 0;
+  border-radius: calc(17 * var(--b));
+  cursor: pointer;
+  animation: au-insert 0.8s var(--out) 0.12s backwards;
+  transition:
+    rotate 0.45s var(--spring),
+    scale 0.45s var(--spring);
+}
+.au-mini .au-shell {
+  --s: calc(0.46 * var(--b));
+  border-radius: calc(17 * var(--b));
+}
+.au-mini .au-label {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 5px;
+  inset: calc(12 * var(--b)) calc(14 * var(--b)) calc(38 * var(--b));
+  padding-top: calc(15 * var(--b));
+  border-radius: calc(10 * var(--b));
+  font-size: max(16px, calc(21 * var(--b)));
+  font-weight: 580;
+  letter-spacing: -0.035em;
+  line-height: 1.15;
+}
+.au-mini .au-label svg {
+  flex: none;
+  width: 0.95em;
+  height: 0.95em;
+  margin-top: 0.14em;
+}
+.au-mini .au-window {
+  bottom: calc(50 * var(--b));
+}
+.au-mini .au-reel {
+  animation-play-state: paused;
+}
+.au-mini:is(:hover, :focus-visible) {
+  rotate: 0deg;
+  scale: 1.07;
+}
+.au-mini:is(:hover, :focus-visible) .au-reel {
+  animation-duration: 1.8s;
+  animation-play-state: running;
+}
+.au-mini.is-tight {
+  --tape: #ff8a4c;
+  left: calc(50% - 668 * var(--b));
+  top: calc(22 * var(--b));
+  rotate: -7deg;
+}
+.au-mini.is-loud {
+  --tape: #ffc62e;
+  left: calc(50% - 640 * var(--b));
+  top: calc(352 * var(--b));
+  rotate: 5deg;
+}
+.au-mini.is-clean {
+  --tape: #8cc6ff;
+  left: calc(50% + 376 * var(--b));
+  top: calc(12 * var(--b));
+  rotate: 6deg;
+}
+.au-mini.is-slow {
+  --tape: #ffb0cf;
+  left: calc(50% + 360 * var(--b));
+  top: calc(356 * var(--b));
+  rotate: -5deg;
+}
+
+/* ---------- Studio ---------- */
+.au-screen {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  margin: 10px 24px 14px;
+}
+.au-wave {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+  touch-action: pan-y;
+  transition: opacity 0.25s;
+}
+.au-screen[data-stale] .au-wave {
+  opacity: 0.55;
+}
+.vd-deck .au-play {
+  width: 60px;
+  height: 60px;
+  background: #d3fa72;
+  color: #1c2408;
+}
+@media (hover: hover) {
+  .vd-deck .au-play:hover:not(:disabled) {
+    background: #fff;
+  }
+}
+.vd-deck .au-play svg {
+  width: 22px;
+  height: 22px;
+}
+.vd-deck .au-compare {
+  width: auto;
+  padding: 0 18px;
+  border-radius: 13px;
+  font-size: 15px;
+  font-weight: 540;
+  letter-spacing: -0.015em;
+}
+.vd-deck .au-compare[aria-pressed="true"] {
+  background: #f4f4f0;
+  color: #171716;
+}
+.au-studio .vd-rail {
+  height: 64px;
+}
+.au-outline {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.au-outline path {
+  stroke: #dcdcd6;
+  stroke-width: 0.62;
+}
+/* Taking a part out: the middle goes dark instead of the ends. */
+.vd-timeline[data-cut] .vd-shade {
+  display: none;
+}
+.vd-timeline[data-cut] .vd-window {
+  border-color: #ff8a4c;
+  background: repeating-linear-gradient(
+    -45deg,
+    rgb(23 23 22 / 0.88) 0 9px,
+    rgb(23 23 22 / 0.7) 9px 18px
+  );
+}
+.vd-timeline[data-cut] .vd-handle i {
+  background-color: #ff8a4c;
+}
+.vd-timeline[data-cut] .vd-fill {
+  left: 0;
+  width: calc(var(--done) * 100%);
+}
+.vd-pair.is-one {
+  grid-template-columns: 1fr;
+}
+.au-files {
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.au-files li {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  min-height: 52px;
+  border-bottom: 1px solid var(--line);
+}
+.au-files span {
+  flex: 1;
+  overflow: hidden;
+  min-width: 0;
+  font-size: 15px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.au-files button {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 13px;
+}
+.au-files button:hover {
+  background: var(--soft);
+}
+.au-files svg {
+  width: 17px;
+  height: 17px;
+}
+
+.au-studio .im-choices:has(> :nth-child(4):last-child) {
+  grid-template-columns: 1fr 1fr;
+}
+
+/* ---------- Pads ---------- */
+.au-sampler {
+  padding: calc(26 * var(--u));
+  border-radius: calc(44 * var(--u));
+  background: #171716;
+  color: #f4f4f0;
+}
+:is([data-theme="dark"], .dark) .au-sampler {
+  background: #232321;
+}
+.au-pads {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: calc(14 * var(--u));
+}
+.au-pads button {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: calc(244 * var(--u));
+  padding: calc(22 * var(--u));
+  border-radius: calc(26 * var(--u));
+  background: #30302d;
+  text-align: left;
+  cursor: pointer;
+  transition:
+    background 0.18s,
+    color 0.18s,
+    scale 0.35s var(--spring);
+}
+.au-pads button:hover {
+  background: #40403c;
+}
+.au-pads button:active {
+  scale: 0.965;
+}
+.au-pads button[aria-pressed="true"] {
+  background: #d3fa72;
+  color: #1c2408;
+}
+.au-pads button:focus-visible,
+.au-sampler-foot button:focus-visible {
+  outline-color: #fff;
+}
+.au-pads button[data-wait] .au-pad-wave {
+  animation: au-wait 0.7s var(--glide) infinite alternate;
+}
+@keyframes au-wait {
+  to {
+    transform: scaleY(0.45);
+  }
+}
+.au-pad-wave {
+  position: relative;
+  flex: 1;
+  width: 100%;
+  min-height: 64px;
+  margin-bottom: 14px;
+}
+.au-pad-wave svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.au-pad-wave path {
+  stroke: currentColor;
+  stroke-width: 3.4;
+}
+.au-pads button[aria-pressed="true"] .au-pad-wave svg:first-child {
+  opacity: 0.32;
+}
+.au-pad-wave .is-played {
+  clip-path: inset(0 calc((1 - var(--at, 0)) * 100%) 0 0);
+}
+.au-pads strong {
+  font-size: max(18px, calc(25 * var(--u)));
+  font-weight: 560;
+  letter-spacing: -0.04em;
+  line-height: 1.15;
+}
+.au-pads small {
+  margin-top: 3px;
+  padding-right: 34px;
+  color: #c4c4be;
+  font-size: 15px;
+  letter-spacing: -0.01em;
+}
+.au-pads button[aria-pressed="true"] small {
+  color: inherit;
+}
+.au-pads button > svg {
+  position: absolute;
+  right: calc(22 * var(--u));
+  bottom: calc(24 * var(--u));
+  width: 18px;
+  height: 18px;
+}
+.au-sampler-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 24px;
+  min-height: 44px;
+  margin-top: calc(18 * var(--u));
+  padding: 0 calc(8 * var(--u));
+}
+.au-sampler-foot p {
+  color: #c4c4be;
+  font-size: 16px;
+}
+.au-sampler-foot button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  font-size: 16px;
+  font-weight: 540;
+  letter-spacing: -0.02em;
+  text-align: left;
+}
+.au-sampler-foot button:hover {
+  color: #d3fa72;
+}
+.au-sampler-foot svg {
+  flex: none;
+  width: 17px;
+  height: 17px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .au-reel,
+  .au-mini:is(:hover, :focus-visible) .au-reel,
+  .au-pads button[data-wait] .au-pad-wave {
+    animation: none;
+  }
+}
+
+/* ---------- Narrower ---------- */
+@media (max-width: 860px) {
+  .au-set {
+    --b: min(0.86px, calc((100vw - 2 * var(--side)) / 660 * 1.32));
+    display: grid;
+    justify-items: center;
+    height: auto;
+    margin-top: 34px;
+  }
+  .au-tape {
+    position: relative;
+    grid-area: 1 / 1;
+    left: auto;
+    top: auto;
+    width: calc(100% - 2 * var(--side));
+    max-width: 520px;
+    height: calc(560 * var(--b));
+    margin: 18px 0;
+    translate: none;
+  }
+  .au-tape .au-label {
+    inset: 14px 16px calc(66 * var(--b));
+    padding-top: 22px;
+  }
+  .au-tape strong {
+    font-size: clamp(27px, 8vw, 36px);
+  }
+  .au-tape .au-window {
+    bottom: calc(90 * var(--b));
+    width: calc(280 * var(--b));
+    height: calc(100 * var(--b));
+  }
+  .au-tape .au-window svg {
+    width: calc(88 * var(--b));
+    height: calc(88 * var(--b));
+  }
+  .au-tape .im-drop-note {
+    margin-top: 14px;
+    padding-inline: 14px;
+  }
+  .au-tape .au-foot {
+    height: calc(42 * var(--b));
+  }
+  .au-hero-wave {
+    position: relative;
+    inset: auto;
+    grid-area: 1 / 1;
+    align-self: center;
+    height: 300px;
+  }
+  .au-minis {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 14px;
+    width: calc(100% - 2 * var(--side));
+    max-width: 520px;
+    margin-top: 16px;
+  }
+  .au-mini {
+    position: relative;
+    inset: auto !important;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 286 / 186;
+  }
+  .au-mini .au-shell {
+    --s: 0.27px;
+    border-radius: 14px;
+  }
+  .au-mini .au-label {
+    inset: 8px 9px 25%;
+    padding-top: 8px;
+    border-radius: 8px;
+    font-size: 15.5px;
+  }
+  .au-mini .au-label svg {
+    display: none;
+  }
+  .au-mini .au-window {
+    bottom: 31%;
+    width: 58%;
+    height: 27%;
+  }
+  .au-mini .au-foot {
+    height: 15%;
+  }
+  .au-mini.is-tight,
+  .au-mini.is-slow {
+    rotate: -2.5deg;
+  }
+  .au-mini.is-loud,
+  .au-mini.is-clean {
+    rotate: 2deg;
+  }
+  .au-studio .im-stage {
+    height: min(58dvh, 480px);
+  }
+  /* Bars read well when small, so the settings get the room. */
+  .au-studio[data-editing] .im-stage {
+    height: min(36dvh, 300px);
+  }
+  .au-studio[data-editing] .im-panel :is(input, button, select) {
+    scroll-margin-block: calc(var(--header-height) + min(36dvh, 300px) + 18px)
+      104px;
+  }
+  .au-screen {
+    margin: 12px 18px 12px;
+  }
+  .au-studio .vd-rail {
+    height: 52px;
+  }
+  .au-sampler {
+    margin-inline: calc(var(--side) * -0.5);
+    padding: 12px;
+    border-radius: 30px;
+  }
+  .au-pads {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .au-pads button {
+    min-height: 176px;
+    padding: 16px;
+    border-radius: 20px;
+  }
+  .au-pads small {
+    font-size: 14px;
+  }
+  .au-pads button > svg {
+    right: 14px;
+    bottom: 18px;
+  }
+  .au-sampler-foot {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 4px 8px;
+  }
+}

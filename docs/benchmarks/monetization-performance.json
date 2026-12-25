@@ -1,0 +1,162 @@
+{
+  "generatedAt": "2026-12-23T06:56:37.963Z",
+  "baseUrl": "http://127.0.0.1:5487",
+  "environment": "local preview build",
+  "method": "Playwright Chromium; LCP/CLS via PerformanceObserver buffered; no live AdSense network (development placeholder config, no real impressions). INP not directly measured; long task count recorded. baseline = default build with no provider config and no consent; placeholderAds = runtime placeholder provider with advertising consent at 1366x900; placeholderWide = same at 1920x1080.",
+  "baseline": [
+    {
+      "path": "/",
+      "wallMs": 3156,
+      "lcpMs": 208,
+      "cls": 0,
+      "longTasks": 1,
+      "domContentLoadedMs": 168,
+      "loadEventMs": 205,
+      "adSlots": 0,
+      "adScripts": 0,
+      "resources": 63
+    },
+    {
+      "path": "/calculators/percentage",
+      "wallMs": 2906,
+      "lcpMs": 92,
+      "cls": 0,
+      "longTasks": 1,
+      "domContentLoadedMs": 34,
+      "loadEventMs": 109,
+      "adSlots": 0,
+      "adScripts": 0,
+      "resources": 57
+    },
+    {
+      "path": "/pdf",
+      "wallMs": 2846,
+      "lcpMs": 68,
+      "cls": 0,
+      "longTasks": 0,
+      "domContentLoadedMs": 49,
+      "loadEventMs": 81,
+      "adSlots": 0,
+      "adScripts": 0,
+      "resources": 54
+    },
+    {
+      "path": "/tools",
+      "wallMs": 2921,
+      "lcpMs": 124,
+      "cls": 0.1269,
+      "longTasks": 0,
+      "domContentLoadedMs": 102,
+      "loadEventMs": 138,
+      "adSlots": 0,
+      "adScripts": 0,
+      "resources": 60
+    },
+    {
+      "path": "/blog/phase-1-product-foundation",
+      "wallMs": 2982,
+      "lcpMs": 48,
+      "cls": 0,
+      "longTasks": 1,
+      "domContentLoadedMs": 37,
+      "loadEventMs": 245,
+      "adSlots": 0,
+      "adScripts": 0,
+      "resources": 50
+    }
+  ],
+  "placeholderAds": [
+    {
+      "path": "/",
+      "wallMs": 2906,
+      "lcpMs": 120,
+      "cls": 0,
+      "longTasks": 1,
+      "domContentLoadedMs": 18,
+      "loadEventMs": 108,
+      "adSlots": 2,
+      "adScripts": 0,
+      "resources": 63
+    },
+    {
+      "path": "/calculators/percentage",
+      "wallMs": 2892,
+      "lcpMs": 72,
+      "cls": 0.0264,
+      "longTasks": 1,
+      "domContentLoadedMs": 26,
+      "loadEventMs": 95,
+      "adSlots": 1,
+      "adScripts": 0,
+      "resources": 60
+    },
+    {
+      "path": "/pdf",
+      "wallMs": 2849,
+      "lcpMs": 60,
+      "cls": 0,
+      "longTasks": 0,
+      "domContentLoadedMs": 27,
+      "loadEventMs": 78,
+      "adSlots": 1,
+      "adScripts": 0,
+      "resources": 54
+    },
+    {
+      "path": "/tools",
+      "wallMs": 2888,
+      "lcpMs": 92,
+      "cls": 0.1269,
+      "longTasks": 0,
+      "domContentLoadedMs": 79,
+      "loadEventMs": 111,
+      "adSlots": 2,
+      "adScripts": 0,
+      "resources": 62
+    },
+    {
+      "path": "/blog/phase-1-product-foundation",
+      "wallMs": 2940,
+      "lcpMs": 40,
+      "cls": 0.048,
+      "longTasks": 1,
+      "domContentLoadedMs": 31,
+      "loadEventMs": 197,
+      "adSlots": 2,
+      "adScripts": 0,
+      "resources": 50
+    }
+  ],
+  "placeholderWide": [
+    {
+      "path": "/",
+      "wallMs": 2923,
+      "lcpMs": 132,
+      "cls": 0,
+      "longTasks": 1,
+      "domContentLoadedMs": 21,
+      "loadEventMs": 125,
+      "adSlots": 2,
+      "adScripts": 0,
+      "resources": 63
+    },
+    {
+      "path": "/calculators/percentage",
+      "wallMs": 2888,
+      "lcpMs": 60,
+      "cls": 0.0287,
+      "longTasks": 1,
+      "domContentLoadedMs": 43,
+      "loadEventMs": 81,
+      "adSlots": 2,
+      "adScripts": 0,
+      "resources": 60
+    }
+  ],
+  "caveats": [
+    "Local preview timings are not production field data.",
+    "Placeholder ads reserve layout without third-party AdSense payload; live AdSense performance is unmeasured until credentials/approval exist.",
+    "LCP/CLS are synthetic lab observations; INP is not reported as a measured value.",
+    "The /tools layout shift (0.1269) appears identically with and without ads in this sequential-context benchmark and is an existing page hydration shift, not ad-induced."
+  ]
+}

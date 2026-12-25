@@ -1,0 +1,21 @@
+{
+  "name": "@utilora/template-acquisition",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./index.ts",
+    "./sources": "./sources.ts",
+    "./licenses": "./licenses.ts",
+    "./lifecycle": "./lifecycle.ts",
+    "./quality": "./quality.ts",
+    "./collection": "./collection.generated.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@utilora/archive-engine": "workspace:*",
+    "@utilora/file-core": "workspace:*",
+    "@utilora/text-engine": "workspace:*"
+  }
+}

@@ -1,0 +1,36 @@
+<!--
+name: Water glass
+summary: A lens follows the pointer and magnifies the picture with a rainbow rim.
+triggers: pointer
+subject: images
+tech: WebGL
+tags: lens, magnify, refraction, shader
+auto: pointer
+-->
+<style>
+  canvas {
+    display: block;
+    width: 100%;
+    height: 100vh;
+  }
+</style>
+<canvas></canvas>
+<script>
+  const draw = shader(one("canvas"), `
+  uniform vec2 at; uniform float size;
+  void main(){
+    vec2 d=(uv-at)*vec2(ratio,1.);
+    float r=length(d)/size, inside=smoothstep(1.,.97,r);
+    // Strong magnification in the middle, bending hard at the rim.
+    float bend=mix(.52,1.25,pow(clamp(r,0.,1.),4.));
+    vec2 c=at+(uv-at)*mix(1.,bend,inside);
+    float split=inside*pow(clamp(r,0.,1.),6.)*.03;
+    vec2 dir=normalize(d+1e-4);
+    vec3 col=vec3(cover(tex0,ratio0,c+dir*split).r,cover(tex0,ratio0,c).g,cover(tex0,ratio0,c-dir*split).b);
+    col*=1.-smoothstep(1.35,1.,r)*step(1.,r)*.35;
+    col+=inside*(pow(clamp(r,0.,1.),14.)*.35+smoothstep(.35,0.,length(d/size-vec2(-.42,.48)))*.22);
+    gl_FragColor=vec4(col,1.);
+  }`, {{list:1:4}});
+  const m = pointer(0.09);
+  frame(() => draw({ at: [m.x / innerWidth, 1 - m.y / innerHeight], size: 0.3 }));
+</script>

@@ -1,0 +1,232 @@
+{
+  "generatedAt": "2026-12-21T17:38:57.118Z",
+  "environment": {
+    "platform": "darwin",
+    "arch": "arm64",
+    "release": "25.5.0",
+    "node": "v24.16.0",
+    "cpu": "Apple M5",
+    "logicalCores": 10,
+    "totalMemoryGb": 16,
+    "repeats": 3
+  },
+  "inputs": {
+    "onePageTextPdfBytes": 1184,
+    "tenPageTextPdfBytes": 5452,
+    "fiftyPageTextPdfBytes": 24461,
+    "hundredPageTextPdfBytes": 48396,
+    "imageHeavyPdfBytes": 2388243,
+    "pngImageCount": 10
+  },
+  "measurements": [
+    {
+      "name": "PDF inspect (metadata + pages)",
+      "category": "pdf",
+      "inputDescription": "10-page mixed-size text PDF",
+      "resultDescription": "10 pages, 2 sizes",
+      "iterations": 3,
+      "medianMs": 2.61,
+      "minMs": 2.49,
+      "maxMs": 3.15,
+      "meanMs": 2.75
+    },
+    {
+      "name": "PDF structural inspect (100 pages)",
+      "category": "pdf",
+      "inputDescription": "100-page text PDF",
+      "resultDescription": "100 pages, 48396 bytes",
+      "iterations": 3,
+      "medianMs": 14.98,
+      "minMs": 13.32,
+      "maxMs": 18.24,
+      "meanMs": 15.51
+    },
+    {
+      "name": "Extract pages",
+      "category": "pdf",
+      "inputDescription": "50-page PDF, pages 5-25",
+      "resultDescription": "21 pages, 10850 bytes",
+      "iterations": 3,
+      "medianMs": 7.91,
+      "minMs": 7.81,
+      "maxMs": 74.38,
+      "meanMs": 30.03
+    },
+    {
+      "name": "Rotate pages",
+      "category": "pdf",
+      "inputDescription": "50-page PDF, 10 pages by 90°",
+      "resultDescription": "10 pages rotated, 24582 bytes",
+      "iterations": 3,
+      "medianMs": 22.39,
+      "minMs": 16.15,
+      "maxMs": 24.14,
+      "meanMs": 20.89
+    },
+    {
+      "name": "Merge PDFs",
+      "category": "pdf",
+      "inputDescription": "2 × 50-page PDFs",
+      "resultDescription": "100 pages, 49739 bytes",
+      "iterations": 3,
+      "medianMs": 51.83,
+      "minMs": 37.99,
+      "maxMs": 58.28,
+      "meanMs": 49.37
+    },
+    {
+      "name": "Page plan (reverse 50 pages)",
+      "category": "pdf",
+      "inputDescription": "50-page PDF, reversed plan",
+      "resultDescription": "50 pages, 25145 bytes",
+      "iterations": 3,
+      "medianMs": 9.42,
+      "minMs": 9.24,
+      "maxMs": 10.24,
+      "meanMs": 9.64
+    },
+    {
+      "name": "Split individual pages",
+      "category": "pdf",
+      "inputDescription": "10-page PDF into 10 outputs",
+      "resultDescription": "10 files, 11837 bytes total",
+      "iterations": 3,
+      "medianMs": 2.98,
+      "minMs": 2.69,
+      "maxMs": 5.13,
+      "meanMs": 3.6
+    },
+    {
+      "name": "Extract text",
+      "category": "pdf",
+      "inputDescription": "50-page text PDF",
+      "resultDescription": "4141 chars across 50 pages",
+      "iterations": 3,
+      "medianMs": 37.69,
+      "minMs": 35.02,
+      "maxMs": 44.33,
+      "meanMs": 39.02
+    },
+    {
+      "name": "Extract text (100 pages)",
+      "category": "pdf",
+      "inputDescription": "100-page text PDF",
+      "resultDescription": "8292 chars across 100 pages",
+      "iterations": 3,
+      "medianMs": 88.79,
+      "minMs": 42.85,
+      "maxMs": 106.64,
+      "meanMs": 79.43
+    },
+    {
+      "name": "Render PDF to PNG (1 page)",
+      "category": "pdf",
+      "inputDescription": "1-page text PDF at 150 DPI",
+      "resultDescription": "1240×1755 px, 29977 bytes",
+      "iterations": 3,
+      "medianMs": 99.08,
+      "minMs": 79,
+      "maxMs": 102.81,
+      "meanMs": 93.63
+    },
+    {
+      "name": "Render PDF to JPG (10 pages)",
+      "category": "pdf",
+      "inputDescription": "10-page mixed-orientation PDF at 96 DPI",
+      "resultDescription": "10 pages, 129668 bytes total",
+      "iterations": 3,
+      "medianMs": 70.54,
+      "minMs": 58.3,
+      "maxMs": 104.18,
+      "meanMs": 77.67
+    },
+    {
+      "name": "Images to PDF",
+      "category": "pdf",
+      "inputDescription": "10 PNG images (64×64)",
+      "resultDescription": "10 pages, 126841 bytes",
+      "iterations": 3,
+      "medianMs": 14.71,
+      "minMs": 10.95,
+      "maxMs": 22.42,
+      "meanMs": 16.03
+    },
+    {
+      "name": "Compress PDF (image recompression)",
+      "category": "pdf",
+      "inputDescription": "2-page image-heavy PDF (2388243 bytes)",
+      "resultDescription": "2388243 → 700470 bytes (70.7% saved), 2 images optimized",
+      "iterations": 3,
+      "medianMs": 384.1,
+      "minMs": 291.75,
+      "maxMs": 535.99,
+      "meanMs": 403.94
+    },
+    {
+      "name": "Compress PDF to target size",
+      "category": "pdf",
+      "inputDescription": "Image-heavy PDF, target 45% of original",
+      "resultDescription": "targetMet=true, 1 attempts, 788118 bytes",
+      "iterations": 3,
+      "medianMs": 779.03,
+      "minMs": 617.27,
+      "maxMs": 1250.86,
+      "meanMs": 882.39
+    },
+    {
+      "name": "Redact PDF (secure reconstruction)",
+      "category": "pdf",
+      "inputDescription": "2-page text PDF at 120 DPI",
+      "resultDescription": "2 pages, 26207 bytes, rasterized=true",
+      "iterations": 3,
+      "medianMs": 315.12,
+      "minMs": 309.03,
+      "maxMs": 346.02,
+      "meanMs": 323.39
+    },
+    {
+      "name": "Compare PDFs (text + visual)",
+      "category": "pdf",
+      "inputDescription": "Two identical 10-page PDFs at 72 DPI",
+      "resultDescription": "10 pages compared, 0 diff images",
+      "iterations": 3,
+      "medianMs": 1218.13,
+      "minMs": 1108.89,
+      "maxMs": 2075.63,
+      "meanMs": 1467.55
+    },
+    {
+      "name": "Protect + unlock PDF (AES-256)",
+      "category": "pdf",
+      "inputDescription": "10-page PDF",
+      "resultDescription": "protected 6853 bytes, unlocked 5811 bytes",
+      "iterations": 3,
+      "medianMs": 17.88,
+      "minMs": 14.75,
+      "maxMs": 22.01,
+      "meanMs": 18.21
+    },
+    {
+      "name": "Repair PDF (truncated)",
+      "category": "pdf",
+      "inputDescription": "Truncated 10-page PDF",
+      "resultDescription": "10 pages recovered, 2 repair steps",
+      "iterations": 3,
+      "medianMs": 2.3,
+      "minMs": 2.23,
+      "maxMs": 2.68,
+      "meanMs": 2.4
+    },
+    {
+      "name": "OCR (1 page, English)",
+      "category": "pdf",
+      "inputDescription": "1-page generated text PDF at 200 DPI",
+      "resultDescription": "13 words, avg confidence 95%, 27133 bytes",
+      "iterations": 3,
+      "medianMs": 3927.88,
+      "minMs": 1563.04,
+      "maxMs": 6450.43,
+      "meanMs": 3980.45
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+import localFont from "next/font/local";
+import type { Metadata, Viewport } from "next";
+import { SiteHeader } from "@/components/site-header";
+import { SiteFooter } from "@/components/site-footer";
+import { ToastProvider } from "@/components/ui/toast";
+import { AdSlot } from "@/components/ads/ad-slot";
+import { ConsentBanner } from "@/components/ads/consent-ui";
+import { MonetizationProvider } from "@/components/ads/monetization-provider";
+import { initialWebMonetizationConfig } from "@/lib/monetization/server";
+import { JsonLd } from "@/components/seo/json-ld";
+import { OG_IMAGE, organizationJsonLd } from "@/lib/seo";
+import { OfflineFoundation } from "./components/offline";
+import "./globals.css";
+import "./motion.css";
+
+const geist = localFont({
+  src: "./fonts/geist-latin.woff2",
+  weight: "100 900",
+  display: "swap",
+  variable: "--font-geist",
+});
+
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+
+export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
+  title: {
+    default: "Utilora — Everyday tools. One place.",
+    template: "%s | Utilora",
+  },
+  description:
+    "A complete digital toolkit for people, developers and AI agents. Use practical browser tools, save favorites locally and connect through the API, MCP, SDKs and CLI.",
+  applicationName: "Utilora",
+  authors: [{ name: "Utilora" }],
+  creator: "Utilora",
+  openGraph: {
+    type: "website",
+    siteName: "Utilora",
+    locale: "en_US",
+    title: "Utilora — Everyday tools. One place.",
+    description:
+      "Practical tools for text, images, files, calculations and code. Guest-first, local where possible, and available to developers and AI agents.",
+    url: "/",
+    images: [OG_IMAGE],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Utilora — Everyday tools. One place.",
+    description:
+      "Practical tools for text, images, files, calculations and code.",
+    images: [OG_IMAGE.url],
+  },
+  verification: {
+    google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || undefined,
+    other: process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION
+      ? { "msvalidate.01": process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION }
+      : undefined,
+  },
+  icons: { icon: "/icon.png", apple: "/icon-192.png" },
+  appleWebApp: {
+    capable: true,
+    title: "Utilora",
+    statusBarStyle: "default",
+  },
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#f7f7f7" },
+    { media: "(prefers-color-scheme: dark)", color: "#181818" },
+  ],
+};
+
+const themeScript = `(function(){try{var t=localStorage.getItem('utilora.theme');var d=t?t==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.dataset.theme=d?'dark':'light';var s=JSON.parse(localStorage.getItem('utilora.settings')||'{}');if(s&&s.reduceMotion)document.documentElement.dataset.reduceMotion='true';}catch(e){}})();`;
+
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  const initialMonetizationConfig = initialWebMonetizationConfig();
+  return (
+    <html lang="en" className={geist.variable} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+      </head>
+      <body>
+        <JsonLd data={organizationJsonLd()} />
+        <OfflineFoundation />
+        <MonetizationProvider initialConfig={initialMonetizationConfig}>
+          <ToastProvider>
+            <SiteHeader />
+            <main id="main-content" className="site-main" tabIndex={-1}>
+              {children}
+            </main>
+            <SiteFooter />
+            <AdSlot placement="mobile_anchor" />
+            <ConsentBanner />
+          </ToastProvider>
+        </MonetizationProvider>
+      </body>
+    </html>
+  );
+}

@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Woven stripes wipe</title>
+<!--
+Woven stripes wipe by yui540, from yui540
+https://github.com/yui540/css-animations/blob/e30edfcfcc3e0f7a3bd44f3d5566ee23c9aaa186/2026-04-22/tips-4.html
+Demo pictures were replaced with public domain ones. The markup was formatted and drawings were embedded.
+
+MIT License
+
+Copyright (c) 2026 yui540
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+body { margin: 0; }
+@media (min-width: 600px) { body { zoom: 1.35; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+html {
+  background-color: #e0e0e0;
+}
+
+.container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  max-width: 320px;
+  width: 100%;
+  aspect-ratio: 1;
+  background-color: #fff;
+  transform: translate(-50%, -50%);
+  overflow: hidden;
+}
+
+.yarns {
+  position: absolute;
+  inset: 0;
+}
+
+.yarns__inner {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-rows: repeat(5, 1fr);
+
+  &:nth-child(1) {
+    .yarns__yarn {
+      &:nth-child(2) {
+        --delay: 0s;
+      }
+      &:nth-child(4) {
+        --delay: 0.2s;
+      }
+      &:nth-child(1) {
+        --delay: 0.4s;
+      }
+      &:nth-child(5) {
+        --delay: 0.6s;
+      }
+      &:nth-child(3) {
+        --delay: 0.8s;
+      }
+    }
+  }
+  &:nth-child(2) {
+    transform: rotate(90deg);
+
+    .yarns__yarn {
+      &:nth-child(5) {
+        --delay: 0.1s;
+      }
+      &:nth-child(1) {
+        --delay: 0.3s;
+      }
+      &:nth-child(4) {
+        --delay: 0.5s;
+      }
+      &:nth-child(2) {
+        --delay: 0.7s;
+      }
+      &:nth-child(3) {
+        --delay: 0.9s;
+      }
+    }
+  }
+}
+
+.yarns__yarn {
+  background-color: #aaa;
+  animation:
+    scale-in 0.8s cubic-bezier(0, 0.56, 0.15, 1.01) var(--delay, 0s) both,
+    scale-out 0.6s cubic-bezier(0, 0.56, 0.15, 1.01)
+      calc(var(--delay, 0s) + 1.5s) forwards;
+}
+@keyframes scale-in {
+  from {
+    transform: scaleY(0);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+@keyframes scale-out {
+  from {
+    transform: scaleY(1);
+  }
+  to {
+    transform: scaleY(0);
+  }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="yarns">
+    <div class="yarns__inner">
+      <div class="yarns__yarn"></div>
+      <div class="yarns__yarn"></div>
+      <div class="yarns__yarn"></div>
+      <div class="yarns__yarn"></div>
+      <div class="yarns__yarn"></div>
+    </div>
+  </div>
+  <div class="yarns__inner">
+    <div class="yarns__yarn"></div>
+    <div class="yarns__yarn"></div>
+    <div class="yarns__yarn"></div>
+    <div class="yarns__yarn"></div>
+    <div class="yarns__yarn"></div>
+  </div>
+</div>
+</body>
+</html>

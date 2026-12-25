@@ -1,0 +1,83 @@
+<!--
+name: Thrown cards
+summary: Throw the top card off the pile. It spins away and returns at the bottom.
+triggers: drag
+subject: images
+tags: deck, swipe, cards, stack
+auto: drag
+-->
+<style>
+  html {
+    background: #d3fa72;
+  }
+  main {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+  }
+  .card {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: min(30vw, 52vh);
+    aspect-ratio: 4/5;
+    margin: calc(min(30vw, 52vh) * -0.625) calc(min(30vw, 52vh) * -0.5);
+    padding: 10px;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 14px 40px #0003;
+    will-change: transform;
+  }
+  .card img {
+    border-radius: 7px;
+    pointer-events: none;
+  }
+</style>
+<main tabindex="0" aria-label="Drag to throw a card">{{cells:6:0:card}}</main>
+<script>
+  const main = one("main");
+  const d = drag(main, 0.9);
+  // The last card in this list lies on top.
+  let pile = all(".card").map((el, i) => ({
+    el,
+    lean: Math.sin(i * 5.3) * 7,
+    x: 0,
+    y: 0,
+    out: 0,
+  }));
+  let held = null;
+  main.addEventListener("pointerdown", () => {
+    d.x = d.y = 0;
+    held = pile[pile.length - 1];
+    held.out = 0;
+  });
+  frame(() => {
+    if (held) {
+      held.x = d.x;
+      held.y = d.y;
+      if (!d.down) {
+        if (Math.abs(d.x) + Math.abs(d.vx) * 8 > innerWidth * 0.14) {
+          held.out = Math.sign(d.x);
+          held.vx = Math.sign(d.x) * Math.max(26, Math.abs(d.vx));
+        }
+        held = null;
+      }
+    }
+    for (const card of [...pile]) {
+      if (card.out) {
+        card.x += card.vx;
+        if (Math.abs(card.x) > innerWidth * 0.8) {
+          card.out = 0;
+          pile = [card, ...pile.filter((c) => c !== card)];
+        }
+      } else if (card !== held) {
+        card.x = lerp(card.x, 0, 0.13);
+        card.y = lerp(card.y, 0, 0.13);
+      }
+    }
+    pile.forEach((card, i) => {
+      card.el.style.zIndex = i;
+      card.el.style.transform = `translate(${card.x}px, ${card.y}px) rotate(${card.lean + card.x * 0.035}deg)`;
+    });
+  });
+</script>

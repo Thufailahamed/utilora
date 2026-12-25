@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Odometer</title>
+<!-- Odometer by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+html {
+  background: #121212;
+}
+.track {
+  height: 460vh;
+}
+.pin {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 3vh;
+}
+.meter {
+  display: flex;
+  font-size: 30vw;
+  font-weight: 600;
+  letter-spacing: -0.05em;
+  line-height: 1;
+  height: 1em;
+  overflow: hidden;
+  mask: linear-gradient(transparent, #000 22% 78%, transparent);
+}
+.wheel {
+  width: 0.6em;
+  text-align: center;
+  will-change: transform;
+}
+.wheel span {
+  display: block;
+  height: 1em;
+}
+p {
+  font-size: clamp(18px, 2.4vw, 34px);
+  color: #d3fa72;
+}
+</style>
+</head>
+<body>
+<section class="track">
+  <div class="pin">
+    <div class="meter" role="img" aria-label="Metres climbed">
+      <div class="wheel"></div>
+      <div class="wheel"></div>
+      <div class="wheel"></div>
+    </div>
+    <p>metres climbed</p>
+  </div>
+</section>
+<script>
+const lerp = (a, b, t) => a + (b - a) * t;
+
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+
+// Part of a 0-1 progress, stretched back to 0-1.
+const span = (p, a, b) => clamp((p - a) / (b - a));
+
+const one = (s, root = document) => root.querySelector(s);
+
+const all = (s, root = document) => [...root.querySelectorAll(s)];
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Calls fn(seconds, delta) on every frame. Time stands still for people who
+// prefer reduced motion; input still works.
+const frame = (fn) => {
+  let last = performance.now();
+  let time = 0;
+  const step = (now) => {
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    if (!still) time += dt;
+    fn(time, dt);
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+};
+
+// Eased scroll progress (0-1) through a section taller than the screen.
+const scrub = (section, fn, soft = 0.12) => {
+  let p = 0;
+  frame(() => {
+    const box = section.getBoundingClientRect();
+    const goal = clamp(-box.top / (box.height - innerHeight));
+    const was = p;
+    p = still ? goal : lerp(p, goal, soft);
+    fn(p, p - was);
+  });
+};
+
+const wheels = all(".wheel");
+for (const wheel of wheels)
+  wheel.innerHTML = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 0]
+    .map((n) => `<span>${n}</span>`)
+    .join("");
+scrub(one(".track"), (p) => {
+  const value = p * 848;
+  wheels.forEach((wheel, i) => {
+    const unit = 10 ** (wheels.length - 1 - i);
+    const turn = value / unit;
+    const whole = Math.floor(turn);
+    // Higher wheels move only while the wheel to their right passes 9.
+    const part =
+      unit === 1 ? turn - whole : span(turn - whole, 1 - 1 / unit, 1);
+    wheel.style.transform = `translateY(${-((whole % 10) + part)}em)`;
+  });
+});
+</script>
+</body>
+</html>

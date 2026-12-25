@@ -1,0 +1,57 @@
+<!--
+name: Slit open
+summary: A thin slit in the page widens into a full-screen picture while the headline parts.
+triggers: scroll
+subject: images
+tags: clip-path, reveal, hero, split
+auto: scroll
+-->
+<style>
+  html {
+    background: #efeee9;
+    color: #121212;
+  }
+  .track {
+    height: 320vh;
+  }
+  .pin {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: hidden;
+  }
+  .pin img {
+    position: absolute;
+    inset: 0;
+    will-change: clip-path;
+  }
+  h1 {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2.4vw;
+    font-size: clamp(44px, 11vw, 180px);
+    white-space: nowrap;
+  }
+</style>
+<section class="track">
+  <div class="pin">
+    <h1><span>Wide</span><span>open</span></h1>
+    {{img:5}}
+  </div>
+</section>
+<script>
+  const picture = one(".pin img");
+  const [left, right] = all("h1 span");
+  scrub(one(".track"), (p) => {
+    const k = smooth(span(p, 0.05, 0.85));
+    const x = 49.4 * (1 - k);
+    const y = 26 * (1 - k);
+    picture.style.clipPath = `inset(${y}% ${x}% round ${12 * (1 - k)}px)`;
+    picture.style.transform = `scale(${1.3 - 0.3 * k})`;
+    left.style.transform = `translateX(${-k * 60}vw)`;
+    right.style.transform = `translateX(${k * 60}vw)`;
+  });
+</script>

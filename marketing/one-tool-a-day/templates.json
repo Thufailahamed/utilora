@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "lo-gantt-chart",
+    "route": "/templates/lo-gantt-chart",
+    "title": "Gantt Chart",
+    "category": "Planners",
+    "subcategory": "Project management",
+    "license": "CC-BY-4.0",
+    "author": "Fernando Ribeiro",
+    "useCase": "Gantt Chart — editable project management (creative style) converted from LibreOffice Extensions & Templates ODS. A Gantt chart template for project management: Just input task and owner names, start date and due date or duration to get a graphical representation; Edit the % complete to track your…",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Column 1 in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-modern-literature-book",
+    "route": "/templates/lo-modern-literature-book",
+    "title": "Modern literature book",
+    "category": "Lifestyle",
+    "subcategory": "Printable",
+    "license": "CC-BY-4.0",
+    "author": "Mattias Põldaru",
+    "useCase": "Modern literature book — editable printable (modern style) converted from LibreOffice Extensions & Templates ODT. Modern book template for novels or any other leisure reading where text is dominant.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change John Smith in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-libreoffice-presentation-templates-community",
+    "route": "/templates/lo-libreoffice-presentation-templates-community",
+    "title": "LibreOffice Presentation Templates - Community",
+    "category": "Presentations",
+    "subcategory": "Presentation",
+    "license": "CC-BY-4.0",
+    "author": "Christoph Noack",
+    "useCase": "LibreOffice Presentation Templates - Community — editable presentation (professional style) converted from LibreOffice Extensions & Templates OTP. LibreOffice Presentation Templates for the Community",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Presentation Template in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-tabellarischer-lebenslauf",
+    "route": "/templates/lo-tabellarischer-lebenslauf",
+    "title": "Tabellarischer Lebenslauf",
+    "category": "Career",
+    "subcategory": "Resume",
+    "license": "CC-BY-4.0",
+    "author": "Tabellarischer-Lebenslauf.net",
+    "useCase": "Tabellarischer Lebenslauf — editable resume (professional style) converted from LibreOffice Extensions & Templates OTT. Vorlage für den tabellarischen Lebenslauf / CV-Template",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Lebenslauf in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-recipe",
+    "route": "/templates/lo-recipe",
+    "title": "Recipe",
+    "category": "Lifestyle",
+    "subcategory": "Recipe card",
+    "license": "CC0-1.0",
+    "author": "Thomas",
+    "useCase": "Recipe — editable recipe card (minimalist style) converted from LibreOffice Extensions & Templates OTT. A simple LibreOffice Writer template for writing recipes",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Recipe Tip in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-curriculum-vitae-resume-cv-frigeri",
+    "route": "/templates/lo-curriculum-vitae-resume-cv-frigeri",
+    "title": "Curriculum Vitae (Resume, CV) Frigeri",
+    "category": "Career",
+    "subcategory": "Resume",
+    "license": "CC-BY-4.0",
+    "author": "Isabelle Dutailly",
+    "useCase": "Curriculum Vitae (Resume, CV) Frigeri — editable resume (professional style) converted from LibreOffice Extensions & Templates OTT. Two columns on the first page. A template inspired by the template for LaTeX: Frigeri.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Nom / Name (Expéditeur / Sender) in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-visual-daily-planning",
+    "route": "/templates/lo-visual-daily-planning",
+    "title": "Visual Daily Planning",
+    "category": "Planners",
+    "subcategory": "Daily planner",
+    "license": "CC-BY-4.0",
+    "author": "Mauro Orlandi",
+    "useCase": "Visual Daily Planning — editable daily planner (professional style) converted from LibreOffice Extensions & Templates OTS. A daily planning with the ability to enter personal events, displayed in the calendar",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Column 3 in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-free-business-job-resume-template-for-mba-student",
+    "route": "/templates/lo-free-business-job-resume-template-for-mba-student",
+    "title": "Free Business Job Resume Template for MBA student",
+    "category": "Career",
+    "subcategory": "Resume",
+    "license": "CC-BY-4.0",
+    "author": "Madhugandha Damle",
+    "useCase": "Free Business Job Resume Template for MBA student — editable resume (corporate style) converted from LibreOffice Extensions & Templates OTT. Free MBA business job resume template available for download. Editable design with Indian Aesthetics highlights education, internships, and skills.in black an…",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Your Full Name in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-letter-with-headers-and-footer",
+    "route": "/templates/lo-letter-with-headers-and-footer",
+    "title": "Letter with headers and footer",
+    "category": "Branding",
+    "subcategory": "Letterhead",
+    "license": "CC-BY-4.0",
+    "author": "Isabelle DUTAILLY",
+    "useCase": "Letter with headers and footer — editable letterhead (professional style) converted from LibreOffice Extensions & Templates OTT. Letter with headers and footer that automatically filled with the properties of the file. Second page is different from the first one. Lettre avec entête et pied de page…",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Nom in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-profesional-impress",
+    "route": "/templates/lo-profesional-impress",
+    "title": "Profesional Impress",
+    "category": "Presentations",
+    "subcategory": "Presentation",
+    "license": "CC-BY-4.0",
+    "author": "Isabelle Dutailly",
+    "useCase": "Profesional Impress — editable presentation (editorial style) converted from LibreOffice Extensions & Templates OTP. A template for Impress with two main slides. Each have a room for a logo.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Titre de la in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-easy-cc-scheduler",
+    "route": "/templates/lo-easy-cc-scheduler",
+    "title": "Easy CC Scheduler",
+    "category": "Business",
+    "subcategory": "Project management",
+    "license": "CC-BY-4.0",
+    "author": "Jan Behrens",
+    "useCase": "Easy CC Scheduler — editable project management (professional style) converted from LibreOffice Extensions & Templates OTS. Calculate and schedule your credit card debt payments",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Column 1 in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-document-long-filets-verts",
+    "route": "/templates/lo-document-long-filets-verts",
+    "title": "Document long filets verts",
+    "category": "Business",
+    "subcategory": "Report",
+    "license": "CC-BY-4.0",
+    "author": "Isabelle Dutailly",
+    "useCase": "Document long filets verts — editable report (elegant style) converted from LibreOffice Extensions & Templates OTT. Formatting is based solely on LibreOffice's standard styles. This gives an elegant and easy to use template for school, business, university or what you want.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Titre / Heading 1 in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-birthday-greeting-card-presentation-template-for-all",
+    "route": "/templates/lo-birthday-greeting-card-presentation-template-for-all",
+    "title": "Birthday Greeting Card presentation template for all age groups",
+    "category": "Presentations",
+    "subcategory": "Presentation",
+    "license": "CC-BY-4.0",
+    "author": "Madhugandha Damle",
+    "useCase": "Birthday Greeting Card presentation template for all age groups — editable presentation (creative style) converted from LibreOffice Extensions & Templates OTP. A free and easily editable presentation template in Indian style for all. Typical Indian Style of greetings. The images, text, layouts, and…",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Cheers to another fiscal year! in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-curriculum-vitae-resume-cv-colonne-marques-de-niveau",
+    "route": "/templates/lo-curriculum-vitae-resume-cv-colonne-marques-de-niveau",
+    "title": "Curriculum Vitae (Resume, CV) colonne marques de niveau",
+    "category": "Career",
+    "subcategory": "Resume",
+    "license": "CC-BY-4.0",
+    "author": "Isabelle Dutailly",
+    "useCase": "Curriculum Vitae (Resume, CV) colonne marques de niveau — editable resume (professional style) converted from LibreOffice Extensions & Templates OTT. The template uses almost only standard styles. There is a frame on the left. Two pages.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Entête de liste in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-weekly-meal-plan",
+    "route": "/templates/lo-weekly-meal-plan",
+    "title": "Weekly Meal Plan",
+    "category": "Planners",
+    "subcategory": "Weekly planner",
+    "license": "CC0-1.0",
+    "author": "Luís Monteiro",
+    "useCase": "Weekly Meal Plan — editable weekly planner (professional style) converted from LibreOffice Extensions & Templates OTT. Edit text, shapes and page size locally, then export PDF, PNG, SVG or JSON.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change THURSDAY in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-emeraude-et-mimosa-presentation",
+    "route": "/templates/lo-emeraude-et-mimosa-presentation",
+    "title": "Émeraude et mimosa (présentation)",
+    "category": "Presentations",
+    "subcategory": "Presentation",
+    "license": "CC-BY-4.0",
+    "author": "Isabelle Dutailly",
+    "useCase": "Émeraude et mimosa (présentation) — editable presentation (professional style) converted from LibreOffice Extensions & Templates OTP. Presentation with 3 master slides. Explanations included in the template in French and in English. Feel free to translate it.3 diapos maîtresses, explications inclue…",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Émeraude et mimosa in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-simple-writer",
+    "route": "/templates/lo-simple-writer",
+    "title": "Simple Writer",
+    "category": "Business",
+    "subcategory": "Report",
+    "license": "CC-BY-4.0",
+    "author": "Alexander Wilms",
+    "useCase": "Simple Writer — editable report (minimalist style) converted from LibreOffice Extensions & Templates OTT. Imitates the look of Words default style",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Heading in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-report-template-with-auto-headings",
+    "route": "/templates/lo-report-template-with-auto-headings",
+    "title": "Report Template with Auto Headings",
+    "category": "Business",
+    "subcategory": "Report",
+    "license": "MIT",
+    "author": "Humberto Sanchez II",
+    "useCase": "Report Template with Auto Headings — editable report (modern style) converted from LibreOffice Extensions & Templates ODT. Great for creating technical reports",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Libre Office Template in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-light-gray",
+    "route": "/templates/lo-light-gray",
+    "title": "Light Gray",
+    "category": "Presentations",
+    "subcategory": "Presentation",
+    "license": "CC-BY-4.0",
+    "author": "Fernando Ribeiro",
+    "useCase": "Light Gray — editable presentation (professional style) converted from LibreOffice Extensions & Templates ODP. LibreOffice Presentation Template provided by Fernando Ribeiro for the Community",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Presentation Title in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-template-for-recipe",
+    "route": "/templates/lo-template-for-recipe",
+    "title": "Template for Recipe",
+    "category": "Lifestyle",
+    "subcategory": "Recipe card",
+    "license": "CC-BY-4.0",
+    "author": "Jens Fiedler",
+    "useCase": "Template for Recipe — editable recipe card (minimalist style) converted from LibreOffice Extensions & Templates OTT. This is a simple Template for creating a recipe. It is based on a Writer Template.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change <Rezepttitel> in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-project-documentation",
+    "route": "/templates/lo-project-documentation",
+    "title": "Project Documentation",
+    "category": "Business",
+    "subcategory": "Report",
+    "license": "CC-BY-4.0",
+    "author": "Alex Metcalfe",
+    "useCase": "Project Documentation — editable report (minimalist style) converted from LibreOffice Extensions & Templates OTT. A simple template for project documentation with changelog table. Pulls in the author details from user data and generates TOC.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Title in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-internship-report-template-inspired-by-karnataka-s-b",
+    "route": "/templates/lo-internship-report-template-inspired-by-karnataka-s-b",
+    "title": "Internship Report Template – Inspired by Karnataka’s Bidri Art",
+    "category": "Business",
+    "subcategory": "Report",
+    "license": "CC-BY-4.0",
+    "author": "Sarswati Lamture",
+    "useCase": "Internship Report Template – Inspired by Karnataka’s Bidri Art — editable report (corporate style) converted from LibreOffice Extensions & Templates OTT. A Internship report template by MKCL-KF, inspired by Karnataka’s Bidri art. Editable, modern, LibreOffice compatible—ideal for Interns, academia,…",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change INTRODUCTION in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-signs",
+    "route": "/templates/lo-signs",
+    "title": "Signs",
+    "category": "Presentations",
+    "subcategory": "Presentation",
+    "license": "CC0-1.0",
+    "author": "Utku Berberoğlu",
+    "useCase": "Signs — editable presentation (editorial style) converted from LibreOffice Extensions & Templates OTP. Impress Theme inspired from a shaman drum",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Signs in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-cv",
+    "route": "/templates/lo-cv",
+    "title": "CV",
+    "category": "Career",
+    "subcategory": "Resume",
+    "license": "CC0-1.0",
+    "author": "Brice Hardy",
+    "useCase": "CV — editable resume (professional style) converted from LibreOffice Extensions & Templates OTT. Edit text, shapes and page size locally, then export PDF, PNG, SVG or JSON.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change 154 Rue du Soleil in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-template-for-business-report-with-indian-art-motifs",
+    "route": "/templates/lo-template-for-business-report-with-indian-art-motifs",
+    "title": "Template for Business Report with Indian Art Motifs in OpenDocument Text Format",
+    "category": "Business",
+    "subcategory": "Report",
+    "license": "CC-BY-4.0",
+    "author": "MKCL-KF",
+    "useCase": "Template for Business Report with Indian Art Motifs in OpenDocument Text Format — editable report (corporate style) converted from LibreOffice Extensions & Templates ODT. This template is free for everyone and can be used for any purpose, such as monthly reports, yearly reports, or general business…",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Heading in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-maths-worksheets",
+    "route": "/templates/lo-maths-worksheets",
+    "title": "Maths worksheets",
+    "category": "Education",
+    "subcategory": "Worksheet",
+    "license": "CC-BY-4.0",
+    "author": "Hugues FRANÇOISE",
+    "useCase": "Maths worksheets — editable worksheet (professional style) converted from LibreOffice Extensions & Templates OTS. Generates random worksheets for maths.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Column 1 in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-cv-with-photo-example",
+    "route": "/templates/lo-cv-with-photo-example",
+    "title": "CV with Photo - Example",
+    "category": "Career",
+    "subcategory": "Resume",
+    "license": "CC-BY-4.0",
+    "author": "Richard Degenne",
+    "useCase": "CV with Photo - Example — editable resume (professional style) converted from LibreOffice Extensions & Templates ODT. This document is a fictive CV which can be used to create a real CV.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Formation in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-freelancer-proposal",
+    "route": "/templates/lo-freelancer-proposal",
+    "title": "Freelancer Proposal",
+    "category": "Business",
+    "subcategory": "Proposal",
+    "license": "CC-BY-4.0",
+    "author": "abcd",
+    "useCase": "Freelancer Proposal — editable proposal (corporate style) converted from LibreOffice Extensions & Templates OTT. Professional template to pitch creative services like presentation design, branding, and cultural content work",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Elevate Your Presentation with a Clean, in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-calendario-mensile-astronomico",
+    "route": "/templates/lo-calendario-mensile-astronomico",
+    "title": "Calendario Mensile Astronomico",
+    "category": "Planners",
+    "subcategory": "Calendar",
+    "license": "CC-BY-4.0",
+    "author": "Mauro Orlandi",
+    "useCase": "Calendario Mensile Astronomico — editable calendar (professional style) converted from LibreOffice Extensions & Templates OTS. Astronomical Monthly Calendar (for Italy only)",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Column 2 in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-tablas-de-multiplicar-practica-y-aprende",
+    "route": "/templates/lo-tablas-de-multiplicar-practica-y-aprende",
+    "title": "Tablas de Multiplicar, Practica y Aprende",
+    "category": "Education",
+    "subcategory": "Worksheet",
+    "license": "CC-BY-4.0",
+    "author": "Michae1 F4",
+    "useCase": "Tablas de Multiplicar, Practica y Aprende — editable worksheet (professional style) converted from LibreOffice Extensions & Templates OTS. Tablas de Multiplicar para Practicar y Aprender en LibreOffice Calc",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Column 1 in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-moonphase",
+    "route": "/templates/lo-moonphase",
+    "title": "MoonPhase",
+    "category": "Planners",
+    "subcategory": "Calendar",
+    "license": "CC-BY-4.0",
+    "author": "Mauro Orlandi",
+    "useCase": "MoonPhase — editable calendar (professional style) converted from LibreOffice Extensions & Templates OTS. Un calendario perpetuo che segnala date e orari delle fasi lunari, degli equinozi e dei solstizi. A perpetual calendar indicating the dates and times of lunar phases, the equinoxes and solstice…",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Column 1 in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-free-editable-project-report-document",
+    "route": "/templates/lo-free-editable-project-report-document",
+    "title": "Free & editable project report document",
+    "category": "Business",
+    "subcategory": "Report",
+    "license": "CC-BY-4.0",
+    "author": "MKCL-KF",
+    "useCase": "Free & editable project report document — editable report (corporate style) converted from LibreOffice Extensions & Templates ODT. This fully editable and easily downloadable text document for professionals. The page layouts includes charts & infographics. This document is adorned with textile desi…",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Report in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-calendario-escolar-mexico",
+    "route": "/templates/lo-calendario-escolar-mexico",
+    "title": "Calendario escolar México",
+    "category": "Planners",
+    "subcategory": "Calendar",
+    "license": "MIT",
+    "author": "JJ",
+    "useCase": "Calendario escolar México — editable calendar (professional style) converted from LibreOffice Extensions & Templates OTS. Calendario para la educación básica en México del ciclo escolar 2026-2027 2025-2026",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Column 2 in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-royal-blue",
+    "route": "/templates/lo-royal-blue",
+    "title": "Royal Blue",
+    "category": "Presentations",
+    "subcategory": "Presentation",
+    "license": "CC-BY-4.0",
+    "author": "Alexander Wilms",
+    "useCase": "Royal Blue — editable presentation (elegant style) converted from LibreOffice Extensions & Templates OTP. Royal Blue",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Clean & simple in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-hexagons",
+    "route": "/templates/lo-hexagons",
+    "title": "Hexagons",
+    "category": "Presentations",
+    "subcategory": "Presentation",
+    "license": "CC-BY-4.0",
+    "author": "Alexander Wilms",
+    "useCase": "Hexagons — editable presentation (professional style) converted from LibreOffice Extensions & Templates ODP. Slideshow background",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Monthly Invoice in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-40-ans",
+    "route": "/templates/lo-40-ans",
+    "title": "40 ans",
+    "category": "Certificates",
+    "subcategory": "Invitation",
+    "license": "CC0-1.0",
+    "author": "Isabelle Dutailly",
+    "useCase": "40 ans — editable invitation (creative style) converted from LibreOffice Extensions & Templates OTT. For a 40 years birthday party. Un modèle pour une fête d'anniversaire de 40 ans.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Style : Titre/Heading in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-covering-letter-in-phulkari-style",
+    "route": "/templates/lo-covering-letter-in-phulkari-style",
+    "title": "Covering letter in Phulkari Style",
+    "category": "Branding",
+    "subcategory": "Letterhead",
+    "license": "CC-BY-4.0",
+    "author": "MKCL-KF",
+    "useCase": "Covering letter in Phulkari Style — editable letterhead (corporate style) converted from LibreOffice Extensions & Templates OTT. This covering letter template is a unique blend of professional elegance and traditional charm. Inspired by the Phulkari embroidery of Haryana, a vibrant folk expression…",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Table cell in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-a-customizable-word-template-for-a-meeting-invitatio",
+    "route": "/templates/lo-a-customizable-word-template-for-a-meeting-invitatio",
+    "title": "A customizable word template for a meeting invitation in memory of a legend",
+    "category": "Certificates",
+    "subcategory": "Invitation",
+    "license": "CC-BY-4.0",
+    "author": "MKCL-KF",
+    "useCase": "A customizable word template for a meeting invitation in memory of a legend — editable invitation (minimalist style) converted from LibreOffice Extensions & Templates ODT. An easily editable free Word template designed for condolence or tribute meetings. This professional invitation includes all th…",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Condolence meeting in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-curriculum-vitae-resume-cv-malevitch",
+    "route": "/templates/lo-curriculum-vitae-resume-cv-malevitch",
+    "title": "Curriculum Vitae (Resume, CV) Malevitch",
+    "category": "Career",
+    "subcategory": "Resume",
+    "license": "CC-BY-4.0",
+    "author": "Isabelle Dutailly",
+    "useCase": "Curriculum Vitae (Resume, CV) Malevitch — editable resume (professional style) converted from LibreOffice Extensions & Templates OTT. Inspired by the Russian painter Malevitch this template has two pages with a background. Inspiré du peintre russe Malevitch : deux pages avec un arrière-plan.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change mai 2024 in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-italian-fiscal-code",
+    "route": "/templates/lo-italian-fiscal-code",
+    "title": "Italian Fiscal Code",
+    "category": "Finance",
+    "subcategory": "Financial spreadsheet",
+    "license": "CC-BY-4.0",
+    "author": "Mauro Orlandi",
+    "useCase": "Italian Fiscal Code — editable financial spreadsheet (editorial style) converted from LibreOffice Extensions & Templates OTS. Un calcolatore del Codice Fiscale che contiene anche i codici dei comuni e delle province recentemente soppressi - A Tax Code calculator that also contains codes of municipa…",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Column 3 in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-classic-ats-friendly-resume",
+    "route": "/templates/lo-classic-ats-friendly-resume",
+    "title": "Classic ATS-Friendly Resume",
+    "category": "Career",
+    "subcategory": "Resume",
+    "license": "CC-BY-4.0",
+    "author": "Super Lede",
+    "useCase": "Classic ATS-Friendly Resume — editable resume (minimalist style) converted from LibreOffice Extensions & Templates OTT. A one-page resume in a single column, with serif type and education first. Plain text only: no tables, text boxes or icons, so applicant tracking systems (ATS) can read it. US Let…",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Olivia Bennett in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-presentation-filets-verts",
+    "route": "/templates/lo-presentation-filets-verts",
+    "title": "Présentation filets verts",
+    "category": "Presentations",
+    "subcategory": "Presentation",
+    "license": "CC-BY-4.0",
+    "author": "Isabelle Dutailly",
+    "useCase": "Présentation filets verts — editable presentation (professional style) converted from LibreOffice Extensions & Templates OTP. Deux pages maitresses : titre et contenu.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Page maîtresse titre in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-windrose-multilanguage",
+    "route": "/templates/lo-windrose-multilanguage",
+    "title": "Windrose multilanguage",
+    "category": "Planners",
+    "subcategory": "Daily planner",
+    "license": "CC-BY-4.0",
+    "author": "Günther Gantioler",
+    "useCase": "Windrose multilanguage — editable daily planner (professional style) converted from LibreOffice Extensions & Templates ODS. Windrose is a template for wind speed and wind orientation analysis with the creation of polardiagram. It's also an example of multilanguage projects with drop-down list. The…",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Column 2 in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-customer-feedback-form",
+    "route": "/templates/lo-customer-feedback-form",
+    "title": "Customer Feedback Form",
+    "category": "Business",
+    "subcategory": "Report",
+    "license": "CC-BY-4.0",
+    "author": "Madhugandha Damle",
+    "useCase": "Customer Feedback Form — editable report (corporate style) converted from LibreOffice Extensions & Templates OTT. customer feedback form template that businesses can easily download and customize. Free to download and edit. Designed by InDiFi, MKCL-KF.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change CUSTOMER FEEDBACK FORM in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-calcolatore-effemeridi-solari",
+    "route": "/templates/lo-calcolatore-effemeridi-solari",
+    "title": "Calcolatore Effemeridi Solari",
+    "category": "Finance",
+    "subcategory": "Financial spreadsheet",
+    "license": "CC-BY-4.0",
+    "author": "Mauro Orlandi",
+    "useCase": "Calcolatore Effemeridi Solari — editable financial spreadsheet (professional style) converted from LibreOffice Extensions & Templates OTS. Un calcolatore di effemeridi solari valido per tutti i comuni italiani - A calculator of solar ephemeris valid for Italy",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Column 2 in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-convertitore-da-gradi-sessagesimali-a-decimali",
+    "route": "/templates/lo-convertitore-da-gradi-sessagesimali-a-decimali",
+    "title": "Convertitore da gradi sessagesimali a decimali",
+    "category": "Finance",
+    "subcategory": "Financial spreadsheet",
+    "license": "CC-BY-4.0",
+    "author": "Mauro Orlandi",
+    "useCase": "Convertitore da gradi sessagesimali a decimali — editable financial spreadsheet (editorial style) converted from LibreOffice Extensions & Templates OTS. Un modello che permette di convertire valori espressi in gradi sessagesimali nell'equivalente decimale e/o radianti e viceversa. A template that a…",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Column 1 in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-distanza-tra-due-localita-italiane",
+    "route": "/templates/lo-distanza-tra-due-localita-italiane",
+    "title": "Distanza tra due località italiane",
+    "category": "Finance",
+    "subcategory": "Financial spreadsheet",
+    "license": "CC-BY-4.0",
+    "author": "Mauro Orlandi",
+    "useCase": "Distanza tra due località italiane — editable financial spreadsheet (professional style) converted from LibreOffice Extensions & Templates OTS. Calcolatore della distanza tra due punti del territorio italiano - Calculator of the distance between two points of Italian territory",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Column 3 in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-compare-mobile-plans-handytarifkostenrechner",
+    "route": "/templates/lo-compare-mobile-plans-handytarifkostenrechner",
+    "title": "Compare Mobile Plans / Handytarifkostenrechner",
+    "category": "Finance",
+    "subcategory": "Financial spreadsheet",
+    "license": "CC-BY-4.0",
+    "author": "Florian Reisinger",
+    "useCase": "Compare Mobile Plans / Handytarifkostenrechner — editable financial spreadsheet (professional style) converted from LibreOffice Extensions & Templates ODS. Compare fees for mobile plans. Vergleichen Sie Handytarifkosten.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Column 1 in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-generatore-di-numeri-random",
+    "route": "/templates/lo-generatore-di-numeri-random",
+    "title": "Generatore di numeri random",
+    "category": "Finance",
+    "subcategory": "Financial spreadsheet",
+    "license": "CC-BY-4.0",
+    "author": "Alessandro Borghini",
+    "useCase": "Generatore di numeri random — editable financial spreadsheet (professional style) converted from LibreOffice Extensions & Templates OTS. Un generatore di numeri random non ripetuti - a random numbers generator",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Column 1 in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-assignment-ai-use-statement",
+    "route": "/templates/lo-assignment-ai-use-statement",
+    "title": "Assignment AI Use Statement",
+    "category": "Education",
+    "subcategory": "Worksheet",
+    "license": "CC-BY-4.0",
+    "author": "Super Lede",
+    "useCase": "Assignment AI Use Statement — editable worksheet (professional style) converted from LibreOffice Extensions & Templates OTT. A two-page Writer template students attach to an assignment to report which AI tools they used, at which step, and what they changed.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Assignment AI Use Statement in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-saisie-d-un-article-pour-le-cms-spip",
+    "route": "/templates/lo-saisie-d-un-article-pour-le-cms-spip",
+    "title": "Saisie d’un article pour le CMS SPIP",
+    "category": "Business",
+    "subcategory": "Report",
+    "license": "CC0-1.0",
+    "author": "Isabelle Dutailly",
+    "useCase": "Saisie d’un article pour le CMS SPIP — editable report (creative style) converted from LibreOffice Extensions & Templates OTT. Modèle avec barre d’outils pour saisir un article pour un site sous SPIP utilisant le plugin odt2spip.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Heading in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-convertitore-da-data-a-giorno-dell-anno",
+    "route": "/templates/lo-convertitore-da-data-a-giorno-dell-anno",
+    "title": "Convertitore da data a giorno dell'anno",
+    "category": "Finance",
+    "subcategory": "Financial spreadsheet",
+    "license": "CC-BY-4.0",
+    "author": "Mauro Orlandi",
+    "useCase": "Convertitore da data a giorno dell'anno — editable financial spreadsheet (professional style) converted from LibreOffice Extensions & Templates OTS. Un convertitore che calcola il numero del giorno dell'anno corrispondente a una data, e viceversa. - A converter calculating the number of the day of…",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Column 2 in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-app-software-comparison-matrix-arabic-english",
+    "route": "/templates/lo-app-software-comparison-matrix-arabic-english",
+    "title": "App & Software Comparison Matrix — Arabic / English",
+    "category": "Finance",
+    "subcategory": "Financial spreadsheet",
+    "license": "CC-BY-4.0",
+    "author": "Idraaak / إدراك",
+    "useCase": "App & Software Comparison Matrix — Arabic / English — editable financial spreadsheet (professional style) converted from LibreOffice Extensions & Templates OTS. An editable LibreOffice Calc template by Idraaak / إدراك for comparing apps and software with weighted criteria. Includes independent Engl…",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Column 2 in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-train-horn-install-planner",
+    "route": "/templates/lo-train-horn-install-planner",
+    "title": "Train Horn Install Planner",
+    "category": "Finance",
+    "subcategory": "Quotation",
+    "license": "CC-BY-4.0",
+    "author": "Train Horn (train-horn.com)",
+    "useCase": "Train Horn Install Planner — editable quotation (editorial style) converted from LibreOffice Extensions & Templates OTS. Plan an air horn install in Calc: horn seconds per tank, compressor refill time, smallest copper wire gauge for your voltage drop, and estimated sound level at distance.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Column 1 in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-calcolo-del-giorno-di-pasqua-con-l-epatta",
+    "route": "/templates/lo-calcolo-del-giorno-di-pasqua-con-l-epatta",
+    "title": "Calcolo del giorno di Pasqua con l'Epatta",
+    "category": "Planners",
+    "subcategory": "Daily planner",
+    "license": "CC-BY-4.0",
+    "author": "Mauro Orlandi",
+    "useCase": "Calcolo del giorno di Pasqua con l'Epatta — editable daily planner (professional style) converted from LibreOffice Extensions & Templates OTS. Un modello per calcolare il giorno di Pasqua secondo l'antico metodo dell'Epatta - A model to calculate the Easter day according to the ancient method of th…",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Column 2 in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-reconcile-two-lists-12-hidden-differences",
+    "route": "/templates/lo-reconcile-two-lists-12-hidden-differences",
+    "title": "Reconcile Two Lists: 12 Hidden Differences",
+    "category": "Finance",
+    "subcategory": "Financial spreadsheet",
+    "license": "CC-BY-4.0",
+    "author": "Sergey Muhlynin",
+    "useCase": "Reconcile Two Lists: 12 Hidden Differences — editable financial spreadsheet (professional style) converted from LibreOffice Extensions & Templates OTS. A practical LibreOffice Calc training template for finding 12 easy-to-miss differences between two accounting lists.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Column 1 in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-krikstynos-lithuanian-christening-planner",
+    "route": "/templates/lo-krikstynos-lithuanian-christening-planner",
+    "title": "Krikštynos: Lithuanian christening planner",
+    "category": "Certificates",
+    "subcategory": "Wedding planner",
+    "license": "CC-BY-4.0",
+    "author": "Krikštynų dovana",
+    "useCase": "Krikštynos: Lithuanian christening planner — editable wedding planner (professional style) converted from LibreOffice Extensions & Templates OTS. Lithuanian planner for LibreOffice Calc: key details, budget, guest list, to-do list and gift list for a christening.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Column 1 in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-youtube-partner-program-eligibility-tracker",
+    "route": "/templates/lo-youtube-partner-program-eligibility-tracker",
+    "title": "YouTube Partner Program Eligibility Tracker",
+    "category": "Finance",
+    "subcategory": "Financial spreadsheet",
+    "license": "CC-BY-4.0",
+    "author": "Super Lede",
+    "useCase": "YouTube Partner Program Eligibility Tracker — editable financial spreadsheet (creative style) converted from LibreOffice Extensions & Templates OTS. Calc template for YouTube creators. Type in your channel's numbers to see the gap to each Partner Program tier and about which month you'd get there,…",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Column 1 in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-interview-scorecard",
+    "route": "/templates/lo-interview-scorecard",
+    "title": "Interview Scorecard",
+    "category": "Branding",
+    "subcategory": "Letterhead",
+    "license": "CC-BY-4.0",
+    "author": "Super Lede",
+    "useCase": "Interview Scorecard — editable letterhead (professional style) converted from LibreOffice Extensions & Templates OTT. A printable interview scorecard for Writer (A4 and US Letter) and a Calc sheet that averages each candidate's scores. Includes the 1 to 5 scale, note lines, and suggested criteria f…",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Interview scorecard: Customer support in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-saskaita-faktura-lithuanian-invoice",
+    "route": "/templates/lo-saskaita-faktura-lithuanian-invoice",
+    "title": "Sąskaita faktūra: Lithuanian invoice",
+    "category": "Finance",
+    "subcategory": "Invoice",
+    "license": "CC-BY-4.0",
+    "author": "KokybiskaSvetaine.lt",
+    "useCase": "Sąskaita faktūra: Lithuanian invoice — editable invoice (professional style) converted from LibreOffice Extensions & Templates OTS. Invoice template in Lithuanian for LibreOffice Calc, with automatic totals, VAT and payment due date.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Column 1 in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-camp-meal-plan-cooler-packing",
+    "route": "/templates/lo-camp-meal-plan-cooler-packing",
+    "title": "Camp Meal Plan & Cooler Packing",
+    "category": "Planners",
+    "subcategory": "Travel planner",
+    "license": "CC-BY-4.0",
+    "author": "Camp Kitchen US",
+    "useCase": "Camp Meal Plan & Cooler Packing — editable travel planner (professional style) converted from LibreOffice Extensions & Templates OTS. A Calc template for car camping trips: meal grid by day, shopping quantities per person, cooler packing order and a printable kitchen checklist.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Column 1 in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-facebook-page-monetization-eligibility-tracker",
+    "route": "/templates/lo-facebook-page-monetization-eligibility-tracker",
+    "title": "Facebook Page Monetization Eligibility Tracker",
+    "category": "Finance",
+    "subcategory": "Financial spreadsheet",
+    "license": "CC-BY-4.0",
+    "author": "Super Lede",
+    "useCase": "Facebook Page Monetization Eligibility Tracker — editable financial spreadsheet (professional style) converted from LibreOffice Extensions & Templates OTS. Calc template for Facebook page owners. Log your followers and a few yes/no answers to see where you stand for Stars and Subscriptions, and abo…",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Column 1 in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-duty-roster-and-timesheet-2027-german",
+    "route": "/templates/lo-duty-roster-and-timesheet-2027-german",
+    "title": "Duty Roster and Timesheet 2027 (German)",
+    "category": "Business",
+    "subcategory": "Project management",
+    "license": "CC-BY-4.0",
+    "author": "Zeitflex-Redaktion",
+    "useCase": "Duty Roster and Timesheet 2027 (German) — editable project management (professional style) converted from LibreOffice Extensions & Templates OTS. Monthly and weekly duty roster plus timesheet for 2027. German sheets, no macros.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Column 1 in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-eyewear-fit-facial-proportion-planner",
+    "route": "/templates/lo-eyewear-fit-facial-proportion-planner",
+    "title": "Eyewear Fit & Facial Proportion Planner",
+    "category": "Finance",
+    "subcategory": "Financial spreadsheet",
+    "license": "CC-BY-4.0",
+    "author": "The Face Report (https://thefacereport.com/)",
+    "useCase": "Eyewear Fit & Facial Proportion Planner — editable financial spreadsheet (professional style) converted from LibreOffice Extensions & Templates OTS. Offline 4-sheet LibreOffice Calc template for calculating facial proportion ratios, matching eyewear frame dimensions to temple width, browsing 6-shap…",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Column 1 in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-apk-check-workbook",
+    "route": "/templates/lo-apk-check-workbook",
+    "title": "APK Check Workbook",
+    "category": "Finance",
+    "subcategory": "Financial spreadsheet",
+    "license": "CC0-1.0",
+    "author": "APK Cort",
+    "useCase": "APK Check Workbook — editable financial spreadsheet (professional style) converted from LibreOffice Extensions & Templates OTS. Check an Android package (APK) before you install it: compare its SHA-256 checksum and review the permissions it requests.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Column 1 in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-undergraduate-dissertation",
+    "route": "/templates/lo-undergraduate-dissertation",
+    "title": "Undergraduate Dissertation",
+    "category": "Business",
+    "subcategory": "Report",
+    "license": "CC-BY-4.0",
+    "author": "Jonathan Naylor, The Academic Papers UK",
+    "useCase": "Undergraduate Dissertation — editable report (academic style) converted from LibreOffice Extensions & Templates OTT. A Writer template for undergraduate dissertations, with the styles, page numbering and contents page already set up.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change <Dissertation title> in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "lo-cordless-acoustic-horn-battery-spec-tracker",
+    "route": "/templates/lo-cordless-acoustic-horn-battery-spec-tracker",
+    "title": "Cordless Acoustic Horn & Battery Spec Tracker",
+    "category": "Planners",
+    "subcategory": "Habit tracker",
+    "license": "CC-BY-4.0",
+    "author": "Horngun Team",
+    "useCase": "Cordless Acoustic Horn & Battery Spec Tracker — editable habit tracker (professional style) converted from LibreOffice Extensions & Templates OTS. LibreOffice Calc template comparing portable train horn gun acoustic output (dB), remote range, trumpet count, and power-tool battery platforms.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Column 1 in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "typst-appreciated-letter",
+    "route": "/templates/typst-appreciated-letter",
+    "title": "Appreciated letter",
+    "category": "Branding",
+    "subcategory": "Letterhead",
+    "license": "MIT-0",
+    "author": "Typst GmbH",
+    "useCase": "Appreciated letter — editable letterhead (corporate style) converted from Typst official templates (typst/templates) TYP. Correspond with business associates and your friends via mail",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Title in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "typst-charged-ieee",
+    "route": "/templates/typst-charged-ieee",
+    "title": "Charged IEEE paper",
+    "category": "Business",
+    "subcategory": "Report",
+    "license": "MIT-0",
+    "author": "Typst GmbH",
+    "useCase": "Charged IEEE paper — editable report (academic style) converted from Typst official templates (typst/templates) TYP. An IEEE-style paper template to publish at conferences and journals for Electrical Engineering, Computer Science, and Computer Engineering",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Title in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "typst-dashing-dept-news",
+    "route": "/templates/typst-dashing-dept-news",
+    "title": "Dashing department newsletter",
+    "category": "Social",
+    "subcategory": "Marketing banner",
+    "license": "MIT-0",
+    "author": "Typst GmbH",
+    "useCase": "Dashing department newsletter — editable marketing banner (editorial style) converted from Typst official templates (typst/templates) TYP. Share the news with bold graphic design and a modern layout",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Title in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "typst-unequivocal-ams",
+    "route": "/templates/typst-unequivocal-ams",
+    "title": "Unequivocal AMS paper",
+    "category": "Business",
+    "subcategory": "Report",
+    "license": "MIT-0",
+    "author": "Typst GmbH",
+    "useCase": "Unequivocal AMS paper — editable report (academic style) converted from Typst official templates (typst/templates) TYP. An AMS-style paper template to publish at conferences and journals for mathematicians",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Title in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "typst-wonderous-book",
+    "route": "/templates/typst-wonderous-book",
+    "title": "Wonderous book",
+    "category": "Lifestyle",
+    "subcategory": "Printable",
+    "license": "MIT-0",
+    "author": "Typst GmbH",
+    "useCase": "Wonderous book — editable printable (editorial style) converted from Typst official templates (typst/templates) TYP. A fiction book template with running headers and serif typography",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Title in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "typst-acadennial-cv",
+    "route": "/templates/typst-acadennial-cv",
+    "title": "Acadennial CV",
+    "category": "Career",
+    "subcategory": "Resume",
+    "license": "MIT",
+    "author": "Wenhao Liao",
+    "useCase": "Acadennial CV — editable resume (academic style) converted from Typst Universe packages (typst/packages) TYP. A professional, lifelong academic CV template.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Title in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "typst-minimal-cv",
+    "route": "/templates/typst-minimal-cv",
+    "title": "Minimal CV",
+    "category": "Career",
+    "subcategory": "Resume",
+    "license": "MIT-0",
+    "author": "lelimacon",
+    "useCase": "Minimal CV — editable resume (minimalist style) converted from Typst Universe packages (typst/packages) TYP. A clean and customizable CV template.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Title in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "typst-ats-friendly-resume",
+    "route": "/templates/typst-ats-friendly-resume",
+    "title": "ATS-friendly Resume",
+    "category": "Career",
+    "subcategory": "Resume",
+    "license": "Unlicense",
+    "author": "Ban Gueco",
+    "useCase": "ATS-friendly Resume — editable resume (minimalist style) converted from Typst Universe packages (typst/packages) TYP. A simple ATS-friendly resume built for developers.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Title in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "typst-milanovic-resume",
+    "route": "/templates/typst-milanovic-resume",
+    "title": "Milanovic Resume",
+    "category": "Career",
+    "subcategory": "Resume",
+    "license": "MIT",
+    "author": "Milan Milanović",
+    "useCase": "Milanovic Resume — editable resume (minimalist style) converted from Typst Universe packages (typst/packages) TYP. A one-page, single-column resume that parsers read in order.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Title in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "typst-exp-cover-letter",
+    "route": "/templates/typst-exp-cover-letter",
+    "title": "Exp Cover Letter",
+    "category": "Career",
+    "subcategory": "Cover letter",
+    "license": "Unlicense",
+    "author": "tahzeer",
+    "useCase": "Exp Cover Letter — editable cover letter (minimalist style) converted from Typst Universe packages (typst/packages) TYP. A cover letter that matches the Exp Resume header.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Title in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "typst-exp-resume",
+    "route": "/templates/typst-exp-resume",
+    "title": "Exp Resume",
+    "category": "Career",
+    "subcategory": "Resume",
+    "license": "Unlicense",
+    "author": "tahzeer",
+    "useCase": "Exp Resume — editable resume (minimalist style) converted from Typst Universe packages (typst/packages) TYP. An ATS-friendly resume with configurable sections and contact links.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Title in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "typst-cobalt-cv",
+    "route": "/templates/typst-cobalt-cv",
+    "title": "Cobalt CV",
+    "category": "Career",
+    "subcategory": "Resume",
+    "license": "MIT",
+    "author": "Vikram Saraph",
+    "useCase": "Cobalt CV — editable resume (modern style) converted from Typst Universe packages (typst/packages) TYP. A clean two-column resume template with shaded sidebar and accent colour.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Title in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "typst-classy-german-invoice",
+    "route": "/templates/typst-classy-german-invoice",
+    "title": "Classy German Invoice",
+    "category": "Finance",
+    "subcategory": "Invoice",
+    "license": "MIT-0",
+    "author": "Kerstin Humm",
+    "useCase": "Classy German Invoice — editable invoice (minimalist style) converted from Typst Universe packages (typst/packages) TYP. A minimalistic invoice for German-based freelancers.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Title in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "typst-invoice-pro",
+    "route": "/templates/typst-invoice-pro",
+    "title": "Invoice Pro",
+    "category": "Finance",
+    "subcategory": "Invoice",
+    "license": "MIT",
+    "author": "Leonie Ziechmann",
+    "useCase": "Invoice Pro — editable invoice (corporate style) converted from Typst Universe packages (typst/packages) TYP. A professional invoicing layout with e-invoicing-ready structure.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Title in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "typst-basic-report",
+    "route": "/templates/typst-basic-report",
+    "title": "Basic Report",
+    "category": "Business",
+    "subcategory": "Report",
+    "license": "MIT",
+    "author": "Roland Schätzle",
+    "useCase": "Basic Report — editable report (minimalist style) converted from Typst Universe packages (typst/packages) TYP. A clean report template with cover and structured sections.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Title in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "typst-biz-report",
+    "route": "/templates/typst-biz-report",
+    "title": "Biz Report",
+    "category": "Business",
+    "subcategory": "Report",
+    "license": "Apache-2.0",
+    "author": "Gareth Webber",
+    "useCase": "Biz Report — editable report (corporate style) converted from Typst Universe packages (typst/packages) TYP. A multi-chapter business report with tables, callouts and cover art.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Title in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "typst-modern-project-report",
+    "route": "/templates/typst-modern-project-report",
+    "title": "Modern Project Report",
+    "category": "Business",
+    "subcategory": "Report",
+    "license": "MIT",
+    "author": "Aurghyadip Kundu",
+    "useCase": "Modern Project Report — editable report (academic style) converted from Typst Universe packages (typst/packages) TYP. A clean modern project report with cover page and structured outline.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Title in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "typst-minimal-presentation",
+    "route": "/templates/typst-minimal-presentation",
+    "title": "Minimal Presentation",
+    "category": "Presentations",
+    "subcategory": "Presentation",
+    "license": "MIT-0",
+    "author": "Flavio Barisi",
+    "useCase": "Minimal Presentation — editable presentation (minimalist style) converted from Typst Universe packages (typst/packages) TYP. A modern minimalistic 16:9 presentation template.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Title in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "typst-dudi-colorful-slides",
+    "route": "/templates/typst-dudi-colorful-slides",
+    "title": "Dudi Colorful Slides",
+    "category": "Presentations",
+    "subcategory": "Presentation",
+    "license": "MIT-0",
+    "author": "Dmitry Egorychev",
+    "useCase": "Dudi Colorful Slides — editable presentation (creative style) converted from Typst Universe packages (typst/packages) TYP. A 16:9 presentation with colourful geometric triangle patterns.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Title in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "typst-calendaring",
+    "route": "/templates/typst-calendaring",
+    "title": "Calendaring Month Grid",
+    "category": "Planners",
+    "subcategory": "Calendar",
+    "license": "MIT",
+    "author": "Thomas Dickson",
+    "useCase": "Calendaring Month Grid — editable calendar (minimalist style) converted from Typst Universe packages (typst/packages) TYP. A month calendar grid layout from the Calendaring library.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Title in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "gh-markdown-cv",
+    "route": "/templates/gh-markdown-cv",
+    "title": "Markdown CV",
+    "category": "Career",
+    "subcategory": "Resume",
+    "license": "MIT",
+    "author": "Eliseo Papa",
+    "useCase": "Markdown CV — editable resume (minimalist style) converted from GitHub public template repositories (per-repository review) MD. A simple readable Markdown CV starter that can be published as a clean single-column resume.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Title in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "gh-billryan-resume",
+    "route": "/templates/gh-billryan-resume",
+    "title": "Elegant LaTeX Resume",
+    "category": "Career",
+    "subcategory": "Resume",
+    "license": "MIT",
+    "author": "Bill Ryan",
+    "useCase": "Elegant LaTeX Resume — editable resume (elegant style) converted from GitHub public template repositories (per-repository review) TEX. An elegant two-column LaTeX resume template with education, experience and project sections.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Title in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  },
+  {
+    "id": "gh-latexcv-modern",
+    "route": "/templates/gh-latexcv-modern",
+    "title": "LaTeX CV — Modern sidebar",
+    "category": "Career",
+    "subcategory": "Resume",
+    "license": "MIT",
+    "author": "Jan Küster",
+    "useCase": "LaTeX CV — Modern sidebar — editable resume (modern style) converted from GitHub public template repositories (per-repository review) TEX. A modern LaTeX CV with a shaded sidebar, structured contact details and experience sections.",
+    "steps": [
+      "Open the sample and choose Edit template",
+      "Change Paragraph in Quick edit",
+      "Review every page and export a PDF, PNG or SVG"
+    ],
+    "review": "Use only sample data. Check the downloaded document before sharing. Review the displayed conversion limitations."
+  }
+]

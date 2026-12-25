@@ -1,0 +1,152 @@
+[
+  {
+    "url": "https://api.github.com/search/repositories?per_page=100&sort=stars&q=topic%3Allm%20archived%3Afalse%20is%3Apublic",
+    "at": 1798098979,
+    "rows": 100
+  },
+  {
+    "url": "https://api.github.com/search/repositories?per_page=100&sort=stars&q=topic%3Amcp-server%20archived%3Afalse%20is%3Apublic",
+    "at": 1798098989,
+    "rows": 100
+  },
+  {
+    "url": "https://api.github.com/search/repositories?per_page=100&sort=stars&q=topic%3Aweb-framework%20language%3ARust%20archived%3Afalse%20is%3Apublic",
+    "at": 1798098999,
+    "rows": 100
+  },
+  {
+    "url": "https://api.github.com/search/repositories?per_page=100&sort=stars&q=topic%3Aproject-management%20archived%3Afalse%20is%3Apublic",
+    "at": 1798099009,
+    "rows": 100
+  },
+  {
+    "url": "https://api.github.com/search/repositories?per_page=100&sort=stars&q=topic%3Aimage-editor%20archived%3Afalse%20is%3Apublic",
+    "at": 1798099035,
+    "rows": 100
+  },
+  {
+    "url": "https://api.github.com/search/repositories?per_page=100&sort=stars&q=topic%3Amachine-learning%20language%3APython%20archived%3Afalse%20is%3Apublic",
+    "at": 1798099049,
+    "rows": 100
+  },
+  {
+    "url": "https://api.github.com/search/repositories?per_page=100&sort=stars&q=topic%3Acli%20language%3APython%20archived%3Afalse%20is%3Apublic",
+    "at": 1798099058,
+    "rows": 100
+  },
+  {
+    "url": "https://api.github.com/search/repositories?per_page=100&sort=stars&q=topic%3Adevops%20archived%3Afalse%20is%3Apublic",
+    "at": 1798099069,
+    "rows": 100
+  },
+  {
+    "url": "https://api.github.com/search/repositories?per_page=100&sort=stars&q=topic%3Adatabase%20archived%3Afalse%20is%3Apublic",
+    "at": 1798099079,
+    "rows": 100
+  },
+  {
+    "url": "https://api.github.com/search/repositories?per_page=100&sort=stars&q=topic%3Arobotics%20archived%3Afalse%20is%3Apublic",
+    "at": 1798099089,
+    "rows": 100
+  },
+  {
+    "url": "https://api.github.com/search/repositories?per_page=100&sort=stars&q=topic%3Agame-engine%20archived%3Afalse%20is%3Apublic",
+    "at": 1798099099,
+    "rows": 100
+  },
+  {
+    "url": "https://api.github.com/search/repositories?per_page=100&sort=stars&q=topic%3Adesktop%20archived%3Afalse%20is%3Apublic",
+    "at": 1798099110,
+    "rows": 100
+  },
+  {
+    "url": "https://api.github.com/search/repositories?per_page=100&sort=stars&q=topic%3Aandroid%20archived%3Afalse%20is%3Apublic",
+    "at": 1798099165,
+    "rows": 100
+  },
+  {
+    "url": "https://api.github.com/search/repositories?per_page=100&sort=stars&q=topic%3Aproductivity%20archived%3Afalse%20is%3Apublic",
+    "at": 1798099175,
+    "rows": 100
+  },
+  {
+    "url": "https://api.github.com/search/repositories?per_page=100&sort=stars&q=topic%3Aeducation%20archived%3Afalse%20is%3Apublic",
+    "at": 1798099185,
+    "rows": 100
+  },
+  {
+    "url": "https://api.github.com/search/repositories?per_page=100&sort=stars&q=topic%3Ascientific-computing%20archived%3Afalse%20is%3Apublic",
+    "at": 1798099196,
+    "rows": 100
+  },
+  {
+    "url": "https://api.github.com/search/repositories?per_page=100&sort=stars&q=topic%3Acloud-native%20archived%3Afalse%20is%3Apublic",
+    "at": 1798099208,
+    "rows": 100
+  },
+  {
+    "url": "https://api.github.com/search/repositories?per_page=100&sort=stars&q=topic%3Acybersecurity%20archived%3Afalse%20is%3Apublic",
+    "at": 1798099218,
+    "rows": 100
+  },
+  {
+    "url": "https://api.github.com/search/repositories?per_page=100&sort=stars&q=topic%3A3d%20archived%3Afalse%20is%3Apublic",
+    "at": 1798099228,
+    "rows": 100
+  },
+  {
+    "url": "https://api.github.com/search/repositories?per_page=100&sort=stars&q=topic%3Abusiness%20archived%3Afalse%20is%3Apublic",
+    "at": 1798099239,
+    "rows": 100
+  },
+  {
+    "url": "https://api.github.com/search/repositories?per_page=100&sort=stars&q=topic%3Aweb-development%20stars%3A30..500%20archived%3Afalse%20is%3Apublic%20license%3Amit",
+    "at": 1798099250,
+    "rows": 100
+  },
+  {
+    "url": "https://api.github.com/search/repositories?per_page=100&sort=stars&q=topic%3Aai-agent%20stars%3A10..300%20archived%3Afalse%20is%3Apublic%20license%3Amit",
+    "at": 1798099261,
+    "rows": 100
+  },
+  {
+    "url": "https://api.github.com/search/repositories?per_page=100&sort=stars&q=topic%3Adeveloper-tools%20created%3A%3E2026-09-01%20archived%3Afalse%20is%3Apublic",
+    "at": 1798099272,
+    "rows": 100
+  },
+  {
+    "url": "https://api.github.com/search/repositories?per_page=100&sort=stars&q=topic%3Aopen-source-alternatives%20archived%3Afalse%20is%3Apublic",
+    "at": 1798099281,
+    "rows": 58
+  },
+  {
+    "url": "https://api.github.com/search/repositories?per_page=100&sort=stars&q=topic%3Apython%20stars%3A%3E5000%20archived%3Afalse%20is%3Apublic",
+    "at": 1798099292,
+    "rows": 100
+  },
+  {
+    "url": "https://api.github.com/search/repositories?q=topic%3Aself-hosted+stars%3A%3E100+archived%3Afalse&per_page=100",
+    "at": 1798098959,
+    "rows": 100
+  },
+  {
+    "url": "https://api.github.com/search/repositories?sort=stars&per_page=100&q=topic%3Agraphics%20archived%3Afalse%20is%3Apublic%20stars%3A10..1000",
+    "at": 1798099364,
+    "rows": 100
+  },
+  {
+    "url": "https://api.github.com/search/repositories?sort=stars&per_page=100&q=topic%3Aios%20archived%3Afalse%20is%3Apublic",
+    "at": 1798099374,
+    "rows": 100
+  },
+  {
+    "url": "https://api.github.com/search/repositories?sort=stars&per_page=100&q=topic%3Akubernetes%20archived%3Afalse%20is%3Apublic",
+    "at": 1798099385,
+    "rows": 100
+  },
+  {
+    "url": "https://api.github.com/search/repositories?sort=stars&per_page=100&q=topic%3Aartificial-intelligence%20archived%3Afalse%20is%3Apublic",
+    "at": 1798099402,
+    "rows": 100
+  }
+]

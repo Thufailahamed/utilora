@@ -1,0 +1,336 @@
+/* /home. Shares the controls and grids of /gradients and /design. */
+.hom-tools {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+  gap: var(--gutter);
+  margin-bottom: var(--gutter);
+  padding: 0;
+  list-style: none;
+}
+.hom-tools a {
+  display: grid;
+  gap: 6px;
+  align-content: end;
+  min-height: 168px;
+  height: 100%;
+  padding: 24px;
+  border-radius: 28px;
+  background: var(--control);
+  color: var(--control-text);
+}
+.hom-tools li:first-child a {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+.hom-tools strong {
+  font-size: 1.5rem;
+  font-weight: 560;
+  letter-spacing: -0.035em;
+}
+.hom-tools a:hover strong {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  text-decoration-thickness: 2px;
+}
+.hom-cover .hom-art {
+  width: 100%;
+  height: 113px;
+  object-fit: cover;
+}
+.hom-cover .hom-external {
+  display: none;
+}
+.hom-cover:not(:has(img)) {
+  display: none;
+}
+
+/* Objects are shown whole, scenes fill the frame. */
+.hom .hom-art.is-object {
+  object-fit: contain;
+  padding: 8%;
+  background: #e9e8e4 !important;
+}
+.hom .grad-grid.hom-small {
+  grid-template-columns: repeat(auto-fill, minmax(min(210px, 100%), 1fr));
+}
+.hom .grad-grid.hom-small .hom-art {
+  aspect-ratio: 1;
+}
+.hom-external {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 210px;
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: var(--surface);
+}
+.hom-external strong {
+  font-size: 1.125rem;
+  font-weight: 560;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+}
+.hom-external :is(small, em) {
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-style: normal;
+}
+.hom-external em {
+  margin-top: auto;
+}
+.hom .dsn-open {
+  display: block;
+}
+
+/* ---------- Detail ---------- */
+.hom-stage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 28px;
+  background: var(--surface-muted);
+}
+.hom-stage .hom-art {
+  width: auto;
+  max-width: 100%;
+  max-height: 78vh;
+  object-fit: contain;
+}
+.hom-stage:is(.is-object, .is-materials) .hom-art {
+  height: min(560px, 78vh);
+}
+.hom-stage.is-materials .hom-art {
+  width: 100%;
+  object-fit: cover;
+}
+.hom-stage .hom-external {
+  width: 100%;
+}
+.hom-stage .hom-external em {
+  display: none;
+}
+.hom .hom-stage.is-object {
+  background: #e9e8e4;
+}
+.hom-viewer {
+  position: relative;
+  width: 100%;
+  height: min(560px, 78vh);
+}
+.hom-viewer canvas {
+  width: 100%;
+  height: 100%;
+  touch-action: pan-y !important;
+  cursor: grab;
+}
+.hom-viewer canvas:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: -3px;
+}
+.hom-viewer p {
+  position: absolute;
+  inset: 50% 24px auto;
+  color: #333;
+  text-align: center;
+  pointer-events: none;
+}
+.hom .hom-actions .button {
+  min-height: 44px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-size: 0.9375rem;
+}
+.hom .hom-actions .grad-cta {
+  min-height: 44px;
+}
+.hom .dsn-facts small {
+  display: block;
+  color: var(--muted);
+  font-size: 0.8125rem;
+}
+.hom .grad-palette a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  text-decoration: none;
+}
+.hom-notes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+  gap: 32px clamp(32px, 5vw, 72px);
+  margin-top: clamp(56px, 7vw, 96px);
+}
+.hom .hom-notes h2 {
+  margin-bottom: 12px;
+  font-size: 1.375rem;
+}
+.hom-notes p,
+.hom-notes li {
+  max-width: 62ch;
+  color: var(--muted);
+  line-height: 1.55;
+}
+.hom-notes :is(p, li) a,
+.hom-estimate a {
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.hom-plain {
+  margin-bottom: 12px;
+  padding: 0;
+  list-style: none;
+}
+.hom-estimate {
+  margin-top: 48px;
+  padding: clamp(20px, 3vw, 36px);
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  background: var(--surface);
+}
+.hom .hom-estimate h2 {
+  font-size: 1.5rem;
+}
+.hom-estimate p {
+  margin: 10px 0;
+  color: var(--muted);
+}
+.hom-estimate form,
+.hom-inline-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 12px;
+}
+:is(.hom-estimate, .hom-inline-form) label {
+  display: grid;
+  flex: 1 1 180px;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+.hom-inline-form input {
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 1rem;
+}
+.hom .hom-estimate .grad-cta {
+  min-height: 44px;
+}
+.hom-pick-project {
+  display: grid;
+  gap: 8px;
+  max-height: 260px;
+  margin-bottom: 18px;
+  padding: 0;
+  overflow: auto;
+  list-style: none;
+}
+.hom-pick-project .button {
+  width: 100%;
+  justify-content: flex-start;
+}
+
+/* ---------- Tables ---------- */
+.hom-table {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: var(--surface);
+}
+.hom-table:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+.hom-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.hom-table :is(th, td) {
+  min-width: 130px;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+.hom-table tr:last-child :is(th, td) {
+  border-bottom: 0;
+}
+.hom-table th {
+  font-weight: 560;
+}
+.hom-table thead .hom-art {
+  width: 200px;
+  height: 150px;
+  margin-bottom: 10px;
+  border-radius: 16px;
+  object-fit: cover;
+}
+.hom-table thead :is(th > a) {
+  display: block;
+  margin-bottom: 8px;
+}
+.hom-table a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.hom-none {
+  color: var(--muted);
+}
+.hom-dots {
+  display: flex;
+  gap: 4px;
+}
+
+/* ---------- Calculators ---------- */
+.hom-calcs {
+  margin-top: 40px;
+}
+.hom .hom-calcs h2 {
+  margin-bottom: 14px;
+  font-size: 1.5rem;
+}
+.hom-calcs ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.hom-calcs a {
+  display: grid;
+  gap: 6px;
+  height: 100%;
+  padding: 18px 20px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--surface);
+  align-content: start;
+}
+.hom-calcs a:hover {
+  border-color: var(--line-strong);
+}
+.hom-calcs strong {
+  font-size: 1.0625rem;
+  font-weight: 560;
+}
+.hom-calcs span {
+  color: var(--muted);
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
+/* Long titles from the source stay readable at a smaller size. */
+.hom.is-long h1 {
+  max-width: 26ch;
+  font-size: clamp(1.875rem, 4vw, 3.25rem);
+}

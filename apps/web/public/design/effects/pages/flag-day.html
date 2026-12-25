@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Flag day</title>
+<!-- Flag day by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+html {
+  background: #ff6a3d;
+}
+canvas {
+  display: block;
+  width: 100%;
+  height: 100vh;
+}
+</style>
+</head>
+<body>
+<canvas role="img" aria-label="Summer"></canvas>
+<script>
+const one = (s, root = document) => root.querySelector(s);
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Calls fn(seconds, delta) on every frame. Time stands still for people who
+// prefer reduced motion; input still works.
+const frame = (fn) => {
+  let last = performance.now();
+  let time = 0;
+  const step = (now) => {
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    if (!still) time += dt;
+    fn(time, dt);
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+};
+
+// Full-size canvas that follows its element and the screen density.
+const canvas2d = (el) => {
+  const c = el.getContext("2d");
+  const fit = () => {
+    const ratio = Math.min(2, devicePixelRatio);
+    c.w = el.clientWidth;
+    c.h = el.clientHeight;
+    el.width = c.w * ratio;
+    el.height = c.h * ratio;
+    c.setTransform(ratio, 0, 0, ratio, 0, 0);
+  };
+  fit();
+  addEventListener("resize", fit);
+  return c;
+};
+
+const c = canvas2d(one("canvas"));
+const print = document.createElement("canvas");
+const make = () => {
+  print.width = c.w * 2;
+  print.height = c.h * 2;
+  const p = print.getContext("2d");
+  p.fillStyle = "#fff4e4";
+  p.textAlign = "center";
+  p.textBaseline = "middle";
+  p.font = `700 ${print.width * 0.215}px "Helvetica Neue",Arial,sans-serif`;
+  p.fillText("SUMMER", print.width / 2, print.height / 2, print.width * 0.86);
+};
+make();
+addEventListener("resize", make);
+frame((time) => {
+  c.clearRect(0, 0, c.w, c.h);
+  const step = 3;
+  for (let x = 0; x < c.w; x += step) {
+    const far = x / c.w;
+    const phase = far * 9 - time * 3.2;
+    const y =
+      Math.sin(phase) * 46 * (0.25 + far) +
+      Math.sin(phase * 0.47 + 1) * 24 * far;
+    const slope = Math.cos(phase);
+    c.drawImage(
+      print,
+      x * 2,
+      0,
+      step * 2,
+      print.height,
+      x,
+      y,
+      step + 0.6,
+      c.h * (1 + slope * 0.05),
+    );
+    // Folds that face away from the light are darker.
+    c.fillStyle =
+      slope > 0
+        ? `rgba(120,20,0,${slope * 0.2 * (0.3 + far)})`
+        : `rgba(255,255,255,${-slope * 0.09 * (0.3 + far)})`;
+    c.fillRect(x, 0, step + 0.6, c.h);
+  }
+});
+</script>
+</body>
+</html>

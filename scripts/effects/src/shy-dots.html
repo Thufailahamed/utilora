@@ -1,0 +1,53 @@
+<!--
+name: Shy dots
+summary: A field of dots shrinks back from the pointer and swings into place behind it.
+triggers: pointer
+subject: background
+tech: Canvas
+tags: grid, dots, repel, particles
+auto: pointer
+-->
+<style>
+  canvas {
+    display: block;
+    width: 100%;
+    height: 100vh;
+  }
+</style>
+<canvas></canvas>
+<script>
+  const c = canvas2d(one("canvas"));
+  const m = pointer(0.2);
+  const gap = 26;
+  let dots = [];
+  const plant = () => {
+    dots = [];
+    for (let y = gap / 2; y < c.h; y += gap)
+      for (let x = gap / 2; x < c.w; x += gap)
+        dots.push({ x, y, ox: 0, oy: 0, vx: 0, vy: 0 });
+  };
+  plant();
+  addEventListener("resize", plant);
+  frame(() => {
+    c.clearRect(0, 0, c.w, c.h);
+    const reach = Math.min(c.w, c.h) * 0.36;
+    for (const d of dots) {
+      const dx = d.x + d.ox - m.x;
+      const dy = d.y + d.oy - m.y;
+      const far = Math.hypot(dx, dy) || 1;
+      const push = far < reach ? ((1 - far / reach) ** 2 * 9) / far : 0;
+      d.vx = (d.vx + dx * push - d.ox * 0.06) * 0.84;
+      d.vy = (d.vy + dy * push - d.oy * 0.06) * 0.84;
+      d.ox += d.vx;
+      d.oy += d.vy;
+      const moved = Math.min(1, Math.hypot(d.ox, d.oy) / 34);
+      c.fillStyle =
+        moved > 0.12
+          ? `rgb(${lerp(110, 211, moved)},${lerp(110, 250, moved)},${lerp(114, 114, moved)})`
+          : "#6e6e72";
+      c.beginPath();
+      c.arc(d.x + d.ox, d.y + d.oy, 2 + moved * 3.4, 0, 7);
+      c.fill();
+    }
+  });
+</script>

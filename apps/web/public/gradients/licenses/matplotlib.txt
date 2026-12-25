@@ -1,0 +1,30 @@
+Matplotlib colour maps by Nathaniel J. Smith and Stefan van der Walt
+Licence: CC0 1.0
+Published in the cpt-city archive with the author's permission.
+https://gitlab.com/jjg/cpt-city/-/tree/320373d09bb302446faf424889fa35c3a6f9bbdb/src/0/mpl
+The colours are unchanged. Utilora converted the files to CSS.
+
+Licence record in the archive:
+
+copying:
+  author:
+    - href: https://vorpus.org/index.html
+      name: Nathaniel J. Smith
+    - href: https://bids.berkeley.edu/people/st%C3%A9fan-van-der-walt
+      name: Stefan van der Walt
+    - href: https://www.soest.hawaii.edu/oceanography/faculty/firing.html
+      name: Eric Firing
+  licence:
+    informal: CC0 with attribution requested
+    year:
+      - 2016
+    text:
+      href: https://creativecommons.org/publicdomain/zero/1.0/
+  src:
+    format: RGB triples in Python code
+    link:
+      - href: https://github.com/BIDS/colormap/blob/master/colormaps.py
+        content: Python source
+
+Perceptually uniform sequential colour-maps included
+in Matplotlib, a Python 2D plotting library

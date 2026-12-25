@@ -1,0 +1,1145 @@
+{
+  "source": {
+    "id": "nps-briefs",
+    "name": "National Park Service Preservation Briefs",
+    "category": "renovation",
+    "url": "https://www.nps.gov/orgs/1739/preservation-briefs.htm",
+    "method": "Links from the public index",
+    "license": "External link",
+    "evidence": "Title, number and address only",
+    "found": 49,
+    "published": 49,
+    "duplicates": 0,
+    "rejected": {},
+    "importedAt": "2026-12-24T09:24:25.725Z"
+  },
+  "items": [
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Assessing Cleaning and Water-Repellent Treatments for Historic Masonry Buildings",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-01-cleaning-masonry.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 1 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "assessing-cleaning-and-water-repellent-treatments-for-hi-nps01",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Repointing Mortar Joints in Historic Masonry Buildings",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-02-repointing.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 2 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "repointing-mortar-joints-in-historic-masonry-buildings-nps02",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Improving Energy Efficiency in Historic Buildings",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-03-energy-efficiency.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 3 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "improving-energy-efficiency-in-historic-buildings-nps03",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Roofing for Historic Buildings",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-04-roofing.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 4 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "roofing-for-historic-buildings-nps04",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "The Preservation of Historic Adobe Buildings",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-05-adobe.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 5 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "the-preservation-of-historic-adobe-buildings-nps05",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Dangers of Abrasive Cleaning to Historic Buildings",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-06-abrasive-cleaning.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 6 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "dangers-of-abrasive-cleaning-to-historic-buildings-nps06",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "The Preservation of Historic Glazed Architectural Terra-Cotta",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-07-terra-cotta.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 7 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "the-preservation-of-historic-glazed-architectural-terra-nps07",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "The Repair of Historic Wooden Windows",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-09-wood-windows.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 9 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "the-repair-of-historic-wooden-windows-nps09",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Exterior Paint Problems on Historic Woodwork",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-10-paint-problems-exterior-woodwork.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 10 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "exterior-paint-problems-on-historic-woodwork-nps10",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Rehabilitating Historic Storefronts",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-11-storefronts.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 11 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "rehabilitating-historic-storefronts-nps11",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "The Preservation of Historic Pigmented Structural Glass (Vitrolite and Carrara Glass)",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-12-structural-glass.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 12 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "the-preservation-of-historic-pigmented-structural-glass-nps12",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "The Repair and Thermal Upgrading of Historic Steel Windows",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-13-steel-windows.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 13 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "the-repair-and-thermal-upgrading-of-historic-steel-windo-nps13",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Exterior Additions to Historic Buildings: Preservation Concerns",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-14-exterior-additions.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 14 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "exterior-additions-to-historic-buildings-preservation-co-nps14",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Preservation of Historic Concrete",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-15-concrete.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 15 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "preservation-of-historic-concrete-nps15",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "The Use of Substitute Materials on Historic Building Exteriors",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-16-substitute-materials-2023.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 16 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "the-use-of-substitute-materials-on-historic-building-ext-nps16",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Architectural Character—Identifying the Visual Aspects of Historic Buildings as an Aid to Preserving Their Character",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-17-architectural-character.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 17 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "architectural-character-identifying-the-visual-aspects-o-nps17",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Rehabilitating Interiors in Historic Buildings—Identifying Character-Defining Elements",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-18-interiors.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 18 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "rehabilitating-interiors-in-historic-buildings-identifyi-nps18",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "The Repair and Replacement of Historic Wooden Shingle Roofs",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-19-wood-shingle-roofs.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 19 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "the-repair-and-replacement-of-historic-wooden-shingle-ro-nps19",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "The Preservation of Historic Barns",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-20-barns.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 20 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "the-preservation-of-historic-barns-nps20",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Repairing Historic Flat Plaster—Walls and Ceilings",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-21-flat-plaster.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 21 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "repairing-historic-flat-plaster-walls-and-ceilings-nps21",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "The Preservation and Repair of Historic Stucco",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-22-stucco.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 22 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "the-preservation-and-repair-of-historic-stucco-nps22",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Preserving Historic Ornamental Plaster",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-23-ornamental-plaster.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 23 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "preserving-historic-ornamental-plaster-nps23",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Heating, Ventilating, and Cooling Historic Buildings: Problems and Recommended Approaches",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-24-heating-cooling.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 24 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "heating-ventilating-and-cooling-historic-buildings-probl-nps24",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "The Preservation of Historic Signs",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-25-signs.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 25 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "the-preservation-of-historic-signs-nps25",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "The Preservation and Repair of Historic Log Buildings",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-26-log-buildings.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 26 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "the-preservation-and-repair-of-historic-log-buildings-nps26",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "The Maintenance and Repair of Architectural Cast Iron",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-27-cast-iron.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 27 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "the-maintenance-and-repair-of-architectural-cast-iron-nps27",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Painting Historic Interiors",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-28-painting-interiors.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 28 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "painting-historic-interiors-nps28",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "The Repair, Replacement, and Maintenance of Slate Roofs",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-29-slate-roofs.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 29 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "the-repair-replacement-and-maintenance-of-slate-roofs-nps29",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "The Preservation and Repair of Historic Clay Tile Roofs",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-30-clay-tile-roofs.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 30 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "the-preservation-and-repair-of-historic-clay-tile-roofs-nps30",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Mothballing Historic Buildings",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-31-mothballing-buildings.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 31 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "mothballing-historic-buildings-nps31",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Making Historic Properties Accessible",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-32-accessibility.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 32 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "making-historic-properties-accessible-nps32",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "The Preservation and Repair of Stained and Leaded Glass",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-33-stained-leaded-glass.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 33 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "the-preservation-and-repair-of-stained-and-leaded-glass-nps33",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Applied Decoration for Historic Interiors: Preserving Historic Composition Ornament",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-34-composition-ornament.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 34 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "applied-decoration-for-historic-interiors-preserving-his-nps34",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Understanding Old Buildings: The Process of Architectural Investigation",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-35-architectural-investigation.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 35 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "understanding-old-buildings-the-process-of-architectural-nps35",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Protecting Cultural Landscapes: Planning, Treatment, and Management of Historic Landscapes",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-36-cultural-landscapes.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 36 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "protecting-cultural-landscapes-planning-treatment-and-ma-nps36",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Removing Graffiti from Historic Masonry",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-38-graffiti.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 38 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "removing-graffiti-from-historic-masonry-nps38",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Holding the Line: Controlling Unwanted Moisture in Historic Buildings",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-39-controlling-moisture.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 39 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "holding-the-line-controlling-unwanted-moisture-in-histor-nps39",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Preserving Historic Ceramic Tile Floors",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-40-ceramic-tile-floors.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 40 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "preserving-historic-ceramic-tile-floors-nps40",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "The Seismic Rehabilitation of Historic Buildings",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-41-seismic-rehabilitation.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 41 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "the-seismic-rehabilitation-of-historic-buildings-nps41",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "The Maintenance, Repair, and Replacement of Historic Cast Stone",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-42-cast-stone.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 42 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "the-maintenance-repair-and-replacement-of-historic-cast-nps42",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "The Preparation and Use of Historic Structure Reports",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-43-historic-structure-reports.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 43 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "the-preparation-and-use-of-historic-structure-reports-nps43",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "The Use of Awnings on Historic Buildings: Repair, Replacement and New Design",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-44-awnings.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 44 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "the-use-of-awnings-on-historic-buildings-repair-replacem-nps44",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Preserving Historic Wooden Porches",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-45-wood-porches.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 45 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "preserving-historic-wooden-porches-nps45",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "The Preservation and Reuse of Historic Gas Stations",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-46-gas-stations.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 46 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "the-preservation-and-reuse-of-historic-gas-stations-nps46",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Maintaining the Exterior of Small and Medium Size Historic Buildings",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-47-exteriors-small-medium-buildings.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 47 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "maintaining-the-exterior-of-small-and-medium-size-histor-nps47",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Preserving Grave Markers in Historic Cemeteries",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-48-grave-markers.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 48 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "preserving-grave-markers-in-historic-cemeteries-nps48",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Historic Decorative Metal Ceilings and Walls: Use, Repair, and Replacement",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-49-metal-ceilings-walls.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 49 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "historic-decorative-metal-ceilings-and-walls-use-repair-nps49",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Lightning Protection for Historic Structures",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-50-lightning-protection.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 50 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "lightning-protection-for-historic-structures-nps50",
+      "source": "nps-briefs"
+    },
+    {
+      "category": "renovation",
+      "type": "external",
+      "name": "Building Codes for Historic and Existing Buildings: Planning and Maximizing their Application",
+      "author": "US National Park Service",
+      "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-51-building-codes.pdf",
+      "kind": "Repair guide",
+      "styles": [],
+      "tags": ["guide", "historic homes", "repair", "pdf"],
+      "country": "United States",
+      "description": "Preservation Brief 51 from the US National Park Service. Opens the original PDF.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "US National Park Service",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "building-codes-for-historic-and-existing-buildings-plann-nps51",
+      "source": "nps-briefs"
+    }
+  ]
+}

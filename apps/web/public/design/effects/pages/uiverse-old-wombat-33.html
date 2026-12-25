@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Orbit ring button</title>
+<!--
+Orbit ring button by MuhammadHasann, from Uiverse
+https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/MuhammadHasann_old-wombat-33.html
+Demo pictures were replaced with public domain ones.
+
+MIT License
+
+Copyright (c) 2023 Uiverse.io
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+html { background: #212121; color: #111; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; overflow-x: hidden; }
+@media (min-width: 600px) { body { zoom: 2.20; min-height: 45.56vh; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+button {
+  position: relative;
+  padding: 18px 55px;
+  font-size: 15px;
+  font-weight: bold;
+  color: #fff;
+  background: linear-gradient(
+    87deg,
+    #6d67e4,
+    #7743db,
+    #4e31aa,
+    #6d67e4,
+    #6d67e4
+  );
+  background-size: 600% 600%;
+  border: 3px solid #7743db;
+  border-radius: 8px;
+  /* filter: drop-shadow(0 0 4px #9F73AB); */
+  box-shadow:
+    inset 0 0 10px 1px #7743db,
+    0 0 10px 5px #7743db;
+  cursor: pointer;
+  transition: all 0.5s;
+  animation: GradientAnimation 25s ease infinite;
+}
+
+button::after {
+  content: "";
+  position: absolute;
+  width: 202px;
+  height: 54px;
+  top: 0;
+  left: -17px;
+  border: 5px solid #453c67;
+  border-width: 0 2px 4px 0;
+  border-radius: 100%;
+  filter: drop-shadow(0px 0px 6px rgba(78, 49, 180, 1));
+  transform: rotate(-30deg);
+  animation: LinerAfter 15s ease infinite;
+}
+
+button::before {
+  content: "";
+  position: absolute;
+  width: 200px;
+  height: 50px;
+  top: 0;
+  left: -20px;
+  border: 5px solid #6d67e4;
+  border-width: 0 12px 8px 4px;
+  border-radius: 100%;
+  filter: drop-shadow(0px 0px 6px rgba(109, 103, 228, 1));
+  /* box-shadow: inset 0 0 10px 1px #4E31AA, 0 0 10px 5px #4E31AA; */
+  transform: rotate(-30deg);
+  transition: all 0.5s;
+  animation: LinerBefore 15s ease infinite;
+}
+
+@keyframes GradientAnimation {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes LinerAfter {
+  0% {
+    left: -27px;
+    height: 54px;
+  }
+
+  50% {
+    left: -7px;
+    height: 37px;
+  }
+
+  100% {
+    left: -27px;
+    height: 54px;
+  }
+}
+
+@keyframes LinerBefore {
+  0% {
+    left: -30px;
+    height: 50px;
+  }
+
+  50% {
+    left: -10px;
+    height: 33px;
+  }
+
+  100% {
+    left: -30px;
+    height: 50px;
+  }
+}
+</style>
+</head>
+<body>
+<button>Button</button>
+</body>
+</html>

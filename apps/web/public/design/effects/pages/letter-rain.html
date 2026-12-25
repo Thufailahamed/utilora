@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Letter rain</title>
+<!-- Letter rain by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+html {
+  background: #d3fa72;
+  color: #121212;
+}
+.track {
+  height: 320vh;
+}
+.pin {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 0 4vw;
+}
+h1 {
+  font-size: clamp(48px, 13vw, 210px);
+}
+</style>
+</head>
+<body>
+<section class="track">
+  <div class="pin"><h1>Fall into place</h1></div>
+</section>
+<script>
+const lerp = (a, b, t) => a + (b - a) * t;
+
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+
+// Part of a 0-1 progress, stretched back to 0-1.
+const span = (p, a, b) => clamp((p - a) / (b - a));
+
+const out = (t) => 1 - (1 - t) ** 4;
+
+const one = (s, root = document) => root.querySelector(s);
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Calls fn(seconds, delta) on every frame. Time stands still for people who
+// prefer reduced motion; input still works.
+const frame = (fn) => {
+  let last = performance.now();
+  let time = 0;
+  const step = (now) => {
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    if (!still) time += dt;
+    fn(time, dt);
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+};
+
+// Eased scroll progress (0-1) through a section taller than the screen.
+const scrub = (section, fn, soft = 0.12) => {
+  let p = 0;
+  frame(() => {
+    const box = section.getBoundingClientRect();
+    const goal = clamp(-box.top / (box.height - innerHeight));
+    const was = p;
+    p = still ? goal : lerp(p, goal, soft);
+    fn(p, p - was);
+  });
+};
+
+// Wraps every letter or word in a span. Screen readers get the whole text.
+const split = (el, by = "letters") => {
+  const text = el.textContent.trim().replace(/\s+/g, " ");
+  const parts = [];
+  el.textContent = "";
+  const spoken = document.createElement("span");
+  spoken.textContent = text;
+  spoken.style.cssText =
+    "position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)";
+  const shown = document.createElement("span");
+  shown.setAttribute("aria-hidden", "true");
+  el.append(spoken, shown);
+  text.split(" ").forEach((word, i) => {
+    if (i) shown.append(" ");
+    const w = document.createElement("span");
+    w.style.cssText = "display:inline-block;white-space:nowrap";
+    shown.append(w);
+    if (by === "words") {
+      w.textContent = word;
+      parts.push(w);
+    } else
+      for (const letter of word) {
+        const s = document.createElement("span");
+        s.style.display = "inline-block";
+        s.textContent = letter;
+        w.append(s);
+        parts.push(s);
+      }
+  });
+  return parts;
+};
+
+const letters = split(one("h1"));
+// The same "random" numbers on every visit.
+const seed = letters.map((_, i) => [
+  Math.sin(i * 91.7),
+  Math.sin(i * 37.3 + 2),
+  Math.sin(i * 12.9 + 4),
+]);
+scrub(one(".track"), (p) => {
+  letters.forEach((el, i) => {
+    const [a, b, c] = seed[i];
+    const k = 1 - out(span(p, 0.12 * (b + 1), 0.6 + 0.12 * (b + 1)));
+    el.style.transform = `translate(${a * 40 * k}vw, ${(-70 - 60 * (c + 1)) * k}vh) rotate(${a * 260 * k}deg)`;
+  });
+});
+</script>
+</body>
+</html>

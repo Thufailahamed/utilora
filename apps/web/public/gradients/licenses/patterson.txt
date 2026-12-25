@@ -1,0 +1,26 @@
+Shaded Relief palettes by Tom Patterson
+Licence: Public domain
+Published in the cpt-city archive with the author's permission.
+https://gitlab.com/jjg/cpt-city/-/tree/320373d09bb302446faf424889fa35c3a6f9bbdb/src/0/tp
+The colours are unchanged. Utilora converted the files to CSS.
+
+Licence record in the archive:
+
+copying:
+  author:
+    - name: Tom Patterson
+  licence:
+    informal: Public domain
+    year:
+      - 2011
+    text:
+      href: https://www.shadedrelief.com
+  src:
+    format: PNG image
+    link:
+      - href: https://en.wikipedia.org/wiki/File:USPhysical-Web5.jpg
+        content: Wikipedia page
+      - href: https://www.shadedrelief.com/physical/pages/download.html
+        content: Various maps using the scheme
+
+Schemes for topographic maps by Tom Patterson

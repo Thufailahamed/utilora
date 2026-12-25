@@ -1,0 +1,26 @@
+Diverging colour maps by Kenneth Moreland
+Licence: Public domain
+Published in the cpt-city archive with the author's permission.
+https://gitlab.com/jjg/cpt-city/-/tree/320373d09bb302446faf424889fa35c3a6f9bbdb/src/0/km
+The colours are unchanged. Utilora converted the files to CSS.
+
+Licence record in the archive:
+
+copying:
+  author:
+    - name: Kenneth Moreland
+  licence:
+    informal: Public domain
+    year:
+      - 2012
+  src:
+    format: Output from VTK
+    link:
+      - href: https://www.kennethmoreland.com/color-maps/
+        content: Description of the algorithm
+    remark:
+      - Contributed to the public domain by the author, April 2012.
+
+Diverging Color Maps for Scientific Visualization, Kenneth
+Moreland. ISVC '09: Proceedings of the 5th International
+Symposium on Advances in Visual Computing: Part II pp, 92-103

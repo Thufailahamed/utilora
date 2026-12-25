@@ -1,0 +1,13 @@
+{
+  "name": "@utilora/tool-runtime",
+  "private": true,
+  "type": "module",
+  "exports": "./index.ts",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@utilora/tool-registry": "workspace:*",
+    "zod": "catalog:"
+  }
+}

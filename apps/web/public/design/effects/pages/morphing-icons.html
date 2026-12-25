@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Morphing icons</title>
+<!-- Morphing icons by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+html {
+  background: #ec4799;
+  color: #121212;
+}
+main {
+  height: 100vh;
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  place-content: center;
+  gap: 1em;
+  font-size: max(min(2vw, 3vh, 24px), min(3.6vw, 1.9vh), 10px);
+}
+button {
+  position: relative;
+  width: 11em;
+  height: 11em;
+  border: 0;
+  border-radius: 2.6em;
+  background: #fff;
+  transition:
+    border-radius 0.5s,
+    background 0.4s;
+}
+button[aria-pressed="true"] {
+  border-radius: 50%;
+  background: #d3fa72;
+}
+button:focus-visible {
+  outline: 4px solid #121212;
+  outline-offset: 3px;
+}
+i {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: var(--w);
+  height: var(--h);
+  margin: calc(var(--h) / -2) 0 0 calc(var(--w) / -2);
+  border-radius: 0.3em;
+  background: #121212;
+  rotate: var(--r, 0deg);
+  transition: all 0.55s cubic-bezier(0.3, 1.45, 0.5, 1);
+}
+.menu i {
+  --x: 50%;
+  --w: 4.4em;
+  --h: 0.55em;
+}
+.menu i:nth-child(1) {
+  --y: 37%;
+}
+.menu i:nth-child(2) {
+  --y: 50%;
+}
+.menu i:nth-child(3) {
+  --y: 63%;
+}
+.menu[aria-pressed="true"] i {
+  --y: 50%;
+  --r: 45deg;
+}
+.menu[aria-pressed="true"] i:nth-child(2) {
+  --w: 0em;
+}
+.menu[aria-pressed="true"] i:nth-child(3) {
+  --r: -45deg;
+}
+.play i {
+  --y: 50%;
+  --w: 2.2em;
+  --h: 4.4em;
+  border-radius: 0;
+}
+.play i:nth-child(1) {
+  --x: calc(50% - 0.75em);
+  clip-path: polygon(0 0, 100% 25%, 100% 75%, 0 100%);
+}
+.play i:nth-child(2) {
+  --x: calc(50% + 1.4em);
+  clip-path: polygon(0 25%, 100% 50%, 100% 50%, 0 75%);
+}
+.play[aria-pressed="true"] i {
+  clip-path: polygon(0 0, 65% 0, 65% 100%, 0 100%);
+}
+.play[aria-pressed="true"] i:nth-child(1) {
+  --x: calc(50% - 0.8em);
+}
+.play[aria-pressed="true"] i:nth-child(2) {
+  --x: calc(50% + 1.6em);
+}
+.add i {
+  --x: 50%;
+  --y: 50%;
+  --w: 4.4em;
+  --h: 0.55em;
+}
+.add i:nth-child(2) {
+  --r: 90deg;
+}
+.add[aria-pressed="true"] i:nth-child(1) {
+  --x: 57%;
+  --y: 49%;
+  --w: 4.6em;
+  --r: -48deg;
+}
+.add[aria-pressed="true"] i:nth-child(2) {
+  --x: 37%;
+  --y: 57%;
+  --w: 2.4em;
+  --r: 45deg;
+}
+.list i {
+  --w: 4.6em;
+  --h: 0.55em;
+  --x: 50%;
+}
+.list i:nth-child(1) {
+  --y: 32%;
+}
+.list i:nth-child(2) {
+  --y: 44%;
+}
+.list i:nth-child(3) {
+  --y: 56%;
+}
+.list i:nth-child(4) {
+  --y: 68%;
+}
+.list[aria-pressed="true"] i {
+  --w: 2em;
+  --h: 2em;
+}
+.list[aria-pressed="true"] i:nth-child(odd) {
+  --x: 38%;
+}
+.list[aria-pressed="true"] i:nth-child(even) {
+  --x: 62%;
+}
+.list[aria-pressed="true"] i:nth-child(-n + 2) {
+  --y: 38%;
+}
+.list[aria-pressed="true"] i:nth-child(n + 3) {
+  --y: 62%;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01s !important;
+    animation: none !important;
+  }
+}
+</style>
+</head>
+<body>
+<main>
+  <button class="menu" data-tap aria-pressed="false" aria-label="Menu">
+    <i></i><i></i><i></i>
+  </button>
+  <button class="play" data-tap aria-pressed="false" aria-label="Play">
+    <i></i><i></i>
+  </button>
+  <button class="add" data-tap aria-pressed="false" aria-label="Add">
+    <i></i><i></i>
+  </button>
+  <button class="list" data-tap aria-pressed="false" aria-label="Grid view">
+    <i></i><i></i><i></i><i></i>
+  </button>
+</main>
+<script>
+const all = (s, root = document) => [...root.querySelectorAll(s)];
+
+// The shapes live in the style. The script only flips the state.
+all("button").forEach((el) =>
+  el.addEventListener("click", () =>
+    el.setAttribute("aria-pressed", el.getAttribute("aria-pressed") !== "true"),
+  ),
+);
+document.body.dataset.pace = 0.8;
+</script>
+</body>
+</html>

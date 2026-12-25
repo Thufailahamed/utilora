@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Pick one</title>
+<!-- Pick one by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+html {
+  background: #efeee9;
+  color: #121212;
+}
+main {
+  height: 100vh;
+  display: grid;
+  grid-template: repeat(2, 1fr) / repeat(4, 1fr);
+  gap: 2vw;
+  padding: 5vw;
+}
+button {
+  position: relative;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  background: none;
+  transition:
+    opacity 0.5s,
+    transform 0.8s cubic-bezier(0.2, 0.9, 0.2, 1);
+}
+button:focus-visible {
+  outline: 3px solid #121212;
+  outline-offset: 4px;
+}
+main.open button {
+  opacity: 0;
+  transform: scale(0.88);
+}
+#big {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  transform-origin: 0 0;
+  visibility: hidden;
+  cursor: zoom-out;
+  border-radius: 0;
+}
+</style>
+</head>
+<body>
+<main>
+  <button data-tap aria-label="Open picture 1">
+    <img src="/design/effects/img/aurora.webp" alt="" /></button
+  ><button aria-label="Open picture 2">
+    <img src="/design/effects/img/savanna.webp" alt="" /></button
+  ><button data-tap aria-label="Open picture 3">
+    <img src="/design/effects/img/surf.webp" alt="" /></button
+  ><button aria-label="Open picture 4">
+    <img src="/design/effects/img/bus.webp" alt="" /></button
+  ><button aria-label="Open picture 5">
+    <img src="/design/effects/img/petals.webp" alt="" /></button
+  ><button data-tap aria-label="Open picture 6">
+    <img src="/design/effects/img/train.webp" alt="" /></button
+  ><button aria-label="Open picture 7">
+    <img src="/design/effects/img/fog.webp" alt="" /></button
+  ><button data-tap aria-label="Open picture 8">
+    <img src="/design/effects/img/dusk.webp" alt="" />
+  </button>
+</main>
+<button id="big" aria-label="Close picture"><img src="" alt="" /></button>
+<script>
+const one = (s, root = document) => root.querySelector(s);
+
+const all = (s, root = document) => [...root.querySelectorAll(s)];
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+const main = one("main");
+const big = one("#big");
+let from = null;
+const clip = (el) => {
+  const b = el.getBoundingClientRect();
+  return `inset(${b.top}px ${innerWidth - b.right}px ${innerHeight - b.bottom}px ${b.left}px round 8px)`;
+};
+const move = (a, b, zoomA, zoomB) => {
+  const how = {
+    duration: still ? 0 : 900,
+    easing: "cubic-bezier(.7,0,.12,1)",
+    fill: "both",
+  };
+  big.firstChild.animate({ transform: [zoomA, zoomB] }, how);
+  return big.animate({ clipPath: [a, b] }, how).finished;
+};
+const zoom = (el) => {
+  const b = el.getBoundingClientRect();
+  const s = Math.max(b.width / innerWidth, b.height / innerHeight);
+  return `translate(${b.left + b.width / 2 - innerWidth / 2}px, ${b.top + b.height / 2 - innerHeight / 2}px) scale(${s})`;
+};
+const close = async () => {
+  if (!from) return;
+  const el = from;
+  from = null;
+  main.classList.remove("open");
+  await new Promise((r) => setTimeout(r, 30));
+  // Measure the resting place, not the shrunken one.
+  el.style.cssText = "transition:none;transform:none";
+  await move("inset(0 0 0 0 round 0px)", clip(el), "none", zoom(el));
+  el.style.cssText = "";
+  big.style.visibility = "hidden";
+  el.focus({ preventScroll: true });
+};
+all("main button").forEach((el) =>
+  el.addEventListener("click", async () => {
+    if (from) return close();
+    from = el;
+    const a = clip(el);
+    const z = zoom(el);
+    big.firstChild.src = one("img", el).src;
+    await big.firstChild.decode();
+    big.style.visibility = "visible";
+    main.classList.add("open");
+    move(a, "inset(0 0 0 0 round 0px)", z, "none");
+  }),
+);
+big.addEventListener("click", close);
+addEventListener("keydown", (e) => e.key === "Escape" && close());
+</script>
+</body>
+</html>

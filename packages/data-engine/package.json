@@ -1,0 +1,12 @@
+{
+  "name": "@utilora/data-engine",
+  "private": true,
+  "type": "module",
+  "exports": "./index.ts",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@utilora/text-engine": "workspace:*"
+  }
+}

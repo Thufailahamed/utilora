@@ -1,0 +1,196 @@
+{
+  "reviewDate": "2026-12-24",
+  "approved": [
+    {
+      "id": "wavde-games",
+      "repo": "https://github.com/wavde/games",
+      "commit": "4a54432035e70a665697c3965b57fcaf8e7e0dca",
+      "developer": "Tejas Wavde",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "assets": "Code-drawn graphics. Fira Mono font under SIL OFL 1.1 (fonts/OFL.txt).",
+      "attribution": "Copyright (c) 2026 Tejas Wavde",
+      "modifications": "Utilora theme and SDK injected. Service worker registration, outbound back link and online (WebRTC/STUN) mode removed. Some game titles renamed to avoid trademarks.",
+      "sourceRequired": false
+    },
+    {
+      "id": "2048",
+      "repo": "https://github.com/gabrielecirulli/2048",
+      "commit": "478b6ec346e3787f589e4af751378d06ded4cbbc",
+      "developer": "Gabriele Cirulli",
+      "license": "MIT",
+      "licenseFile": "LICENSE.txt",
+      "assets": "Code-drawn graphics. Clear Sans font under Apache-2.0.",
+      "attribution": "Copyright (c) 2014 Gabriele Cirulli",
+      "modifications": "Utilora SDK injected; promotional links hidden.",
+      "sourceRequired": false
+    },
+    {
+      "id": "hextris",
+      "repo": "https://github.com/Hextris/hextris",
+      "commit": "3f4847dc8fd7dab3d1c87e6324b9159d92fbd396",
+      "developer": "Logan Engstrom, Garrett Finucane, Noah Moroze, Michael Yang",
+      "license": "GPL-3.0",
+      "licenseFile": "LICENSE.md",
+      "assets": "Repository graphics, distributed under the repository licence. Vendored libraries keep their headers.",
+      "attribution": "Hextris by the Hextris team, GPL-3.0",
+      "modifications": "Advertising script, remote font, social buttons and app-store badges removed; Utilora SDK injected.",
+      "sourceRequired": true
+    },
+    {
+      "id": "hexgl",
+      "repo": "https://github.com/BKcore/HexGL",
+      "commit": "6addc95a2fce3bf05f4d751823cc054c61a16d68",
+      "developer": "Thibaut Despoulain (BKcore)",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "assets": "README licenses code and resources under MIT unless a file states otherwise.",
+      "attribution": "Copyright (c) 2015 Thibaut Despoulain",
+      "modifications": "Packaged archives omitted; remote icons and preview tags removed; Utilora SDK injected.",
+      "sourceRequired": false
+    },
+    {
+      "id": "polygons",
+      "repo": "https://github.com/ncase/polygons",
+      "commit": "3ec3fd74a52ce24f74790a47f117d1a3abefbbb7",
+      "developer": "Vi Hart and Nicky Case",
+      "license": "CC0-1.0",
+      "licenseFile": "LICENSE.txt",
+      "assets": "Dedicated to the public domain with the repository.",
+      "attribution": "Parable of the Polygons by Vi Hart and Nicky Case",
+      "modifications": "Utilora SDK injected.",
+      "sourceRequired": false
+    },
+    {
+      "id": "pixel-arcade",
+      "repo": "https://github.com/HossamBalaha/Pixel-Arcade",
+      "commit": "13aa3a0bcaadf2babe2d853faea4fd8829c68a38",
+      "developer": "Hossam Magdy Balaha",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "assets": "Code-drawn graphics, emoji and synthesised sound. Word and clue lists are inline in each game file.",
+      "attribution": "Copyright (c) 2026 Hossam Magdy Balaha",
+      "modifications": "Selected game modules hosted on a Utilora page with a Utilora theme; some titles renamed. The hub, remote APIs, word corpus and excluded games are not shipped.",
+      "sourceRequired": false
+    },
+    {
+      "id": "web-games",
+      "repo": "https://github.com/mashukui/web-games",
+      "commit": "b718ed3c2b92aea243023a7cd07668481584027f",
+      "developer": "mashukui",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "assets": "Code-drawn graphics, emoji and synthesised sound.",
+      "attribution": "Copyright (c) 2026 mashukui",
+      "modifications": "Selected games only; external promotional links, cross-navigation and analytics loader disabled; some titles renamed.",
+      "sourceRequired": false
+    },
+    {
+      "id": "radius-raid",
+      "repo": "https://github.com/jackrugile/radius-raid-js13k",
+      "commit": "361ab5166570cfc8a29a4fc15c9afba566117b66",
+      "developer": "Jack Rugile",
+      "license": "MIT",
+      "licenseFile": "LICENSE.md",
+      "assets": "Code-drawn graphics and synthesised sound.",
+      "attribution": "Copyright (c) 2013 Jack Rugile",
+      "modifications": "Hosted unchanged apart from the Utilora SDK and removal of remote fonts.",
+      "sourceRequired": false
+    },
+    {
+      "id": "spacepi",
+      "repo": "https://github.com/jackrugile/spacepi-js13k",
+      "commit": "f207e01a340d932acb04fe8b33ebc53b294f7b37",
+      "developer": "Jack Rugile",
+      "license": "MIT",
+      "licenseFile": "LICENSE.md",
+      "assets": "Code-drawn graphics and synthesised sound.",
+      "attribution": "Copyright (c) 2013 Jack Rugile",
+      "modifications": "Hosted unchanged apart from the Utilora SDK and removal of remote fonts.",
+      "sourceRequired": false
+    },
+    {
+      "id": "elematter",
+      "repo": "https://github.com/jackrugile/elematter-js13k",
+      "commit": "b7c4c0a9e06446a9afacbd605ea1efb0ae3433ae",
+      "developer": "Jack Rugile",
+      "license": "MIT",
+      "licenseFile": "LICENSE.md",
+      "assets": "Code-drawn graphics and synthesised sound.",
+      "attribution": "Copyright (c) 2014 Jack Rugile",
+      "modifications": "Hosted unchanged apart from the Utilora SDK and removal of remote fonts.",
+      "sourceRequired": false
+    },
+    {
+      "id": "canvas-td",
+      "repo": "https://github.com/tddyco/canvas-td",
+      "commit": "3309b741e7bf86cacb7fd3c1938ac20442c3bbbc",
+      "developer": "Teddy Cross",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "assets": "Small map and turret images in the repository, covered by its licence.",
+      "attribution": "Copyright (c) 2017 Teddy Cross",
+      "modifications": "Hosted unchanged apart from the Utilora SDK and removal of remote fonts.",
+      "sourceRequired": false
+    },
+    {
+      "id": "space-huggers",
+      "repo": "https://github.com/KilledByAPixel/SpaceHuggers",
+      "commit": "c31a5aaa116842bed4b7385921eaef54dea9681d",
+      "developer": "Frank Force",
+      "license": "GPL-3.0",
+      "licenseFile": "LICENSE",
+      "assets": "Tile sheet and synthesised sound by the author, covered by the repository licence.",
+      "attribution": "Copyright 2021 Frank Force",
+      "modifications": "Utilora SDK added; unminified source shipped.",
+      "sourceRequired": true
+    }
+  ],
+  "rejected": [
+    {
+      "repo": "https://github.com/jakesgordon/javascript-racer",
+      "status": "rejected",
+      "reason": "README states sprites are borrowed from a commercial game and may not be reused."
+    },
+    {
+      "repo": "https://github.com/ncase/trust",
+      "status": "quarantined",
+      "reason": "Includes a CC Sampling+ sound, which restricts use in advertising."
+    },
+    {
+      "repo": "https://github.com/ncase/crowds",
+      "status": "quarantined",
+      "reason": "Includes CC BY-NC sound effects."
+    },
+    {
+      "repo": "https://github.com/doublespeakgames/adarkroom",
+      "status": "quarantined",
+      "reason": "MPL-2.0 code; audio provenance not yet verified."
+    },
+    {
+      "repo": "https://github.com/jakesgordon/javascript-tetris",
+      "status": "quarantined",
+      "reason": "Falling-block trade dress risk; audio credits incomplete."
+    },
+    {
+      "repo": "https://github.com/dionyziz/canvas-tetris",
+      "status": "quarantined",
+      "reason": "Falling-block trade dress risk; sound provenance unstated."
+    },
+    {
+      "repo": "https://github.com/jakesgordon/javascript-pong",
+      "status": "quarantined",
+      "reason": "Trademarked name, unstated sound provenance, no touch support."
+    },
+    {
+      "repo": "https://github.com/rjanjic/js-solitaire",
+      "status": "rejected",
+      "reason": "Duplicate of the Klondike solitaire already published."
+    },
+    {
+      "repo": "https://github.com/ondras/custom-tetris",
+      "status": "rejected",
+      "reason": "Depends on an external Firebase service."
+    }
+  ]
+}

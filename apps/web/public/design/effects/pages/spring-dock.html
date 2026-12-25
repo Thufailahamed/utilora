@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Spring dock</title>
+<!-- Spring dock by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+html {
+  background: #425bff;
+}
+main {
+  height: 100vh;
+  display: grid;
+  place-items: center;
+  font-size: max(min(2vw, 3vh, 24px), min(3.6vw, 1.9vh), 10px);
+}
+nav {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.6em;
+  height: 5em;
+  padding: 0.7em;
+  border-radius: 1.6em;
+  background: #ffffff2e;
+}
+button {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: var(--size, 3.6em);
+  height: var(--size, 3.6em);
+  padding: 0;
+  border: 0;
+  border-radius: 28%;
+  background: var(--c);
+  color: var(--ink, #fff);
+}
+svg {
+  width: 48%;
+  height: 48%;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+small {
+  position: absolute;
+  bottom: calc(100% + 0.7em);
+  padding: 0.45em 0.8em;
+  border-radius: 0.7em;
+  background: #121212;
+  color: #fff;
+  font-size: 0.85em;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateY(0.5em) scale(0.9);
+  transition:
+    opacity 0.15s,
+    transform 0.25s;
+  pointer-events: none;
+}
+button.on small {
+  opacity: 1;
+  transform: none;
+}
+button:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+@media (min-width: 800px) {
+  nav {
+    font-size: 1.45em;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01s !important;
+    animation: none !important;
+  }
+}
+</style>
+</head>
+<body>
+<main>
+  <nav aria-label="Dock">
+    <button style="--c: #121212">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M4 11l8-7 8 7v9H4z" />
+        <path d="M10 20v-6h4v6" /></svg
+      ><small>Home</small>
+    </button>
+    <button style="--c: #ff6937">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M3 6h18v12H3z" />
+        <path d="M3 7l9 7 9-7" /></svg
+      ><small>Mail</small>
+    </button>
+    <button style="--c: #0eac81">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M4 6h16v14H4z" />
+        <path d="M4 10h16" />
+        <path d="M8 3v4" />
+        <path d="M16 3v4" /></svg
+      ><small>Calendar</small>
+    </button>
+    <button style="--c: #ec4799">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M3 8h4l2-3h6l2 3h4v11H3z" />
+        <path d="M12 10a3 3 0 1 0 0 6 3 3 0 0 0 0-6" /></svg
+      ><small>Camera</small>
+    </button>
+    <button style="--c: #8656f5">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M9 17V5l10-2v12" />
+        <path d="M9 17a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+        <path d="M19 15a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" /></svg
+      ><small>Music</small>
+    </button>
+    <button style="--c: #d3fa72; --ink: #121212">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13" />
+        <path d="M15.5 15.5L20 20" /></svg
+      ><small>Search</small>
+    </button>
+  </nav>
+</main>
+<script>
+const one = (s, root = document) => root.querySelector(s);
+
+const all = (s, root = document) => [...root.querySelectorAll(s)];
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Calls fn(seconds, delta) on every frame. Time stands still for people who
+// prefer reduced motion; input still works.
+const frame = (fn) => {
+  let last = performance.now();
+  let time = 0;
+  const step = (now) => {
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    if (!still) time += dt;
+    fn(time, dt);
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+};
+
+// Adds the class "on" while the pointer or keyboard focus is on an element.
+const hover = (el, fn = () => {}) => {
+  const set = (on) => () => {
+    el.classList.toggle("on", on);
+    fn(on);
+  };
+  el.addEventListener("pointerenter", set(true));
+  el.addEventListener("pointerleave", set(false));
+  el.addEventListener("focus", set(true));
+  el.addEventListener("blur", set(false));
+};
+
+const REST = 3.6; // icon size in em
+const GROW = 2.8; // extra size right under the pointer
+const nav = one("nav");
+const icons = all("button").map((el) => ({ el, size: REST, speed: 0 }));
+icons.forEach(({ el }) => hover(el));
+let at = null;
+addEventListener(
+  "pointermove",
+  (e) => (at = e.pointerType === "touch" ? null : e),
+);
+document.documentElement.addEventListener("pointerleave", () => (at = null));
+frame(() => {
+  const box = nav.getBoundingClientRect();
+  const em = parseFloat(getComputedStyle(nav).fontSize);
+  const near =
+    at && at.clientY > box.top - em * 4 && at.clientY < box.bottom + em * 2;
+  icons.forEach((icon, i) => {
+    // Distances use the resting places, so growing icons do not chase the pointer.
+    const x =
+      box.left +
+      box.width / 2 +
+      (i - (icons.length - 1) / 2) * (REST + 0.6) * em;
+    const far = near ? Math.abs(at.clientX - x) / (em * 8) : 1;
+    const goal =
+      REST + GROW * (far < 1 ? Math.cos((far * Math.PI) / 2) ** 2 : 0);
+    icon.speed = still
+      ? goal - icon.size
+      : (icon.speed + (goal - icon.size) * 0.16) * 0.7;
+    icon.size += icon.speed;
+    icon.el.style.setProperty("--size", `${icon.size}em`);
+  });
+});
+</script>
+</body>
+</html>

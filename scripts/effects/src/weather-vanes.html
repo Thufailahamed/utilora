@@ -1,0 +1,55 @@
+<!--
+name: Weather vanes
+summary: Rows of short lines all turn to face the pointer, like vanes in a changing wind.
+triggers: pointer
+subject: background
+tech: Canvas
+tags: field, lines, rotate, grid
+auto: pointer
+-->
+<style>
+  html {
+    background: #efeee9;
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: 100vh;
+  }
+</style>
+<canvas></canvas>
+<script>
+  const c = canvas2d(one("canvas"));
+  const m = pointer(0.1);
+  const gap = 34;
+  const angles = [];
+  frame(() => {
+    c.clearRect(0, 0, c.w, c.h);
+    c.lineCap = "round";
+    let i = 0;
+    for (let y = gap / 2; y < c.h; y += gap)
+      for (let x = gap / 2; x < c.w; x += gap, i++) {
+        const dx = m.x - x;
+        const dy = m.y - y;
+        const goal = Math.atan2(dy, dx);
+        const near = clamp(1 - Math.hypot(dx, dy) / (c.w * 0.45));
+        const was = angles[i] ?? 0;
+        // Turn the short way round, slower with distance.
+        const turn = Math.atan2(Math.sin(goal - was), Math.cos(goal - was));
+        angles[i] = was + turn * (0.05 + near * 0.2);
+        const long = 7 + near * 9;
+        c.lineWidth = 2 + near * 4;
+        c.strokeStyle = `rgba(18,18,18,${0.25 + near * 0.75})`;
+        c.beginPath();
+        c.moveTo(
+          x - Math.cos(angles[i]) * long,
+          y - Math.sin(angles[i]) * long,
+        );
+        c.lineTo(
+          x + Math.cos(angles[i]) * long,
+          y + Math.sin(angles[i]) * long,
+        );
+        c.stroke();
+      }
+  });
+</script>

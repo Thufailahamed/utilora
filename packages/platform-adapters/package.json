@@ -1,0 +1,13 @@
+{
+  "name": "@utilora/platform-adapters",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./index.ts",
+    "./browser": "./browser.ts",
+    "./node": "./node.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  }
+}

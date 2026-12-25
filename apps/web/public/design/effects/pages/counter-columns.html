@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Counter columns</title>
+<!-- Counter columns by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+.track {
+  height: 380vh;
+}
+.pin {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.6vw;
+  padding: 0 1.6vw;
+}
+.col {
+  display: grid;
+  gap: 1.6vw;
+  align-content: start;
+  will-change: transform;
+}
+.col img {
+  height: auto;
+  aspect-ratio: 4/5;
+  border-radius: 6px;
+}
+</style>
+</head>
+<body>
+<section class="track">
+  <div class="pin">
+    <div class="col">
+      <img src="/design/effects/img/aurora.webp" alt="" />
+      <img src="/design/effects/img/savanna.webp" alt="" />
+      <img src="/design/effects/img/surf.webp" alt="" />
+      <img src="/design/effects/img/bus.webp" alt="" />
+      <img src="/design/effects/img/petals.webp" alt="" />
+    </div>
+    <div class="col">
+      <img src="/design/effects/img/train.webp" alt="" />
+      <img src="/design/effects/img/fog.webp" alt="" />
+      <img src="/design/effects/img/branch.webp" alt="" />
+      <img src="/design/effects/img/balloon.webp" alt="" />
+      <img src="/design/effects/img/bubble.webp" alt="" />
+    </div>
+    <div class="col">
+      <img src="/design/effects/img/dusk.webp" alt="" />
+      <img src="/design/effects/img/bridge.webp" alt="" />
+      <img src="/design/effects/img/bellflower.webp" alt="" />
+      <img src="/design/effects/img/range.webp" alt="" />
+      <img src="/design/effects/img/wilderness.webp" alt="" />
+    </div>
+  </div>
+</section>
+<script>
+const lerp = (a, b, t) => a + (b - a) * t;
+
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+
+const one = (s, root = document) => root.querySelector(s);
+
+const all = (s, root = document) => [...root.querySelectorAll(s)];
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Calls fn(seconds, delta) on every frame. Time stands still for people who
+// prefer reduced motion; input still works.
+const frame = (fn) => {
+  let last = performance.now();
+  let time = 0;
+  const step = (now) => {
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    if (!still) time += dt;
+    fn(time, dt);
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+};
+
+// Eased scroll progress (0-1) through a section taller than the screen.
+const scrub = (section, fn, soft = 0.12) => {
+  let p = 0;
+  frame(() => {
+    const box = section.getBoundingClientRect();
+    const goal = clamp(-box.top / (box.height - innerHeight));
+    const was = p;
+    p = still ? goal : lerp(p, goal, soft);
+    fn(p, p - was);
+  });
+};
+
+const columns = all(".col");
+scrub(one(".track"), (p, speed) => {
+  columns.forEach((col, i) => {
+    const room = col.offsetHeight - innerHeight;
+    const k = i === 1 ? 1 - p : p;
+    col.style.transform = `translateY(${-k * room}px) skewY(${clamp(speed * (i === 1 ? -500 : 500), -5, 5)}deg)`;
+  });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!--
+name: Second look
+summary: The pointer is a torch. Inside its soft circle a different picture shows through.
+triggers: pointer
+subject: images
+tags: spotlight, mask, reveal, cursor
+auto: pointer
+-->
+<style>
+  main {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+  }
+  main img {
+    position: absolute;
+    inset: 0;
+  }
+  main img:first-child {
+    filter: grayscale(1) brightness(0.42);
+  }
+  main img:last-of-type {
+    mask: radial-gradient(
+      circle var(--r, 160px) at var(--x, 50%) var(--y, 50%),
+      #000 62%,
+      transparent
+    );
+  }
+  h1 {
+    position: absolute;
+    left: 5vw;
+    bottom: 5vw;
+    font-size: clamp(40px, 8vw, 130px);
+  }
+</style>
+<main>
+  {{img:3}}{{img:0}}
+  <h1>After dark</h1>
+</main>
+<script>
+  const top_ = all("main img")[1];
+  const m = pointer(0.1);
+  frame(() => {
+    const speed = Math.hypot(m.vx, m.vy);
+    top_.style.setProperty("--x", `${m.x}px`);
+    top_.style.setProperty("--y", `${m.y}px`);
+    top_.style.setProperty("--r", `${innerWidth * 0.2 + speed * 5}px`);
+  });
+</script>

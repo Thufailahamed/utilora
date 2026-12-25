@@ -1,0 +1,54 @@
+<!--
+name: Swelling type
+summary: Letters near the pointer grow tall and heavy, the rest stay quiet.
+triggers: pointer
+subject: text
+tags: proximity, letters, scale, heading
+auto: pointer
+-->
+<style>
+  html {
+    background: #efeee9;
+    color: #121212;
+  }
+  main {
+    height: 100vh;
+    display: grid;
+    place-items: center;
+  }
+  h1 {
+    font-size: clamp(40px, 10.5vw, 180px);
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  h1 span span span {
+    transform-origin: 50% 82%;
+    will-change: transform;
+  }
+</style>
+<main><h1>Come closer</h1></main>
+<script>
+  const letters = split(one("h1")).map((el) => ({ el, k: 0 }));
+  const m = pointer(0.16);
+  const measure = () =>
+    letters.forEach((l) => {
+      const b = l.el.getBoundingClientRect();
+      l.x = b.left + b.width / 2;
+      l.y = b.top + b.height / 2;
+    });
+  measure();
+  addEventListener("resize", measure);
+  frame(() => {
+    for (const l of letters) {
+      const near = clamp(
+        1 -
+          Math.hypot(
+            (l.x - m.x) / (innerWidth * 0.2),
+            (l.y - m.y) / (innerHeight * 0.75),
+          ),
+      );
+      l.k = lerp(l.k, smooth(near), 0.2);
+      l.el.style.transform = `scale(${1 + l.k * 0.16}, ${1 + l.k * 1.5})`;
+    }
+  });
+</script>

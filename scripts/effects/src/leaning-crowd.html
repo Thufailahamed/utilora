@@ -1,0 +1,51 @@
+<!--
+name: Leaning crowd
+summary: Every letter of a poster turns its face towards you, wherever you move.
+triggers: pointer
+subject: text
+tags: 3d, letters, poster, rotate
+auto: pointer
+-->
+<style>
+  html {
+    background: #121212;
+    color: #d3fa72;
+  }
+  main {
+    height: 100vh;
+    display: grid;
+    grid-template: repeat(4, 1fr) / repeat(7, 1fr);
+    padding: 3vw;
+    overflow: hidden;
+  }
+  main span {
+    display: grid;
+    place-items: center;
+    font-size: min(13vw, 24vh);
+    font-weight: 700;
+    line-height: 1;
+    will-change: transform;
+  }
+</style>
+<main aria-label="Look this way and stay a little bit"></main>
+<script>
+  const text = "LOOKTHISWAYANDSTAYALITTLEBIT";
+  const letters = [...text].map((t) => {
+    const el = document.createElement("span");
+    el.setAttribute("aria-hidden", "true");
+    el.textContent = t;
+    one("main").append(el);
+    return el;
+  });
+  const m = pointer(0.09);
+  frame(() => {
+    letters.forEach((el, i) => {
+      const x = ((i % 7) + 0.5) / 7;
+      const y = (Math.floor(i / 7) + 0.5) / 4;
+      const dx = m.x / innerWidth - x;
+      const dy = m.y / innerHeight - y;
+      el.style.transform = `perspective(500px) rotateY(${clamp(dx * 105, -68, 68)}deg) rotateX(${clamp(-dy * 95, -62, 62)}deg)`;
+      el.style.opacity = 1 - clamp(Math.hypot(dx, dy) * 0.9, 0, 0.72);
+    });
+  });
+</script>

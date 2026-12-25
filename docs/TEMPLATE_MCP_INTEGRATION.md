@@ -1,0 +1,7 @@
+# Template discovery interfaces (Phase 15.1)
+
+Local and authenticated remote MCP expose `search_templates` with a query of up to 200 characters and `get_template_schema` with a public ID. Both operate on the canonical published registry (90 templates, all licensed imports) and only expose sample/provenance metadata, never private drafts. Remote authorization remains in place.
+
+The API exposes GET `/api/v1/templates`, POST `/api/v1/templates/search` with a JSON query string field, and GET `/api/v1/templates/<id>` for a sample project and its field bindings. Search now matches title, ID, category, subcategory, style, author, license, tags and description; summaries include optional provenance fields (author, license, source, subcategory, quality score, editability features and conversion limitations). Unknown IDs return 404. These are bounded discovery endpoints; do not put document contents or secrets in queries.
+
+The TypeScript client provides `searchTemplates(query)` and `getTemplateSchema(id)`. The CLI reads local definitions with `utilora templates search invoice` or `utilora templates schema ledger-invoice`. No service reads local drafts, and no new remote document execution/file handling or quota bypass was added. Admin template acquisition and lifecycle operations are separate operator-only routes under `/api/v1/admin/templates/*` (bearer `ADMIN_ACCESS_TOKEN`, audited in D1).

@@ -1,0 +1,1052 @@
+{
+ "built": "2026-12-25",
+ "scoreVersion": "1.0",
+ "read": {
+  "cpus": 789,
+  "gpus": 4016,
+  "motherboards": 3701,
+  "ram": 4840,
+  "storage": 3495,
+  "power-supplies": 3297,
+  "cases": 3772,
+  "cpu-coolers": 2400,
+  "case-fans": 3442,
+  "monitors": 5502,
+  "headphones": 3037,
+  "keyboards": 4179,
+  "mice": 4453,
+  "laptops": 1209,
+  "desktops": 531,
+  "commercial-displays": 1372,
+  "televisions": 165,
+  "printers": 2319,
+  "scanners": 475,
+  "ups-systems": 875,
+  "ev-chargers": 818,
+  "servers": 446,
+  "smartphones": 2572,
+  "tablets": 88,
+  "smartwatches": 97,
+  "cameras": 1062,
+  "lenses": 1308
+ },
+ "held": {
+  "cpus": {
+   "no brand or name": 1
+  },
+  "gpus": {
+   "no brand or name": 1,
+   "no vram": 10
+  },
+  "motherboards": {
+   "no brand or name": 4,
+   "fewer than 8 facts": 5
+  },
+  "ram": {
+   "no brand or name": 2
+  },
+  "storage": {
+   "no brand or name": 2
+  },
+  "power-supplies": {
+   "no brand or name": 4,
+   "fewer than 5 facts": 19,
+   "no wattage": 1
+  },
+  "cases": {
+   "no brand or name": 15,
+   "fewer than 6 facts": 26,
+   "no boards": 1,
+   "no formFactor": 1
+  },
+  "cpu-coolers": {
+   "no brand or name": 4,
+   "fewer than 5 facts": 93,
+   "no type": 3,
+   "no sockets": 1
+  },
+  "case-fans": {
+   "no brand or name": 18,
+   "fewer than 5 facts": 74,
+   "no fanSize": 6
+  },
+  "monitors": {
+   "no brand or name": 6,
+   "no screen": 96,
+   "fewer than 6 facts": 44,
+   "no resolution": 1
+  },
+  "headphones": {
+   "no brand or name": 1,
+   "fewer than 3 facts": 1294,
+   "no style": 448
+  },
+  "keyboards": {
+   "no brand or name": 1,
+   "fewer than 3 facts": 1793,
+   "no connection": 194
+  },
+  "mice": {
+   "no brand or name": 1,
+   "fewer than 3 facts": 2927,
+   "no connection": 50
+  },
+  "laptops": {
+   "no processor": 129
+  },
+  "commercial-displays": {
+   "no brand or name": 4
+  },
+  "printers": {
+   "other machine": 51
+  },
+  "ev-chargers": {
+   "no brand or name": 1,
+   "unusable name": 2
+  },
+  "smartphones": {
+   "no brand or name": 282,
+   "fewer than 4 facts": 1239
+  },
+  "tablets": {
+   "no brand or name": 6,
+   "fewer than 4 facts": 3
+  },
+  "smartwatches": {
+   "no brand or name": 10,
+   "fewer than 3 facts": 79
+  },
+  "lenses": {
+   "built into a camera": 275,
+   "no focal": 31,
+   "unusable name": 1
+  },
+  "scanners": {
+   "unusable name": 4
+  }
+ },
+ "merged": {
+  "smartphones": 188,
+  "tablets": 1,
+  "smartwatches": 1,
+  "cameras": 469,
+  "monitors": 391,
+  "cpus": 226,
+  "gpus": 185,
+  "motherboards": 56,
+  "ram": 1201,
+  "storage": 240,
+  "power-supplies": 144,
+  "cases": 495,
+  "cpu-coolers": 234,
+  "case-fans": 455,
+  "headphones": 306,
+  "keyboards": 962,
+  "mice": 678,
+  "laptops": 32,
+  "desktops": 9,
+  "commercial-displays": 52,
+  "printers": 188,
+  "scanners": 127,
+  "ups-systems": 88,
+  "ev-chargers": 210,
+  "servers": 17,
+  "lenses": 114
+ },
+ "published": {
+  "smartphones": 863,
+  "tablets": 78,
+  "smartwatches": 7,
+  "laptops": 1161,
+  "desktops": 522,
+  "servers": 429,
+  "cpus": 562,
+  "gpus": 3820,
+  "motherboards": 3636,
+  "ram": 3637,
+  "storage": 3253,
+  "power-supplies": 3129,
+  "cases": 3234,
+  "cpu-coolers": 2065,
+  "case-fans": 2889,
+  "monitors": 4964,
+  "commercial-displays": 1316,
+  "televisions": 165,
+  "cameras": 1051,
+  "lenses": 1162,
+  "headphones": 988,
+  "keyboards": 1229,
+  "mice": 797,
+  "printers": 2131,
+  "scanners": 344,
+  "ups-systems": 787,
+  "ev-chargers": 605
+ },
+ "sources": {
+  "lineage": 733,
+  "derived": 13187,
+  "wikidata": 832,
+  "energystar": 9053,
+  "opendb": 32876,
+  "name": 4755,
+  "lensfun": 2213
+ },
+ "notes": [],
+ "total": 44824,
+ "chips": 179,
+ "photos": 673,
+ "benchmarks": {
+  "cpu": 476,
+  "gpu": 231,
+  "runs": 43591
+ },
+ "categories": {
+  "smartphones": {
+   "count": 863,
+   "complete": 63,
+   "photos": 237,
+   "benches": 0,
+   "known": {
+    "screen": 75,
+    "panel": 75,
+    "resolution": 75,
+    "ppi": 75,
+    "refresh": 22,
+    "chipset": 87,
+    "cpu": 76,
+    "cpuClock": 76,
+    "gpu": 76,
+    "ram": 76,
+    "storage": 75,
+    "sd": 46,
+    "mainCamera": 76,
+    "frontCamera": 21,
+    "cameras": 76,
+    "battery": 76,
+    "removable": 76,
+    "wirelessCharging": 10,
+    "network": 76,
+    "fiveG": 76,
+    "wifi": 76,
+    "bluetooth": 76,
+    "nfc": 49,
+    "esim": 9,
+    "connector": 10,
+    "height": 95,
+    "width": 96,
+    "depth": 95,
+    "weight": 30,
+    "fingerprint": 58,
+    "sensors": 76,
+    "os": 35
+   },
+   "scales": {
+    "ppi": {
+     "n": 645,
+     "min": 190,
+     "mid": 403,
+     "max": 760
+    },
+    "refresh": {
+     "n": 192,
+     "min": 60,
+     "mid": 120,
+     "max": 165
+    },
+    "ram": {
+     "n": 655,
+     "min": 1,
+     "mid": 6,
+     "max": 24
+    },
+    "storage": {
+     "n": 644,
+     "min": 4,
+     "mid": 128,
+     "max": 1024
+    },
+    "battery": {
+     "n": 652,
+     "min": 1650,
+     "mid": 4000,
+     "max": 8000
+    },
+    "weight": {
+     "n": 262,
+     "min": 79,
+     "mid": 158,
+     "max": 510
+    }
+   }
+  },
+  "tablets": {
+   "count": 78,
+   "complete": 69,
+   "photos": 5,
+   "benches": 0,
+   "known": {
+    "screen": 100,
+    "panel": 100,
+    "resolution": 100,
+    "ppi": 100,
+    "refresh": 14,
+    "chipset": 100,
+    "cpu": 100,
+    "cpuClock": 100,
+    "gpu": 100,
+    "ram": 100,
+    "storage": 100,
+    "sd": 77,
+    "mainCamera": 97,
+    "frontCamera": 22,
+    "cameras": 100,
+    "battery": 100,
+    "removable": 100,
+    "wirelessCharging": 3,
+    "network": 36,
+    "fiveG": 36,
+    "wifi": 100,
+    "bluetooth": 100,
+    "nfc": 5,
+    "esim": 0,
+    "connector": 0,
+    "height": 94,
+    "width": 94,
+    "depth": 94,
+    "weight": 0,
+    "fingerprint": 21,
+    "sensors": 100,
+    "os": 0
+   },
+   "scales": {
+    "ppi": {
+     "n": 78,
+     "min": 149,
+     "mid": 273,
+     "max": 387
+    },
+    "ram": {
+     "n": 78,
+     "min": 1,
+     "mid": 3,
+     "max": 16
+    },
+    "storage": {
+     "n": 78,
+     "min": 8,
+     "mid": 32,
+     "max": 512
+    },
+    "battery": {
+     "n": 78,
+     "min": 3750,
+     "mid": 6500,
+     "max": 13380
+    }
+   }
+  },
+  "smartwatches": {
+   "count": 7,
+   "complete": 13,
+   "photos": 4,
+   "benches": 0,
+   "known": {
+    "screen": 0,
+    "panel": 0,
+    "resolution": 0,
+    "ppi": 0,
+    "refresh": 0,
+    "chipset": 57,
+    "cpu": 0,
+    "cpuClock": 0,
+    "gpu": 0,
+    "ram": 0,
+    "storage": 0,
+    "sd": 0,
+    "mainCamera": 0,
+    "frontCamera": 0,
+    "cameras": 0,
+    "battery": 0,
+    "removable": 0,
+    "wirelessCharging": 0,
+    "network": 0,
+    "fiveG": 0,
+    "wifi": 0,
+    "bluetooth": 0,
+    "nfc": 0,
+    "esim": 0,
+    "connector": 0,
+    "height": 57,
+    "width": 71,
+    "depth": 57,
+    "weight": 100,
+    "fingerprint": 0,
+    "sensors": 0,
+    "os": 71
+   },
+   "scales": {}
+  },
+  "laptops": {
+   "count": 1161,
+   "complete": 94,
+   "photos": 0,
+   "benches": 0,
+   "known": {
+    "type": 100,
+    "processor": 100,
+    "processorBrand": 100,
+    "cores": 100,
+    "baseClock": 100,
+    "boostClock": 79,
+    "npu": 100,
+    "ram": 100,
+    "drive": 100,
+    "graphics": 0,
+    "workstation": 100,
+    "screen": 99,
+    "megapixels": 99,
+    "touch": 100,
+    "batteryWh": 98,
+    "charger": 94,
+    "ethernet": 100,
+    "idle": 100,
+    "sleep": 97,
+    "annual": 100,
+    "os": 100,
+    "markets": 100
+   },
+   "scales": {
+    "cores": {
+     "n": 1161,
+     "min": 1,
+     "mid": 8,
+     "max": 25
+    },
+    "boostClock": {
+     "n": 914,
+     "min": 2.1,
+     "mid": 4.9,
+     "max": 5.9
+    },
+    "ram": {
+     "n": 1161,
+     "min": 4,
+     "mid": 32,
+     "max": 192
+    },
+    "megapixels": {
+     "n": 1151,
+     "min": 0.9,
+     "mid": 2.3,
+     "max": 10.08
+    },
+    "batteryWh": {
+     "n": 1132,
+     "min": 28.5,
+     "mid": 60,
+     "max": 188.9
+    },
+    "idle": {
+     "n": 1161,
+     "min": 0.2,
+     "mid": 4.9,
+     "max": 15.3
+    }
+   }
+  },
+  "desktops": {
+   "count": 522,
+   "complete": 82,
+   "photos": 0,
+   "benches": 0,
+   "known": {
+    "type": 100,
+    "processor": 100,
+    "processorBrand": 100,
+    "cores": 100,
+    "baseClock": 100,
+    "boostClock": 84,
+    "npu": 85,
+    "ram": 100,
+    "drive": 100,
+    "graphics": 0,
+    "workstation": 12,
+    "screen": 26,
+    "idle": 100,
+    "sleep": 98,
+    "annual": 100,
+    "os": 99,
+    "markets": 100
+   },
+   "scales": {}
+  },
+  "servers": {
+   "count": 429,
+   "complete": 91,
+   "photos": 0,
+   "benches": 0,
+   "known": {
+    "type": 100,
+    "sockets": 99,
+    "processor": 100,
+    "cores": 100,
+    "dimms": 100,
+    "maxMemory": 100,
+    "ram": 100,
+    "ecc": 100,
+    "idle": 0,
+    "systems": 100,
+    "markets": 100
+   },
+   "scales": {}
+  },
+  "cpus": {
+   "count": 562,
+   "complete": 80,
+   "photos": 1,
+   "benches": 197,
+   "known": {
+    "architecture": 100,
+    "codename": 100,
+    "socket": 100,
+    "cores": 100,
+    "threads": 100,
+    "pCores": 27,
+    "eCores": 10,
+    "baseClock": 100,
+    "boostClock": 97,
+    "eBoost": 10,
+    "l1": 95,
+    "l2": 100,
+    "l3": 91,
+    "tdp": 100,
+    "ppt": 25,
+    "process": 100,
+    "memoryTypes": 96,
+    "maxMemory": 97,
+    "channels": 95,
+    "ecc": 47,
+    "igpu": 49,
+    "hasIgpu": 100,
+    "cooler": 100
+   },
+   "scales": {
+    "bench": {
+     "n": 197,
+     "min": 39.89,
+     "mid": 197.68,
+     "max": 1140.43
+    },
+    "cores": {
+     "n": 562,
+     "min": 2,
+     "mid": 6,
+     "max": 96
+    },
+    "threads": {
+     "n": 562,
+     "min": 2,
+     "mid": 12,
+     "max": 192
+    },
+    "boostClock": {
+     "n": 546,
+     "min": 2.1,
+     "mid": 4.2,
+     "max": 6
+    },
+    "l3": {
+     "n": 512,
+     "min": 2,
+     "mid": 16,
+     "max": 384
+    }
+   }
+  },
+  "gpus": {
+   "count": 3820,
+   "chips": 179,
+   "complete": 83,
+   "photos": 6,
+   "benches": 105,
+   "known": {
+    "chip": 100,
+    "maker": 100,
+    "shaders": 56,
+    "baseClock": 99,
+    "boostClock": 89,
+    "vram": 100,
+    "vramType": 100,
+    "bus": 34,
+    "tdp": 99,
+    "powerPlugs": 70,
+    "length": 95,
+    "slots": 94,
+    "cooling": 95,
+    "interface": 100,
+    "outputs": 93,
+    "colors": 80,
+    "boards": 5
+   },
+   "scales": {
+    "bench": {
+     "n": 105,
+     "min": 40.42,
+     "mid": 2106.65,
+     "max": 14966.13
+    },
+    "vram": {
+     "n": 179,
+     "min": 1,
+     "mid": 8,
+     "max": 72
+    },
+    "benchPerWatt": {
+     "n": 105,
+     "min": 0.6315625,
+     "mid": 10.602372093023257,
+     "max": 44.68364285714286
+    }
+   }
+  },
+  "motherboards": {
+   "count": 3636,
+   "complete": 74,
+   "photos": 4,
+   "benches": 0,
+   "known": {
+    "socket": 100,
+    "chipset": 100,
+    "formFactor": 100,
+    "ramType": 100,
+    "ramSlots": 100,
+    "maxMemory": 100,
+    "ecc": 10,
+    "pcie": 100,
+    "m2": 80,
+    "m2Count": 80,
+    "sata": 75,
+    "raid": 81,
+    "lan": 99,
+    "wireless": 12,
+    "audio": 100,
+    "rear": 100,
+    "usbC": 40,
+    "usb3": 92,
+    "usb2": 99,
+    "fans": 16,
+    "cpuPower": 16,
+    "flashback": 15,
+    "colors": 92
+   },
+   "scales": {}
+  },
+  "ram": {
+   "count": 3637,
+   "complete": 79,
+   "photos": 0,
+   "benches": 0,
+   "known": {
+    "ramType": 100,
+    "capacity": 100,
+    "modules": 100,
+    "perModule": 100,
+    "speed": 100,
+    "cas": 100,
+    "latency": 100,
+    "timings": 65,
+    "voltage": 24,
+    "profiles": 19,
+    "formFactor": 100,
+    "ecc": 100,
+    "registered": 100,
+    "height": 14,
+    "heatspreader": 94,
+    "rgb": 32,
+    "colors": 95
+   },
+   "scales": {}
+  },
+  "storage": {
+   "count": 3253,
+   "complete": 67,
+   "photos": 7,
+   "benches": 0,
+   "known": {
+    "type": 100,
+    "capacity": 100,
+    "formFactor": 100,
+    "interface": 100,
+    "nvme": 45,
+    "rpm": 24,
+    "cache": 2
+   },
+   "scales": {}
+  },
+  "power-supplies": {
+   "count": 3129,
+   "complete": 63,
+   "photos": 4,
+   "benches": 0,
+   "known": {
+    "wattage": 100,
+    "efficiency": 92,
+    "cybenetics": 2,
+    "noiseRating": 2,
+    "formFactor": 100,
+    "modular": 100,
+    "length": 97,
+    "fanless": 1,
+    "eps": 78,
+    "pcie8": 74,
+    "hpwr": 11,
+    "sata": 99,
+    "molex": 79,
+    "colors": 57
+   },
+   "scales": {}
+  },
+  "cases": {
+   "count": 3234,
+   "complete": 71,
+   "photos": 1,
+   "benches": 0,
+   "known": {
+    "formFactor": 100,
+    "boards": 100,
+    "maxGpu": 96,
+    "maxCooler": 33,
+    "maxPsu": 5,
+    "psuForms": 7,
+    "slots": 99,
+    "bays35": 95,
+    "bays25": 87,
+    "frontUsb": 100,
+    "side": 100,
+    "height": 84,
+    "width": 84,
+    "depth": 84,
+    "volume": 83,
+    "weight": 32,
+    "psuIncluded": 4,
+    "colors": 95
+   },
+   "scales": {}
+  },
+  "cpu-coolers": {
+   "count": 2065,
+   "complete": 59,
+   "photos": 3,
+   "benches": 0,
+   "known": {
+    "type": 100,
+    "sockets": 100,
+    "height": 47,
+    "radiator": 53,
+    "rpmMin": 98,
+    "rpmMax": 80,
+    "noiseMin": 90,
+    "noiseMax": 42,
+    "fanSize": 13,
+    "fanCount": 12,
+    "fanless": 0,
+    "colors": 77
+   },
+   "scales": {}
+  },
+  "case-fans": {
+   "count": 2889,
+   "complete": 90,
+   "photos": 0,
+   "benches": 0,
+   "known": {
+    "fanSize": 100,
+    "quantity": 100,
+    "airflow": 94,
+    "pressure": 63,
+    "noise": 91,
+    "pwm": 100,
+    "connector": 99,
+    "flow": 98,
+    "led": 55,
+    "colors": 97
+   },
+   "scales": {}
+  },
+  "monitors": {
+   "count": 4964,
+   "complete": 60,
+   "photos": 2,
+   "benches": 0,
+   "known": {
+    "screen": 100,
+    "resolution": 100,
+    "ppi": 100,
+    "aspect": 73,
+    "panel": 94,
+    "refresh": 67,
+    "response": 57,
+    "sync": 43,
+    "brightness": 94,
+    "contrast": 30,
+    "hdr": 3,
+    "gamut": 19,
+    "angle": 67,
+    "ports": 94,
+    "usbcPower": 32,
+    "power": 32,
+    "sleep": 32,
+    "colors": 45
+   },
+   "scales": {
+    "ppi": {
+     "n": 4964,
+     "min": 36,
+     "mid": 96,
+     "max": 284
+    },
+    "refresh": {
+     "n": 3328,
+     "min": 30,
+     "mid": 100,
+     "max": 720
+    },
+    "brightness": {
+     "n": 4682,
+     "min": 104.5,
+     "mid": 300,
+     "max": 4500
+    }
+   }
+  },
+  "commercial-displays": {
+   "count": 1316,
+   "complete": 58,
+   "photos": 0,
+   "benches": 0,
+   "known": {
+    "screen": 100,
+    "resolution": 100,
+    "ppi": 99,
+    "aspect": 0,
+    "panel": 100,
+    "refresh": 0,
+    "response": 0,
+    "sync": 0,
+    "brightness": 100,
+    "contrast": 100,
+    "hdr": 2,
+    "gamut": 40,
+    "angle": 0,
+    "ports": 100,
+    "usbcPower": 100,
+    "power": 100,
+    "sleep": 99,
+    "colors": 0
+   },
+   "scales": {}
+  },
+  "televisions": {
+   "count": 165,
+   "complete": 88,
+   "photos": 0,
+   "benches": 0,
+   "known": {
+    "screen": 100,
+    "resolution": 100,
+    "panel": 100,
+    "backlight": 100,
+    "ppi": 100,
+    "ports": 100,
+    "wireless": 72,
+    "features": 73,
+    "power": 67,
+    "annual": 100,
+    "sleep": 41,
+    "markets": 100
+   },
+   "scales": {}
+  },
+  "cameras": {
+   "count": 1051,
+   "complete": 47,
+   "photos": 383,
+   "benches": 0,
+   "known": {
+    "sensor": 98,
+    "crop": 100,
+    "mount": 57,
+    "interchangeable": 100,
+    "weight": 7,
+    "height": 6,
+    "width": 6,
+    "depth": 0
+   },
+   "scales": {}
+  },
+  "lenses": {
+   "count": 1162,
+   "complete": 85,
+   "photos": 10,
+   "benches": 0,
+   "known": {
+    "mount": 100,
+    "type": 100,
+    "focal": 100,
+    "focalMin": 100,
+    "focalMax": 100,
+    "aperture": 99,
+    "fast": 99,
+    "crop": 100,
+    "equivalent": 100,
+    "stabilised": 23,
+    "macro": 8
+   },
+   "scales": {}
+  },
+  "headphones": {
+   "count": 988,
+   "complete": 31,
+   "photos": 0,
+   "benches": 0,
+   "known": {
+    "style": 100,
+    "back": 99,
+    "connection": 44,
+    "links": 35,
+    "anc": 1,
+    "mic": 70,
+    "surround": 18,
+    "impedance": 0,
+    "driver": 3,
+    "batteryHours": 2,
+    "weight": 3,
+    "colors": 0
+   },
+   "scales": {}
+  },
+  "keyboards": {
+   "count": 1229,
+   "complete": 47,
+   "photos": 2,
+   "benches": 0,
+   "known": {
+    "type": 93,
+    "switch": 58,
+    "size": 37,
+    "layout": 0,
+    "hotswap": 15,
+    "connection": 100,
+    "links": 98,
+    "backlight": 67,
+    "ergonomic": 2,
+    "colors": 0
+   },
+   "scales": {}
+  },
+  "mice": {
+   "count": 797,
+   "complete": 42,
+   "photos": 3,
+   "benches": 0,
+   "known": {
+    "connection": 100,
+    "links": 92,
+    "dpi": 23,
+    "sensor": 85,
+    "buttons": 11,
+    "polling": 4,
+    "ergonomic": 13,
+    "gaming": 85,
+    "weight": 8,
+    "colors": 0
+   },
+   "scales": {}
+  },
+  "printers": {
+   "count": 2131,
+   "complete": 86,
+   "photos": 0,
+   "benches": 0,
+   "known": {
+    "type": 100,
+    "technology": 100,
+    "colour": 87,
+    "speed": 100,
+    "paper": 100,
+    "duplex": 100,
+    "professional": 100,
+    "sleep": 41,
+    "standby": 36,
+    "sleepDelay": 76,
+    "markets": 100
+   },
+   "scales": {}
+  },
+  "scanners": {
+   "count": 344,
+   "complete": 82,
+   "photos": 1,
+   "benches": 0,
+   "known": {
+    "type": 100,
+    "technology": 0,
+    "colour": 23,
+    "speed": 100,
+    "paper": 100,
+    "duplex": 100,
+    "professional": 100,
+    "sleep": 93,
+    "standby": 83,
+    "sleepDelay": 97,
+    "markets": 100
+   },
+   "scales": {}
+  },
+  "ups-systems": {
+   "count": 787,
+   "complete": 98,
+   "photos": 0,
+   "benches": 0,
+   "known": {
+    "watts": 100,
+    "va": 100,
+    "topology": 100,
+    "voltage": 100,
+    "eff100": 99,
+    "eff50": 100,
+    "eff25": 94,
+    "run100": 94,
+    "run50": 94,
+    "chemistry": 98,
+    "warranty": 95,
+    "rack": 100,
+    "height": 100,
+    "width": 100,
+    "depth": 100,
+    "markets": 100
+   },
+   "scales": {}
+  },
+  "ev-chargers": {
+   "count": 605,
+   "complete": 84,
+   "photos": 0,
+   "benches": 0,
+   "known": {
+    "type": 100,
+    "amps": 67,
+    "kw": 73,
+    "voltage": 97,
+    "outputs": 100,
+    "plug": 34,
+    "cable": 99,
+    "network": 100,
+    "features": 56,
+    "idle": 96,
+    "markets": 100
+   },
+   "scales": {}
+  }
+ }
+}

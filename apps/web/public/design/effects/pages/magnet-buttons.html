@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Magnet buttons</title>
+<!-- Magnet buttons by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+html {
+  background: #d3fa72;
+  color: #121212;
+}
+main {
+  height: 100vh;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  justify-content: center;
+  gap: 4vw;
+  padding: 8vw;
+}
+button {
+  width: 19vw;
+  height: 19vw;
+  min-width: 110px;
+  min-height: 110px;
+  border: 0;
+  border-radius: 50%;
+  background: #121212;
+  color: #fff;
+  font-size: clamp(16px, 2vw, 30px);
+  will-change: transform;
+}
+button span {
+  display: block;
+  will-change: transform;
+  pointer-events: none;
+}
+button:focus-visible {
+  outline: 4px solid #121212;
+  outline-offset: 6px;
+}
+</style>
+</head>
+<body>
+<main>
+  <button><span>Listen</span></button><button><span>Watch</span></button
+  ><button><span>Read</span></button>
+</main>
+<script>
+const all = (s, root = document) => [...root.querySelectorAll(s)];
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Calls fn(seconds, delta) on every frame. Time stands still for people who
+// prefer reduced motion; input still works.
+const frame = (fn) => {
+  let last = performance.now();
+  let time = 0;
+  const step = (now) => {
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    if (!still) time += dt;
+    fn(time, dt);
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+};
+
+// Smoothed pointer: x and y in pixels, nx and ny from -1 to 1.
+const pointer = (soft = 0.12) => {
+  const m = {
+    x: innerWidth / 2,
+    y: innerHeight / 2,
+    nx: 0,
+    ny: 0,
+    vx: 0,
+    vy: 0,
+    tx: innerWidth / 2,
+    ty: innerHeight / 2,
+    moved: false,
+  };
+  addEventListener("pointermove", (e) => {
+    m.tx = e.clientX;
+    m.ty = e.clientY;
+    m.moved = true;
+  });
+  frame(() => {
+    m.vx = (m.tx - m.x) * soft;
+    m.vy = (m.ty - m.y) * soft;
+    m.x += m.vx;
+    m.y += m.vy;
+    m.nx = (m.x / innerWidth) * 2 - 1;
+    m.ny = (m.y / innerHeight) * 2 - 1;
+  });
+  return m;
+};
+
+const m = pointer(1);
+const buttons = all("button").map((el) => ({
+  el,
+  label: el.firstChild,
+  x: 0,
+  y: 0,
+  vx: 0,
+  vy: 0,
+}));
+frame(() => {
+  for (const b of buttons) {
+    const box = b.el.getBoundingClientRect();
+    const dx = m.x - (box.left - b.x + box.width / 2);
+    const dy = m.y - (box.top - b.y + box.height / 2);
+    const pull = Math.hypot(dx, dy) < box.width * 0.95 ? 0.42 : 0;
+    b.vx = (b.vx + (dx * pull - b.x) * 0.14) * 0.76;
+    b.vy = (b.vy + (dy * pull - b.y) * 0.14) * 0.76;
+    b.x += b.vx;
+    b.y += b.vy;
+    b.el.style.transform = `translate(${b.x}px, ${b.y}px)`;
+    b.label.style.transform = `translate(${b.x * 0.35}px, ${b.y * 0.35}px)`;
+  }
+});
+</script>
+</body>
+</html>

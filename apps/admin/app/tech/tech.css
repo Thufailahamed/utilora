@@ -1,0 +1,50 @@
+.tech-form {
+  display: grid;
+  gap: 16px;
+  max-width: 560px;
+  padding: 16px 4px;
+}
+.tech-form label:not(:has(> [type="checkbox"])) {
+  display: grid;
+  gap: 6px;
+  font-size: 0.875rem;
+}
+.tech-form label:has(> [type="checkbox"]) {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 32px;
+}
+.tech-form [type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--control);
+}
+.tech-form :is(input:not([type="checkbox"], [type="file"]), select, textarea),
+.tech-row :is(input, select) {
+  min-height: 40px;
+  padding: 8px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+}
+.tech-form .button {
+  justify-self: start;
+}
+.tech-order {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 280px;
+  text-transform: capitalize;
+}
+.tech-order input[type="number"] {
+  width: 76px;
+}
+.tech-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}

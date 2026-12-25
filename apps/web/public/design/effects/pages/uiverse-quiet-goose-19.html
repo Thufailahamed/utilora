@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Bracketed candy button</title>
+<!--
+Bracketed candy button by Adir-SL, from Uiverse
+https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Adir-SL_quiet-goose-19.html
+Demo pictures were replaced with public domain ones.
+
+MIT License
+
+Copyright (c) 2023 Uiverse.io
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+html { background: #212121; color: #111; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; overflow-x: hidden; }
+@media (min-width: 600px) { body { zoom: 2.94; min-height: 34.00vh; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+button {
+  --fontSize: 2rem;
+  --button: 356, 80%;
+  --buttonColor: hsl(var(--button), 70%);
+  --sideColor: hsl(var(--button), 40%);
+  --text: hsl(var(--button), 30%);
+  --bgColor: #e8e8e8;
+  position: relative;
+  font-size: 0;
+  font-family: sans-serif;
+  transition: all 300ms cubic-bezier(0.47, 1.64, 0.41, 0.8);
+  border-radius: 999px;
+  padding: calc(var(--fontSize) / 2);
+  height: calc(var(--fontSize) * 2);
+  min-width: calc(var(--fontSize) * 2);
+  line-height: calc(var(--fontSize) * 0.75);
+  border: none;
+  outline: none;
+  background-color: var(--buttonColor);
+  transform: rotate(-25deg);
+  color: var(--text);
+  white-space: nowrap;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  box-shadow:
+    calc(var(--fontSize) / -25) calc(var(--fontSize) / 25)
+      calc(var(--fontSize) / 25) #ffffffbb inset,
+    calc(var(--fontSize) / -25) calc(var(--fontSize) / -50)
+      calc(var(--fontSize) / 25) #ffffff88 inset,
+    0 0 calc(var(--fontSize) / 5) #0f004a77 inset,
+    0 0 0 calc(var(--fontSize) / 3.6) var(--buttonColor) inset,
+    0 0 calc(var(--fontSize) / 6.25) calc(var(--fontSize) / 3.125) #0f004a44
+      inset,
+    calc(var(--fontSize) / -25) calc(var(--fontSize) / 12.5) 0 var(--sideColor),
+    calc(var(--fontSize) / -8.33) calc(var(--fontSize) / 12.5)
+      calc(var(--fontSize) / 6.25) #0f004a44,
+    calc(var(--fontSize) / -16.666) calc(var(--fontSize) / 12.5)
+      calc(var(--fontSize) / 25) #0f004a66;
+}
+
+button:hover {
+  transform: rotate(0);
+  overflow: visible;
+  font-size: var(--fontSize);
+}
+
+button::before,
+button::after {
+  content: ": ";
+  font-family: serif;
+  font-weight: bold;
+  text-shadow:
+    calc(var(--fontSize) / 25) 0 0 var(--sideColor),
+    0 0 calc(var(--fontSize) / 12.5) #0f004a55,
+    calc(var(--fontSize) / 50) 0 0 var(--sideColor),
+    calc(var(--fontSize) / 50) calc(var(--fontSize) / -50) 0 var(--sideColor);
+  color: var(--bgColor);
+  font-size: var(--fontSize);
+}
+</style>
+</head>
+<body>
+<button>Click here</button>
+</body>
+</html>

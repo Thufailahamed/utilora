@@ -1,0 +1,1141 @@
+/* PDF page. Shares the homepage frame (.ut) and its --u unit. */
+.pd {
+  --ink: #171716;
+  padding-top: var(--header-height);
+}
+.pd .breadcrumbs {
+  margin: 2px 0 12px;
+  padding-inline: 24px;
+}
+.pd .ad-slot {
+  margin-inline: var(--side);
+}
+.pd h3 {
+  letter-spacing: -0.04em;
+}
+.pd :is(.pd-studio, .pd-search) svg {
+  flex: none;
+}
+
+/* ---------- Stage: a flat desk of real documents ---------- */
+.ut > section.pd-studio {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+  padding: 0 12px;
+}
+.pd-stage {
+  view-transition-name: pd-stage;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: clamp(640px, calc(100svh - var(--header-height) - 48px), 940px);
+  overflow: clip;
+  border-radius: max(28px, calc(44 * var(--u)));
+  background: #d3fa72;
+  color: var(--ink);
+}
+.pd-studio:not([data-loaded]) .pd-stage {
+  cursor: pointer;
+}
+.pd-copy {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  justify-items: center;
+  padding: clamp(30px, 6.4svh, 76px) 20px 0;
+  text-align: center;
+}
+.pd-copy h1 {
+  font-size: calc(112 * var(--u));
+  letter-spacing: -0.065em;
+  line-height: 0.96;
+}
+.pd-copy h1 span {
+  display: inline-block;
+  white-space: nowrap;
+}
+.pd-lead {
+  max-width: 31em;
+  margin-top: max(14px, calc(20 * var(--u)));
+  font-size: max(17px, calc(19 * var(--u)));
+  line-height: 1.45;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+.pd-pick {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 64px;
+  margin-top: max(20px, calc(26 * var(--u)));
+  padding: 0 32px 0 26px;
+  border-radius: 20px;
+  background: var(--ink);
+  color: #fff;
+  font-size: 19px;
+  font-weight: 560;
+  letter-spacing: -0.03em;
+  transition:
+    background 0.25s,
+    color 0.25s,
+    scale 0.25s var(--out);
+}
+.pd-pick:hover {
+  background: #fff;
+  color: var(--ink);
+}
+.pd-pick:active {
+  scale: 0.97;
+}
+.pd-stage :is(a, button):focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+.pd-fine {
+  margin-top: 12px;
+  font-size: 14.5px;
+  line-height: 1.45;
+}
+
+/* ---------- Documents ---------- */
+.pd-desk {
+  position: absolute;
+  inset: auto 0 0;
+  display: flex;
+  justify-content: center;
+  gap: calc(22 * var(--u));
+  height: calc(100% - clamp(30px, 6.4svh, 76px) - 218px - 158 * var(--u));
+  transition: translate 0.6s var(--out);
+}
+.pd-doc {
+  --y: 0px;
+  position: relative;
+  flex: none;
+  container-type: inline-size;
+  width: calc(248 * var(--u));
+  /* Longer than the desk, so every page runs off its edge. */
+  height: max(620 * var(--u), 560px);
+  translate: 0 var(--y);
+  transition: translate 0.6s var(--out);
+  animation: pd-doc-in 0.9s var(--out) backwards;
+}
+@keyframes pd-doc-in {
+  from {
+    transform: translateY(60%);
+  }
+}
+.pd-doc:is(:nth-child(1), :nth-child(5)) {
+  --y: calc(86 * var(--u));
+  animation-delay: 0.12s;
+}
+.pd-doc:is(:nth-child(2), :nth-child(4)) {
+  --y: calc(34 * var(--u));
+  animation-delay: 0.06s;
+}
+.pd-stage:hover .pd-doc:hover {
+  translate: 0 calc(var(--y) - 26 * var(--u));
+}
+.pd-doc > .pd-icon {
+  position: absolute;
+  top: -5cqw;
+  right: -5cqw;
+  width: calc(60 * var(--u));
+  height: calc(60 * var(--u));
+  scale: 1;
+  transition: scale 0.4s var(--out);
+}
+.pd-doc:hover > .pd-icon {
+  scale: 1.16;
+}
+.pd-paper {
+  height: 100%;
+  overflow: hidden;
+  padding: 11cqw 10cqw;
+  border-radius: 3cqw;
+  background: #fff;
+  color: var(--ink);
+  font-size: 5.1cqw;
+  line-height: 1.55;
+  letter-spacing: -0.01em;
+}
+.pd-paper h4 {
+  margin-bottom: 6cqw;
+  font-size: 9.4cqw;
+  font-weight: 600;
+  letter-spacing: -0.05em;
+  line-height: 1.02;
+}
+.pd-paper p + p {
+  margin-top: 4cqw;
+}
+.pd-paper small {
+  font-size: 4.6cqw;
+}
+.is-letter s {
+  background: var(--ink);
+  color: var(--ink);
+  text-decoration: none;
+}
+.is-contract svg {
+  display: block;
+  width: 100%;
+  margin-top: 5cqw;
+}
+.pd-ink {
+  stroke: #2f4bff;
+  stroke-width: 3.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1;
+  animation: pd-ink 1.6s 0.9s cubic-bezier(0.5, 0, 0.3, 1) backwards;
+}
+@keyframes pd-ink {
+  from {
+    stroke-dashoffset: 1;
+  }
+}
+.pd-rule {
+  stroke: var(--ink);
+}
+.is-cover .pd-paper {
+  position: relative;
+  background: #ffc62e;
+}
+.is-cover img {
+  position: absolute;
+  inset: 48cqw 0 0;
+  width: 100%;
+  height: 190cqw;
+  object-fit: cover;
+  object-position: 62% 50%;
+}
+.is-cover h4 {
+  position: relative;
+  margin-bottom: 2cqw;
+  font-size: 14.5cqw;
+  line-height: 0.92;
+}
+.is-cover small {
+  position: relative;
+  font-size: 5cqw;
+  font-weight: 560;
+}
+.is-invoice table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 5.4cqw;
+  font-variant-numeric: tabular-nums;
+}
+.is-invoice td {
+  padding: 2.6cqw 0;
+  border-bottom: 1px solid #dcdcd8;
+}
+.is-invoice td:last-child {
+  text-align: right;
+}
+.is-invoice tfoot td {
+  border: 0;
+  background: #ffe28a;
+  font-weight: 650;
+}
+.is-invoice tfoot td:first-child {
+  padding-left: 2.5cqw;
+}
+.is-invoice tfoot td:last-child {
+  padding-right: 2.5cqw;
+}
+.is-invoice p {
+  margin-top: 5cqw;
+}
+.is-photo-page .pd-paper {
+  position: relative;
+}
+.is-photo-page img {
+  width: 100%;
+  height: 76cqw;
+  margin-bottom: 6cqw;
+  object-fit: cover;
+  object-position: 70% 50%;
+}
+/* Crop handles on the picture. */
+.is-photo-page .pd-paper::after {
+  content: "";
+  position: absolute;
+  inset: 9cqw 8cqw auto;
+  height: 80cqw;
+  background:
+    linear-gradient(#f4503a, #f4503a) 0 0 / 14cqw 1.5cqw,
+    linear-gradient(#f4503a, #f4503a) 0 0 / 1.5cqw 14cqw,
+    linear-gradient(#f4503a, #f4503a) 100% 0 / 14cqw 1.5cqw,
+    linear-gradient(#f4503a, #f4503a) 100% 0 / 1.5cqw 14cqw,
+    linear-gradient(#f4503a, #f4503a) 0 100% / 14cqw 1.5cqw,
+    linear-gradient(#f4503a, #f4503a) 0 100% / 1.5cqw 14cqw,
+    linear-gradient(#f4503a, #f4503a) 100% 100% / 14cqw 1.5cqw,
+    linear-gradient(#f4503a, #f4503a) 100% 100% / 1.5cqw 14cqw;
+  background-repeat: no-repeat;
+}
+
+/* ---------- The dropped file ---------- */
+.pd-sheets {
+  position: relative;
+  align-self: center;
+  justify-self: center;
+  aspect-ratio: 210 / 297;
+}
+.pd-sheets[data-landscape] {
+  aspect-ratio: 297 / 210;
+}
+.pd-sheet {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 0 0 1.5px var(--ink);
+  transition: translate 0.5s var(--out);
+}
+.pd-sheet[data-n="2"] {
+  translate: 12px -12px;
+}
+.pd-sheet[data-n="3"] {
+  translate: 24px -24px;
+}
+.pd-sheets:hover .pd-sheet[data-n="2"] {
+  translate: 20px -16px;
+}
+.pd-sheets:hover .pd-sheet[data-n="3"] {
+  translate: 40px -32px;
+}
+.pd-sheet :is(canvas, img) {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #fff;
+}
+.pd-sheet canvas {
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+.pd-sheet canvas[data-drawn] {
+  opacity: 1;
+}
+
+/* ---------- A file over the page ---------- */
+.pd-drop {
+  position: absolute;
+  z-index: 3;
+  inset: auto 0 calc(60 * var(--u));
+  font-size: clamp(40px, calc(112 * var(--u)), 150px);
+  font-weight: 560;
+  letter-spacing: -0.06em;
+  line-height: 1;
+  text-align: center;
+  pointer-events: none;
+  opacity: 0;
+  translate: 0 40%;
+  transition:
+    opacity 0.2s,
+    translate 0.4s var(--out);
+}
+.pd-studio[data-loaded] .pd-drop {
+  font-size: 44px;
+}
+.pd-studio[data-over] .pd-drop {
+  opacity: 1;
+  translate: 0 0;
+}
+.pd-studio[data-over] .pd-stage {
+  box-shadow: inset 0 0 0 6px var(--ink);
+}
+.pd-studio[data-over] .pd-desk {
+  translate: 0 100%;
+}
+.pd-studio[data-over] .pd-tray {
+  opacity: 0;
+}
+
+/* ---------- Loaded: desk on the left, jobs on the right ---------- */
+.ut > section.pd-studio[data-loaded] {
+  grid-template-columns: minmax(300px, calc(430 * var(--u))) minmax(0, 1fr);
+  align-items: start;
+}
+.pd-studio[data-loaded] .pd-stage {
+  position: sticky;
+  top: calc(var(--header-height) + 4px);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: 1fr auto;
+  height: auto;
+  min-height: min(calc(100svh - var(--header-height) - 48px), 820px);
+  padding: 44px 14px 14px;
+}
+.pd-studio[data-loaded] .pd-copy {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.pd-studio[data-loaded] .pd-sheets {
+  width: min(calc(250 * var(--u)), 34svh);
+  margin: 0 24px 26px 0;
+}
+.pd-studio[data-loaded] .pd-sheets[data-landscape] {
+  width: min(calc(320 * var(--u)), 66vw);
+}
+.pd-tray {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+  transition: opacity 0.2s;
+}
+.pd-tray ul {
+  display: grid;
+  gap: 6px;
+  max-height: 212px;
+  overflow-y: auto;
+  border-radius: 16px;
+}
+.pd-tray li {
+  position: relative;
+  border-radius: 16px;
+  background: rgb(255 255 255 / 0.4);
+  transition: background 0.2s;
+}
+.pd-tray li:hover {
+  background: rgb(255 255 255 / 0.65);
+}
+.pd-tray li[data-on] {
+  background: #fff;
+}
+.pd-tray li > button:first-child {
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr);
+  align-items: center;
+  column-gap: 12px;
+  width: 100%;
+  min-height: 60px;
+  padding: 8px 56px 8px 16px;
+  text-align: left;
+}
+.pd-tray li > button > svg {
+  width: 20px;
+  height: 20px;
+  grid-row: span 2;
+}
+.pd-tray b {
+  overflow: hidden;
+  font-size: 15.5px;
+  font-weight: 560;
+  letter-spacing: -0.02em;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.pd-tray small {
+  font-size: 13.5px;
+}
+.pd-tray .pd-x {
+  position: absolute;
+  inset: 8px 8px auto auto;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+}
+.pd-tray .pd-x:hover {
+  background: rgb(23 23 22 / 0.1);
+}
+.pd-tray .pd-x svg {
+  width: 18px;
+  height: 18px;
+}
+.pd-add {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 54px;
+  border-radius: 16px;
+  background: var(--ink);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 540;
+  letter-spacing: -0.02em;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+.pd-add:hover {
+  background: #fff;
+  color: var(--ink);
+}
+.pd-add svg {
+  width: 18px;
+  height: 18px;
+}
+.pd-problems {
+  grid-column: 1 / -1;
+  order: -1;
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 10px 10px 20px;
+  border-radius: 18px;
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+.pd-problems ul {
+  display: grid;
+  gap: 4px;
+  padding-block: 10px;
+  overflow-wrap: anywhere;
+}
+.pd-problems button {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+}
+
+.pd-board {
+  min-width: 0;
+  padding: calc(18 * var(--u)) calc(var(--side) - 12px) 0
+    max(20px, calc(40 * var(--u)));
+  animation: pd-rise 0.7s var(--out) backwards;
+}
+@keyframes pd-rise {
+  from {
+    opacity: 0;
+    transform: translateY(26px);
+  }
+}
+.pd-board > header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 32px;
+}
+.pd-board h2 {
+  font-size: clamp(34px, calc(56 * var(--u)), 72px);
+  outline: none;
+}
+.pd-block {
+  margin-top: 34px;
+}
+.pd-block h3 {
+  margin-bottom: 12px;
+  overflow: hidden;
+  color: var(--muted);
+  font-size: 16px;
+  font-weight: 520;
+  letter-spacing: -0.02em;
+  text-overflow: ellipsis;
+}
+.pd-big {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr));
+  gap: 10px;
+}
+.pd-big button {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  min-height: calc(196 * max(var(--u), 0.86px));
+  padding: 22px;
+  border-radius: 24px;
+  background: var(--surface);
+  text-align: left;
+  transition:
+    background 0.25s,
+    color 0.25s,
+    scale 0.25s var(--out);
+}
+.pd-big button:active {
+  scale: 0.98;
+}
+.pd-big button:hover {
+  background: #d3fa72;
+  color: #1c2408;
+}
+.pd-big :is(.pd-icon, .spin) {
+  width: 72px;
+  height: 72px;
+}
+.pd-big .pd-go {
+  position: absolute;
+  top: 22px;
+  right: 22px;
+  width: 20px;
+  height: 20px;
+  opacity: 0;
+  translate: -6px 6px;
+  transition:
+    opacity 0.2s,
+    translate 0.35s var(--out);
+}
+.pd-big button:is(:hover, :focus-visible) .pd-go {
+  opacity: 1;
+  translate: 0 0;
+}
+.pd-big strong {
+  margin-top: 26px;
+  font-size: 21px;
+  font-weight: 560;
+  letter-spacing: -0.045em;
+  line-height: 1.15;
+}
+.pd-big span {
+  margin-top: 6px;
+  font-size: 15px;
+  line-height: 1.4;
+}
+.pd-jobs {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 214px), 1fr));
+  gap: 6px;
+}
+.pd-jobs button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 68px;
+  padding: 10px 16px 10px 10px;
+  border-radius: 20px;
+  background: var(--surface);
+  font-size: 16px;
+  font-weight: 520;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+  text-align: left;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+.pd-jobs button:hover {
+  background: #d3fa72;
+  color: #1c2408;
+}
+.pd-jobs svg {
+  width: 48px;
+  height: 48px;
+}
+.pd-wait {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr));
+  gap: 10px;
+}
+.pd-wait i {
+  height: calc(196 * max(var(--u), 0.86px));
+  border-radius: 24px;
+  background: var(--soft);
+  animation: pd-wait 1.2s ease-in-out infinite alternate;
+}
+@keyframes pd-wait {
+  to {
+    opacity: 0.45;
+  }
+}
+.pd-none {
+  margin-top: 28px;
+  color: var(--muted);
+  font-size: 17px;
+}
+
+/* ---------- Search ---------- */
+.pd-search {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 56px;
+  padding: 0 18px;
+  border-radius: 18px;
+  background: var(--surface);
+  box-shadow: inset 0 0 0 1px var(--line-strong);
+  transition: box-shadow 0.2s;
+}
+.pd-search:focus-within {
+  box-shadow: inset 0 0 0 2px var(--text);
+}
+.pd-search svg {
+  width: 20px;
+  height: 20px;
+  color: var(--muted);
+}
+.pd-search input {
+  flex: 1;
+  min-width: 0;
+  width: 190px;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  appearance: none;
+  background: none;
+  color: var(--text);
+  font: inherit;
+  font-size: 17px;
+  letter-spacing: -0.02em;
+}
+.pd-search small {
+  color: var(--muted);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* ---------- Remembered tools ---------- */
+.pd-saved {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  padding: 26px var(--side) 0;
+}
+.pd-saved span {
+  margin-right: 10px;
+  color: var(--muted);
+}
+.pd-saved a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 14px;
+  background: var(--surface);
+  font-weight: 520;
+  letter-spacing: -0.02em;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+.pd-saved a:hover {
+  background: #d3fa72;
+  color: #1c2408;
+}
+
+/* ---------- Catalog ---------- */
+.pd-catalog > .pd-search {
+  height: 72px;
+  padding-inline: 24px;
+  border-radius: 24px;
+}
+.pd-catalog > .pd-search input {
+  font-size: 20px;
+}
+.pd-group {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.5fr);
+  gap: 24px 48px;
+  padding-top: max(44px, calc(64 * var(--u)));
+}
+.pd-group > header {
+  position: sticky;
+  top: calc(var(--header-height) + 20px);
+  align-self: start;
+}
+.pd-group h3 {
+  font-size: max(26px, calc(34 * var(--u)));
+  font-weight: 560;
+  letter-spacing: -0.05em;
+  line-height: 1.05;
+}
+.pd-group header p {
+  max-width: 17em;
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.45;
+}
+.pd-group ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.pd-tool {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  gap: 4px 18px;
+  height: 100%;
+  padding: 18px 22px 18px 18px;
+  border-radius: 22px;
+  background: var(--surface);
+  transition:
+    background 0.25s,
+    color 0.25s;
+}
+.pd-tool:hover {
+  background: #d3fa72;
+  color: #1c2408;
+}
+.pd-tool svg {
+  grid-row: span 2;
+  width: 64px;
+  height: 64px;
+  transition: scale 0.4s var(--out);
+}
+.pd-tool:hover svg {
+  scale: 1.08;
+}
+.pd-tool strong {
+  font-size: 18px;
+  font-weight: 560;
+  letter-spacing: -0.035em;
+  line-height: 24px;
+}
+.pd-tool span {
+  grid-column: 2;
+  display: -webkit-box;
+  overflow: hidden;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.42;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  transition: color 0.25s;
+}
+.pd-tool:hover span {
+  color: inherit;
+}
+
+/* ---------- Chains ---------- */
+.pd-chains > ul > li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.5fr);
+  align-items: center;
+  gap: 16px 48px;
+  padding-block: max(22px, calc(30 * var(--u)));
+  border-top: 1px solid var(--line-strong);
+}
+.pd-chains h3 {
+  font-size: max(24px, calc(30 * var(--u)));
+  font-weight: 560;
+  letter-spacing: -0.05em;
+}
+.pd-chains li p {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 16px;
+}
+.pd-chains ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.pd-chains ol li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.pd-chains ol svg {
+  width: 20px;
+  height: 20px;
+  color: var(--muted);
+}
+.pd-chains ol li:last-child svg {
+  display: none;
+}
+.pd-chains a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 56px;
+  padding: 0 22px;
+  border-radius: 18px;
+  background: var(--surface);
+  font-size: 18px;
+  font-weight: 540;
+  letter-spacing: -0.035em;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+.pd-chains a:hover {
+  background: #d3fa72;
+  color: #1c2408;
+}
+
+/* ---------- Facts ---------- */
+.ut > section.pd-facts {
+  margin: calc(120 * var(--u)) 12px 0;
+  padding: calc(84 * var(--u)) calc(var(--side) - 12px) calc(76 * var(--u));
+  border-radius: max(28px, calc(44 * var(--u)));
+  background: var(--night);
+  color: #f4f4f0;
+}
+[data-theme="dark"] .ut > section.pd-facts {
+  background: #252525;
+}
+.pd-facts .ut-head p {
+  color: #b9b8b1;
+}
+.pd-facts dl {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.pd-facts dl > div {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+}
+.pd-facts dd {
+  font-size: max(60px, calc(148 * var(--u)));
+  font-weight: 560;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.07em;
+  line-height: 1;
+}
+.pd-facts dl > div:first-child dd {
+  color: #d3fa72;
+}
+.pd-facts dd small {
+  margin-left: 0.14em;
+  font-size: 0.34em;
+  letter-spacing: -0.04em;
+}
+.pd-facts dt {
+  margin-top: 6px;
+  color: #b9b8b1;
+  font-size: 16px;
+}
+.pd-not {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: 20px 24px;
+  margin-top: max(44px, calc(72 * var(--u)));
+  padding-top: 28px;
+  border-top: 1px solid #4a4a46;
+}
+.pd-not h3 {
+  font-size: 22px;
+}
+.pd-not ul {
+  display: grid;
+  gap: 18px;
+}
+.pd-not li {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px 24px;
+  font-size: 16px;
+}
+.pd-not strong {
+  font-weight: 540;
+  letter-spacing: -0.02em;
+}
+.pd-not span {
+  color: #b9b8b1;
+}
+
+/* ---------- Questions ---------- */
+.ut > section.pd-faq {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr);
+  gap: 32px 48px;
+}
+.pd-faq h2 {
+  font-size: max(38px, calc(72 * var(--u)));
+}
+.pd-faq details {
+  border-bottom: 1px solid var(--line-strong);
+}
+.pd-faq summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 72px;
+  padding-block: 16px;
+  font-size: 19px;
+  font-weight: 540;
+  letter-spacing: -0.035em;
+  line-height: 1.3;
+  list-style: none;
+  cursor: pointer;
+}
+.pd-faq summary::-webkit-details-marker {
+  display: none;
+}
+.pd-faq summary svg {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  transition: rotate 0.35s var(--out);
+}
+.pd-faq details[open] summary svg {
+  rotate: 45deg;
+}
+.pd-faq details p {
+  max-width: 42em;
+  padding-bottom: 24px;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* ---------- Next ---------- */
+.pd-next {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  padding: calc(110 * var(--u)) var(--side) calc(110 * var(--u));
+}
+.pd-next a {
+  padding: 24px;
+  border-radius: 24px;
+  background: var(--surface);
+  transition:
+    background 0.25s,
+    color 0.25s;
+}
+.pd-next a:hover {
+  background: #d3fa72;
+  color: #1c2408;
+}
+.pd-next strong {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 20px;
+  font-weight: 560;
+  letter-spacing: -0.04em;
+}
+.pd-next svg {
+  width: 20px;
+  height: 20px;
+}
+.pd-next span {
+  display: block;
+  margin-top: 28px;
+  color: var(--muted);
+  font-size: 15px;
+}
+.pd-next a:hover span {
+  color: inherit;
+}
+
+/* ---------- Moving from the drop to the jobs ---------- */
+::view-transition-group(pd-stage) {
+  animation-duration: 0.6s;
+  animation-timing-function: cubic-bezier(0.2, 0.9, 0.2, 1);
+}
+
+/* ---------- Smaller screens ---------- */
+@media (max-width: 960px) {
+  .pd .breadcrumbs {
+    padding-inline: 20px;
+  }
+  .pd-stage {
+    height: auto;
+  }
+  .pd-copy h1 {
+    font-size: clamp(44px, 14.4vw, 110px);
+  }
+  .pd-pick {
+    justify-content: center;
+    width: min(100%, 340px);
+  }
+  .pd-desk {
+    --u: max(0.68px, calc(100vw / 1250));
+    position: relative;
+    inset: auto;
+    width: max-content;
+    height: calc(300 * var(--u));
+    margin-top: 44px;
+  }
+  .ut > section.pd-studio[data-loaded] {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .pd-studio[data-loaded] .pd-stage {
+    position: relative;
+    top: 0;
+    min-height: 0;
+    padding: 42px 10px 10px;
+  }
+  .pd-studio[data-loaded] .pd-sheets {
+    width: 132px;
+  }
+  .pd-studio[data-loaded] .pd-sheets[data-landscape] {
+    width: 178px;
+  }
+  .pd-board {
+    padding: 18px 8px 0;
+  }
+  .pd-board .pd-search {
+    width: 100%;
+  }
+  .pd-group,
+  .pd-chains > ul > li,
+  .pd-not,
+  .ut > section.pd-faq {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .pd-group > header {
+    position: static;
+  }
+  .pd-group header p {
+    max-width: none;
+  }
+  .ut > section.pd-facts {
+    margin-top: 84px;
+    padding-block: 52px 44px;
+  }
+  .pd-next {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding-block: 84px;
+  }
+}
+@media (max-width: 640px) {
+  .pd-group ul,
+  .pd-not li {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .pd-tool {
+    padding: 16px 18px;
+  }
+  .pd-jobs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .pd-jobs button {
+    gap: 10px;
+    padding: 8px 12px 8px 8px;
+    font-size: 15px;
+  }
+  .pd-big button {
+    min-height: 0;
+    padding: 18px;
+  }
+  .pd-big strong {
+    margin-top: 18px;
+  }
+  .pd-facts dl {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .pd-chains a {
+    min-height: 48px;
+    padding: 0 16px;
+    font-size: 16px;
+  }
+  .pd-next {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .pd-next span {
+    margin-top: 8px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(pd-stage) {
+    animation: none;
+  }
+}

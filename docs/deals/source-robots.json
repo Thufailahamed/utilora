@@ -1,0 +1,745 @@
+{
+  "checked": "2026-12-25",
+  "hosts": {
+    "slickdeals.net": {
+      "status": 403
+    },
+    "www.hotukdeals.com": {
+      "status": 200,
+      "all": false,
+      "rules": 49,
+      "delay": null
+    },
+    "www.dealabs.com": {
+      "status": 200,
+      "all": false,
+      "rules": 48,
+      "delay": null
+    },
+    "www.mydealz.de": {
+      "status": 200,
+      "all": false,
+      "rules": 50,
+      "delay": null
+    },
+    "www.pepper.pl": {
+      "status": 200,
+      "all": false,
+      "rules": 50,
+      "delay": null
+    },
+    "www.pelando.com.br": {
+      "status": 403
+    },
+    "www.chollometro.com": {
+      "status": 200,
+      "all": false,
+      "rules": 49,
+      "delay": null
+    },
+    "nl.pepper.com": {
+      "status": 200,
+      "all": false,
+      "rules": 49,
+      "delay": null
+    },
+    "www.promodescuentos.com": {
+      "status": 200,
+      "all": false,
+      "rules": 49,
+      "delay": null
+    },
+    "www.ozbargain.com.au": {
+      "status": 200,
+      "all": false,
+      "rules": 7,
+      "delay": null
+    },
+    "www.redflagdeals.com": {
+      "status": 200,
+      "all": false,
+      "rules": 7,
+      "delay": null
+    },
+    "www.cheapies.nz": {
+      "status": 200,
+      "all": false,
+      "rules": 7,
+      "delay": null
+    },
+    "www.reddit.com": {
+      "status": 200,
+      "all": true,
+      "rules": 1,
+      "delay": null
+    },
+    "www.groupon.com": {
+      "status": 200,
+      "all": false,
+      "rules": 114,
+      "delay": null
+    },
+    "couponfollow.com": {
+      "status": 200,
+      "all": false,
+      "rules": 13,
+      "delay": null
+    },
+    "www.desidime.com": {
+      "status": 200,
+      "all": false,
+      "rules": 23,
+      "delay": null
+    },
+    "www.vouchercodes.co.uk": {
+      "status": 403
+    },
+    "appsumo.com": {
+      "status": 200,
+      "all": false,
+      "rules": 3,
+      "delay": null
+    },
+    "dealify.com": {
+      "status": 200,
+      "all": false,
+      "rules": 42,
+      "delay": null
+    },
+    "www.dealnews.com": {
+      "status": 200,
+      "all": false,
+      "rules": 3,
+      "delay": 2
+    },
+    "www.retailmenot.com": {
+      "status": 200,
+      "all": false,
+      "rules": 69,
+      "delay": null
+    },
+    "www.stacksocial.com": {
+      "status": 200,
+      "all": false,
+      "rules": 10,
+      "delay": null
+    },
+    "pitchground.com": {
+      "status": 200,
+      "all": false,
+      "rules": 0,
+      "delay": null
+    },
+    "www.bradsdeals.com": {
+      "status": 200,
+      "all": false,
+      "rules": 21,
+      "delay": null
+    },
+    "www.cheapshark.com": {
+      "status": 200,
+      "all": false,
+      "rules": 8,
+      "delay": null
+    },
+    "dealmirror.com": {
+      "status": 200,
+      "all": false,
+      "rules": 17,
+      "delay": null
+    },
+    "store.steampowered.com": {
+      "status": 200,
+      "all": false,
+      "rules": 9,
+      "delay": null
+    },
+    "www.producthunt.com": {
+      "status": 200,
+      "all": false,
+      "rules": 14,
+      "delay": null
+    },
+    "store.epicgames.com": {
+      "status": 403
+    },
+    "www.saasmantra.com": {
+      "status": 200,
+      "all": false,
+      "rules": 0,
+      "delay": null
+    },
+    "itch.io": {
+      "status": 200,
+      "all": false,
+      "rules": 8,
+      "delay": null
+    },
+    "www.gamerpower.com": {
+      "status": 200,
+      "all": false,
+      "rules": 6,
+      "delay": null
+    },
+    "www.giveawayoftheday.com": {
+      "status": 200,
+      "all": false,
+      "rules": 14,
+      "delay": null
+    },
+    "isthereanydeal.com": {
+      "status": 200,
+      "all": false,
+      "rules": 0,
+      "delay": null
+    },
+    "sharewareonsale.com": {
+      "status": 200,
+      "all": false,
+      "rules": 6,
+      "delay": null
+    },
+    "www.bitsdujour.com": {
+      "status": 200,
+      "all": false,
+      "rules": 14,
+      "delay": null
+    },
+    "www.fanatical.com": {
+      "status": 200,
+      "all": false,
+      "rules": 236,
+      "delay": null
+    },
+    "www.gog.com": {
+      "status": 404
+    },
+    "us.gamesplanet.com": {
+      "status": 403
+    },
+    "www.xbox.com": {
+      "status": 200,
+      "all": false,
+      "rules": 9,
+      "delay": null
+    },
+    "www.humblebundle.com": {
+      "status": 200,
+      "all": false,
+      "rules": 15,
+      "delay": null
+    },
+    "www.greenmangaming.com": {
+      "status": 200,
+      "all": false,
+      "rules": 10,
+      "delay": null
+    },
+    "www.nintendo.com": {
+      "status": 200,
+      "all": false,
+      "rules": 4,
+      "delay": null
+    },
+    "store.playstation.com": {
+      "status": 200,
+      "all": false,
+      "rules": 2,
+      "delay": null
+    },
+    "learn.microsoft.com": {
+      "status": 200,
+      "all": false,
+      "rules": 19,
+      "delay": null
+    },
+    "www.indiegala.com": {
+      "status": 200,
+      "all": false,
+      "rules": 2,
+      "delay": null
+    },
+    "open.umn.edu": {
+      "status": 200,
+      "all": false,
+      "rules": 0,
+      "delay": 120
+    },
+    "gaming.amazon.com": {
+      "status": 200,
+      "all": false,
+      "rules": 6,
+      "delay": null
+    },
+    "www.udemy.com": {
+      "status": 403
+    },
+    "www.classcentral.com": {
+      "status": 403
+    },
+    "ocw.mit.edu": {
+      "status": 200,
+      "all": false,
+      "rules": 0,
+      "delay": null
+    },
+    "pll.harvard.edu": {
+      "status": 200,
+      "all": false,
+      "rules": 35,
+      "delay": null
+    },
+    "www.edx.org": {
+      "status": 200,
+      "all": false,
+      "rules": 25,
+      "delay": 10
+    },
+    "www.coursera.org": {
+      "status": 200,
+      "all": false,
+      "rules": 25,
+      "delay": null
+    },
+    "www.khanacademy.org": {
+      "status": 200,
+      "all": false,
+      "rules": 29,
+      "delay": null
+    },
+    "www.gutenberg.org": {
+      "status": 200,
+      "all": false,
+      "rules": 1,
+      "delay": null
+    },
+    "www.skillshare.com": {
+      "status": 200,
+      "all": false,
+      "rules": 11,
+      "delay": null
+    },
+    "openstax.org": {
+      "status": 200,
+      "all": false,
+      "rules": 14,
+      "delay": null
+    },
+    "www.freecodecamp.org": {
+      "status": 200,
+      "all": false,
+      "rules": 0,
+      "delay": null
+    },
+    "standardebooks.org": {
+      "status": 200,
+      "all": false,
+      "rules": 1,
+      "delay": null
+    },
+    "www.bookbub.com": {
+      "status": 403
+    },
+    "www.apple.com": {
+      "status": 200,
+      "all": false,
+      "rules": 4,
+      "delay": null
+    },
+    "www.myunidays.com": {
+      "status": 200,
+      "all": false,
+      "rules": 0,
+      "delay": null
+    },
+    "www.jetbrains.com": {
+      "status": 200,
+      "all": false,
+      "rules": 7,
+      "delay": null
+    },
+    "www.amazon.com": {
+      "status": 200,
+      "all": false,
+      "rules": 120,
+      "delay": null
+    },
+    "www.autodesk.com": {
+      "status": 200,
+      "all": false,
+      "rules": 47,
+      "delay": null
+    },
+    "openlibrary.org": {
+      "status": 200,
+      "all": false,
+      "rules": 17,
+      "delay": null
+    },
+    "librivox.org": {
+      "status": 200,
+      "all": false,
+      "rules": 4,
+      "delay": null
+    },
+    "education.github.com": {
+      "status": 200,
+      "all": false,
+      "rules": 0,
+      "delay": null
+    },
+    "www.studentbeans.com": {
+      "status": 200,
+      "all": false,
+      "rules": 11,
+      "delay": null
+    },
+    "archive.org": {
+      "status": 200,
+      "all": false,
+      "rules": 2,
+      "delay": null
+    },
+    "shop.id.me": {
+      "status": 403
+    },
+    "cloud.google.com": {
+      "status": 200,
+      "all": false,
+      "rules": 24,
+      "delay": null
+    },
+    "www.notion.com": {
+      "status": 200,
+      "all": false,
+      "rules": 10,
+      "delay": null
+    },
+    "www.nvidia.com": {
+      "status": 200,
+      "all": false,
+      "rules": 55,
+      "delay": null
+    },
+    "aws.amazon.com": {
+      "status": 200,
+      "all": false,
+      "rules": 267,
+      "delay": null
+    },
+    "creativemarket.com": {
+      "status": 200,
+      "all": false,
+      "rules": 0,
+      "delay": null
+    },
+    "stripe.com": {
+      "status": 200,
+      "all": false,
+      "rules": 8,
+      "delay": null
+    },
+    "designbundles.net": {
+      "status": 200,
+      "all": false,
+      "rules": 17,
+      "delay": null
+    },
+    "www.creativefabrica.com": {
+      "status": 200,
+      "all": false,
+      "rules": 59,
+      "delay": null
+    },
+    "elements.envato.com": {
+      "status": 200,
+      "all": false,
+      "rules": 152,
+      "delay": null
+    },
+    "www.joinsecret.com": {
+      "status": 200,
+      "all": false,
+      "rules": 121,
+      "delay": null
+    },
+    "founderpass.com": {
+      "status": 200,
+      "all": false,
+      "rules": 0,
+      "delay": null
+    },
+    "www.microsoft.com": {
+      "status": 200,
+      "all": false,
+      "rules": 63,
+      "delay": null
+    },
+    "www.adobe.com": {
+      "status": 200,
+      "all": false,
+      "rules": 89,
+      "delay": null
+    },
+    "www.cloudflare.com": {
+      "status": 200,
+      "all": false,
+      "rules": 0,
+      "delay": null
+    },
+    "www.hostinger.com": {
+      "status": 200,
+      "all": false,
+      "rules": 219,
+      "delay": null
+    },
+    "www.netlify.com": {
+      "status": 200,
+      "all": false,
+      "rules": 0,
+      "delay": null
+    },
+    "www.namecheap.com": {
+      "status": 200,
+      "all": false,
+      "rules": 42,
+      "delay": null
+    },
+    "www.oracle.com": {
+      "status": 200,
+      "all": false,
+      "rules": 12,
+      "delay": null
+    },
+    "vercel.com": {
+      "status": 200,
+      "all": false,
+      "rules": 7,
+      "delay": null
+    },
+    "www.bestbuy.com": {
+      "status": 200,
+      "all": false,
+      "rules": 182,
+      "delay": null
+    },
+    "www.racknerd.com": {
+      "status": 200,
+      "all": false,
+      "rules": 1,
+      "delay": null
+    },
+    "www.ovhcloud.com": {
+      "status": 200,
+      "all": false,
+      "rules": 3,
+      "delay": null
+    },
+    "www.ebay.com": {
+      "status": 200,
+      "all": false,
+      "rules": 216,
+      "delay": null
+    },
+    "www.figma.com": {
+      "status": 200,
+      "all": false,
+      "rules": 16,
+      "delay": null
+    },
+    "www.walmart.com": {
+      "status": 200,
+      "all": false,
+      "rules": 57,
+      "delay": null
+    },
+    "www.newegg.com": {
+      "status": 200,
+      "all": false,
+      "rules": 37,
+      "delay": null
+    },
+    "www.target.com": {
+      "status": 200,
+      "all": false,
+      "rules": 114,
+      "delay": null
+    },
+    "www.aliexpress.com": {
+      "status": 200,
+      "all": false,
+      "rules": 35,
+      "delay": null
+    },
+    "www.daraz.lk": {
+      "status": 200,
+      "all": false,
+      "rules": 12,
+      "delay": null
+    },
+    "www.etsy.com": {
+      "status": 200,
+      "all": false,
+      "rules": 1740,
+      "delay": null
+    },
+    "www.lazada.sg": {
+      "status": 200,
+      "all": false,
+      "rules": 4,
+      "delay": null
+    },
+    "shopee.sg": {
+      "status": 200,
+      "all": false,
+      "rules": 18,
+      "delay": 1
+    },
+    "www.flipkart.com": {
+      "status": 200,
+      "all": false,
+      "rules": 67,
+      "delay": null
+    },
+    "www.booking.com": {
+      "status": 200,
+      "all": false,
+      "rules": 79,
+      "delay": null
+    },
+    "photo.walgreens.com": {
+      "status": 200,
+      "all": false,
+      "rules": 17,
+      "delay": null
+    },
+    "www.snapfish.com": {
+      "status": 200,
+      "all": false,
+      "rules": 4,
+      "delay": null
+    },
+    "www.toogoodtogo.com": {
+      "status": 429
+    },
+    "play.google.com": {
+      "status": 200,
+      "all": false,
+      "rules": 97,
+      "delay": null
+    },
+    "www.skyscanner.net": {
+      "status": 200,
+      "all": false,
+      "rules": 324,
+      "delay": null
+    },
+    "www.tate.org.uk": {
+      "status": 200,
+      "all": false,
+      "rules": 4,
+      "delay": null
+    },
+    "www.nps.gov": {
+      "status": 200,
+      "all": false,
+      "rules": 4,
+      "delay": null
+    },
+    "f-droid.org": {
+      "status": 200,
+      "all": false,
+      "rules": 0,
+      "delay": null
+    },
+    "impact.com": {
+      "status": 200,
+      "all": false,
+      "rules": 4,
+      "delay": 5
+    },
+    "rakutenadvertising.com": {
+      "status": 200,
+      "all": false,
+      "rules": 0,
+      "delay": null
+    },
+    "www.awin.com": {
+      "status": 200,
+      "all": false,
+      "rules": 1,
+      "delay": null
+    },
+    "www.cj.com": {
+      "status": 200,
+      "all": false,
+      "rules": 14,
+      "delay": null
+    },
+    "apps.apple.com": {
+      "status": 200,
+      "all": false,
+      "rules": 5,
+      "delay": null
+    },
+    "affiliate-program.amazon.com": {
+      "status": 404
+    },
+    "partnerstack.com": {
+      "status": 200,
+      "all": false,
+      "rules": 0,
+      "delay": null
+    },
+    "www.tradedoubler.com": {
+      "status": 200,
+      "all": false,
+      "rules": 1,
+      "delay": null
+    },
+    "www.flexoffers.com": {
+      "status": 200,
+      "all": false,
+      "rules": 23,
+      "delay": null
+    },
+    "www.vcommission.com": {
+      "status": 200,
+      "all": false,
+      "rules": 5,
+      "delay": null
+    },
+    "www.admitad.com": {
+      "status": 200,
+      "all": false,
+      "rules": 18,
+      "delay": null
+    },
+    "github.com": {
+      "status": 200,
+      "all": false,
+      "rules": 282,
+      "delay": null
+    },
+    "www.commissionfactory.com": {
+      "status": 200,
+      "all": false,
+      "rules": 0,
+      "delay": null
+    },
+    "www.shareasale.com": {
+      "status": 200,
+      "page": true
+    },
+    "startupperks.co": {
+      "status": 200,
+      "all": false,
+      "rules": 7,
+      "delay": null
+    },
+    "www.webgains.com": {
+      "status": 200,
+      "page": true
+    }
+  }
+}

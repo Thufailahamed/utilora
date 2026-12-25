@@ -1,0 +1,2061 @@
+[
+  {
+    "capabilityId": "json_format",
+    "label": "JSON Formatter",
+    "group": "A",
+    "toolId": "json_formatter",
+    "canonicalUrl": "https://utilora.com/developer/json-formatter",
+    "commonProblem": "Developers need a reliable json formatter without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "{\"name\":\"Utilora\",\"tools\":661,\"live\":true,\"tags\":[\"web\",\"api\"],\"meta\":{\"phase\":8}}",
+      "indent": 2
+    },
+    "verifiedOutput": "{\n  \"name\": \"Utilora\",\n  \"tools\": 661,\n  \"live\": true,\n  \"tags\": [\n    \"web\",\n    \"api\"\n  ],\n  \"meta\": {\n    \"phase\": 8\n  }\n}",
+    "outputFormat": "json",
+    "videoHook": "JSON Formatter: from messy input to verified output in seconds",
+    "tutorialTitle": "JSON Formatter with Utilora Developer",
+    "socialCaption": "JSON Formatter locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "json_minify",
+    "label": "JSON Minifier",
+    "group": "A",
+    "toolId": "json_formatter",
+    "canonicalUrl": "https://utilora.com/developer/json-formatter",
+    "commonProblem": "Developers need a reliable json minifier without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "{\"name\":\"Utilora\",\"tools\":661,\"live\":true,\"tags\":[\"web\",\"api\"],\"meta\":{\"phase\":8}}"
+    },
+    "verifiedOutput": "{\"name\":\"Utilora\",\"tools\":661,\"live\":true,\"tags\":[\"web\",\"api\"],\"meta\":{\"phase\":8}}",
+    "outputFormat": "json",
+    "videoHook": "JSON Minifier: from messy input to verified output in seconds",
+    "tutorialTitle": "JSON Minifier with Utilora Developer",
+    "socialCaption": "JSON Minifier locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "json_validate",
+    "label": "JSON Validator",
+    "group": "A",
+    "toolId": "json_formatter",
+    "canonicalUrl": "https://utilora.com/developer/json-formatter",
+    "commonProblem": "Developers need a reliable json validator without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "{\"name\":\"Utilora\",\"tools\":661,\"live\":true,\"tags\":[\"web\",\"api\"],\"meta\":{\"phase\":8}}"
+    },
+    "verifiedOutput": "Valid JSON.",
+    "outputFormat": "text",
+    "videoHook": "JSON Validator: from messy input to verified output in seconds",
+    "tutorialTitle": "JSON Validator with Utilora Developer",
+    "socialCaption": "JSON Validator locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "json_tree",
+    "label": "JSON Tree Viewer",
+    "group": "A",
+    "toolId": "developer_json",
+    "canonicalUrl": "https://utilora.com/developer/json",
+    "commonProblem": "Developers need a reliable json tree viewer without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "{\"name\":\"Utilora\",\"tools\":661,\"live\":true,\"tags\":[\"web\",\"api\"],\"meta\":{\"phase\":8}}"
+    },
+    "verifiedOutput": "$ (object)\n  name: Utilora\n  tools: 661\n  live: true\n  tags (array)\n    [0]: web\n    [1]: api\n  meta (object)\n    phase: 8",
+    "outputFormat": "tree",
+    "videoHook": "JSON Tree Viewer: from messy input to verified output in seconds",
+    "tutorialTitle": "JSON Tree Viewer with Utilora Developer",
+    "socialCaption": "JSON Tree Viewer locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "json_editor",
+    "label": "JSON Editor",
+    "group": "A",
+    "toolId": "developer_json",
+    "canonicalUrl": "https://utilora.com/developer/json",
+    "commonProblem": "Developers need a reliable json editor without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "{\"name\":\"Utilora\",\"tools\":661,\"live\":true,\"tags\":[\"web\",\"api\"],\"meta\":{\"phase\":8}}",
+      "indent": 2
+    },
+    "verifiedOutput": "{\n  \"name\": \"Utilora\",\n  \"tools\": 661,\n  \"live\": true,\n  \"tags\": [\n    \"web\",\n    \"api\"\n  ],\n  \"meta\": {\n    \"phase\": 8\n  }\n}",
+    "outputFormat": "json-editor",
+    "videoHook": "JSON Editor: from messy input to verified output in seconds",
+    "tutorialTitle": "JSON Editor with Utilora Developer",
+    "socialCaption": "JSON Editor locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "json_diff",
+    "label": "JSON Diff Checker",
+    "group": "A",
+    "toolId": "developer_json",
+    "canonicalUrl": "https://utilora.com/developer/json",
+    "commonProblem": "Developers need a reliable json diff checker without uploading private source code or configuration.",
+    "sampleInput": {
+      "before": "{\"a\":1,\"b\":[1,2]}",
+      "after": "{\"a\":1,\"b\":[1,3],\"c\":true}"
+    },
+    "verifiedOutput": "[\n  {\n    \"path\": \"$.b[1]\",\n    \"kind\": \"changed\",\n    \"before\": 2,\n    \"after\": 3\n  },\n  {\n    \"path\": \"$.c\",\n    \"kind\": \"added\",\n    \"after\": true\n  }\n]",
+    "outputFormat": "json",
+    "videoHook": "JSON Diff Checker: from messy input to verified output in seconds",
+    "tutorialTitle": "JSON Diff Checker with Utilora Developer",
+    "socialCaption": "JSON Diff Checker locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "json_schema_validate",
+    "label": "JSON Schema Validator",
+    "group": "A",
+    "toolId": "developer_json",
+    "canonicalUrl": "https://utilora.com/developer/json",
+    "commonProblem": "Developers need a reliable json schema validator without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "{\"name\":\"Ada\",\"age\":36}",
+      "schema": "{\"type\":\"object\",\"required\":[\"name\",\"age\"],\"properties\":{\"name\":{\"type\":\"string\"},\"age\":{\"type\":\"integer\",\"minimum\":0}}}"
+    },
+    "verifiedOutput": "Valid against the schema.",
+    "outputFormat": "text",
+    "videoHook": "JSON Schema Validator: from messy input to verified output in seconds",
+    "tutorialTitle": "JSON Schema Validator with Utilora Developer",
+    "socialCaption": "JSON Schema Validator locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "json_schema_generate",
+    "label": "JSON Schema Generator",
+    "group": "A",
+    "toolId": "developer_json",
+    "canonicalUrl": "https://utilora.com/developer/json",
+    "commonProblem": "Developers need a reliable json schema generator without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "{\"name\":\"Utilora\",\"tools\":661,\"live\":true,\"tags\":[\"web\",\"api\"],\"meta\":{\"phase\":8}}"
+    },
+    "verifiedOutput": "{\n  \"$schema\": \"https://json-schema.org/draft/2020-12/schema\",\n  \"title\": \"Generated schema\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"name\": {\n      \"type\": \"string\"\n    },\n    \"tools\": {\n      \"type\": \"integer\"\n    },\n    \"live\": {\n      \"type\": \"boolean\"\n    },\n    \"tags\": {\n      \"type\": \"array\",\n      \"items\": {\n        \"type\": \"string\"\n      }\n    },\n    \"meta\": {\n      \"type\": \"object\",\n      \"properties\": {\n        \"phase\": {\n          \"type\": \"integer\"\n        }\n      },\n      \"required\": [\n        \"phase\"\n      ],\n      \"additionalProperties\": false\n    }\n  },\n  \"required\": [\n    \"name\",\n    \"tools\",\n    \"live\",\n    \"tags\",\n    \"meta\"\n  ],\n  \"additionalProperties\": false\n}",
+    "outputFormat": "json",
+    "videoHook": "JSON Schema Generator: from messy input to verified output in seconds",
+    "tutorialTitle": "JSON Schema Generator with Utilora Developer",
+    "socialCaption": "JSON Schema Generator locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "jsonpath_test",
+    "label": "JSONPath Tester",
+    "group": "A",
+    "toolId": "developer_json",
+    "canonicalUrl": "https://utilora.com/developer/json",
+    "commonProblem": "Developers need a reliable jsonpath tester without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "{\"store\":{\"book\":[{\"title\":\"A\"},{\"title\":\"B\"}]}}",
+      "path": "$.store.book[*].title"
+    },
+    "verifiedOutput": "[\n  \"A\",\n  \"B\"\n]",
+    "outputFormat": "json",
+    "videoHook": "JSONPath Tester: from messy input to verified output in seconds",
+    "tutorialTitle": "JSONPath Tester with Utilora Developer",
+    "socialCaption": "JSONPath Tester locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "json_to_yaml",
+    "label": "JSON to YAML",
+    "group": "A",
+    "toolId": "developer_json",
+    "canonicalUrl": "https://utilora.com/developer/json",
+    "commonProblem": "Developers need a reliable json to yaml without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "{\"name\":\"Utilora\",\"tools\":661,\"live\":true,\"tags\":[\"web\",\"api\"],\"meta\":{\"phase\":8}}"
+    },
+    "verifiedOutput": "name: Utilora\ntools: 661\nlive: true\ntags:\n  - web\n  - api\nmeta:\n  phase: 8\n",
+    "outputFormat": "yaml",
+    "videoHook": "JSON to YAML: from messy input to verified output in seconds",
+    "tutorialTitle": "JSON to YAML with Utilora Developer",
+    "socialCaption": "JSON to YAML locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "yaml_to_json",
+    "label": "YAML to JSON",
+    "group": "A",
+    "toolId": "developer_json",
+    "canonicalUrl": "https://utilora.com/developer/json",
+    "commonProblem": "Developers need a reliable yaml to json without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "name: Utilora\ntools: 661\nlive: true"
+    },
+    "verifiedOutput": "{\n  \"name\": \"Utilora\",\n  \"tools\": 661,\n  \"live\": true\n}",
+    "outputFormat": "json",
+    "videoHook": "YAML to JSON: from messy input to verified output in seconds",
+    "tutorialTitle": "YAML to JSON with Utilora Developer",
+    "socialCaption": "YAML to JSON locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "json_to_xml",
+    "label": "JSON to XML",
+    "group": "A",
+    "toolId": "developer_json",
+    "canonicalUrl": "https://utilora.com/developer/json",
+    "commonProblem": "Developers need a reliable json to xml without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "{\"catalog\":{\"tool\":[\"json\",\"converters\"]}}",
+      "root": "root"
+    },
+    "verifiedOutput": "<catalog>\n  <tool>json</tool>\n  <tool>converters</tool>\n</catalog>",
+    "outputFormat": "xml",
+    "videoHook": "JSON to XML: from messy input to verified output in seconds",
+    "tutorialTitle": "JSON to XML with Utilora Developer",
+    "socialCaption": "JSON to XML locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "xml_to_json",
+    "label": "XML to JSON",
+    "group": "A",
+    "toolId": "developer_json",
+    "canonicalUrl": "https://utilora.com/developer/json",
+    "commonProblem": "Developers need a reliable xml to json without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "<catalog><tool id=\"1\">JSON</tool><tool id=\"2\">Converters</tool></catalog>"
+    },
+    "verifiedOutput": "{\n  \"tool\": [\n    {\n      \"@id\": \"1\",\n      \"#text\": \"JSON\"\n    },\n    {\n      \"@id\": \"2\",\n      \"#text\": \"Converters\"\n    }\n  ]\n}",
+    "outputFormat": "json",
+    "videoHook": "XML to JSON: from messy input to verified output in seconds",
+    "tutorialTitle": "XML to JSON with Utilora Developer",
+    "socialCaption": "XML to JSON locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "json_to_typescript",
+    "label": "JSON to TypeScript Types",
+    "group": "A",
+    "toolId": "developer_json",
+    "canonicalUrl": "https://utilora.com/developer/json",
+    "commonProblem": "Developers need a reliable json to typescript types without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "{\"user\":{\"id\":1,\"active\":true},\"roles\":[\"admin\"]}",
+      "name": "Root"
+    },
+    "verifiedOutput": "export interface Root {\n  user: RootUser;\n  roles: string[];\n}\n\nexport interface RootUser {\n  id: number;\n  active: boolean;\n}\n\nexport type Root = Root;",
+    "outputFormat": "typescript",
+    "videoHook": "JSON to TypeScript Types: from messy input to verified output in seconds",
+    "tutorialTitle": "JSON to TypeScript Types with Utilora Developer",
+    "socialCaption": "JSON to TypeScript Types locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "json_to_csv",
+    "label": "JSON to CSV",
+    "group": "A",
+    "toolId": "developer_json",
+    "canonicalUrl": "https://utilora.com/developer/json",
+    "commonProblem": "Developers need a reliable json to csv without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "[{\"name\":\"Ada\",\"score\":36},{\"name\":\"Lin\",\"score\":37}]",
+      "delimiter": ","
+    },
+    "verifiedOutput": "name,score\nAda,36\nLin,37",
+    "outputFormat": "csv",
+    "videoHook": "JSON to CSV: from messy input to verified output in seconds",
+    "tutorialTitle": "JSON to CSV with Utilora Developer",
+    "socialCaption": "JSON to CSV locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "format_javascript",
+    "label": "JavaScript Formatter",
+    "group": "B",
+    "toolId": "developer_code",
+    "canonicalUrl": "https://utilora.com/developer/code",
+    "commonProblem": "Developers need a reliable javascript formatter without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "const x={a:1,b:[2,3]};function f(){return x.a}"
+    },
+    "verifiedOutput": "const x = { a: 1, b: [2, 3] };\nfunction f() {\n  return x.a;\n}\n",
+    "outputFormat": "babel",
+    "videoHook": "JavaScript Formatter: from messy input to verified output in seconds",
+    "tutorialTitle": "JavaScript Formatter with Utilora Developer",
+    "socialCaption": "JavaScript Formatter locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "format_typescript",
+    "label": "TypeScript Formatter",
+    "group": "B",
+    "toolId": "developer_code",
+    "canonicalUrl": "https://utilora.com/developer/code",
+    "commonProblem": "Developers need a reliable typescript formatter without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "interface User{id:number;name:string} const u:User={id:1,name:\"Ada\"};"
+    },
+    "verifiedOutput": "interface User {\n  id: number;\n  name: string;\n}\nconst u: User = { id: 1, name: \"Ada\" };\n",
+    "outputFormat": "typescript",
+    "videoHook": "TypeScript Formatter: from messy input to verified output in seconds",
+    "tutorialTitle": "TypeScript Formatter with Utilora Developer",
+    "socialCaption": "TypeScript Formatter locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "format_html",
+    "label": "HTML Formatter",
+    "group": "B",
+    "toolId": "developer_code",
+    "canonicalUrl": "https://utilora.com/developer/code",
+    "commonProblem": "Developers need a reliable html formatter without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "<main><h1>Utilora</h1><p>Developer tools</p></main>"
+    },
+    "verifiedOutput": "<main>\n  <h1>Utilora</h1>\n  <p>Developer tools</p>\n</main>\n",
+    "outputFormat": "html",
+    "videoHook": "HTML Formatter: from messy input to verified output in seconds",
+    "tutorialTitle": "HTML Formatter with Utilora Developer",
+    "socialCaption": "HTML Formatter locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "format_css",
+    "label": "CSS Formatter",
+    "group": "B",
+    "toolId": "developer_code",
+    "canonicalUrl": "https://utilora.com/developer/code",
+    "commonProblem": "Developers need a reliable css formatter without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": ".card{display:grid;gap:12px;padding:16px;border-radius:12px}"
+    },
+    "verifiedOutput": ".card {\n  display: grid;\n  gap: 12px;\n  padding: 16px;\n  border-radius: 12px;\n}\n",
+    "outputFormat": "css",
+    "videoHook": "CSS Formatter: from messy input to verified output in seconds",
+    "tutorialTitle": "CSS Formatter with Utilora Developer",
+    "socialCaption": "CSS Formatter locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "format_scss",
+    "label": "SCSS Formatter",
+    "group": "B",
+    "toolId": "developer_code",
+    "canonicalUrl": "https://utilora.com/developer/code",
+    "commonProblem": "Developers need a reliable scss formatter without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "$accent:#d3fa72;.card{padding:16px;&:hover{background:$accent}}"
+    },
+    "verifiedOutput": "$accent: #d3fa72;\n.card {\n  padding: 16px;\n  &:hover {\n    background: $accent;\n  }\n}\n",
+    "outputFormat": "scss",
+    "videoHook": "SCSS Formatter: from messy input to verified output in seconds",
+    "tutorialTitle": "SCSS Formatter with Utilora Developer",
+    "socialCaption": "SCSS Formatter locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "format_sql",
+    "label": "SQL Formatter",
+    "group": "B",
+    "toolId": "developer_code",
+    "canonicalUrl": "https://utilora.com/developer/code",
+    "commonProblem": "Developers need a reliable sql formatter without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "select u.id,u.name,count(o.id) as orders from users u left join orders o on o.user_id=u.id where u.active=true group by u.id,u.name order by orders desc limit 10;"
+    },
+    "verifiedOutput": "SELECT u.id,u.name,count(o.id)\nAS orders\nFROM users u\nLEFT JOIN orders o ON o.user_id=u.id\nWHERE u.active=true\nGROUP BY u.id,u.name\nORDER BY orders DESC\nLIMIT 10;",
+    "outputFormat": "sql",
+    "videoHook": "SQL Formatter: from messy input to verified output in seconds",
+    "tutorialTitle": "SQL Formatter with Utilora Developer",
+    "socialCaption": "SQL Formatter locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "format_xml",
+    "label": "XML Formatter",
+    "group": "B",
+    "toolId": "developer_code",
+    "canonicalUrl": "https://utilora.com/developer/code",
+    "commonProblem": "Developers need a reliable xml formatter without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "<catalog><tool id=\"1\">JSON</tool><tool id=\"2\">Converters</tool></catalog>"
+    },
+    "verifiedOutput": "<catalog>\n  <tool id=\"1\">\n    JSON\n  </tool>\n  <tool id=\"2\">\n    Converters\n  </tool>\n</catalog>",
+    "outputFormat": "xml",
+    "videoHook": "XML Formatter: from messy input to verified output in seconds",
+    "tutorialTitle": "XML Formatter with Utilora Developer",
+    "socialCaption": "XML Formatter locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "format_yaml",
+    "label": "YAML Formatter",
+    "group": "B",
+    "toolId": "developer_code",
+    "canonicalUrl": "https://utilora.com/developer/code",
+    "commonProblem": "Developers need a reliable yaml formatter without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "name: Utilora\nitems:\n- one\n- two"
+    },
+    "verifiedOutput": "name: Utilora\nitems:\n  - one\n  - two\n",
+    "outputFormat": "yaml",
+    "videoHook": "YAML Formatter: from messy input to verified output in seconds",
+    "tutorialTitle": "YAML Formatter with Utilora Developer",
+    "socialCaption": "YAML Formatter locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "format_markdown",
+    "label": "Markdown Formatter",
+    "group": "B",
+    "toolId": "developer_code",
+    "canonicalUrl": "https://utilora.com/developer/code",
+    "commonProblem": "Developers need a reliable markdown formatter without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "# Title\n\n- one\n- two\n\n```js\nconst a=1\n```"
+    },
+    "verifiedOutput": "# Title\n\n- one\n- two\n\n```js\nconst a=1\n```\n",
+    "outputFormat": "markdown",
+    "videoHook": "Markdown Formatter: from messy input to verified output in seconds",
+    "tutorialTitle": "Markdown Formatter with Utilora Developer",
+    "socialCaption": "Markdown Formatter locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "format_graphql",
+    "label": "GraphQL Formatter",
+    "group": "B",
+    "toolId": "developer_code",
+    "canonicalUrl": "https://utilora.com/developer/code",
+    "commonProblem": "Developers need a reliable graphql formatter without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "query User($id:ID!){user(id:$id){id name}}"
+    },
+    "verifiedOutput": "query User($id: ID!) {\n  user(id: $id) {\n    id\n    name\n  }\n}\n",
+    "outputFormat": "graphql",
+    "videoHook": "GraphQL Formatter: from messy input to verified output in seconds",
+    "tutorialTitle": "GraphQL Formatter with Utilora Developer",
+    "socialCaption": "GraphQL Formatter locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "format_python",
+    "label": "Python Formatter",
+    "group": "B",
+    "toolId": "developer_code",
+    "canonicalUrl": "https://utilora.com/developer/code",
+    "commonProblem": "Developers need a reliable python formatter without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "def add(a,b):\n\treturn a+b\n\n"
+    },
+    "verifiedOutput": "def add(a,b):\n    return a+b\n",
+    "outputFormat": "python",
+    "videoHook": "Python Formatter: from messy input to verified output in seconds",
+    "tutorialTitle": "Python Formatter with Utilora Developer",
+    "socialCaption": "Python Formatter locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "minify_javascript",
+    "label": "JavaScript Minifier",
+    "group": "B",
+    "toolId": "developer_code",
+    "canonicalUrl": "https://utilora.com/developer/code",
+    "commonProblem": "Developers need a reliable javascript minifier without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "// comment\nconst value = 1 + 2;\nfunction add(a, b) { return a + b; }"
+    },
+    "verifiedOutput": "const value=1+2;function add(a,b){return a+b;}",
+    "outputFormat": "javascript",
+    "videoHook": "JavaScript Minifier: from messy input to verified output in seconds",
+    "tutorialTitle": "JavaScript Minifier with Utilora Developer",
+    "socialCaption": "JavaScript Minifier locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "minify_css",
+    "label": "CSS Minifier",
+    "group": "B",
+    "toolId": "developer_code",
+    "canonicalUrl": "https://utilora.com/developer/code",
+    "commonProblem": "Developers need a reliable css minifier without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "/* comment */\n.card {\n  padding: 16px;\n  color: #181818;\n}"
+    },
+    "verifiedOutput": ".card{padding:16px;color:#181818;}",
+    "outputFormat": "css",
+    "videoHook": "CSS Minifier: from messy input to verified output in seconds",
+    "tutorialTitle": "CSS Minifier with Utilora Developer",
+    "socialCaption": "CSS Minifier locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "minify_html",
+    "label": "HTML Minifier",
+    "group": "B",
+    "toolId": "developer_code",
+    "canonicalUrl": "https://utilora.com/developer/code",
+    "commonProblem": "Developers need a reliable html minifier without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "<main>\n  <h1>Utilora</h1>\n  <!-- comment -->\n  <p>Developer tools</p>\n</main>"
+    },
+    "verifiedOutput": "<main><h1>Utilora</h1><p>Developer tools</p></main>",
+    "outputFormat": "html",
+    "videoHook": "HTML Minifier: from messy input to verified output in seconds",
+    "tutorialTitle": "HTML Minifier with Utilora Developer",
+    "socialCaption": "HTML Minifier locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "syntax_highlight",
+    "label": "Code Syntax Highlighter",
+    "group": "B",
+    "toolId": "developer_code",
+    "canonicalUrl": "https://utilora.com/developer/code",
+    "commonProblem": "Developers need a reliable code syntax highlighter without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "const answer = 42;\nconsole.log(\"hello\", answer);",
+      "language": "auto"
+    },
+    "verifiedOutput": "<span class=\"tok-keyword\">const</span> answer = <span class=\"tok-number\">42</span>;<br />console.log(<span class=\"tok-string\">&quot;hello&quot;</span>, answer);",
+    "outputFormat": "html",
+    "videoHook": "Code Syntax Highlighter: from messy input to verified output in seconds",
+    "tutorialTitle": "Code Syntax Highlighter with Utilora Developer",
+    "socialCaption": "Code Syntax Highlighter locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "base64_codec",
+    "label": "Base64 Encoder and Decoder",
+    "group": "C",
+    "toolId": "base64_converter",
+    "canonicalUrl": "https://utilora.com/developer/base64",
+    "commonProblem": "Developers need a reliable base64 encoder and decoder without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "Hello, 世界",
+      "mode": "encode"
+    },
+    "verifiedOutput": "SGVsbG8sIOS4lueVjA==",
+    "outputFormat": "text",
+    "videoHook": "Base64 Encoder and Decoder: from messy input to verified output in seconds",
+    "tutorialTitle": "Base64 Encoder and Decoder with Utilora Developer",
+    "socialCaption": "Base64 Encoder and Decoder locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "url_codec",
+    "label": "URL Encoder and Decoder",
+    "group": "C",
+    "toolId": "url_converter",
+    "canonicalUrl": "https://utilora.com/developer/url-encoder",
+    "commonProblem": "Developers need a reliable url encoder and decoder without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "hello world & more",
+      "mode": "encode",
+      "component": "component"
+    },
+    "verifiedOutput": "hello%20world%20%26%20more",
+    "outputFormat": "text",
+    "videoHook": "URL Encoder and Decoder: from messy input to verified output in seconds",
+    "tutorialTitle": "URL Encoder and Decoder with Utilora Developer",
+    "socialCaption": "URL Encoder and Decoder locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "html_entities",
+    "label": "HTML Entity Encoder and Decoder",
+    "group": "C",
+    "toolId": "developer_encoding",
+    "canonicalUrl": "https://utilora.com/developer/encoding",
+    "commonProblem": "Developers need a reliable html entity encoder and decoder without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "<p>Hello & welcome</p>",
+      "mode": "encode"
+    },
+    "verifiedOutput": "&lt;p&gt;Hello &amp; welcome&lt;/p&gt;",
+    "outputFormat": "text",
+    "videoHook": "HTML Entity Encoder and Decoder: from messy input to verified output in seconds",
+    "tutorialTitle": "HTML Entity Encoder and Decoder with Utilora Developer",
+    "socialCaption": "HTML Entity Encoder and Decoder locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "unicode_escape",
+    "label": "Unicode Escape Converter",
+    "group": "C",
+    "toolId": "developer_encoding",
+    "canonicalUrl": "https://utilora.com/developer/encoding",
+    "commonProblem": "Developers need a reliable unicode escape converter without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "Hello 世界 🌍",
+      "mode": "encode"
+    },
+    "verifiedOutput": "\\u0048\\u0065\\u006C\\u006C\\u006F\\u0020\\u4E16\\u754C\\u0020\\u{1F30D}",
+    "outputFormat": "text",
+    "videoHook": "Unicode Escape Converter: from messy input to verified output in seconds",
+    "tutorialTitle": "Unicode Escape Converter with Utilora Developer",
+    "socialCaption": "Unicode Escape Converter locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "ascii_convert",
+    "label": "ASCII Converter",
+    "group": "C",
+    "toolId": "developer_encoding",
+    "canonicalUrl": "https://utilora.com/developer/encoding",
+    "commonProblem": "Developers need a reliable ascii converter without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "Hello",
+      "mode": "encode"
+    },
+    "verifiedOutput": "72 101 108 108 111",
+    "outputFormat": "text",
+    "videoHook": "ASCII Converter: from messy input to verified output in seconds",
+    "tutorialTitle": "ASCII Converter with Utilora Developer",
+    "socialCaption": "ASCII Converter locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "utf8_inspect",
+    "label": "UTF-8 Byte Inspector",
+    "group": "C",
+    "toolId": "developer_encoding",
+    "canonicalUrl": "https://utilora.com/developer/encoding",
+    "commonProblem": "Developers need a reliable utf-8 byte inspector without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "Héllo 世界"
+    },
+    "verifiedOutput": "0000  48  01001000\n0001  C3  11000011\n0002  A9  10101001\n0003  6C  01101100\n0004  6C  01101100\n0005  6F  01101111\n0006  20  00100000\n0007  E4  11100100\n0008  B8  10111000\n0009  96  10010110\n0010  E7  11100111\n0011  95  10010101\n0012  8C  10001100\n\nCode points:\nU+0048 \"H\"\nU+00E9 \"é\"\nU+006C \"l\"\nU+006C \"l\"\nU+006F \"o\"\nU+0020 \" \"\nU+4E16 \"世\"\nU+754C \"界\"",
+    "outputFormat": "text",
+    "videoHook": "UTF-8 Byte Inspector: from messy input to verified output in seconds",
+    "tutorialTitle": "UTF-8 Byte Inspector with Utilora Developer",
+    "socialCaption": "UTF-8 Byte Inspector locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "hex_codec",
+    "label": "Hex Encoder and Decoder",
+    "group": "C",
+    "toolId": "developer_encoding",
+    "canonicalUrl": "https://utilora.com/developer/encoding",
+    "commonProblem": "Developers need a reliable hex encoder and decoder without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "Hello",
+      "mode": "encode"
+    },
+    "verifiedOutput": "48 65 6c 6c 6f",
+    "outputFormat": "hex",
+    "videoHook": "Hex Encoder and Decoder: from messy input to verified output in seconds",
+    "tutorialTitle": "Hex Encoder and Decoder with Utilora Developer",
+    "socialCaption": "Hex Encoder and Decoder locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "binary_text",
+    "label": "Binary Text Converter",
+    "group": "C",
+    "toolId": "developer_encoding",
+    "canonicalUrl": "https://utilora.com/developer/encoding",
+    "commonProblem": "Developers need a reliable binary text converter without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "Hi",
+      "mode": "encode"
+    },
+    "verifiedOutput": "01001000 01101001",
+    "outputFormat": "binary",
+    "videoHook": "Binary Text Converter: from messy input to verified output in seconds",
+    "tutorialTitle": "Binary Text Converter with Utilora Developer",
+    "socialCaption": "Binary Text Converter locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "base32_codec",
+    "label": "Base32 Encoder and Decoder",
+    "group": "C",
+    "toolId": "developer_encoding",
+    "canonicalUrl": "https://utilora.com/developer/encoding",
+    "commonProblem": "Developers need a reliable base32 encoder and decoder without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "Hello",
+      "mode": "encode"
+    },
+    "verifiedOutput": "JBSWY3DP",
+    "outputFormat": "text",
+    "videoHook": "Base32 Encoder and Decoder: from messy input to verified output in seconds",
+    "tutorialTitle": "Base32 Encoder and Decoder with Utilora Developer",
+    "socialCaption": "Base32 Encoder and Decoder locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "base58_codec",
+    "label": "Base58 Encoder and Decoder",
+    "group": "C",
+    "toolId": "developer_encoding",
+    "canonicalUrl": "https://utilora.com/developer/encoding",
+    "commonProblem": "Developers need a reliable base58 encoder and decoder without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "Hello",
+      "mode": "encode"
+    },
+    "verifiedOutput": "9Ajdvzr",
+    "outputFormat": "text",
+    "videoHook": "Base58 Encoder and Decoder: from messy input to verified output in seconds",
+    "tutorialTitle": "Base58 Encoder and Decoder with Utilora Developer",
+    "socialCaption": "Base58 Encoder and Decoder locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "base85_codec",
+    "label": "Base85 Encoder and Decoder",
+    "group": "C",
+    "toolId": "developer_encoding",
+    "canonicalUrl": "https://utilora.com/developer/encoding",
+    "commonProblem": "Developers need a reliable base85 encoder and decoder without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "Hello",
+      "mode": "encode"
+    },
+    "verifiedOutput": "87cURDZ",
+    "outputFormat": "text",
+    "videoHook": "Base85 Encoder and Decoder: from messy input to verified output in seconds",
+    "tutorialTitle": "Base85 Encoder and Decoder with Utilora Developer",
+    "socialCaption": "Base85 Encoder and Decoder locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "quoted_printable",
+    "label": "Quoted-Printable Encoder and Decoder",
+    "group": "C",
+    "toolId": "developer_encoding",
+    "canonicalUrl": "https://utilora.com/developer/encoding",
+    "commonProblem": "Developers need a reliable quoted-printable encoder and decoder without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "Héllo world",
+      "mode": "encode"
+    },
+    "verifiedOutput": "H=C3=A9llo world",
+    "outputFormat": "text",
+    "videoHook": "Quoted-Printable Encoder and Decoder: from messy input to verified output in seconds",
+    "tutorialTitle": "Quoted-Printable Encoder and Decoder with Utilora Developer",
+    "socialCaption": "Quoted-Printable Encoder and Decoder locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "punycode",
+    "label": "Punycode Converter",
+    "group": "C",
+    "toolId": "developer_encoding",
+    "canonicalUrl": "https://utilora.com/developer/encoding",
+    "commonProblem": "Developers need a reliable punycode converter without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "münich",
+      "mode": "encode"
+    },
+    "verifiedOutput": "mnich-kva",
+    "outputFormat": "text",
+    "videoHook": "Punycode Converter: from messy input to verified output in seconds",
+    "tutorialTitle": "Punycode Converter with Utilora Developer",
+    "socialCaption": "Punycode Converter locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "data_uri",
+    "label": "Data URI Generator and Decoder",
+    "group": "C",
+    "toolId": "developer_encoding",
+    "canonicalUrl": "https://utilora.com/developer/encoding",
+    "commonProblem": "Developers need a reliable data uri generator and decoder without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "Hello",
+      "mode": "encode",
+      "mime": "text/plain"
+    },
+    "verifiedOutput": "data:text/plain;base64,SGVsbG8=",
+    "outputFormat": "text",
+    "videoHook": "Data URI Generator and Decoder: from messy input to verified output in seconds",
+    "tutorialTitle": "Data URI Generator and Decoder with Utilora Developer",
+    "socialCaption": "Data URI Generator and Decoder locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "jwt_decode",
+    "label": "JWT Decoder and Inspector",
+    "group": "C",
+    "toolId": "developer_encoding",
+    "canonicalUrl": "https://utilora.com/developer/encoding",
+    "commonProblem": "Developers need a reliable jwt decoder and inspector without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkFkYSIsImV4cCI6NDEwMjQ0NDgwMH0.signature"
+    },
+    "verifiedOutput": "{\n  \"header\": {\n    \"alg\": \"HS256\",\n    \"typ\": \"JWT\"\n  },\n  \"payload\": {\n    \"sub\": \"1234567890\",\n    \"name\": \"Ada\",\n    \"exp\": 4102444800\n  },\n  \"signaturePresent\": true\n}",
+    "outputFormat": "json",
+    "videoHook": "JWT Decoder and Inspector: from messy input to verified output in seconds",
+    "tutorialTitle": "JWT Decoder and Inspector with Utilora Developer",
+    "socialCaption": "JWT Decoder and Inspector locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "hash_md5",
+    "label": "MD5 Hash Generator",
+    "group": "D",
+    "toolId": "developer_crypto",
+    "canonicalUrl": "https://utilora.com/developer/crypto",
+    "commonProblem": "Developers need a reliable md5 hash generator without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "abc"
+    },
+    "verifiedOutput": "900150983cd24fb0d6963f7d28e17f72",
+    "outputFormat": "hex",
+    "videoHook": "MD5 Hash Generator: from messy input to verified output in seconds",
+    "tutorialTitle": "MD5 Hash Generator with Utilora Developer",
+    "socialCaption": "MD5 Hash Generator locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "hash_sha1",
+    "label": "SHA-1 Hash Generator",
+    "group": "D",
+    "toolId": "developer_crypto",
+    "canonicalUrl": "https://utilora.com/developer/crypto",
+    "commonProblem": "Developers need a reliable sha-1 hash generator without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "abc"
+    },
+    "verifiedOutput": "a9993e364706816aba3e25717850c26c9cd0d89d",
+    "outputFormat": "hex",
+    "videoHook": "SHA-1 Hash Generator: from messy input to verified output in seconds",
+    "tutorialTitle": "SHA-1 Hash Generator with Utilora Developer",
+    "socialCaption": "SHA-1 Hash Generator locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "hash_sha256",
+    "label": "SHA-256 Hash Generator",
+    "group": "D",
+    "toolId": "sha256_checksum",
+    "canonicalUrl": "https://utilora.com/developer/sha256",
+    "commonProblem": "Developers need a reliable sha-256 hash generator without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "abc"
+    },
+    "verifiedOutput": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+    "outputFormat": "hex",
+    "videoHook": "SHA-256 Hash Generator: from messy input to verified output in seconds",
+    "tutorialTitle": "SHA-256 Hash Generator with Utilora Developer",
+    "socialCaption": "SHA-256 Hash Generator locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "hash_sha384",
+    "label": "SHA-384 Hash Generator",
+    "group": "D",
+    "toolId": "developer_crypto",
+    "canonicalUrl": "https://utilora.com/developer/crypto",
+    "commonProblem": "Developers need a reliable sha-384 hash generator without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "abc"
+    },
+    "verifiedOutput": "cb00753f45a35e8bb5a03d699ac65007272c32ab0eded1631a8b605a43ff5bed8086072ba1e7cc2358baeca134c825a7",
+    "outputFormat": "hex",
+    "videoHook": "SHA-384 Hash Generator: from messy input to verified output in seconds",
+    "tutorialTitle": "SHA-384 Hash Generator with Utilora Developer",
+    "socialCaption": "SHA-384 Hash Generator locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "hash_sha512",
+    "label": "SHA-512 Hash Generator",
+    "group": "D",
+    "toolId": "developer_crypto",
+    "canonicalUrl": "https://utilora.com/developer/crypto",
+    "commonProblem": "Developers need a reliable sha-512 hash generator without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "abc"
+    },
+    "verifiedOutput": "ddaf35a193617abacc417349ae20413112e6fa4e89a97ea20a9eeee64b55d39a2192992a274fc1a836ba3c23a3feebbd454d4423643ce80e2a9ac94fa54ca49f",
+    "outputFormat": "hex",
+    "videoHook": "SHA-512 Hash Generator: from messy input to verified output in seconds",
+    "tutorialTitle": "SHA-512 Hash Generator with Utilora Developer",
+    "socialCaption": "SHA-512 Hash Generator locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "hash_sha3",
+    "label": "SHA-3 Hash Generator",
+    "group": "D",
+    "toolId": "developer_crypto",
+    "canonicalUrl": "https://utilora.com/developer/crypto",
+    "commonProblem": "Developers need a reliable sha-3 hash generator without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "abc"
+    },
+    "verifiedOutput": "3a985da74fe225b2045c172d6bd390bd855f086e3e9d525b46bfe24511431532",
+    "outputFormat": "hex",
+    "videoHook": "SHA-3 Hash Generator: from messy input to verified output in seconds",
+    "tutorialTitle": "SHA-3 Hash Generator with Utilora Developer",
+    "socialCaption": "SHA-3 Hash Generator locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "hash_blake2",
+    "label": "BLAKE2 Hash Generator",
+    "group": "D",
+    "toolId": "developer_crypto",
+    "canonicalUrl": "https://utilora.com/developer/crypto",
+    "commonProblem": "Developers need a reliable blake2 hash generator without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "abc"
+    },
+    "verifiedOutput": "bddd813c634239723171ef3fee98579b94964e3bb1cb3e427262c8c068d52319",
+    "outputFormat": "hex",
+    "videoHook": "BLAKE2 Hash Generator: from messy input to verified output in seconds",
+    "tutorialTitle": "BLAKE2 Hash Generator with Utilora Developer",
+    "socialCaption": "BLAKE2 Hash Generator locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "hmac_generate",
+    "label": "HMAC Generator",
+    "group": "D",
+    "toolId": "developer_crypto",
+    "canonicalUrl": "https://utilora.com/developer/crypto",
+    "commonProblem": "Developers need a reliable hmac generator without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "message",
+      "key": "secret",
+      "algorithm": "sha256"
+    },
+    "verifiedOutput": "8b5f48702995c1598c573db1e21866a9b825d4a794d169d7060a03605796360b",
+    "outputFormat": "hex",
+    "videoHook": "HMAC Generator: from messy input to verified output in seconds",
+    "tutorialTitle": "HMAC Generator with Utilora Developer",
+    "socialCaption": "HMAC Generator locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "aes_crypt",
+    "label": "AES Encryption and Decryption",
+    "group": "D",
+    "toolId": "developer_crypto",
+    "canonicalUrl": "https://utilora.com/developer/crypto",
+    "commonProblem": "Developers need a reliable aes encryption and decryption without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "Secret message",
+      "passphrase": "correct horse battery staple",
+      "mode": "encrypt"
+    },
+    "verifiedOutput": "v1.S4jWxLHG2ITFrw1pan5Z8w==.CRCNogmU0aSg65Zh.T15fiZgPo6aN7IycowdbAcFG4ThOzwesaXvSlVvK",
+    "outputFormat": "text",
+    "videoHook": "AES Encryption and Decryption: from messy input to verified output in seconds",
+    "tutorialTitle": "AES Encryption and Decryption with Utilora Developer",
+    "socialCaption": "AES Encryption and Decryption locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "rsa_keypair",
+    "label": "RSA Key Pair Generator",
+    "group": "D",
+    "toolId": "developer_crypto",
+    "canonicalUrl": "https://utilora.com/developer/crypto",
+    "commonProblem": "Developers need a reliable rsa key pair generator without uploading private source code or configuration.",
+    "sampleInput": {
+      "bits": 2048
+    },
+    "verifiedOutput": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA4roL5WTypsWSVQq47vRa\nK5SN7nqGf5/u63Ix4uzlFUha5TOGCjvwvXoErTDM8uf2np9WhnM2QRnOHZ4x2rVi\nntCNOzSNKXOUuub/7m+Ox7KGYEX3YNyExJLMkAT++IMmpHXaSuCuA6OtxLdPoTDk\ntaRPvqdmjskNFpEtBWLZ5jS6dGbdZ9s2h5J/W1nY6pvjIqxmq6ZJzs1EN20JHjsN\njY8BwNh3qO7YgvtNTpx4VXCIr8ZlBMY8v2eL6wJtsiqgmJIGx50azOHxwERG3/sR\nOQIr3xS+LcmXOutHmflOPYY2VDTFfYIQqUiF/gGwysxN3WrLvJNL0kjY7RCFwHW8\nzQIDAQAB\n-----END PUBLIC KEY-----\n\n-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDiugvlZPKmxZJV\nCrju9ForlI3ueoZ/n+7rcjHi7OUVSFrlM4YKO/C9egStMMzy5/aen1aGczZBGc4d\nnjHatWKe0I07NI0pc5S65v/ub47HsoZgRfdg3ITEksyQBP74gyakddpK4K4Do63E\nt0+hMOS1pE++p2aOyQ0WkS0FYtnmNLp0Zt1n2zaHkn9bWdjqm+MirGarpknOzUQ3\nbQkeOw2NjwHA2Heo7tiC+01OnHhVcIivxmUExjy/Z4vrAm2yKqCYkgbHnRrM",
+    "outputFormat": "pem",
+    "videoHook": "RSA Key Pair Generator: from messy input to verified output in seconds",
+    "tutorialTitle": "RSA Key Pair Generator with Utilora Developer",
+    "socialCaption": "RSA Key Pair Generator locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "rsa_crypt",
+    "label": "RSA Encryption and Decryption",
+    "group": "D",
+    "toolId": "developer_crypto",
+    "canonicalUrl": "https://utilora.com/developer/crypto",
+    "commonProblem": "Developers need a reliable rsa encryption and decryption without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "Utilora",
+      "key": "demo",
+      "mode": "encrypt"
+    },
+    "verifiedOutput": "YMBln3+QNLKk7msMB9mXw1XfmlLpDC337OTXQA4l2nBXnc1D2wWVHNIqRaQmS11tQcuGZUlusgrUppKUQ+7SjH4wk7gs1JE/jBHogRUnjB7Wp1gN4iAiQPXflJUj7E93dcgyuK1XYc7CkFvE/EWSBFHUhUwlDihJPSlYNhO8hK8L+omHhH1LGaOgPkmjY6djnj2sukAOhfkkowXvnGaB5TJVl+dg0fnQJ/opj5HUbKuCPkCsXi0OehXJtjnHcRLaST4yBdY5icj0LmTGQBTtflwNNafCNyyZ0Zk5hOjartBDUbEo6wgdXZOf51nDJEiP4FIo284rnhZEyoREJHr+Cg==",
+    "outputFormat": "base64",
+    "videoHook": "RSA Encryption and Decryption: from messy input to verified output in seconds",
+    "tutorialTitle": "RSA Encryption and Decryption with Utilora Developer",
+    "socialCaption": "RSA Encryption and Decryption locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "sign_data",
+    "label": "Digital Signature Generator",
+    "group": "D",
+    "toolId": "developer_crypto",
+    "canonicalUrl": "https://utilora.com/developer/crypto",
+    "commonProblem": "Developers need a reliable digital signature generator without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "Utilora",
+      "key": "demo"
+    },
+    "verifiedOutput": "JFpBUUUOzRMGRZFnNJoBIh4y9TfO0OjRFWMUwkRJSLEZz6pBTDyliQB6XEJdL7rqZW2M+7fTeDBLmDPrJxqqeA==",
+    "outputFormat": "base64",
+    "videoHook": "Digital Signature Generator: from messy input to verified output in seconds",
+    "tutorialTitle": "Digital Signature Generator with Utilora Developer",
+    "socialCaption": "Digital Signature Generator locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "verify_signature",
+    "label": "Digital Signature Verifier",
+    "group": "D",
+    "toolId": "developer_crypto",
+    "canonicalUrl": "https://utilora.com/developer/crypto",
+    "commonProblem": "Developers need a reliable digital signature verifier without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "Utilora",
+      "key": "demo",
+      "signature": "CT1GJBwUGRbUWk17KonEP5n0+HgQVMp5DOLeDpUmRYmqnd4QvKDIX2uAgSAYkeaoigsk+dIHvS99VEBJRPUp6w=="
+    },
+    "verifiedOutput": "Signature valid.",
+    "outputFormat": "text",
+    "videoHook": "Digital Signature Verifier: from messy input to verified output in seconds",
+    "tutorialTitle": "Digital Signature Verifier with Utilora Developer",
+    "socialCaption": "Digital Signature Verifier locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "secure_token",
+    "label": "Secure Random Token Generator",
+    "group": "D",
+    "toolId": "developer_crypto",
+    "canonicalUrl": "https://utilora.com/developer/crypto",
+    "commonProblem": "Developers need a reliable secure random token generator without uploading private source code or configuration.",
+    "sampleInput": {
+      "length": 32,
+      "format": "base64url"
+    },
+    "verifiedOutput": "VqAmhP9goU3MhW47G_VqTWOGHBHbdkBPv55m1T-pNIA",
+    "outputFormat": "base64url",
+    "videoHook": "Secure Random Token Generator: from messy input to verified output in seconds",
+    "tutorialTitle": "Secure Random Token Generator with Utilora Developer",
+    "socialCaption": "Secure Random Token Generator locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "file_integrity",
+    "label": "File Integrity Verifier",
+    "group": "D",
+    "toolId": "sha256_checksum",
+    "canonicalUrl": "https://utilora.com/developer/sha256",
+    "commonProblem": "Developers need a reliable file integrity verifier without uploading private source code or configuration.",
+    "sampleInput": {
+      "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+    },
+    "verifiedOutput": "Checksum matches.",
+    "outputFormat": "text",
+    "videoHook": "File Integrity Verifier: from messy input to verified output in seconds",
+    "tutorialTitle": "File Integrity Verifier with Utilora Developer",
+    "socialCaption": "File Integrity Verifier locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "color_format",
+    "label": "Color Format Converter",
+    "group": "E",
+    "toolId": "developer_web",
+    "canonicalUrl": "https://utilora.com/developer/web",
+    "commonProblem": "Developers need a reliable color format converter without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "#d3fa72",
+      "to": "all"
+    },
+    "verifiedOutput": "hex: #d3fa72\nrgb: rgb(211 250 114)\nhsl: hsl(77.2 93.2% 71.4%)",
+    "outputFormat": "text",
+    "videoHook": "Color Format Converter: from messy input to verified output in seconds",
+    "tutorialTitle": "Color Format Converter with Utilora Developer",
+    "socialCaption": "Color Format Converter locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "wcag_contrast",
+    "label": "WCAG Contrast Checker",
+    "group": "E",
+    "toolId": "developer_web",
+    "canonicalUrl": "https://utilora.com/developer/web",
+    "commonProblem": "Developers need a reliable wcag contrast checker without uploading private source code or configuration.",
+    "sampleInput": {
+      "foreground": "#181818",
+      "background": "#d3fa72"
+    },
+    "verifiedOutput": "Contrast ratio: 14.96:1\nNormal text: AA pass, AAA pass\nLarge text: AA pass, AAA pass",
+    "outputFormat": "text",
+    "videoHook": "WCAG Contrast Checker: from messy input to verified output in seconds",
+    "tutorialTitle": "WCAG Contrast Checker with Utilora Developer",
+    "socialCaption": "WCAG Contrast Checker locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "css_gradient",
+    "label": "CSS Gradient Generator",
+    "group": "E",
+    "toolId": "developer_web",
+    "canonicalUrl": "https://utilora.com/developer/web",
+    "commonProblem": "Developers need a reliable css gradient generator without uploading private source code or configuration.",
+    "sampleInput": {
+      "type": "linear",
+      "angle": 135,
+      "colors": "#d3fa72,#425bff"
+    },
+    "verifiedOutput": "background: linear-gradient(135deg, #d3fa72, #425bff);",
+    "outputFormat": "css",
+    "videoHook": "CSS Gradient Generator: from messy input to verified output in seconds",
+    "tutorialTitle": "CSS Gradient Generator with Utilora Developer",
+    "socialCaption": "CSS Gradient Generator locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "css_box_shadow",
+    "label": "CSS Box Shadow Generator",
+    "group": "E",
+    "toolId": "developer_web",
+    "canonicalUrl": "https://utilora.com/developer/web",
+    "commonProblem": "Developers need a reliable css box shadow generator without uploading private source code or configuration.",
+    "sampleInput": {
+      "x": 0,
+      "y": 8,
+      "blur": 24,
+      "spread": 0,
+      "color": "rgba(0,0,0,.18)",
+      "inset": "no"
+    },
+    "verifiedOutput": "box-shadow: 0px 8px 24px 0px rgba(0,0,0,.18);",
+    "outputFormat": "css",
+    "videoHook": "CSS Box Shadow Generator: from messy input to verified output in seconds",
+    "tutorialTitle": "CSS Box Shadow Generator with Utilora Developer",
+    "socialCaption": "CSS Box Shadow Generator locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "css_text_shadow",
+    "label": "CSS Text Shadow Generator",
+    "group": "E",
+    "toolId": "developer_web",
+    "canonicalUrl": "https://utilora.com/developer/web",
+    "commonProblem": "Developers need a reliable css text shadow generator without uploading private source code or configuration.",
+    "sampleInput": {
+      "x": 1,
+      "y": 2,
+      "blur": 2,
+      "color": "rgba(0,0,0,.35)"
+    },
+    "verifiedOutput": "text-shadow: 1px 2px 2px rgba(0,0,0,.35);",
+    "outputFormat": "css",
+    "videoHook": "CSS Text Shadow Generator: from messy input to verified output in seconds",
+    "tutorialTitle": "CSS Text Shadow Generator with Utilora Developer",
+    "socialCaption": "CSS Text Shadow Generator locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "css_border_radius",
+    "label": "CSS Border Radius Generator",
+    "group": "E",
+    "toolId": "developer_web",
+    "canonicalUrl": "https://utilora.com/developer/web",
+    "commonProblem": "Developers need a reliable css border radius generator without uploading private source code or configuration.",
+    "sampleInput": {
+      "radius": 16,
+      "unit": "px"
+    },
+    "verifiedOutput": "border-radius: 16px;",
+    "outputFormat": "css",
+    "videoHook": "CSS Border Radius Generator: from messy input to verified output in seconds",
+    "tutorialTitle": "CSS Border Radius Generator with Utilora Developer",
+    "socialCaption": "CSS Border Radius Generator locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "css_flexbox",
+    "label": "CSS Flexbox Playground",
+    "group": "E",
+    "toolId": "developer_web",
+    "canonicalUrl": "https://utilora.com/developer/web",
+    "commonProblem": "Developers need a reliable css flexbox playground without uploading private source code or configuration.",
+    "sampleInput": {
+      "direction": "row",
+      "justify": "center",
+      "align": "center",
+      "gap": 12,
+      "wrap": "wrap"
+    },
+    "verifiedOutput": "display: flex;\nflex-direction: row;\njustify-content: center;\nalign-items: center;\nflex-wrap: wrap;\ngap: 12px;",
+    "outputFormat": "css",
+    "videoHook": "CSS Flexbox Playground: from messy input to verified output in seconds",
+    "tutorialTitle": "CSS Flexbox Playground with Utilora Developer",
+    "socialCaption": "CSS Flexbox Playground locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "css_grid",
+    "label": "CSS Grid Playground",
+    "group": "E",
+    "toolId": "developer_web",
+    "canonicalUrl": "https://utilora.com/developer/web",
+    "commonProblem": "Developers need a reliable css grid playground without uploading private source code or configuration.",
+    "sampleInput": {
+      "columns": 3,
+      "rows": 2,
+      "gap": 12
+    },
+    "verifiedOutput": "display: grid;\ngrid-template-columns: repeat(3, minmax(0, 1fr));\ngrid-template-rows: repeat(2, minmax(48px, auto));\ngap: 12px;",
+    "outputFormat": "css",
+    "videoHook": "CSS Grid Playground: from messy input to verified output in seconds",
+    "tutorialTitle": "CSS Grid Playground with Utilora Developer",
+    "socialCaption": "CSS Grid Playground locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "css_transform",
+    "label": "CSS Transform Generator",
+    "group": "E",
+    "toolId": "developer_web",
+    "canonicalUrl": "https://utilora.com/developer/web",
+    "commonProblem": "Developers need a reliable css transform generator without uploading private source code or configuration.",
+    "sampleInput": {
+      "translateX": 0,
+      "translateY": 0,
+      "rotate": 0,
+      "scale": 1,
+      "skew": 0
+    },
+    "verifiedOutput": "transform: translate(0px, 0px) rotate(0deg) scale(1) skew(0deg);\ntransform-origin: center;",
+    "outputFormat": "css",
+    "videoHook": "CSS Transform Generator: from messy input to verified output in seconds",
+    "tutorialTitle": "CSS Transform Generator with Utilora Developer",
+    "socialCaption": "CSS Transform Generator locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "css_animation",
+    "label": "CSS Animation Generator",
+    "group": "E",
+    "toolId": "developer_web",
+    "canonicalUrl": "https://utilora.com/developer/web",
+    "commonProblem": "Developers need a reliable css animation generator without uploading private source code or configuration.",
+    "sampleInput": {
+      "name": "utilora-fade",
+      "duration": 1.2,
+      "timing": "ease",
+      "from": "opacity: 0; transform: translateY(12px);",
+      "to": "opacity: 1; transform: translateY(0);"
+    },
+    "verifiedOutput": "@keyframes utilora-fade {\n  from { opacity: 0; transform: translateY(12px); }\n  to { opacity: 1; transform: translateY(0); }\n}\n.animated {\n  animation: utilora-fade 1.2s ease infinite alternate;\n}",
+    "outputFormat": "css",
+    "videoHook": "CSS Animation Generator: from messy input to verified output in seconds",
+    "tutorialTitle": "CSS Animation Generator with Utilora Developer",
+    "socialCaption": "CSS Animation Generator locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "css_transition",
+    "label": "CSS Transition Generator",
+    "group": "E",
+    "toolId": "developer_web",
+    "canonicalUrl": "https://utilora.com/developer/web",
+    "commonProblem": "Developers need a reliable css transition generator without uploading private source code or configuration.",
+    "sampleInput": {
+      "property": "all",
+      "duration": 0.25,
+      "timing": "ease",
+      "delay": 0
+    },
+    "verifiedOutput": "transition: all 0.25s ease 0s;",
+    "outputFormat": "css",
+    "videoHook": "CSS Transition Generator: from messy input to verified output in seconds",
+    "tutorialTitle": "CSS Transition Generator with Utilora Developer",
+    "socialCaption": "CSS Transition Generator locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "css_clip_path",
+    "label": "CSS Clip Path Generator",
+    "group": "E",
+    "toolId": "developer_web",
+    "canonicalUrl": "https://utilora.com/developer/web",
+    "commonProblem": "Developers need a reliable css clip path generator without uploading private source code or configuration.",
+    "sampleInput": {
+      "shape": "polygon",
+      "value": "50% 0, 100% 50%, 50% 100%, 0 50%"
+    },
+    "verifiedOutput": "clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);",
+    "outputFormat": "css",
+    "videoHook": "CSS Clip Path Generator: from messy input to verified output in seconds",
+    "tutorialTitle": "CSS Clip Path Generator with Utilora Developer",
+    "socialCaption": "CSS Clip Path Generator locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "css_filter",
+    "label": "CSS Filter Generator",
+    "group": "E",
+    "toolId": "developer_web",
+    "canonicalUrl": "https://utilora.com/developer/web",
+    "commonProblem": "Developers need a reliable css filter generator without uploading private source code or configuration.",
+    "sampleInput": {
+      "blur": 0,
+      "brightness": 100,
+      "contrast": 100,
+      "saturate": 100,
+      "grayscale": 0,
+      "hue": 0
+    },
+    "verifiedOutput": "filter: blur(0px) brightness(100%) contrast(100%) saturate(100%) grayscale(0%) hue-rotate(0deg);",
+    "outputFormat": "css",
+    "videoHook": "CSS Filter Generator: from messy input to verified output in seconds",
+    "tutorialTitle": "CSS Filter Generator with Utilora Developer",
+    "socialCaption": "CSS Filter Generator locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "css_media_query",
+    "label": "CSS Media Query Builder",
+    "group": "E",
+    "toolId": "developer_web",
+    "canonicalUrl": "https://utilora.com/developer/web",
+    "commonProblem": "Developers need a reliable css media query builder without uploading private source code or configuration.",
+    "sampleInput": {
+      "minWidth": 768,
+      "maxWidth": 0,
+      "orientation": "any",
+      "scheme": "any",
+      "reducedMotion": "any"
+    },
+    "verifiedOutput": "@media (min-width: 768px) {\n  /* styles here */\n}",
+    "outputFormat": "css",
+    "videoHook": "CSS Media Query Builder: from messy input to verified output in seconds",
+    "tutorialTitle": "CSS Media Query Builder with Utilora Developer",
+    "socialCaption": "CSS Media Query Builder locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "responsive_viewport",
+    "label": "Responsive Viewport Previewer",
+    "group": "E",
+    "toolId": "developer_web",
+    "canonicalUrl": "https://utilora.com/developer/web",
+    "commonProblem": "Developers need a reliable responsive viewport previewer without uploading private source code or configuration.",
+    "sampleInput": {
+      "width": 390,
+      "height": 844,
+      "scale": 0.5
+    },
+    "verifiedOutput": "Viewport: 390 × 844 px\nScale: 0.5\nRendered: 195 × 422 px",
+    "outputFormat": "text",
+    "videoHook": "Responsive Viewport Previewer: from messy input to verified output in seconds",
+    "tutorialTitle": "Responsive Viewport Previewer with Utilora Developer",
+    "socialCaption": "Responsive Viewport Previewer locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "http_request",
+    "label": "HTTP API Request Tester",
+    "group": "F",
+    "toolId": "developer_api",
+    "canonicalUrl": "https://utilora.com/developer/api",
+    "commonProblem": "Developers need a reliable http api request tester without uploading private source code or configuration.",
+    "sampleInput": {
+      "url": "data:text/plain,hello%20Utilora",
+      "method": "GET",
+      "headers": "Accept: text/plain",
+      "body": "",
+      "timeout": 10000
+    },
+    "verifiedOutput": "HTTP 200 OK\nTime: 17 ms\n\nhello Utilora",
+    "outputFormat": "text",
+    "videoHook": "HTTP API Request Tester: from messy input to verified output in seconds",
+    "tutorialTitle": "HTTP API Request Tester with Utilora Developer",
+    "socialCaption": "HTTP API Request Tester locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "http_headers",
+    "label": "HTTP Header Inspector",
+    "group": "F",
+    "toolId": "developer_api",
+    "canonicalUrl": "https://utilora.com/developer/api",
+    "commonProblem": "Developers need a reliable http header inspector without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "content-type: application/json\ncache-control: no-store\nx-content-type-options: nosniff"
+    },
+    "verifiedOutput": "content-type: application/json\ncache-control: no-store\nx-content-type-options: nosniff",
+    "outputFormat": "text",
+    "videoHook": "HTTP Header Inspector: from messy input to verified output in seconds",
+    "tutorialTitle": "HTTP Header Inspector with Utilora Developer",
+    "socialCaption": "HTTP Header Inspector locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "curl_builder",
+    "label": "cURL Command Builder",
+    "group": "F",
+    "toolId": "developer_api",
+    "canonicalUrl": "https://utilora.com/developer/api",
+    "commonProblem": "Developers need a reliable curl command builder without uploading private source code or configuration.",
+    "sampleInput": {
+      "url": "https://api.example.com/v1/tools",
+      "method": "POST",
+      "headers": "Content-Type: application/json\nAuthorization: Bearer $TOKEN",
+      "body": "{\"query\":\"json\"}"
+    },
+    "verifiedOutput": "curl \\\n  -X \\\n  POST \\\n  --fail-with-body \\\n  -H \\\n  'Content-Type: application/json' \\\n  -H \\\n  'Authorization: Bearer $TOKEN' \\\n  --data-raw \\\n  '{\"query\":\"json\"}' \\\n  'https://api.example.com/v1/tools'",
+    "outputFormat": "bash",
+    "videoHook": "cURL Command Builder: from messy input to verified output in seconds",
+    "tutorialTitle": "cURL Command Builder with Utilora Developer",
+    "socialCaption": "cURL Command Builder locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "curl_to_javascript",
+    "label": "cURL to JavaScript Converter",
+    "group": "F",
+    "toolId": "developer_api",
+    "canonicalUrl": "https://utilora.com/developer/api",
+    "commonProblem": "Developers need a reliable curl to javascript converter without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "curl -X POST 'https://api.example.com/items' -H 'Content-Type: application/json' -d '{\"name\":\"Ada\"}'"
+    },
+    "verifiedOutput": "const response = await fetch(\"https://api.example.com/items\", {\n  method: \"POST\",\n  headers: {\n    \"Content-Type\": \"application/json\"\n  },\n  body: \"{\\\"name\\\":\\\"Ada\\\"}\",\n});\nif (!response.ok) throw new Error(`HTTP ${response.status}`);\nconst data = await response.text();\nconsole.log(data);",
+    "outputFormat": "javascript",
+    "videoHook": "cURL to JavaScript Converter: from messy input to verified output in seconds",
+    "tutorialTitle": "cURL to JavaScript Converter with Utilora Developer",
+    "socialCaption": "cURL to JavaScript Converter locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "curl_to_python",
+    "label": "cURL to Python Converter",
+    "group": "F",
+    "toolId": "developer_api",
+    "canonicalUrl": "https://utilora.com/developer/api",
+    "commonProblem": "Developers need a reliable curl to python converter without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "curl 'https://api.example.com/items' -H 'Accept: application/json'"
+    },
+    "verifiedOutput": "import requests\n\nheaders = {\n    \"Accept\": \"application/json\"\n}\nresponse = requests.get(\n    \"https://api.example.com/items\",\n    headers=headers,\n    timeout=10,\n)\nresponse.raise_for_status()\nprint(response.text)",
+    "outputFormat": "python",
+    "videoHook": "cURL to Python Converter: from messy input to verified output in seconds",
+    "tutorialTitle": "cURL to Python Converter with Utilora Developer",
+    "socialCaption": "cURL to Python Converter locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "http_status",
+    "label": "HTTP Status Code Reference",
+    "group": "F",
+    "toolId": "developer_api",
+    "canonicalUrl": "https://utilora.com/developer/api",
+    "commonProblem": "Developers need a reliable http status code reference without uploading private source code or configuration.",
+    "sampleInput": {
+      "code": 404
+    },
+    "verifiedOutput": "404 Not Found\nClient error\nRetryable: no",
+    "outputFormat": "text",
+    "videoHook": "HTTP Status Code Reference: from messy input to verified output in seconds",
+    "tutorialTitle": "HTTP Status Code Reference with Utilora Developer",
+    "socialCaption": "HTTP Status Code Reference locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "mime_lookup",
+    "label": "MIME Type Lookup",
+    "group": "F",
+    "toolId": "developer_api",
+    "canonicalUrl": "https://utilora.com/developer/api",
+    "commonProblem": "Developers need a reliable mime type lookup without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "json"
+    },
+    "verifiedOutput": "application/json",
+    "outputFormat": "text",
+    "videoHook": "MIME Type Lookup: from messy input to verified output in seconds",
+    "tutorialTitle": "MIME Type Lookup with Utilora Developer",
+    "socialCaption": "MIME Type Lookup locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "url_parse",
+    "label": "URL Parser",
+    "group": "F",
+    "toolId": "developer_api",
+    "canonicalUrl": "https://utilora.com/developer/api",
+    "commonProblem": "Developers need a reliable url parser without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "https://user@example.com:8443/path/to/page?q=utilora&lang=en#section"
+    },
+    "verifiedOutput": "{\n  \"href\": \"https://user@example.com:8443/path/to/page?q=utilora&lang=en#section\",\n  \"protocol\": \"https:\",\n  \"username\": \"(present)\",\n  \"host\": \"example.com:8443\",\n  \"hostname\": \"example.com\",\n  \"port\": \"8443\",\n  \"pathname\": \"/path/to/page\",\n  \"search\": \"?q=utilora&lang=en\",\n  \"hash\": \"#section\",\n  \"query\": {\n    \"q\": \"utilora\",\n    \"lang\": \"en\"\n  }\n}",
+    "outputFormat": "json",
+    "videoHook": "URL Parser: from messy input to verified output in seconds",
+    "tutorialTitle": "URL Parser with Utilora Developer",
+    "socialCaption": "URL Parser locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "query_builder",
+    "label": "Query Parameter Builder",
+    "group": "F",
+    "toolId": "developer_api",
+    "canonicalUrl": "https://utilora.com/developer/api",
+    "commonProblem": "Developers need a reliable query parameter builder without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "q=unit converter\nlang=en\npage=2",
+      "baseUrl": "https://utilora.com/search"
+    },
+    "verifiedOutput": "https://utilora.com/search?q=unit+converter&lang=en&page=2",
+    "outputFormat": "text",
+    "videoHook": "Query Parameter Builder: from messy input to verified output in seconds",
+    "tutorialTitle": "Query Parameter Builder with Utilora Developer",
+    "socialCaption": "Query Parameter Builder locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "ipv4_subnet",
+    "label": "IPv4 Subnet Calculator",
+    "group": "F",
+    "toolId": "developer_api",
+    "canonicalUrl": "https://utilora.com/developer/api",
+    "commonProblem": "Developers need a reliable ipv4 subnet calculator without uploading private source code or configuration.",
+    "sampleInput": {
+      "cidr": "192.168.1.10/24"
+    },
+    "verifiedOutput": "IPv4 subnet\nCIDR: 192.168.1.0/24\nNetmask: 255.255.255.0\nWildcard: 0.0.0.255\nRange: 192.168.1.1 – 192.168.1.254\nBroadcast: 192.168.1.255\nUsable hosts: 254\nTotal addresses: 256\nPrivate/reserved: yes",
+    "outputFormat": "text",
+    "videoHook": "IPv4 Subnet Calculator: from messy input to verified output in seconds",
+    "tutorialTitle": "IPv4 Subnet Calculator with Utilora Developer",
+    "socialCaption": "IPv4 Subnet Calculator locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "ipv6_calculator",
+    "label": "IPv6 Address Calculator",
+    "group": "F",
+    "toolId": "developer_api",
+    "canonicalUrl": "https://utilora.com/developer/api",
+    "commonProblem": "Developers need a reliable ipv6 address calculator without uploading private source code or configuration.",
+    "sampleInput": {
+      "cidr": "2001:db8::1/64"
+    },
+    "verifiedOutput": "IPv6 address: 2001:db8::1\nExpanded: 2001:0db8:0000:0000:0000:0000:0000:0001\nCompressed: 2001:db8::1\nPrefix: /64\nNetwork: 2001:db8::/64\nLast address: 2001:db8::ffff:ffff:ffff:ffff\nAddresses: 18446744073709551616\nScope: global unicast",
+    "outputFormat": "text",
+    "videoHook": "IPv6 Address Calculator: from messy input to verified output in seconds",
+    "tutorialTitle": "IPv6 Address Calculator with Utilora Developer",
+    "socialCaption": "IPv6 Address Calculator locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "cidr_convert",
+    "label": "CIDR Converter",
+    "group": "F",
+    "toolId": "developer_api",
+    "canonicalUrl": "https://utilora.com/developer/api",
+    "commonProblem": "Developers need a reliable cidr converter without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "10.0.0.0/8"
+    },
+    "verifiedOutput": "CIDR: 10.0.0.0/8\nNetmask: 255.0.0.0\nWildcard: 0.255.255.255\nRange: 10.0.0.1 – 10.255.255.254\nUsable: 16777214",
+    "outputFormat": "text",
+    "videoHook": "CIDR Converter: from messy input to verified output in seconds",
+    "tutorialTitle": "CIDR Converter with Utilora Developer",
+    "socialCaption": "CIDR Converter locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "ip_validate",
+    "label": "IP Address Format Validator",
+    "group": "F",
+    "toolId": "developer_api",
+    "canonicalUrl": "https://utilora.com/developer/api",
+    "commonProblem": "Developers need a reliable ip address format validator without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "2001:db8::1"
+    },
+    "verifiedOutput": "Valid IPv6: 2001:db8::1\nScope: global unicast",
+    "outputFormat": "text",
+    "videoHook": "IP Address Format Validator: from messy input to verified output in seconds",
+    "tutorialTitle": "IP Address Format Validator with Utilora Developer",
+    "socialCaption": "IP Address Format Validator locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "dns_lookup",
+    "label": "DNS Record Lookup",
+    "group": "F",
+    "toolId": "developer_api",
+    "canonicalUrl": "https://utilora.com/developer/api",
+    "commonProblem": "Developers need a reliable dns record lookup without uploading private source code or configuration.",
+    "sampleInput": {
+      "hostname": "example.com",
+      "type": "A",
+      "records": "{\"Answer\":[{\"name\":\"example.com.\",\"type\":1,\"TTL\":300,\"data\":\"93.184.216.34\"}]}"
+    },
+    "verifiedOutput": "example.com.  300s  93.184.216.34",
+    "outputFormat": "text",
+    "videoHook": "DNS Record Lookup: from messy input to verified output in seconds",
+    "tutorialTitle": "DNS Record Lookup with Utilora Developer",
+    "socialCaption": "DNS Record Lookup locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "websocket_test",
+    "label": "WebSocket Testing Client",
+    "group": "F",
+    "toolId": "developer_api",
+    "canonicalUrl": "https://utilora.com/developer/api",
+    "commonProblem": "Developers need a reliable websocket testing client without uploading private source code or configuration.",
+    "sampleInput": {
+      "url": "wss://echo.websocket.events",
+      "message": "hello",
+      "live": "no",
+      "frames": "81026869"
+    },
+    "verifiedOutput": "WebSocket URL: wss://echo.websocket.events/\nClient text frame (masked): 8185ebee7358838b1f3484\nDecoded server frames: hi\nLive connection: not requested. Set live to yes in the workspace to connect.",
+    "outputFormat": "text",
+    "videoHook": "WebSocket Testing Client: from messy input to verified output in seconds",
+    "tutorialTitle": "WebSocket Testing Client with Utilora Developer",
+    "socialCaption": "WebSocket Testing Client locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "sql_query_builder",
+    "label": "SQL Query Builder",
+    "group": "G",
+    "toolId": "developer_database",
+    "canonicalUrl": "https://utilora.com/developer/database",
+    "commonProblem": "Developers need a reliable sql query builder without uploading private source code or configuration.",
+    "sampleInput": {
+      "table": "users",
+      "columns": "id, name, email",
+      "conditions": "active = TRUE\ncreated_at >= '2026-01-01'",
+      "orderBy": "name ASC",
+      "limit": 50
+    },
+    "verifiedOutput": "SELECT id, name, email\nFROM users\nWHERE active = TRUE\n  AND created_at >= '2026-01-01'\nORDER BY name ASC\nLIMIT 50;",
+    "outputFormat": "sql",
+    "videoHook": "SQL Query Builder: from messy input to verified output in seconds",
+    "tutorialTitle": "SQL Query Builder with Utilora Developer",
+    "socialCaption": "SQL Query Builder locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "sql_insert_generator",
+    "label": "SQL INSERT Statement Generator",
+    "group": "G",
+    "toolId": "developer_database",
+    "canonicalUrl": "https://utilora.com/developer/database",
+    "commonProblem": "Developers need a reliable sql insert statement generator without uploading private source code or configuration.",
+    "sampleInput": {
+      "table": "users",
+      "columns": "name, email",
+      "rows": "Ada, ada@example.com\nLin, lin@example.com"
+    },
+    "verifiedOutput": "INSERT INTO users (name, email)\nVALUES\n  ('Ada', ' ada@example.com'),\n  ('Lin', ' lin@example.com');",
+    "outputFormat": "sql",
+    "videoHook": "SQL INSERT Statement Generator: from messy input to verified output in seconds",
+    "tutorialTitle": "SQL INSERT Statement Generator with Utilora Developer",
+    "socialCaption": "SQL INSERT Statement Generator locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "csv_to_sql",
+    "label": "CSV to SQL Converter",
+    "group": "G",
+    "toolId": "developer_database",
+    "canonicalUrl": "https://utilora.com/developer/database",
+    "commonProblem": "Developers need a reliable csv to sql converter without uploading private source code or configuration.",
+    "sampleInput": {
+      "table": "people",
+      "input": "name,age,city\nAda,36,London\nLin,37,Paris"
+    },
+    "verifiedOutput": "CREATE TABLE people (\n  name TEXT,\n  age INTEGER,\n  city TEXT\n);\nINSERT INTO people (name, age, city) VALUES ('Ada', '36', 'London');\nINSERT INTO people (name, age, city) VALUES ('Lin', '37', 'Paris');",
+    "outputFormat": "sql",
+    "videoHook": "CSV to SQL Converter: from messy input to verified output in seconds",
+    "tutorialTitle": "CSV to SQL Converter with Utilora Developer",
+    "socialCaption": "CSV to SQL Converter locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "json_to_sql",
+    "label": "JSON to SQL Converter",
+    "group": "G",
+    "toolId": "developer_database",
+    "canonicalUrl": "https://utilora.com/developer/database",
+    "commonProblem": "Developers need a reliable json to sql converter without uploading private source code or configuration.",
+    "sampleInput": {
+      "table": "people",
+      "input": "[{\"name\":\"Ada\",\"age\":36},{\"name\":\"Lin\",\"age\":37}]"
+    },
+    "verifiedOutput": "INSERT INTO people (name, age) VALUES ('Ada', 36);\nINSERT INTO people (name, age) VALUES ('Lin', 37);",
+    "outputFormat": "sql",
+    "videoHook": "JSON to SQL Converter: from messy input to verified output in seconds",
+    "tutorialTitle": "JSON to SQL Converter with Utilora Developer",
+    "socialCaption": "JSON to SQL Converter locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "sql_schema_visualizer",
+    "label": "SQL Schema Visualizer",
+    "group": "G",
+    "toolId": "developer_database",
+    "canonicalUrl": "https://utilora.com/developer/database",
+    "commonProblem": "Developers need a reliable sql schema visualizer without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "CREATE TABLE users (id INTEGER PRIMARY KEY, name TEXT);\nCREATE TABLE orders (id INTEGER PRIMARY KEY, user_id INTEGER REFERENCES users(id), total REAL);"
+    },
+    "verifiedOutput": "erDiagram\n  users {    id INTEGER\n    name TEXT\n  }\n  orders {    id INTEGER\n    user_id INTEGER\n    total REAL\n  }\n  users ||--o{ orders : \"id to user_id\"",
+    "outputFormat": "mermaid",
+    "videoHook": "SQL Schema Visualizer: from messy input to verified output in seconds",
+    "tutorialTitle": "SQL Schema Visualizer with Utilora Developer",
+    "socialCaption": "SQL Schema Visualizer locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "csv_editor",
+    "label": "CSV Editor",
+    "group": "G",
+    "toolId": "developer_database",
+    "canonicalUrl": "https://utilora.com/developer/database",
+    "commonProblem": "Developers need a reliable csv editor without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "name,city\n Ada , London \nLin,Paris\n, ",
+      "operation": "clean",
+      "column": "name"
+    },
+    "verifiedOutput": "name,city\nAda,London\nLin,Paris",
+    "outputFormat": "csv",
+    "videoHook": "CSV Editor: from messy input to verified output in seconds",
+    "tutorialTitle": "CSV Editor with Utilora Developer",
+    "socialCaption": "CSV Editor locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "csv_validator",
+    "label": "CSV Validator",
+    "group": "G",
+    "toolId": "developer_database",
+    "canonicalUrl": "https://utilora.com/developer/database",
+    "commonProblem": "Developers need a reliable csv validator without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "name,age\nAda,36\nLin\nBob,40,extra"
+    },
+    "verifiedOutput": "Issues found:\n- 2 row(s) have a different column count from the header.",
+    "outputFormat": "text",
+    "videoHook": "CSV Validator: from messy input to verified output in seconds",
+    "tutorialTitle": "CSV Validator with Utilora Developer",
+    "socialCaption": "CSV Validator locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "tsv_to_csv",
+    "label": "TSV to CSV Converter",
+    "group": "G",
+    "toolId": "developer_database",
+    "canonicalUrl": "https://utilora.com/developer/database",
+    "commonProblem": "Developers need a reliable tsv to csv converter without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "name\tage\nAda\t36\nLin\t37"
+    },
+    "verifiedOutput": "name,age\nAda,36\nLin,37",
+    "outputFormat": "csv",
+    "videoHook": "TSV to CSV Converter: from messy input to verified output in seconds",
+    "tutorialTitle": "TSV to CSV Converter with Utilora Developer",
+    "socialCaption": "TSV to CSV Converter locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "xml_schema_validator",
+    "label": "XML Schema Validator",
+    "group": "G",
+    "toolId": "developer_database",
+    "canonicalUrl": "https://utilora.com/developer/database",
+    "commonProblem": "Developers need a reliable xml schema validator without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "<catalog><tool id=\"1\">JSON</tool></catalog>",
+      "schema": "<xs:schema xmlns:xs=\"http://www.w3.org/2001/XMLSchema\"><xs:element name=\"catalog\"><xs:complexType><xs:sequence><xs:element name=\"tool\" maxOccurs=\"unbounded\"/></xs:sequence></xs:complexType></xs:element></xs:schema>"
+    },
+    "verifiedOutput": "XML is well-formed and every element name is declared in the XSD.",
+    "outputFormat": "text",
+    "videoHook": "XML Schema Validator: from messy input to verified output in seconds",
+    "tutorialTitle": "XML Schema Validator with Utilora Developer",
+    "socialCaption": "XML Schema Validator locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "data_table_transform",
+    "label": "Data Table Transformer",
+    "group": "G",
+    "toolId": "developer_database",
+    "canonicalUrl": "https://utilora.com/developer/database",
+    "commonProblem": "Developers need a reliable data table transformer without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "name,score\nAda,36\nLin,37",
+      "operation": "transpose",
+      "columns": "name"
+    },
+    "verifiedOutput": "name,Ada,Lin\nscore,36,37",
+    "outputFormat": "csv",
+    "videoHook": "Data Table Transformer: from messy input to verified output in seconds",
+    "tutorialTitle": "Data Table Transformer with Utilora Developer",
+    "socialCaption": "Data Table Transformer locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "regex_test",
+    "label": "Regular Expression Tester",
+    "group": "H",
+    "toolId": "developer_debugging",
+    "canonicalUrl": "https://utilora.com/developer/debugging",
+    "commonProblem": "Developers need a reliable regular expression tester without uploading private source code or configuration.",
+    "sampleInput": {
+      "pattern": "\\b(\\w+)@(\\w+)\\.com\\b",
+      "flags": "g",
+      "input": "Ada: ada@example.com\nLin: lin@utilora.com",
+      "replacement": "[$1 at $2]"
+    },
+    "verifiedOutput": "2 match(es)\n1. at 5: \"ada@example.com\" groups: [\"ada\",\"example\"]\n2. at 26: \"lin@utilora.com\" groups: [\"lin\",\"utilora\"]\n\nReplaced:\nAda: [ada at example]\nLin: [lin at utilora]",
+    "outputFormat": "text",
+    "videoHook": "Regular Expression Tester: from messy input to verified output in seconds",
+    "tutorialTitle": "Regular Expression Tester with Utilora Developer",
+    "socialCaption": "Regular Expression Tester locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "regex_build",
+    "label": "Regular Expression Builder",
+    "group": "H",
+    "toolId": "developer_debugging",
+    "canonicalUrl": "https://utilora.com/developer/debugging",
+    "commonProblem": "Developers need a reliable regular expression builder without uploading private source code or configuration.",
+    "sampleInput": {
+      "literal": "invoice",
+      "prefix": "\\b",
+      "suffix": "\\d{4}\\b",
+      "quantifier": "one",
+      "case": "sensitive"
+    },
+    "verifiedOutput": "/\\binvoice\\d{4}\\b/",
+    "outputFormat": "text",
+    "videoHook": "Regular Expression Builder: from messy input to verified output in seconds",
+    "tutorialTitle": "Regular Expression Builder with Utilora Developer",
+    "socialCaption": "Regular Expression Builder locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "regex_explain",
+    "label": "Regular Expression Explainer",
+    "group": "H",
+    "toolId": "developer_debugging",
+    "canonicalUrl": "https://utilora.com/developer/debugging",
+    "commonProblem": "Developers need a reliable regular expression explainer without uploading private source code or configuration.",
+    "sampleInput": {
+      "pattern": "^(\\d{3})-[A-Z]+$"
+    },
+    "verifiedOutput": "`^` anchors at the start (or line start with m).\n`(` starts a capture group.\n`\\d` matches a digit (0–9).\n`{3}` is a bounded repetition.\n`)` closes the group.\n`-` matches the literal \"-\".\n`[A-Z]` is a character class.\n`+` repeats the previous item one or more times.\n`$` anchors at the end (or line end with m).",
+    "outputFormat": "markdown",
+    "videoHook": "Regular Expression Explainer: from messy input to verified output in seconds",
+    "tutorialTitle": "Regular Expression Explainer with Utilora Developer",
+    "socialCaption": "Regular Expression Explainer locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "code_diff",
+    "label": "Code Diff Viewer",
+    "group": "H",
+    "toolId": "developer_debugging",
+    "canonicalUrl": "https://utilora.com/developer/debugging",
+    "commonProblem": "Developers need a reliable code diff viewer without uploading private source code or configuration.",
+    "sampleInput": {
+      "before": "function add(a, b) {\n  return a - b;\n}",
+      "after": "function add(a, b) {\n  return a + b;\n}"
+    },
+    "verifiedOutput": "===================================================================\n--- before\t\n+++ after\t\n@@ -1,3 +1,3 @@\n function add(a, b) {\n-  return a - b;\n+  return a + b;\n }\n\\ No newline at end of file\n",
+    "outputFormat": "diff",
+    "videoHook": "Code Diff Viewer: from messy input to verified output in seconds",
+    "tutorialTitle": "Code Diff Viewer with Utilora Developer",
+    "socialCaption": "Code Diff Viewer locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "code_lines",
+    "label": "Code Line Counter",
+    "group": "H",
+    "toolId": "developer_debugging",
+    "canonicalUrl": "https://utilora.com/developer/debugging",
+    "commonProblem": "Developers need a reliable code line counter without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "// comment\nexport function add(a: number, b: number) {\n  return a + b;\n}\n"
+    },
+    "verifiedOutput": "Total: 5\nCode: 3\nBlank: 1\nComment: 1\nBytes: 73",
+    "outputFormat": "text",
+    "videoHook": "Code Line Counter: from messy input to verified output in seconds",
+    "tutorialTitle": "Code Line Counter with Utilora Developer",
+    "socialCaption": "Code Line Counter locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "stack_trace",
+    "label": "Stack Trace Formatter",
+    "group": "H",
+    "toolId": "developer_debugging",
+    "canonicalUrl": "https://utilora.com/developer/debugging",
+    "commonProblem": "Developers need a reliable stack trace formatter without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "TypeError: Cannot read properties of undefined\n    at render (/app/src/view.tsx:42:13)\n    at Array.map (<anonymous>)\n    at processTicksAndRejections (node:internal/process/task_queues:95:5)"
+    },
+    "verifiedOutput": "Error: TypeError: Cannot read properties of undefined\nFrames: 2 (1 application, 0 dependency, 1 runtime)\n\nApplication frames (most recent first):\n  render at /app/src/view.tsx:42:13",
+    "outputFormat": "text",
+    "videoHook": "Stack Trace Formatter: from messy input to verified output in seconds",
+    "tutorialTitle": "Stack Trace Formatter with Utilora Developer",
+    "socialCaption": "Stack Trace Formatter locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "cron_build",
+    "label": "Cron Expression Builder",
+    "group": "H",
+    "toolId": "developer_debugging",
+    "canonicalUrl": "https://utilora.com/developer/debugging",
+    "commonProblem": "Developers need a reliable cron expression builder without uploading private source code or configuration.",
+    "sampleInput": {
+      "minute": "0",
+      "hour": "9",
+      "day": "*",
+      "month": "*",
+      "weekday": "1-5"
+    },
+    "verifiedOutput": "0 9 * * 1-5",
+    "outputFormat": "text",
+    "videoHook": "Cron Expression Builder: from messy input to verified output in seconds",
+    "tutorialTitle": "Cron Expression Builder with Utilora Developer",
+    "socialCaption": "Cron Expression Builder locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "cron_explain",
+    "label": "Cron Expression Explainer",
+    "group": "H",
+    "toolId": "developer_debugging",
+    "canonicalUrl": "https://utilora.com/developer/debugging",
+    "commonProblem": "Developers need a reliable cron expression explainer without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "*/15 9-17 * * 1-5",
+      "after": "2026-01-01T00:00:00Z"
+    },
+    "verifiedOutput": "Expression: */15 9-17 * * 1-5\nMinute: 0, 15, 30, 45\nHour: 9, 10, 11, 12, 13, 14, 15, 16, 17\nDay of month: every\nMonth: every\nWeekday: Mon, Tue, Wed, Thu, Fri\n\nNext runs (UTC):\n- 2026-01-01T09:00:00.000Z\n- 2026-01-01T09:15:00.000Z\n- 2026-01-01T09:30:00.000Z\n- 2026-01-01T09:45:00.000Z\n- 2026-01-01T10:00:00.000Z",
+    "outputFormat": "text",
+    "videoHook": "Cron Expression Explainer: from messy input to verified output in seconds",
+    "tutorialTitle": "Cron Expression Explainer with Utilora Developer",
+    "socialCaption": "Cron Expression Explainer locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "semver_compare",
+    "label": "Semantic Version Comparator",
+    "group": "H",
+    "toolId": "developer_debugging",
+    "canonicalUrl": "https://utilora.com/developer/debugging",
+    "commonProblem": "Developers need a reliable semantic version comparator without uploading private source code or configuration.",
+    "sampleInput": {
+      "a": "1.2.3-beta.1",
+      "b": "1.2.3"
+    },
+    "verifiedOutput": "less than",
+    "outputFormat": "text",
+    "videoHook": "Semantic Version Comparator: from messy input to verified output in seconds",
+    "tutorialTitle": "Semantic Version Comparator with Utilora Developer",
+    "socialCaption": "Semantic Version Comparator locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "dependency_constraint",
+    "label": "Dependency Version Constraint Tester",
+    "group": "H",
+    "toolId": "developer_debugging",
+    "canonicalUrl": "https://utilora.com/developer/debugging",
+    "commonProblem": "Developers need a reliable dependency version constraint tester without uploading private source code or configuration.",
+    "sampleInput": {
+      "version": "2.4.1",
+      "constraint": "^2.3.0 || >=3.0.0 <4.0.0"
+    },
+    "verifiedOutput": "Version satisfies the constraint.",
+    "outputFormat": "text",
+    "videoHook": "Dependency Version Constraint Tester: from messy input to verified output in seconds",
+    "tutorialTitle": "Dependency Version Constraint Tester with Utilora Developer",
+    "socialCaption": "Dependency Version Constraint Tester locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "dockerfile_builder",
+    "label": "Dockerfile Builder",
+    "group": "I",
+    "toolId": "developer_devops",
+    "canonicalUrl": "https://utilora.com/developer/devops",
+    "commonProblem": "Developers need a reliable dockerfile builder without uploading private source code or configuration.",
+    "sampleInput": {
+      "base": "node:22-alpine",
+      "workdir": "/app",
+      "install": "pnpm install --frozen-lockfile",
+      "build": "pnpm build",
+      "start": "pnpm start",
+      "port": 3000,
+      "multiStage": "yes"
+    },
+    "verifiedOutput": "# syntax=docker/dockerfile:1\nFROM node:22-alpine AS deps\nWORKDIR /app\nCOPY package.json pnpm-lock.yaml* ./\nRUN pnpm install --frozen-lockfile\n\nFROM node:22-alpine AS builder\nWORKDIR /app\nCOPY --from=deps /app/node_modules ./node_modules\nCOPY . .\nRUN pnpm build\n\nFROM node:22-alpine AS runner\nWORKDIR /app\nENV NODE_ENV=production\nCOPY --from=builder /app .\nEXPOSE 3000\nCMD [\"sh\", \"-c\", \"pnpm start\"]",
+    "outputFormat": "dockerfile",
+    "videoHook": "Dockerfile Builder: from messy input to verified output in seconds",
+    "tutorialTitle": "Dockerfile Builder with Utilora Developer",
+    "socialCaption": "Dockerfile Builder locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "docker_compose",
+    "label": "Docker Compose Configuration Builder",
+    "group": "I",
+    "toolId": "developer_devops",
+    "canonicalUrl": "https://utilora.com/developer/devops",
+    "commonProblem": "Developers need a reliable docker compose configuration builder without uploading private source code or configuration.",
+    "sampleInput": {
+      "project": "utilora-app",
+      "services": "web=nginx:alpine:8080\ndb=postgres:16:5432"
+    },
+    "verifiedOutput": "name: utilora-app\nservices:\n  web:\n    image: nginx:alpine\n    ports:\n      - 8080:8080\n    restart: unless-stopped\n  db:\n    image: postgres:16\n    ports:\n      - 5432:5432\n    restart: unless-stopped\n",
+    "outputFormat": "yaml",
+    "videoHook": "Docker Compose Configuration Builder: from messy input to verified output in seconds",
+    "tutorialTitle": "Docker Compose Configuration Builder with Utilora Developer",
+    "socialCaption": "Docker Compose Configuration Builder locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "kubernetes_manifest",
+    "label": "Kubernetes Manifest Builder",
+    "group": "I",
+    "toolId": "developer_devops",
+    "canonicalUrl": "https://utilora.com/developer/devops",
+    "commonProblem": "Developers need a reliable kubernetes manifest builder without uploading private source code or configuration.",
+    "sampleInput": {
+      "app": "utilora-web",
+      "image": "nginx:1.27-alpine",
+      "replicas": 2,
+      "port": 8080,
+      "namespace": "default"
+    },
+    "verifiedOutput": "apiVersion: apps/v1\nkind: Deployment\nmetadata:\n  name: utilora-web\n  namespace: default\n  labels:\n    app: utilora-web\nspec:\n  replicas: 2\n  selector:\n    matchLabels:\n      app: utilora-web\n  template:\n    metadata:\n      labels:\n        app: utilora-web\n    spec:\n      containers:\n        - name: utilora-web\n          image: nginx:1.27-alpine\n          ports:\n            - containerPort: 8080\n          resources:\n            requests:\n              cpu: 100m\n              memory: 128Mi\n            limits:\n              cpu: 500m\n              memory: 512Mi\n          readinessProbe:\n            httpGet:\n              path: /\n              port: 8080\n            initialDelaySeconds: 5\n---\napiVersion: v1\nkind: Service\nmetadata:\n  name: utilora-web\n  namespace: default\nspec:\n  selector:\n    ",
+    "outputFormat": "yaml",
+    "videoHook": "Kubernetes Manifest Builder: from messy input to verified output in seconds",
+    "tutorialTitle": "Kubernetes Manifest Builder with Utilora Developer",
+    "socialCaption": "Kubernetes Manifest Builder locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "git_builder",
+    "label": "Git Command Reference and Builder",
+    "group": "I",
+    "toolId": "developer_devops",
+    "canonicalUrl": "https://utilora.com/developer/devops",
+    "commonProblem": "Developers need a reliable git command reference and builder without uploading private source code or configuration.",
+    "sampleInput": {
+      "command": "status",
+      "branch": "feature/work",
+      "message": "Describe the change",
+      "count": 5,
+      "commit": "HEAD~1",
+      "path": "."
+    },
+    "verifiedOutput": "git status --short --branch\n\n# Show the working tree and branch state.",
+    "outputFormat": "bash",
+    "videoHook": "Git Command Reference and Builder: from messy input to verified output in seconds",
+    "tutorialTitle": "Git Command Reference and Builder with Utilora Developer",
+    "socialCaption": "Git Command Reference and Builder locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "env_editor",
+    "label": "Environment Variable File Editor",
+    "group": "I",
+    "toolId": "developer_devops",
+    "canonicalUrl": "https://utilora.com/developer/devops",
+    "commonProblem": "Developers need a reliable environment variable file editor without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "API_URL=https://api.example.com\nAPI_TOKEN=secret-value\nAPI_URL=https://api2.example.com",
+      "mode": "redact"
+    },
+    "verifiedOutput": "API_URL=https://api.example.com\nAPI_TOKEN=***REDACTED***\nAPI_URL=https://api2.example.com",
+    "outputFormat": "env",
+    "videoHook": "Environment Variable File Editor: from messy input to verified output in seconds",
+    "tutorialTitle": "Environment Variable File Editor with Utilora Developer",
+    "socialCaption": "Environment Variable File Editor locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "gitignore_generator",
+    "label": ".gitignore Generator",
+    "group": "I",
+    "toolId": "developer_devops",
+    "canonicalUrl": "https://utilora.com/developer/devops",
+    "commonProblem": "Developers need a reliable .gitignore generator without uploading private source code or configuration.",
+    "sampleInput": {
+      "stacks": "node,macos,env,ide",
+      "extra": "*.local\n!.env.example"
+    },
+    "verifiedOutput": "node_modules/\n.next/\ndist/\ncoverage/\n*.log\n.env\n.env.*\n.DS_Store\n._*\n!.env.example\n.idea/\n.vscode/\n*.swp\n*.local",
+    "outputFormat": "text",
+    "videoHook": ".gitignore Generator: from messy input to verified output in seconds",
+    "tutorialTitle": ".gitignore Generator with Utilora Developer",
+    "socialCaption": ".gitignore Generator locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "github_actions_builder",
+    "label": "GitHub Actions Workflow Builder",
+    "group": "I",
+    "toolId": "developer_devops",
+    "canonicalUrl": "https://utilora.com/developer/devops",
+    "commonProblem": "Developers need a reliable github actions workflow builder without uploading private source code or configuration.",
+    "sampleInput": {
+      "name": "CI",
+      "branch": "main",
+      "nodeVersion": 22,
+      "packageManager": "pnpm"
+    },
+    "verifiedOutput": "name: CI\non:\n  push:\n    branches:\n      - main\n  pull_request:\n    branches:\n      - main\npermissions:\n  contents: read\njobs:\n  test:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - uses: pnpm/action-setup@v4\n        with:\n          version: 10\n      - uses: actions/setup-node@v4\n        with:\n          node-version: 22\n          cache: pnpm\n      - name: Install\n        run: pnpm install --frozen-lockfile\n      - name: Typecheck\n        run: pnpm typecheck\n      - name: Test\n        run: pnpm test\n      - name: Build\n        run: pnpm build\n",
+    "outputFormat": "yaml",
+    "videoHook": "GitHub Actions Workflow Builder: from messy input to verified output in seconds",
+    "tutorialTitle": "GitHub Actions Workflow Builder with Utilora Developer",
+    "socialCaption": "GitHub Actions Workflow Builder locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "openapi_validate",
+    "label": "OpenAPI Specification Validator",
+    "group": "I",
+    "toolId": "developer_devops",
+    "canonicalUrl": "https://utilora.com/developer/devops",
+    "commonProblem": "Developers need a reliable openapi specification validator without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "openapi: 3.1.0\ninfo:\n  title: Example API\n  version: 1.0.0\npaths:\n  /items:\n    get:\n      summary: List items\n      responses:\n        \"200\":\n          description: OK"
+    },
+    "verifiedOutput": "OpenAPI document passed structural validation.",
+    "outputFormat": "text",
+    "videoHook": "OpenAPI Specification Validator: from messy input to verified output in seconds",
+    "tutorialTitle": "OpenAPI Specification Validator with Utilora Developer",
+    "socialCaption": "OpenAPI Specification Validator locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "openapi_viewer",
+    "label": "OpenAPI Specification Viewer",
+    "group": "I",
+    "toolId": "developer_devops",
+    "canonicalUrl": "https://utilora.com/developer/devops",
+    "commonProblem": "Developers need a reliable openapi specification viewer without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "openapi: 3.1.0\ninfo:\n  title: Example API\n  version: 1.0.0\nservers:\n  - url: https://api.example.com\npaths:\n  /items:\n    get:\n      summary: List items\n      responses:\n        \"200\":\n          description: OK"
+    },
+    "verifiedOutput": "Example API 1.0.0\n\nOpenAPI 3.1.0\nServers: https://api.example.com\nOperations: 1",
+    "outputFormat": "text",
+    "videoHook": "OpenAPI Specification Viewer: from messy input to verified output in seconds",
+    "tutorialTitle": "OpenAPI Specification Viewer with Utilora Developer",
+    "socialCaption": "OpenAPI Specification Viewer locally in your browser. No upload, no guesswork. Try it at Utilora."
+  },
+  {
+    "capabilityId": "toml_tool",
+    "label": "TOML Formatter and Validator",
+    "group": "I",
+    "toolId": "developer_devops",
+    "canonicalUrl": "https://utilora.com/developer/devops",
+    "commonProblem": "Developers need a reliable toml formatter and validator without uploading private source code or configuration.",
+    "sampleInput": {
+      "input": "title=\"Utilora\"\n[owner]\nname=\"Ada\"\nactive=true\ntags=[\"web\",\"api\"]"
+    },
+    "verifiedOutput": "title = \"Utilora\"\n[owner]\nname = \"Ada\"\nactive = true\ntags = [\"web\",\"api\"]\n",
+    "outputFormat": "toml",
+    "videoHook": "TOML Formatter and Validator: from messy input to verified output in seconds",
+    "tutorialTitle": "TOML Formatter and Validator with Utilora Developer",
+    "socialCaption": "TOML Formatter and Validator locally in your browser. No upload, no guesswork. Try it at Utilora."
+  }
+]

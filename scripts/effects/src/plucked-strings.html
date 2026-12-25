@@ -1,0 +1,61 @@
+<!--
+name: Plucked strings
+summary: Lines across the page bend when the pointer crosses them and ring until they settle.
+triggers: pointer
+subject: background
+tech: Canvas
+tags: strings, lines, spring, music
+auto: pointer
+-->
+<style>
+  html {
+    background: #d3fa72;
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: 100vh;
+  }
+</style>
+<canvas></canvas>
+<script>
+  const c = canvas2d(one("canvas"));
+  const strings = Array.from({ length: 13 }, () => ({
+    bend: 0,
+    v: 0,
+    x: 0.5,
+    held: false,
+  }));
+  let last = null;
+  addEventListener("pointermove", (e) => {
+    strings.forEach((s, i) => {
+      const y = ((i + 1) / (strings.length + 1)) * c.h;
+      if (last && (last.y - y) * (e.clientY - y) < 0)
+        s.held = Math.sign(e.clientY - last.y);
+      if (!s.held) return;
+      s.bend = e.clientY - y;
+      s.x = clamp(e.clientX / c.w, 0.08, 0.92);
+      s.v = 0;
+      // Let go once it is pulled too far.
+      if (Math.abs(s.bend) > (c.h / strings.length) * 1.15) s.held = false;
+    });
+    last = { y: e.clientY };
+  });
+  frame(() => {
+    c.clearRect(0, 0, c.w, c.h);
+    c.strokeStyle = "#121212";
+    c.lineCap = "round";
+    strings.forEach((s, i) => {
+      if (!s.held) {
+        s.v = (s.v - s.bend * 0.34) * 0.955;
+        s.bend += s.v;
+      }
+      const y = ((i + 1) / (strings.length + 1)) * c.h;
+      c.lineWidth = 1.5 + i * 0.75;
+      c.beginPath();
+      c.moveTo(0, y);
+      c.quadraticCurveTo(s.x * c.w, y + s.bend * 2, c.w, y);
+      c.stroke();
+    });
+  });
+</script>

@@ -1,0 +1,92 @@
+<!--
+name: Cutting room
+summary: Shuttle a strip of film under a fixed viewer that shows the frame full size.
+triggers: drag
+subject: images
+tags: film, scrub, timeline, slider
+auto: drag
+-->
+<style>
+  main {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+  }
+  .view img {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    pointer-events: none;
+  }
+  .strip {
+    position: absolute;
+    left: 50%;
+    bottom: 5vh;
+    display: flex;
+    padding: 14px 0;
+    background: #000;
+    pointer-events: none;
+    will-change: transform;
+  }
+  .strip::before,
+  .strip::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 6px;
+    background: repeating-linear-gradient(90deg, #fff 0 9px, #0000 9px 20px);
+  }
+  .strip::before {
+    top: 4px;
+  }
+  .strip::after {
+    bottom: 4px;
+  }
+  .strip img {
+    flex: none;
+    width: 15vw;
+    height: 10vw;
+    margin: 0 3px;
+  }
+  .gate {
+    position: absolute;
+    left: 50%;
+    bottom: calc(5vh + 14px);
+    width: calc(15vw + 6px);
+    height: 10vw;
+    margin-left: calc(-7.5vw - 3px);
+    border: 4px solid #d3fa72;
+    border-radius: 4px;
+    pointer-events: none;
+  }
+</style>
+<main tabindex="0" aria-label="Drag to shuttle">
+  <div class="view">{{imgs:9}}</div>
+  <div class="strip">{{imgs:9}}</div>
+  <div class="gate"></div>
+</main>
+<script>
+  const views = all(".view img");
+  const strip = one(".strip");
+  const d = drag(one("main"), 0.93);
+  let x = -2;
+  d.x = -innerWidth * 0.3;
+  frame(() => {
+    const w = innerWidth * 0.15 + 6;
+    if (!d.down)
+      d.x = lerp(
+        d.x,
+        -clamp(Math.round(-d.x / w), 0, views.length - 1) * w,
+        0.09,
+      );
+    x = lerp(x, d.x, 0.2);
+    const at = -x / w;
+    strip.style.transform = `translateX(${x - w / 2}px)`;
+    views.forEach((img, i) => {
+      const near = clamp(1.5 - Math.abs(i - at) * 1.5);
+      img.style.opacity = near;
+      img.style.transform = `scale(${1 + Math.abs(i - at) * 0.12})`;
+    });
+  });
+</script>

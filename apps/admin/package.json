@@ -1,0 +1,27 @@
+{
+  "name": "@utilora/admin",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --port 3001",
+    "build": "next build --webpack",
+    "typecheck": "tsc --noEmit",
+    "build:worker": "opennextjs-cloudflare build",
+    "preview:worker": "opennextjs-cloudflare preview"
+  },
+  "dependencies": {
+    "next": "catalog:",
+    "react": "catalog:",
+    "react-dom": "catalog:",
+    "@utilora/deals-desk": "workspace:*",
+    "@utilora/tool-registry": "workspace:*",
+    "@opennextjs/cloudflare": "catalog:",
+    "@utilora/product-infrastructure": "workspace:*",
+    "@utilora/template-acquisition": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "wrangler": "catalog:"
+  }
+}

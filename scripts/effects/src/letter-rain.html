@@ -1,0 +1,49 @@
+<!--
+name: Letter rain
+summary: Letters drop from scattered heights and angles and land as one line.
+triggers: scroll
+subject: text
+tags: letters, fall, scatter, heading
+auto: scroll
+-->
+<style>
+  html {
+    background: #d3fa72;
+    color: #121212;
+  }
+  .track {
+    height: 320vh;
+  }
+  .pin {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: hidden;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    padding: 0 4vw;
+  }
+  h1 {
+    font-size: clamp(48px, 13vw, 210px);
+  }
+</style>
+<section class="track">
+  <div class="pin"><h1>Fall into place</h1></div>
+</section>
+<script>
+  const letters = split(one("h1"));
+  // The same "random" numbers on every visit.
+  const seed = letters.map((_, i) => [
+    Math.sin(i * 91.7),
+    Math.sin(i * 37.3 + 2),
+    Math.sin(i * 12.9 + 4),
+  ]);
+  scrub(one(".track"), (p) => {
+    letters.forEach((el, i) => {
+      const [a, b, c] = seed[i];
+      const k = 1 - out(span(p, 0.12 * (b + 1), 0.6 + 0.12 * (b + 1)));
+      el.style.transform = `translate(${a * 40 * k}vw, ${(-70 - 60 * (c + 1)) * k}vh) rotate(${a * 260 * k}deg)`;
+    });
+  });
+</script>

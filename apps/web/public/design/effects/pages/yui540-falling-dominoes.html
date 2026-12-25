@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Falling dominoes</title>
+<!--
+Falling dominoes by yui540, from yui540
+https://github.com/yui540/css-animations/blob/e30edfcfcc3e0f7a3bd44f3d5566ee23c9aaa186/2026-04-18/tips-2.html
+Demo pictures were replaced with public domain ones. The markup was formatted and drawings were embedded.
+
+MIT License
+
+Copyright (c) 2026 yui540
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+body { margin: 0; }
+@media (min-width: 600px) { body { zoom: 1.35; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+html {
+  background-color: #e0e0e0;
+}
+
+.container {
+  display: grid;
+  place-content: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  max-width: 320px;
+  width: 100%;
+  aspect-ratio: 1;
+  background-color: #fff;
+  transform: translate(-50%, -50%);
+}
+
+.domino {
+  display: grid;
+  column-gap: 20px;
+  grid-template-columns: repeat(4, auto);
+  place-content: center;
+}
+.domino__block {
+  position: relative;
+  width: 20px;
+  aspect-ratio: 20/60;
+  border-radius: 5px;
+  transform-origin: right bottom;
+
+  &:nth-child(1) {
+    background-color: #777;
+    animation: fall-down-1 0.65s ease-in-out 0.2s both;
+  }
+  &:nth-child(2) {
+    background-color: #bbb;
+    animation: fall-down-2 0.65s ease-in-out 0.3s both;
+  }
+  &:nth-child(3) {
+    background-color: #aaa;
+    animation: fall-down-3 0.65s ease-in-out 0.4s both;
+  }
+  &:nth-child(4) {
+    background-color: #999;
+    animation: fall-down-4 0.65s ease-in-out 0.5s both;
+  }
+}
+@keyframes fall-down-1 {
+  from {
+    transform: rotate(0deg);
+  }
+  60% {
+    transform: rotate(60deg);
+  }
+  80% {
+    transform: rotate(55deg);
+  }
+  to {
+    transform: rotate(60deg);
+  }
+}
+@keyframes fall-down-2 {
+  from {
+    transform: rotate(0deg);
+  }
+  60% {
+    transform: rotate(61deg);
+  }
+  80% {
+    transform: rotate(56deg);
+  }
+  to {
+    transform: rotate(61deg);
+  }
+}
+@keyframes fall-down-3 {
+  from {
+    transform: rotate(0deg);
+  }
+  60% {
+    transform: rotate(66deg);
+  }
+  80% {
+    transform: rotate(60deg);
+  }
+  to {
+    transform: rotate(66deg);
+  }
+}
+@keyframes fall-down-4 {
+  from {
+    transform: rotate(0deg);
+  }
+  60% {
+    transform: rotate(90deg);
+  }
+  80% {
+    transform: rotate(85deg);
+  }
+  to {
+    transform: rotate(90deg);
+  }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="domino">
+    <div class="domino__block"></div>
+    <div class="domino__block"></div>
+    <div class="domino__block"></div>
+    <div class="domino__block"></div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,2425 @@
+[
+  {
+    "id": "A1",
+    "group": "A",
+    "groupName": "Time and clock utilities",
+    "name": "Online Stopwatch",
+    "slug": "online-stopwatch",
+    "url": "/daily/online-stopwatch",
+    "question": "How do I time laps without a phone app?",
+    "exampleInputs": {
+      "laps": "01:30, 03:05, 04:50, 06:30"
+    },
+    "verifiedOutput": {
+      "key": "lapCount",
+      "label": "Laps",
+      "value": 4
+    },
+    "videoHook": "Online Stopwatch in 15 seconds: Turn recorded lap timestamps into split times, fastest and slowest laps and a consistency score.",
+    "tutorialTitle": "How to use the Online Stopwatch (with a real example)",
+    "socialCaption": "Online Stopwatch: Turn recorded lap timestamps into split times, fastest and slowest laps and a consistency score. Try it locally at /daily/online-stopwatch · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/online-stopwatch",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "A2",
+    "group": "A",
+    "groupName": "Time and clock utilities",
+    "name": "Countdown Timer",
+    "slug": "countdown-timer",
+    "url": "/daily/countdown-timer",
+    "question": "Set a 25-minute countdown that still works when I switch tabs?",
+    "exampleInputs": {
+      "hours": 0,
+      "minutes": 25,
+      "seconds": 0,
+      "startTime": "09:00"
+    },
+    "verifiedOutput": {
+      "key": "totalSeconds",
+      "label": "Countdown length",
+      "value": 1500
+    },
+    "videoHook": "Countdown Timer in 20 seconds: Set a countdown and see the total, the end time and the milestone alerts.",
+    "tutorialTitle": "How to use the Countdown Timer (with a real example)",
+    "socialCaption": "Countdown Timer: Set a countdown and see the total, the end time and the milestone alerts. Try it locally at /daily/countdown-timer · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/countdown-timer",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "A3",
+    "group": "A",
+    "groupName": "Time and clock utilities",
+    "name": "Online Alarm Clock",
+    "slug": "alarm-clock",
+    "url": "/daily/alarm-clock",
+    "question": "When will my 07:00 weekday alarm next ring?",
+    "exampleInputs": {
+      "alarmTime": "07:00",
+      "nowDate": "2026-12-23",
+      "nowTime": "22:30",
+      "repeat": "weekdays"
+    },
+    "verifiedOutput": {
+      "key": "nextLabel",
+      "label": "Next alarm",
+      "value": "Thursday, 2026-12-24 at 07:00"
+    },
+    "videoHook": "Online Alarm Clock in 20 seconds: Find the next alarm time, how long until it rings and how much sleep you would get.",
+    "tutorialTitle": "How to use the Online Alarm Clock (with a real example)",
+    "socialCaption": "Online Alarm Clock: Find the next alarm time, how long until it rings and how much sleep you would get. Try it locally at /daily/alarm-clock · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/alarm-clock",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "A4",
+    "group": "A",
+    "groupName": "Time and clock utilities",
+    "name": "Pomodoro Timer",
+    "slug": "pomodoro-timer",
+    "url": "/daily/pomodoro-timer",
+    "question": "What does a four-cycle Pomodoro session look like?",
+    "exampleInputs": {
+      "workMinutes": 25,
+      "shortBreakMinutes": 5,
+      "longBreakMinutes": 15,
+      "cyclesBeforeLong": 4,
+      "totalWorkCycles": 4,
+      "startTime": "09:00"
+    },
+    "verifiedOutput": {
+      "key": "focusMinutes",
+      "label": "Total focus",
+      "value": 100
+    },
+    "videoHook": "Pomodoro Timer in 30 seconds: Plan a full Pomodoro session with short and long breaks, then see the exact schedule and finish time.",
+    "tutorialTitle": "How to use the Pomodoro Timer (with a real example)",
+    "socialCaption": "Pomodoro Timer: Plan a full Pomodoro session with short and long breaks, then see the exact schedule and finish time. Try it locally at /daily/pomodoro-timer · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/pomodoro-timer",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "A5",
+    "group": "A",
+    "groupName": "Time and clock utilities",
+    "name": "Interval Timer",
+    "slug": "interval-timer",
+    "url": "/daily/interval-timer",
+    "question": "How do I use interval timer for a real day?",
+    "exampleInputs": {
+      "rounds": 8,
+      "workSeconds": 30,
+      "restSeconds": 15,
+      "warmupSeconds": 60,
+      "cooldownSeconds": 60
+    },
+    "verifiedOutput": {
+      "key": "totalSeconds",
+      "label": "Total time",
+      "value": 465
+    },
+    "videoHook": "Interval Timer in 25 seconds: Build a warm-up, work/rest rounds and cool-down plan with exact timings.",
+    "tutorialTitle": "How to use the Interval Timer (with a real example)",
+    "socialCaption": "Interval Timer: Build a warm-up, work/rest rounds and cool-down plan with exact timings. Try it locally at /daily/interval-timer · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/interval-timer",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "A6",
+    "group": "A",
+    "groupName": "Time and clock utilities",
+    "name": "Multiple Timers",
+    "slug": "multiple-timers",
+    "url": "/daily/multiple-timers",
+    "question": "How do I use multiple timers for a real day?",
+    "exampleInputs": {
+      "timers": "Pasta|10\nSauce|25\nBread|40"
+    },
+    "verifiedOutput": {
+      "key": "timerCount",
+      "label": "Timers",
+      "value": 3
+    },
+    "videoHook": "Multiple Timers in 15 seconds: Plan several named timers at once: total time, longest timer and the order they finish.",
+    "tutorialTitle": "How to use the Multiple Timers (with a real example)",
+    "socialCaption": "Multiple Timers: Plan several named timers at once: total time, longest timer and the order they finish. Try it locally at /daily/multiple-timers · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/multiple-timers",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "A7",
+    "group": "A",
+    "groupName": "Time and clock utilities",
+    "name": "World Clock",
+    "slug": "world-clock",
+    "url": "/daily/world-clock",
+    "question": "How do I use world clock for a real day?",
+    "exampleInputs": {
+      "instant": "2026-06-01T09:00Z",
+      "zones": "America/New_York, Europe/London, Asia/Colombo"
+    },
+    "verifiedOutput": {
+      "key": "zoneCount",
+      "label": "Time zones",
+      "value": 3
+    },
+    "videoHook": "World Clock in 15 seconds: Check the local time in several IANA time zones at one instant, with DST-aware offsets.",
+    "tutorialTitle": "How to use the World Clock (with a real example)",
+    "socialCaption": "World Clock: Check the local time in several IANA time zones at one instant, with DST-aware offsets. Try it locally at /daily/world-clock · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/world-clock",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "A8",
+    "group": "A",
+    "groupName": "Time and clock utilities",
+    "name": "Fullscreen Digital Clock",
+    "slug": "fullscreen-digital-clock",
+    "url": "/daily/fullscreen-digital-clock",
+    "question": "How do I use fullscreen digital clock for a real day?",
+    "exampleInputs": {
+      "time": "14:05:30",
+      "format": "24-hour",
+      "showSeconds": true
+    },
+    "verifiedOutput": {
+      "key": "label",
+      "label": "Clock display",
+      "value": "14:05:30"
+    },
+    "videoHook": "Fullscreen Digital Clock in 15 seconds: Format a digital clock for fullscreen display: 12/24-hour, seconds and AM/PM parts.",
+    "tutorialTitle": "How to use the Fullscreen Digital Clock (with a real example)",
+    "socialCaption": "Fullscreen Digital Clock: Format a digital clock for fullscreen display: 12/24-hour, seconds and AM/PM parts. Try it locally at /daily/fullscreen-digital-clock · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/fullscreen-digital-clock",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "A9",
+    "group": "A",
+    "groupName": "Time and clock utilities",
+    "name": "Analog Clock",
+    "slug": "analog-clock",
+    "url": "/daily/analog-clock",
+    "question": "How do I use analog clock for a real day?",
+    "exampleInputs": {
+      "time": "10:09:30"
+    },
+    "verifiedOutput": {
+      "key": "hourAngle",
+      "label": "Hour hand",
+      "value": 304.75
+    },
+    "videoHook": "Analog Clock in 15 seconds: See the exact hour, minute and second hand angles for any time.",
+    "tutorialTitle": "How to use the Analog Clock (with a real example)",
+    "socialCaption": "Analog Clock: See the exact hour, minute and second hand angles for any time. Try it locally at /daily/analog-clock · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/analog-clock",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "A10",
+    "group": "A",
+    "groupName": "Time and clock utilities",
+    "name": "Event Countdown",
+    "slug": "event-countdown",
+    "url": "/daily/event-countdown",
+    "question": "How do I use event countdown for a real day?",
+    "exampleInputs": {
+      "eventName": "Holiday trip",
+      "eventDate": "2027-06-01",
+      "referenceDate": "2026-12-23"
+    },
+    "verifiedOutput": {
+      "key": "label",
+      "label": "Countdown",
+      "value": "Holiday trip: 160 days"
+    },
+    "videoHook": "Event Countdown in 15 seconds: Count the days, weeks and working days left until an event.",
+    "tutorialTitle": "How to use the Event Countdown (with a real example)",
+    "socialCaption": "Event Countdown: Count the days, weeks and working days left until an event. Try it locally at /daily/event-countdown · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/event-countdown",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "A11",
+    "group": "A",
+    "groupName": "Time and clock utilities",
+    "name": "Time Zone Meeting Planner",
+    "slug": "timezone-meeting-planner",
+    "url": "/daily/timezone-meeting-planner",
+    "question": "How do I use time zone meeting planner for a real day?",
+    "exampleInputs": {
+      "date": "2026-06-01",
+      "meetingTime": "14:00",
+      "zones": "New York|America/New_York\nLondon|Europe/London\nColombo|Asia/Colombo"
+    },
+    "verifiedOutput": {
+      "key": "lines",
+      "label": "Local meeting times",
+      "value": [
+        "New York: 10:00 (2026-06-01) UTC−04:00",
+        "London: 15:00 (2026-06-01) UTC+01:00",
+        "Colombo: 19:30 (2026-06-01) UTC+05:30"
+      ]
+    },
+    "videoHook": "Time Zone Meeting Planner in 15 seconds: Show a meeting in every participant's local time and find the hours when everyone is inside business hours.",
+    "tutorialTitle": "How to use the Time Zone Meeting Planner (with a real example)",
+    "socialCaption": "Time Zone Meeting Planner: Show a meeting in every participant's local time and find the hours when everyone is inside business hours. Try it locally at /daily/timezone-meeting-planner · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/timezone-meeting-planner",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "A12",
+    "group": "A",
+    "groupName": "Time and clock utilities",
+    "name": "Working Hours Tracker",
+    "slug": "working-hours-tracker",
+    "url": "/daily/working-hours-tracker",
+    "question": "How do I use working hours tracker for a real day?",
+    "exampleInputs": {
+      "entries": "Mon|09:00|17:30|30\nTue|09:00|18:00|45\nWed|08:30|16:30|30",
+      "overtimeThreshold": 40
+    },
+    "verifiedOutput": {
+      "key": "totalHours",
+      "label": "Total hours",
+      "value": 23.75
+    },
+    "videoHook": "Working Hours Tracker in 15 seconds: Track a week of shifts with breaks and see regular vs overtime hours.",
+    "tutorialTitle": "How to use the Working Hours Tracker (with a real example)",
+    "socialCaption": "Working Hours Tracker: Track a week of shifts with breaks and see regular vs overtime hours. Try it locally at /daily/working-hours-tracker · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/working-hours-tracker",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "A13",
+    "group": "A",
+    "groupName": "Time and clock utilities",
+    "name": "Timesheet Calculator",
+    "slug": "timesheet-calculator",
+    "url": "/daily/timesheet-calculator",
+    "question": "How do I use timesheet calculator for a real day?",
+    "exampleInputs": {
+      "entries": "Mon|8\nTue|8.5\nWed|7\nThu|9",
+      "hourlyRate": 25,
+      "currency": "USD",
+      "overtimeThreshold": 40,
+      "overtimeMultiplier": 1.5
+    },
+    "verifiedOutput": {
+      "key": "regularHours",
+      "label": "Regular hours",
+      "value": 32.5
+    },
+    "videoHook": "Timesheet Calculator in 25 seconds: Turn hourly entries into regular pay, overtime pay and a total, with a currency label.",
+    "tutorialTitle": "How to use the Timesheet Calculator (with a real example)",
+    "socialCaption": "Timesheet Calculator: Turn hourly entries into regular pay, overtime pay and a total, with a currency label. Try it locally at /daily/timesheet-calculator · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/timesheet-calculator",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "A14",
+    "group": "A",
+    "groupName": "Time and clock utilities",
+    "name": "Lap Timer",
+    "slug": "lap-timer",
+    "url": "/daily/lap-timer",
+    "question": "How do I use lap timer for a real day?",
+    "exampleInputs": {
+      "laps": "05:00, 10:10, 15:05, 20:30",
+      "lapDistance": 1,
+      "distanceUnit": "km"
+    },
+    "verifiedOutput": {
+      "key": "lapCount",
+      "label": "Laps",
+      "value": 4
+    },
+    "videoHook": "Lap Timer in 15 seconds: Turn cumulative lap times into splits, paces per kilometre and consistency.",
+    "tutorialTitle": "How to use the Lap Timer (with a real example)",
+    "socialCaption": "Lap Timer: Turn cumulative lap times into splits, paces per kilometre and consistency. Try it locally at /daily/lap-timer · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/lap-timer",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "A15",
+    "group": "A",
+    "groupName": "Time and clock utilities",
+    "name": "Presentation Timer",
+    "slug": "presentation-timer",
+    "url": "/daily/presentation-timer",
+    "question": "How do I use presentation timer for a real day?",
+    "exampleInputs": {
+      "totalMinutes": 20,
+      "agenda": "Intro|2\nDemo|8\nQuestions|5"
+    },
+    "verifiedOutput": {
+      "key": "allocatedMinutes",
+      "label": "Allocated",
+      "value": 15
+    },
+    "videoHook": "Presentation Timer in 15 seconds: Split a talk across agenda items, see whether the plan fits and get a running order with start and end times.",
+    "tutorialTitle": "How to use the Presentation Timer (with a real example)",
+    "socialCaption": "Presentation Timer: Split a talk across agenda items, see whether the plan fits and get a running order with start and end times. Try it locally at /daily/presentation-timer · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/presentation-timer",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "B1",
+    "group": "B",
+    "groupName": "Productivity and organization",
+    "name": "Daily Planner",
+    "slug": "daily-planner",
+    "url": "/daily/daily-planner",
+    "question": "How do I use daily planner for a real day?",
+    "exampleInputs": {
+      "date": "2026-12-23",
+      "startTime": "08:30",
+      "items": "Deep work|90\nEmail and admin|30\nWalk|40\nLunch|45",
+      "bufferMinutes": 5
+    },
+    "verifiedOutput": {
+      "key": "taskCount",
+      "label": "Planned items",
+      "value": 4
+    },
+    "videoHook": "Daily Planner in 20 seconds: Lay out a day as time blocks from your priority list, with a start time and an end time.",
+    "tutorialTitle": "How to use the Daily Planner (with a real example)",
+    "socialCaption": "Daily Planner: Lay out a day as time blocks from your priority list, with a start time and an end time. Try it locally at /daily/daily-planner · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/daily-planner",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "B2",
+    "group": "B",
+    "groupName": "Productivity and organization",
+    "name": "Weekly Planner",
+    "slug": "weekly-planner",
+    "url": "/daily/weekly-planner",
+    "question": "How do I use weekly planner for a real day?",
+    "exampleInputs": {
+      "weekStart": "2026-12-21",
+      "entries": "Mon|Planning|60\nTue|Deep work|180\nWed|Deep work|150\nThu|Meetings|120\nFri|Review|90",
+      "dailyTargetMinutes": 480
+    },
+    "verifiedOutput": {
+      "key": "totalMinutes",
+      "label": "Total planned",
+      "value": 600
+    },
+    "videoHook": "Weekly Planner in 15 seconds: Distribute tasks across the week and see which days are overloaded against a daily target.",
+    "tutorialTitle": "How to use the Weekly Planner (with a real example)",
+    "socialCaption": "Weekly Planner: Distribute tasks across the week and see which days are overloaded against a daily target. Try it locally at /daily/weekly-planner · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/weekly-planner",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "B3",
+    "group": "B",
+    "groupName": "Productivity and organization",
+    "name": "Monthly Planner",
+    "slug": "monthly-planner",
+    "url": "/daily/monthly-planner",
+    "question": "How do I use monthly planner for a real day?",
+    "exampleInputs": {
+      "month": "2026-12",
+      "events": "2026-12-24|Family dinner\n2026-12-31|New Year prep\n2026-12-05|Market",
+      "goalHours": 40,
+      "monthBudget": 800,
+      "fixedSharePct": 50
+    },
+    "verifiedOutput": {
+      "key": "monthLabel",
+      "label": "Month",
+      "value": "December 2026"
+    },
+    "videoHook": "Monthly Planner in 25 seconds: Plan a month: events on a real calendar grid, weekly distribution, goal hours and a weekly budget split.",
+    "tutorialTitle": "How to use the Monthly Planner (with a real example)",
+    "socialCaption": "Monthly Planner: Plan a month: events on a real calendar grid, weekly distribution, goal hours and a weekly budget split. Try it locally at /daily/monthly-planner · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/monthly-planner",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "B4",
+    "group": "B",
+    "groupName": "Productivity and organization",
+    "name": "To-Do List",
+    "slug": "to-do-list",
+    "url": "/daily/to-do-list",
+    "question": "What should I do next from my to-do list?",
+    "exampleInputs": {
+      "items": "Fix tap|3|no\nSend invoice|2|yes\nBook dentist|2|no\nWater plants|1|no"
+    },
+    "verifiedOutput": {
+      "key": "total",
+      "label": "Tasks",
+      "value": 4
+    },
+    "videoHook": "To-Do List in 15 seconds: Score a to-do list by completion, priority and remaining effort, and get the next tasks to do.",
+    "tutorialTitle": "How to use the To-Do List (with a real example)",
+    "socialCaption": "To-Do List: Score a to-do list by completion, priority and remaining effort, and get the next tasks to do. Try it locally at /daily/to-do-list · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/to-do-list",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "B5",
+    "group": "B",
+    "groupName": "Productivity and organization",
+    "name": "Task Board",
+    "slug": "task-board",
+    "url": "/daily/task-board",
+    "question": "How do I use task board for a real day?",
+    "exampleInputs": {
+      "tasks": "Draft report|In progress|2\nCall supplier|To do|1\nReview PR|In progress|3\nShip release|Done|2",
+      "wipLimit": 2
+    },
+    "verifiedOutput": {
+      "key": "total",
+      "label": "Cards",
+      "value": 4
+    },
+    "videoHook": "Task Board in 15 seconds: Group tasks into To do, In progress and Done, flag columns over your WIP limit and measure completion.",
+    "tutorialTitle": "How to use the Task Board (with a real example)",
+    "socialCaption": "Task Board: Group tasks into To do, In progress and Done, flag columns over your WIP limit and measure completion. Try it locally at /daily/task-board · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/task-board",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "B6",
+    "group": "B",
+    "groupName": "Productivity and organization",
+    "name": "Eisenhower Matrix",
+    "slug": "eisenhower-matrix",
+    "url": "/daily/eisenhower-matrix",
+    "question": "How do I use eisenhower matrix for a real day?",
+    "exampleInputs": {
+      "tasks": "Fix outage|yes|yes\nPlan Q1|no|yes\nReply vendor|yes|no\nScroll feed|no|no"
+    },
+    "verifiedOutput": {
+      "key": "doCount",
+      "label": "Do now",
+      "value": 1
+    },
+    "videoHook": "Eisenhower Matrix in 15 seconds: Sort tasks into Do, Schedule, Delegate and Drop by urgency and importance, then get a recommended order.",
+    "tutorialTitle": "How to use the Eisenhower Matrix (with a real example)",
+    "socialCaption": "Eisenhower Matrix: Sort tasks into Do, Schedule, Delegate and Drop by urgency and importance, then get a recommended order. Try it locally at /daily/eisenhower-matrix · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/eisenhower-matrix",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "B7",
+    "group": "B",
+    "groupName": "Productivity and organization",
+    "name": "Habit Tracker",
+    "slug": "habit-tracker",
+    "url": "/daily/habit-tracker",
+    "question": "How do I use habit tracker for a real day?",
+    "exampleInputs": {
+      "habit": "Morning walk",
+      "dates": "2026-12-20, 2026-12-21, 2026-12-22",
+      "today": "2026-12-23",
+      "targetPerWeek": 5
+    },
+    "verifiedOutput": {
+      "key": "currentStreak",
+      "label": "Current streak",
+      "value": 3
+    },
+    "videoHook": "Habit Tracker in 20 seconds: Measure a habit's current streak, best streak, last-30-day rate and this week's progress against a target.",
+    "tutorialTitle": "How to use the Habit Tracker (with a real example)",
+    "socialCaption": "Habit Tracker: Measure a habit's current streak, best streak, last-30-day rate and this week's progress against a target. Try it locally at /daily/habit-tracker · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/habit-tracker",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "B8",
+    "group": "B",
+    "groupName": "Productivity and organization",
+    "name": "Goal Tracker",
+    "slug": "goal-tracker",
+    "url": "/daily/goal-tracker",
+    "question": "How do I use goal tracker for a real day?",
+    "exampleInputs": {
+      "goal": "Read 24 books",
+      "target": 24,
+      "current": 9,
+      "startDate": "2026-01-01",
+      "deadline": "2026-12-31",
+      "today": "2026-12-23"
+    },
+    "verifiedOutput": {
+      "key": "percent",
+      "label": "Complete",
+      "value": 37.5
+    },
+    "videoHook": "Goal Tracker in 30 seconds: Track progress toward a goal, the required weekly pace and whether you are ahead of schedule.",
+    "tutorialTitle": "How to use the Goal Tracker (with a real example)",
+    "socialCaption": "Goal Tracker: Track progress toward a goal, the required weekly pace and whether you are ahead of schedule. Try it locally at /daily/goal-tracker · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/goal-tracker",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "B9",
+    "group": "B",
+    "groupName": "Productivity and organization",
+    "name": "Focus Session Tracker",
+    "slug": "focus-session-tracker",
+    "url": "/daily/focus-session-tracker",
+    "question": "How do I use focus session tracker for a real day?",
+    "exampleInputs": {
+      "sessions": "2026-12-21|50|Writing\n2026-12-21|25|Admin\n2026-12-22|90|Writing\n2026-12-23|45|Study"
+    },
+    "verifiedOutput": {
+      "key": "sessions",
+      "label": "Sessions",
+      "value": 4
+    },
+    "videoHook": "Focus Session Tracker in 15 seconds: Summarize focus sessions: total time, best day, time per label and day-to-day streaks.",
+    "tutorialTitle": "How to use the Focus Session Tracker (with a real example)",
+    "socialCaption": "Focus Session Tracker: Summarize focus sessions: total time, best day, time per label and day-to-day streaks. Try it locally at /daily/focus-session-tracker · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/focus-session-tracker",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "B10",
+    "group": "B",
+    "groupName": "Productivity and organization",
+    "name": "Time Blocking Planner",
+    "slug": "time-blocking-planner",
+    "url": "/daily/time-blocking-planner",
+    "question": "How do I use time blocking planner for a real day?",
+    "exampleInputs": {
+      "startTime": "09:00",
+      "blocks": "Deep work|90|focus\nBreak|15|rest\nMeetings|45|meeting\nAdmin|30|admin"
+    },
+    "verifiedOutput": {
+      "key": "blockCount",
+      "label": "Blocks",
+      "value": 4
+    },
+    "videoHook": "Time Blocking Planner in 15 seconds: Turn a list of blocks into a clock timeline and a breakdown of minutes by block type.",
+    "tutorialTitle": "How to use the Time Blocking Planner (with a real example)",
+    "socialCaption": "Time Blocking Planner: Turn a list of blocks into a clock timeline and a breakdown of minutes by block type. Try it locally at /daily/time-blocking-planner · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/time-blocking-planner",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "B11",
+    "group": "B",
+    "groupName": "Productivity and organization",
+    "name": "Personal Kanban Board",
+    "slug": "personal-kanban-board",
+    "url": "/daily/personal-kanban-board",
+    "question": "How do I use personal kanban board for a real day?",
+    "exampleInputs": {
+      "cards": "Taxes|Backlog\nGarden plan|Next\nWebsite draft|In progress\nInvoice|In progress\nBook edit|Review\nPassport|Done",
+      "wipLimit": 2
+    },
+    "verifiedOutput": {
+      "key": "total",
+      "label": "Cards",
+      "value": 6
+    },
+    "videoHook": "Personal Kanban Board in 15 seconds: Flow metrics for a personal kanban: cards per column, WIP breaches and completion.",
+    "tutorialTitle": "How to use the Personal Kanban Board (with a real example)",
+    "socialCaption": "Personal Kanban Board: Flow metrics for a personal kanban: cards per column, WIP breaches and completion. Try it locally at /daily/personal-kanban-board · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/personal-kanban-board",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "B12",
+    "group": "B",
+    "groupName": "Productivity and organization",
+    "name": "Quick Notes",
+    "slug": "quick-notes",
+    "url": "/daily/quick-notes",
+    "question": "How do I use quick notes for a real day?",
+    "exampleInputs": {
+      "title": "Grocery ideas",
+      "notes": "Try the lentil soup again. Buy oats, lemons and olive oil.\nAsk Sam for the recipe.",
+      "tags": "food, errands"
+    },
+    "verifiedOutput": {
+      "key": "words",
+      "label": "Words",
+      "value": 16
+    },
+    "videoHook": "Quick Notes in 15 seconds: Take a quick note and get its word count, reading time, tags and a summary line.",
+    "tutorialTitle": "How to use the Quick Notes (with a real example)",
+    "socialCaption": "Quick Notes: Take a quick note and get its word count, reading time, tags and a summary line. Try it locally at /daily/quick-notes · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/quick-notes",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "B13",
+    "group": "B",
+    "groupName": "Productivity and organization",
+    "name": "Daily Journal",
+    "slug": "daily-journal",
+    "url": "/daily/daily-journal",
+    "question": "How do I use daily journal for a real day?",
+    "exampleInputs": {
+      "date": "2026-12-23",
+      "mood": "good",
+      "entry": "Finished the planner page and took a long walk after lunch.",
+      "gratitude": "Quiet mornings, good coffee"
+    },
+    "verifiedOutput": {
+      "key": "words",
+      "label": "Words",
+      "value": 11
+    },
+    "videoHook": "Daily Journal in 20 seconds: Write a dated journal entry with a mood and gratitude list, and get length and reflection prompts.",
+    "tutorialTitle": "How to use the Daily Journal (with a real example)",
+    "socialCaption": "Daily Journal: Write a dated journal entry with a mood and gratitude list, and get length and reflection prompts. Try it locally at /daily/daily-journal · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/daily-journal",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "B14",
+    "group": "B",
+    "groupName": "Productivity and organization",
+    "name": "Project Checklist",
+    "slug": "project-checklist",
+    "url": "/daily/project-checklist",
+    "question": "How do I use project checklist for a real day?",
+    "exampleInputs": {
+      "project": "Launch newsletter",
+      "items": "Write intro|Sam|yes\nDesign header|Ana|yes\nSchedule send||no\nProofread|Sam|no"
+    },
+    "verifiedOutput": {
+      "key": "progressPct",
+      "label": "Progress",
+      "value": 50
+    },
+    "videoHook": "Project Checklist in 15 seconds: Track a project's checklist by owner and completion, and surface items with no owner.",
+    "tutorialTitle": "How to use the Project Checklist (with a real example)",
+    "socialCaption": "Project Checklist: Track a project's checklist by owner and completion, and surface items with no owner. Try it locally at /daily/project-checklist · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/project-checklist",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "B15",
+    "group": "B",
+    "groupName": "Productivity and organization",
+    "name": "Productivity Dashboard",
+    "slug": "productivity-dashboard",
+    "url": "/daily/productivity-dashboard",
+    "question": "How do I use productivity dashboard for a real day?",
+    "exampleInputs": {
+      "tasksCompleted": 6,
+      "tasksPlanned": 8,
+      "focusMinutes": 95,
+      "focusTargetMinutes": 120,
+      "habitsDone": 3,
+      "habitsTotal": 4
+    },
+    "verifiedOutput": {
+      "key": "taskPct",
+      "label": "Tasks",
+      "value": 75
+    },
+    "videoHook": "Productivity Dashboard in 30 seconds: Score a day across tasks, focus and habits with three progress rings and one overall score.",
+    "tutorialTitle": "How to use the Productivity Dashboard (with a real example)",
+    "socialCaption": "Productivity Dashboard: Score a day across tasks, focus and habits with three progress rings and one overall score. Try it locally at /daily/productivity-dashboard · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/productivity-dashboard",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "C1",
+    "group": "C",
+    "groupName": "Calendar and event planning",
+    "name": "Interactive Calendar",
+    "slug": "interactive-calendar",
+    "url": "/daily/interactive-calendar",
+    "question": "How do I use interactive calendar for a real day?",
+    "exampleInputs": {
+      "month": "2026-12",
+      "weekStart": "Monday",
+      "events": "2026-12-24|Family dinner\n2026-12-31|New Year prep"
+    },
+    "verifiedOutput": {
+      "key": "monthLabel",
+      "label": "Month",
+      "value": "December 2026"
+    },
+    "videoHook": "Interactive Calendar in 15 seconds: Build a real month grid with weekday headers and place events on their dates.",
+    "tutorialTitle": "How to use the Interactive Calendar (with a real example)",
+    "socialCaption": "Interactive Calendar: Build a real month grid with weekday headers and place events on their dates. Try it locally at /daily/interactive-calendar · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/interactive-calendar",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "C2",
+    "group": "C",
+    "groupName": "Calendar and event planning",
+    "name": "Birthday Tracker",
+    "slug": "birthday-tracker",
+    "url": "/daily/birthday-tracker",
+    "question": "How do I use birthday tracker for a real day?",
+    "exampleInputs": {
+      "today": "2026-12-23",
+      "people": "Maya|1994-03-02\nSam|1988-12-28\nAli|2001-07-14",
+      "leadDays": 30
+    },
+    "verifiedOutput": {
+      "key": "peopleCount",
+      "label": "People",
+      "value": 3
+    },
+    "videoHook": "Birthday Tracker in 15 seconds: Find each person's next birthday, the age they turn and how many days away it is, with upcoming reminders.",
+    "tutorialTitle": "How to use the Birthday Tracker (with a real example)",
+    "socialCaption": "Birthday Tracker: Find each person's next birthday, the age they turn and how many days away it is, with upcoming reminders. Try it locally at /daily/birthday-tracker · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/birthday-tracker",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "C3",
+    "group": "C",
+    "groupName": "Calendar and event planning",
+    "name": "Anniversary Tracker",
+    "slug": "anniversary-tracker",
+    "url": "/daily/anniversary-tracker",
+    "question": "How do I use anniversary tracker for a real day?",
+    "exampleInputs": {
+      "today": "2026-12-23",
+      "entries": "Wedding|2018-12-28\nFirst date|2015-06-12\nMove-in|2022-12-31"
+    },
+    "verifiedOutput": {
+      "key": "nextUp",
+      "label": "Next anniversary",
+      "value": "Wedding in 5 days (8 years)"
+    },
+    "videoHook": "Anniversary Tracker in 15 seconds: Track anniversaries, the years being marked and days until the next one.",
+    "tutorialTitle": "How to use the Anniversary Tracker (with a real example)",
+    "socialCaption": "Anniversary Tracker: Track anniversaries, the years being marked and days until the next one. Try it locally at /daily/anniversary-tracker · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/anniversary-tracker",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "C4",
+    "group": "C",
+    "groupName": "Calendar and event planning",
+    "name": "Event Planner",
+    "slug": "event-planner",
+    "url": "/daily/event-planner",
+    "question": "How do I use event planner for a real day?",
+    "exampleInputs": {
+      "eventName": "Birthday party",
+      "eventDate": "2027-01-16",
+      "today": "2026-12-23",
+      "startTime": "18:00",
+      "durationHours": 4,
+      "guestCount": 20,
+      "budget": 400,
+      "checklist": "Book venue|yes\nSend invites|yes\nOrder cake|no\nPlaylist|no"
+    },
+    "verifiedOutput": {
+      "key": "daysUntil",
+      "label": "Days until the event",
+      "value": 24
+    },
+    "videoHook": "Event Planner in 40 seconds: Plan an event with a countdown, a preparation timeline, checklist progress and a per-guest budget.",
+    "tutorialTitle": "How to use the Event Planner (with a real example)",
+    "socialCaption": "Event Planner: Plan an event with a countdown, a preparation timeline, checklist progress and a per-guest budget. Try it locally at /daily/event-planner · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/event-planner",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "C5",
+    "group": "C",
+    "groupName": "Calendar and event planning",
+    "name": "Holiday Calendar",
+    "slug": "holiday-calendar",
+    "url": "/daily/holiday-calendar",
+    "question": "How do I use holiday calendar for a real day?",
+    "exampleInputs": {
+      "year": 2027,
+      "today": "2026-12-23",
+      "custom": "2027-01-03|Family day"
+    },
+    "verifiedOutput": {
+      "key": "holidayCount",
+      "label": "Holidays",
+      "value": 12
+    },
+    "videoHook": "Holiday Calendar in 15 seconds: List United States federal holidays by statutory rule for any year, with observed dates and long weekends, plus your own holidays.",
+    "tutorialTitle": "How to use the Holiday Calendar (with a real example)",
+    "socialCaption": "Holiday Calendar: List United States federal holidays by statutory rule for any year, with observed dates and long weekends, plus your own holidays. Try it locally at /daily/holiday-calendar · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/holiday-calendar",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "C6",
+    "group": "C",
+    "groupName": "Calendar and event planning",
+    "name": "Recurring Event Planner",
+    "slug": "recurring-event-planner",
+    "url": "/daily/recurring-event-planner",
+    "question": "How do I use recurring event planner for a real day?",
+    "exampleInputs": {
+      "startDate": "2026-12-21",
+      "frequency": "weekly",
+      "interval": 1,
+      "count": 10,
+      "weekdays": "Mon, Wed, Fri"
+    },
+    "verifiedOutput": {
+      "key": "occurrenceCount",
+      "label": "Occurrences",
+      "value": 10
+    },
+    "videoHook": "Recurring Event Planner in 25 seconds: Expand a repeating event into real dates: daily, weekly (with chosen weekdays), monthly or yearly, with an end count or date.",
+    "tutorialTitle": "How to use the Recurring Event Planner (with a real example)",
+    "socialCaption": "Recurring Event Planner: Expand a repeating event into real dates: daily, weekly (with chosen weekdays), monthly or yearly, with an end count or date. Try it locally at /daily/recurring-event-planner · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/recurring-event-planner",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "C7",
+    "group": "C",
+    "groupName": "Calendar and event planning",
+    "name": "Meeting Scheduler",
+    "slug": "meeting-scheduler",
+    "url": "/daily/meeting-scheduler",
+    "question": "How do I use meeting scheduler for a real day?",
+    "exampleInputs": {
+      "attendees": "Ana|09:00-12:00\nBen|10:00-15:00\nCy|10:30-13:00",
+      "durationMinutes": 45,
+      "stepMinutes": 15
+    },
+    "verifiedOutput": {
+      "key": "sharedWindow",
+      "label": "Shared window",
+      "value": "10:30–12:00"
+    },
+    "videoHook": "Meeting Scheduler in 15 seconds: Enter each attendee's available window and a meeting length to get the shared window and valid start times.",
+    "tutorialTitle": "How to use the Meeting Scheduler (with a real example)",
+    "socialCaption": "Meeting Scheduler: Enter each attendee's available window and a meeting length to get the shared window and valid start times. Try it locally at /daily/meeting-scheduler · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/meeting-scheduler",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "C8",
+    "group": "C",
+    "groupName": "Calendar and event planning",
+    "name": "Availability Planner",
+    "slug": "availability-planner",
+    "url": "/daily/availability-planner",
+    "question": "How do I use availability planner for a real day?",
+    "exampleInputs": {
+      "date": "2026-12-23",
+      "workStart": "09:00",
+      "workEnd": "17:30",
+      "busy": "Standup|09:30-10:00\nClient call|11:00-12:30\nFocus|14:00-15:30"
+    },
+    "verifiedOutput": {
+      "key": "freeMinutes",
+      "label": "Free minutes",
+      "value": 300
+    },
+    "videoHook": "Availability Planner in 20 seconds: Subtract busy blocks from your working hours to get free windows, free minutes and the longest free block.",
+    "tutorialTitle": "How to use the Availability Planner (with a real example)",
+    "socialCaption": "Availability Planner: Subtract busy blocks from your working hours to get free windows, free minutes and the longest free block. Try it locally at /daily/availability-planner · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/availability-planner",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "C9",
+    "group": "C",
+    "groupName": "Calendar and event planning",
+    "name": "Calendar Event File Builder",
+    "slug": "calendar-event-file-builder",
+    "url": "/daily/calendar-event-file-builder",
+    "question": "How do I use calendar event file builder for a real day?",
+    "exampleInputs": {
+      "title": "Dentist appointment",
+      "date": "2027-01-05",
+      "startTime": "09:30",
+      "endTime": "10:15",
+      "durationMinutes": 45,
+      "timeZone": "Europe/London",
+      "location": "Clinic, 12 High Street",
+      "description": "Bring insurance card."
+    },
+    "verifiedOutput": {
+      "key": "uid",
+      "label": "Event UID",
+      "value": "dentist-appointment-2027-01-05-09-30@utilora.tools"
+    },
+    "videoHook": "Calendar Event File Builder in 40 seconds: Build a valid .",
+    "tutorialTitle": "How to use the Calendar Event File Builder (with a real example)",
+    "socialCaption": "Calendar Event File Builder: Build a valid . Try it locally at /daily/calendar-event-file-builder · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/calendar-event-file-builder",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "C10",
+    "group": "C",
+    "groupName": "Calendar and event planning",
+    "name": "Event Guest List Manager",
+    "slug": "event-guest-list-manager",
+    "url": "/daily/event-guest-list-manager",
+    "question": "How do I use event guest list manager for a real day?",
+    "exampleInputs": {
+      "guests": "Maya|confirmed|2|vegetarian\nSam|confirmed|1|\nAli|pending|2|halal\nJo|declined|2|",
+      "capacity": 30
+    },
+    "verifiedOutput": {
+      "key": "confirmed",
+      "label": "Confirmed parties",
+      "value": 2
+    },
+    "videoHook": "Event Guest List Manager in 15 seconds: Manage RSVPs by party size and dietary needs, and see whether the guest list fits the venue.",
+    "tutorialTitle": "How to use the Event Guest List Manager (with a real example)",
+    "socialCaption": "Event Guest List Manager: Manage RSVPs by party size and dietary needs, and see whether the guest list fits the venue. Try it locally at /daily/event-guest-list-manager · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/event-guest-list-manager",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "D1",
+    "group": "D",
+    "groupName": "Travel and transportation",
+    "name": "Road Trip Planner",
+    "slug": "road-trip-planner",
+    "url": "/daily/road-trip-planner",
+    "question": "How do I use road trip planner for a real day?",
+    "exampleInputs": {
+      "stops": "Home|0|0|0\nCoast town|180|2.5|4\nMountain lodge|260|3.5|24\nHome|420|6|0",
+      "startDate": "2027-04-10",
+      "startTime": "08:00",
+      "fuelEfficiency": 15,
+      "fuelPrice": 1.8
+    },
+    "verifiedOutput": {
+      "key": "totalKm",
+      "label": "Total distance",
+      "value": 860
+    },
+    "videoHook": "Road Trip Planner in 25 seconds: Plan a multi-stop road trip: cumulative distance and driving time, arrival times and estimated fuel cost.",
+    "tutorialTitle": "How to use the Road Trip Planner (with a real example)",
+    "socialCaption": "Road Trip Planner: Plan a multi-stop road trip: cumulative distance and driving time, arrival times and estimated fuel cost. Try it locally at /daily/road-trip-planner · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/road-trip-planner",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "D2",
+    "group": "D",
+    "groupName": "Travel and transportation",
+    "name": "Travel Packing Checklist",
+    "slug": "travel-packing-checklist",
+    "url": "/daily/travel-packing-checklist",
+    "question": "What should I pack for a week away?",
+    "exampleInputs": {
+      "days": 7,
+      "climate": "mild",
+      "tripType": "city",
+      "travelers": 2,
+      "laundry": false,
+      "carryOnOnly": true
+    },
+    "verifiedOutput": {
+      "key": "itemCount",
+      "label": "Checklist items",
+      "value": 23
+    },
+    "videoHook": "Travel Packing Checklist in 30 seconds: Generate a packing checklist from trip length, climate, trip type and laundry plans.",
+    "tutorialTitle": "How to use the Travel Packing Checklist (with a real example)",
+    "socialCaption": "Travel Packing Checklist: Generate a packing checklist from trip length, climate, trip type and laundry plans. Try it locally at /daily/travel-packing-checklist · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/travel-packing-checklist",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "D3",
+    "group": "D",
+    "groupName": "Travel and transportation",
+    "name": "Travel Budget Planner",
+    "slug": "travel-budget-planner",
+    "url": "/daily/travel-budget-planner",
+    "question": "How do I use travel budget planner for a real day?",
+    "exampleInputs": {
+      "days": 7,
+      "travelers": 2,
+      "currency": "USD",
+      "categories": "Flights|620\nAccommodation|540\nFood|280\nActivities|150\nLocal transport|90",
+      "bufferPct": 10
+    },
+    "verifiedOutput": {
+      "key": "subtotal",
+      "label": "Subtotal",
+      "value": 1680
+    },
+    "videoHook": "Travel Budget Planner in 25 seconds: Add up flights, stays and spending categories, then see cost per day, per traveller and with a buffer.",
+    "tutorialTitle": "How to use the Travel Budget Planner (with a real example)",
+    "socialCaption": "Travel Budget Planner: Add up flights, stays and spending categories, then see cost per day, per traveller and with a buffer. Try it locally at /daily/travel-budget-planner · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/travel-budget-planner",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "D4",
+    "group": "D",
+    "groupName": "Travel and transportation",
+    "name": "Trip Itinerary Builder",
+    "slug": "trip-itinerary-builder",
+    "url": "/daily/trip-itinerary-builder",
+    "question": "How do I use trip itinerary builder for a real day?",
+    "exampleInputs": {
+      "startDate": "2027-04-10",
+      "items": "1|08:00|Breakfast|60|Café\n1|10:00|Museum|120|Old town\n2|09:30|Hike|180|Trail head\n2|11:00|Lunch|60|Village"
+    },
+    "verifiedOutput": {
+      "key": "activityCount",
+      "label": "Activities",
+      "value": 4
+    },
+    "videoHook": "Trip Itinerary Builder in 15 seconds: Turn day-by-day activities into a sorted, printable itinerary and flag time conflicts on the same day.",
+    "tutorialTitle": "How to use the Trip Itinerary Builder (with a real example)",
+    "socialCaption": "Trip Itinerary Builder: Turn day-by-day activities into a sorted, printable itinerary and flag time conflicts on the same day. Try it locally at /daily/trip-itinerary-builder · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/trip-itinerary-builder",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "D5",
+    "group": "D",
+    "groupName": "Travel and transportation",
+    "name": "Fuel Cost Calculator",
+    "slug": "fuel-cost",
+    "url": "/calculators/fuel-cost",
+    "question": "How do I use fuel cost calculator for a real day?",
+    "exampleInputs": {
+      "distanceKm": 500,
+      "consumption": 7,
+      "consumptionUnit": "L/100 km",
+      "pricePerLiter": 1.5
+    },
+    "verifiedOutput": {
+      "key": "fuelUsedL",
+      "label": "Fuel used",
+      "value": 35
+    },
+    "videoHook": "Fuel Cost Calculator in 20 seconds: Already published in the Utilora calculator directory; reused here instead of duplicated.",
+    "tutorialTitle": "How to use the Fuel Cost Calculator (with a real example)",
+    "socialCaption": "Fuel Cost Calculator: Already published in the Utilora calculator directory; reused here instead of duplicated. Try it locally at /calculators/fuel-cost · #Utilora #EverydayTools",
+    "canonicalUrl": "/calculators/fuel-cost",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "D6",
+    "group": "D",
+    "groupName": "Travel and transportation",
+    "name": "Travel Expense Tracker",
+    "slug": "travel-expense-tracker",
+    "url": "/daily/travel-expense-tracker",
+    "question": "How do I use travel expense tracker for a real day?",
+    "exampleInputs": {
+      "expenses": "2027-04-10|Transport|85\n2027-04-10|Food|32\n2027-04-11|Stay|120\n2027-04-12|Activities|60",
+      "budget": 500,
+      "currency": "USD"
+    },
+    "verifiedOutput": {
+      "key": "total",
+      "label": "Total spent",
+      "value": 297
+    },
+    "videoHook": "Travel Expense Tracker in 15 seconds: Track trip expenses by category, see the daily average and whether you are over budget.",
+    "tutorialTitle": "How to use the Travel Expense Tracker (with a real example)",
+    "socialCaption": "Travel Expense Tracker: Track trip expenses by category, see the daily average and whether you are over budget. Try it locally at /daily/travel-expense-tracker · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/travel-expense-tracker",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "D7",
+    "group": "D",
+    "groupName": "Travel and transportation",
+    "name": "Vehicle Mileage Tracker",
+    "slug": "vehicle-mileage-tracker",
+    "url": "/daily/vehicle-mileage-tracker",
+    "question": "How do I use vehicle mileage tracker for a real day?",
+    "exampleInputs": {
+      "entries": "2026-11-01|40210|38.2|62.50\n2026-11-18|40680|36.9|60.10\n2026-12-05|41190|40.1|66.80"
+    },
+    "verifiedOutput": {
+      "key": "totalDistance",
+      "label": "Total distance",
+      "value": 980
+    },
+    "videoHook": "Vehicle Mileage Tracker in 15 seconds: Log odometer readings, fuel and cost to get distance, fuel economy, cost per km and your best and worst fills.",
+    "tutorialTitle": "How to use the Vehicle Mileage Tracker (with a real example)",
+    "socialCaption": "Vehicle Mileage Tracker: Log odometer readings, fuel and cost to get distance, fuel economy, cost per km and your best and worst fills. Try it locally at /daily/vehicle-mileage-tracker · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/vehicle-mileage-tracker",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "D8",
+    "group": "D",
+    "groupName": "Travel and transportation",
+    "name": "Parking Cost Calculator",
+    "slug": "parking-cost-calculator",
+    "url": "/daily/parking-cost-calculator",
+    "question": "How do I use parking cost calculator for a real day?",
+    "exampleInputs": {
+      "arrival": "09:10",
+      "departure": "13:40",
+      "hourlyRate": 4.5,
+      "dailyMax": 25,
+      "freeMinutes": 15
+    },
+    "verifiedOutput": {
+      "key": "parkedMinutes",
+      "label": "Parked minutes",
+      "value": 255
+    },
+    "videoHook": "Parking Cost Calculator in 25 seconds: Work out parking from arrival and departure times with hourly rates, a daily maximum and free minutes.",
+    "tutorialTitle": "How to use the Parking Cost Calculator (with a real example)",
+    "socialCaption": "Parking Cost Calculator: Work out parking from arrival and departure times with hourly rates, a daily maximum and free minutes. Try it locally at /daily/parking-cost-calculator · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/parking-cost-calculator",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "D9",
+    "group": "D",
+    "groupName": "Travel and transportation",
+    "name": "Commute Cost Calculator",
+    "slug": "commute-cost-calculator",
+    "url": "/daily/commute-cost-calculator",
+    "question": "How do I use commute cost calculator for a real day?",
+    "exampleInputs": {
+      "distanceOneWay": 18,
+      "daysPerWeek": 5,
+      "weeksPerYear": 46,
+      "fuelEconomy": 14,
+      "fuelPrice": 1.8,
+      "parkingPerDay": 6,
+      "transitPerDay": 7,
+      "carFixedPerYear": 1200
+    },
+    "verifiedOutput": {
+      "key": "carPerYear",
+      "label": "Car per year",
+      "value": 3644.57
+    },
+    "videoHook": "Commute Cost Calculator in 40 seconds: Compare driving and transit for a commute over a year, including parking and car fixed costs.",
+    "tutorialTitle": "How to use the Commute Cost Calculator (with a real example)",
+    "socialCaption": "Commute Cost Calculator: Compare driving and transit for a commute over a year, including parking and car fixed costs. Try it locally at /daily/commute-cost-calculator · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/commute-cost-calculator",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "D10",
+    "group": "D",
+    "groupName": "Travel and transportation",
+    "name": "Luggage Weight Planner",
+    "slug": "luggage-weight-planner",
+    "url": "/daily/luggage-weight-planner",
+    "question": "How do I use luggage weight planner for a real day?",
+    "exampleInputs": {
+      "limitKg": 23,
+      "items": "Suitcase|3.2|1\nShoes|0.9|2\nClothes|4.5|1\nToiletries|1.2|1\nLaptop bag|2.4|1"
+    },
+    "verifiedOutput": {
+      "key": "totalKg",
+      "label": "Total weight",
+      "value": 13.1
+    },
+    "videoHook": "Luggage Weight Planner in 15 seconds: Add up packed items against an airline weight limit and see what is overweight and what is heaviest.",
+    "tutorialTitle": "How to use the Luggage Weight Planner (with a real example)",
+    "socialCaption": "Luggage Weight Planner: Add up packed items against an airline weight limit and see what is overweight and what is heaviest. Try it locally at /daily/luggage-weight-planner · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/luggage-weight-planner",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "E1",
+    "group": "E",
+    "groupName": "Shopping and consumer utilities",
+    "name": "Shopping List",
+    "slug": "shopping-list",
+    "url": "/daily/shopping-list",
+    "question": "What is my shopping list going to cost?",
+    "exampleInputs": {
+      "items": "Milk|2|1.8|Dairy|no\nBread|1|3.2|Bakery|yes\nApples|6|0.5|Produce|no",
+      "budget": 25,
+      "currency": "USD"
+    },
+    "verifiedOutput": {
+      "key": "total",
+      "label": "Total",
+      "value": 9.8
+    },
+    "videoHook": "Shopping List in 15 seconds: Total a categorized shopping list, see what is left of a budget and which items are done.",
+    "tutorialTitle": "How to use the Shopping List (with a real example)",
+    "socialCaption": "Shopping List: Total a categorized shopping list, see what is left of a budget and which items are done. Try it locally at /daily/shopping-list · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/shopping-list",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "E2",
+    "group": "E",
+    "groupName": "Shopping and consumer utilities",
+    "name": "Grocery List",
+    "slug": "grocery-list",
+    "url": "/daily/grocery-list",
+    "question": "How do I use grocery list for a real day?",
+    "exampleInputs": {
+      "items": "Rice|2|kg|2.5\nRice|1|kg|2.5\nTomatoes|1|kg|3\nChicken|1.5|kg|8\nMilk|2|L|1.2",
+      "householdSize": 3,
+      "days": 7
+    },
+    "verifiedOutput": {
+      "key": "uniqueItems",
+      "label": "Unique items",
+      "value": 4
+    },
+    "videoHook": "Grocery List in 15 seconds: Consolidate duplicate groceries, estimate the basket cost and the cost per person per day.",
+    "tutorialTitle": "How to use the Grocery List (with a real example)",
+    "socialCaption": "Grocery List: Consolidate duplicate groceries, estimate the basket cost and the cost per person per day. Try it locally at /daily/grocery-list · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/grocery-list",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "E3",
+    "group": "E",
+    "groupName": "Shopping and consumer utilities",
+    "name": "Product Price Comparison",
+    "slug": "product-price-comparison",
+    "url": "/daily/product-price-comparison",
+    "question": "How do I use product price comparison for a real day?",
+    "exampleInputs": {
+      "products": "Store brand|6.5|500|0|6\nName brand|8.2|600|0|8\nOnline bundle|14|1200|3|7",
+      "unit": "g",
+      "currency": "USD"
+    },
+    "verifiedOutput": {
+      "key": "bestValue",
+      "label": "Best value",
+      "value": "Name brand"
+    },
+    "videoHook": "Product Price Comparison in 15 seconds: Compare the real cost of products with different pack sizes and shipping, and weigh quality against price.",
+    "tutorialTitle": "How to use the Product Price Comparison (with a real example)",
+    "socialCaption": "Product Price Comparison: Compare the real cost of products with different pack sizes and shipping, and weigh quality against price. Try it locally at /daily/product-price-comparison · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/product-price-comparison",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "E4",
+    "group": "E",
+    "groupName": "Shopping and consumer utilities",
+    "name": "Unit Price Comparison",
+    "slug": "unit-price-comparison",
+    "url": "/daily/unit-price-comparison",
+    "question": "How do I use unit price comparison for a real day?",
+    "exampleInputs": {
+      "products": "Small bag|2.4|500|0\nBig bag|4.2|1000|0\nOnline box|5|1200|1.5",
+      "unit": "g",
+      "neededQuantity": 900,
+      "currency": "USD"
+    },
+    "verifiedOutput": {
+      "key": "best",
+      "label": "Best unit price",
+      "value": "Big bag"
+    },
+    "videoHook": "Unit Price Comparison in 20 seconds: Normalize pack prices to a unit price and see how much the best option saves for the quantity you need.",
+    "tutorialTitle": "How to use the Unit Price Comparison (with a real example)",
+    "socialCaption": "Unit Price Comparison: Normalize pack prices to a unit price and see how much the best option saves for the quantity you need. Try it locally at /daily/unit-price-comparison · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/unit-price-comparison",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "E5",
+    "group": "E",
+    "groupName": "Shopping and consumer utilities",
+    "name": "Shopping Budget Tracker",
+    "slug": "shopping-budget-tracker",
+    "url": "/daily/shopping-budget-tracker",
+    "question": "How do I use shopping budget tracker for a real day?",
+    "exampleInputs": {
+      "items": "Shoes|59.99|Clothing\nSocks|9.5|Clothing\nHeadphones|79|Electronics",
+      "budget": 150,
+      "currency": "USD"
+    },
+    "verifiedOutput": {
+      "key": "spent",
+      "label": "Spent",
+      "value": 148.49
+    },
+    "videoHook": "Shopping Budget Tracker in 15 seconds: Track purchases against a budget with category totals and a clear over-budget warning.",
+    "tutorialTitle": "How to use the Shopping Budget Tracker (with a real example)",
+    "socialCaption": "Shopping Budget Tracker: Track purchases against a budget with category totals and a clear over-budget warning. Try it locally at /daily/shopping-budget-tracker · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/shopping-budget-tracker",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "E6",
+    "group": "E",
+    "groupName": "Shopping and consumer utilities",
+    "name": "Discount Comparison",
+    "slug": "discount-comparison",
+    "url": "/daily/discount-comparison",
+    "question": "How do I use discount comparison for a real day?",
+    "exampleInputs": {
+      "price": 120,
+      "options": "20% off|20|0\n15% + 10 off|15|10\nMembers only|10|25",
+      "currency": "USD"
+    },
+    "verifiedOutput": {
+      "key": "best",
+      "label": "Best option",
+      "value": "Members only"
+    },
+    "videoHook": "Discount Comparison in 15 seconds: Compare percent-off, flat-off and combined discounts on the same price to find the best deal.",
+    "tutorialTitle": "How to use the Discount Comparison (with a real example)",
+    "socialCaption": "Discount Comparison: Compare percent-off, flat-off and combined discounts on the same price to find the best deal. Try it locally at /daily/discount-comparison · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/discount-comparison",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "E7",
+    "group": "E",
+    "groupName": "Shopping and consumer utilities",
+    "name": "Bulk Purchase Savings Calculator",
+    "slug": "bulk-purchase-savings",
+    "url": "/daily/bulk-purchase-savings",
+    "question": "How do I use bulk purchase savings calculator for a real day?",
+    "exampleInputs": {
+      "regularPrice": 3.5,
+      "regularQty": 1,
+      "bulkPrice": 22,
+      "bulkQty": 10,
+      "annualUsage": 40,
+      "currency": "USD"
+    },
+    "verifiedOutput": {
+      "key": "regularUnit",
+      "label": "Regular unit price",
+      "value": 3.5
+    },
+    "videoHook": "Bulk Purchase Savings Calculator in 30 seconds: See whether buying in bulk pays off: unit prices, annual savings and how many months to break even.",
+    "tutorialTitle": "How to use the Bulk Purchase Savings Calculator (with a real example)",
+    "socialCaption": "Bulk Purchase Savings Calculator: See whether buying in bulk pays off: unit prices, annual savings and how many months to break even. Try it locally at /daily/bulk-purchase-savings · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/bulk-purchase-savings",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "E8",
+    "group": "E",
+    "groupName": "Shopping and consumer utilities",
+    "name": "Coupon Savings Calculator",
+    "slug": "coupon-savings",
+    "url": "/daily/coupon-savings",
+    "question": "How do I use coupon savings calculator for a real day?",
+    "exampleInputs": {
+      "purchaseTotal": 84,
+      "coupons": "SAVE20|percent|20|50|no\nFREESHIP|fixed|5|0|yes\nMIN100|fixed|10|100|yes",
+      "currency": "USD"
+    },
+    "verifiedOutput": {
+      "key": "totalSaved",
+      "label": "Total saved",
+      "value": 16.8
+    },
+    "videoHook": "Coupon Savings Calculator in 15 seconds: Apply coupon codes to a basket, respecting minimum spends and stacking rules, and see the final total.",
+    "tutorialTitle": "How to use the Coupon Savings Calculator (with a real example)",
+    "socialCaption": "Coupon Savings Calculator: Apply coupon codes to a basket, respecting minimum spends and stacking rules, and see the final total. Try it locally at /daily/coupon-savings · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/coupon-savings",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "E9",
+    "group": "E",
+    "groupName": "Shopping and consumer utilities",
+    "name": "Subscription Tracker",
+    "slug": "subscription-tracker",
+    "url": "/daily/subscription-tracker",
+    "question": "How do I use subscription tracker for a real day?",
+    "exampleInputs": {
+      "subscriptions": "Streaming|15.99|monthly\nCloud storage|99|yearly\nMagazine|12|quarterly\nGym|12|weekly"
+    },
+    "verifiedOutput": {
+      "key": "monthly",
+      "label": "Monthly",
+      "value": 80.24
+    },
+    "videoHook": "Subscription Tracker in 15 seconds: Normalize every subscription to monthly, yearly, weekly and daily cost, and find the most expensive one.",
+    "tutorialTitle": "How to use the Subscription Tracker (with a real example)",
+    "socialCaption": "Subscription Tracker: Normalize every subscription to monthly, yearly, weekly and daily cost, and find the most expensive one. Try it locally at /daily/subscription-tracker · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/subscription-tracker",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "E10",
+    "group": "E",
+    "groupName": "Shopping and consumer utilities",
+    "name": "Purchase Decision Comparison",
+    "slug": "purchase-decision-comparison",
+    "url": "/daily/purchase-decision-comparison",
+    "question": "How do I use purchase decision comparison for a real day?",
+    "exampleInputs": {
+      "options": "Budget laptop|800|5|60|150\nPremium laptop|1400|5|30|300\nRefurbished|550|3|80|80",
+      "currency": "USD"
+    },
+    "verifiedOutput": {
+      "key": "best",
+      "label": "Lowest cost per year",
+      "value": "Budget laptop"
+    },
+    "videoHook": "Purchase Decision Comparison in 15 seconds: Compare options by true cost of ownership: purchase price, running costs, years kept and resale value.",
+    "tutorialTitle": "How to use the Purchase Decision Comparison (with a real example)",
+    "socialCaption": "Purchase Decision Comparison: Compare options by true cost of ownership: purchase price, running costs, years kept and resale value. Try it locally at /daily/purchase-decision-comparison · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/purchase-decision-comparison",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "F1",
+    "group": "F",
+    "groupName": "Household and home management",
+    "name": "Household Inventory Tracker",
+    "slug": "household-inventory-tracker",
+    "url": "/daily/household-inventory-tracker",
+    "question": "How do I use household inventory tracker for a real day?",
+    "exampleInputs": {
+      "items": "Sofa|Living room|1|800|2019\nTV|Living room|1|600|2022\nLaptop|Office|1|1200|2024\nFridge|Kitchen|1|900|2018\nDrill|Garage|1|120|2015",
+      "currentYear": 2026,
+      "coverageBufferPct": 15,
+      "currency": "USD"
+    },
+    "verifiedOutput": {
+      "key": "itemCount",
+      "label": "Items",
+      "value": 5
+    },
+    "videoHook": "Household Inventory Tracker in 20 seconds: Value a household inventory by room, find the most valuable items and set a contents-insurance target.",
+    "tutorialTitle": "How to use the Household Inventory Tracker (with a real example)",
+    "socialCaption": "Household Inventory Tracker: Value a household inventory by room, find the most valuable items and set a contents-insurance target. Try it locally at /daily/household-inventory-tracker · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/household-inventory-tracker",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "F2",
+    "group": "F",
+    "groupName": "Household and home management",
+    "name": "Home Maintenance Planner",
+    "slug": "home-maintenance-planner",
+    "url": "/daily/home-maintenance-planner",
+    "question": "How do I use home maintenance planner for a real day?",
+    "exampleInputs": {
+      "startDate": "2026-12-23",
+      "tasks": "Smoke alarm test|1|2026-11-01\nGutter clean|6|2026-06-15\nHVAC filter|3|2026-10-01\nFridge coil clean|12|2025-12-01"
+    },
+    "verifiedOutput": {
+      "key": "taskCount",
+      "label": "Tasks",
+      "value": 4
+    },
+    "videoHook": "Home Maintenance Planner in 15 seconds: Turn recurring home tasks into next-due dates, sorted by urgency, with overdue items flagged.",
+    "tutorialTitle": "How to use the Home Maintenance Planner (with a real example)",
+    "socialCaption": "Home Maintenance Planner: Turn recurring home tasks into next-due dates, sorted by urgency, with overdue items flagged. Try it locally at /daily/home-maintenance-planner · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/home-maintenance-planner",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "F3",
+    "group": "F",
+    "groupName": "Household and home management",
+    "name": "Cleaning Schedule Planner",
+    "slug": "cleaning-schedule-planner",
+    "url": "/daily/cleaning-schedule-planner",
+    "question": "How do I use cleaning schedule planner for a real day?",
+    "exampleInputs": {
+      "rooms": "Kitchen|25|5\nBathroom|15|3\nLiving room|20|2\nBedroom|15|1",
+      "daysPerWeek": 4,
+      "startDate": "2026-12-23"
+    },
+    "verifiedOutput": {
+      "key": "weeklyMinutes",
+      "label": "Weekly minutes",
+      "value": 225
+    },
+    "videoHook": "Cleaning Schedule Planner in 15 seconds: Spread rooms and their weekly cleaning frequency across the days you want to clean, balancing minutes.",
+    "tutorialTitle": "How to use the Cleaning Schedule Planner (with a real example)",
+    "socialCaption": "Cleaning Schedule Planner: Spread rooms and their weekly cleaning frequency across the days you want to clean, balancing minutes. Try it locally at /daily/cleaning-schedule-planner · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/cleaning-schedule-planner",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "F4",
+    "group": "F",
+    "groupName": "Household and home management",
+    "name": "Moving House Checklist",
+    "slug": "moving-house-checklist",
+    "url": "/daily/moving-house-checklist",
+    "question": "How do I use moving house checklist for a real day?",
+    "exampleInputs": {
+      "moveDate": "2027-03-15",
+      "today": "2026-12-23",
+      "bedrooms": 2,
+      "distanceKm": 12
+    },
+    "verifiedOutput": {
+      "key": "weeksLeft",
+      "label": "Weeks left",
+      "value": 12
+    },
+    "videoHook": "Moving House Checklist in 20 seconds: Generate a dated moving checklist from eight weeks before to after the move, with box estimates and overdue flags.",
+    "tutorialTitle": "How to use the Moving House Checklist (with a real example)",
+    "socialCaption": "Moving House Checklist: Generate a dated moving checklist from eight weeks before to after the move, with box estimates and overdue flags. Try it locally at /daily/moving-house-checklist · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/moving-house-checklist",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "F5",
+    "group": "F",
+    "groupName": "Household and home management",
+    "name": "Electricity Consumption Calculator",
+    "slug": "electricity-consumption-calculator",
+    "url": "/daily/electricity-consumption-calculator",
+    "question": "How much electricity did I use from my meter readings?",
+    "exampleInputs": {
+      "previousReading": 18240,
+      "currentReading": 18592,
+      "days": 31,
+      "tariffPerKwh": 0.28,
+      "standingChargePerDay": 0.55,
+      "currency": "USD"
+    },
+    "verifiedOutput": {
+      "key": "kwhUsed",
+      "label": "kWh used",
+      "value": 352
+    },
+    "videoHook": "Electricity Consumption Calculator in 30 seconds: Enter two meter readings to get kWh used, daily and projected monthly use, and the bill for that period.",
+    "tutorialTitle": "How to use the Electricity Consumption Calculator (with a real example)",
+    "socialCaption": "Electricity Consumption Calculator: Enter two meter readings to get kWh used, daily and projected monthly use, and the bill for that period. Try it locally at /daily/electricity-consumption-calculator · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/electricity-consumption-calculator",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "F6",
+    "group": "F",
+    "groupName": "Household and home management",
+    "name": "Electricity Cost Calculator",
+    "slug": "electricity-cost-calculator",
+    "url": "/daily/electricity-cost-calculator",
+    "question": "How do I use electricity cost calculator for a real day?",
+    "exampleInputs": {
+      "kwh": 352,
+      "tariffPerKwh": 0.28,
+      "standingCharge": 17.05,
+      "taxPct": 5,
+      "currency": "USD"
+    },
+    "verifiedOutput": {
+      "key": "energyCost",
+      "label": "Energy cost",
+      "value": 98.56
+    },
+    "videoHook": "Electricity Cost Calculator in 25 seconds: Break a power bill into energy, fixed charge and tax, and see the effective cost per kWh.",
+    "tutorialTitle": "How to use the Electricity Cost Calculator (with a real example)",
+    "socialCaption": "Electricity Cost Calculator: Break a power bill into energy, fixed charge and tax, and see the effective cost per kWh. Try it locally at /daily/electricity-cost-calculator · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/electricity-cost-calculator",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "F7",
+    "group": "F",
+    "groupName": "Household and home management",
+    "name": "Water Consumption Calculator",
+    "slug": "water-consumption-calculator",
+    "url": "/daily/water-consumption-calculator",
+    "question": "How do I use water consumption calculator for a real day?",
+    "exampleInputs": {
+      "fixtures": "Shower|9|8\nToilet|6|5\nKitchen tap|6|10\nLaundry|45|1",
+      "people": 3,
+      "tariffPerM3": 2.5,
+      "days": 30,
+      "currency": "USD"
+    },
+    "verifiedOutput": {
+      "key": "dailyLiters",
+      "label": "Daily litres",
+      "value": 207
+    },
+    "videoHook": "Water Consumption Calculator in 25 seconds: Add up water use from fixtures and appliances, then see daily, per-person and monthly cost.",
+    "tutorialTitle": "How to use the Water Consumption Calculator (with a real example)",
+    "socialCaption": "Water Consumption Calculator: Add up water use from fixtures and appliances, then see daily, per-person and monthly cost. Try it locally at /daily/water-consumption-calculator · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/water-consumption-calculator",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "F8",
+    "group": "F",
+    "groupName": "Household and home management",
+    "name": "Appliance Running Cost Calculator",
+    "slug": "appliance-running-cost-calculator",
+    "url": "/daily/appliance-running-cost-calculator",
+    "question": "How do I use appliance running cost calculator for a real day?",
+    "exampleInputs": {
+      "appliances": "Fridge|150|24\nWasher|2000|1\nTV|120|3\nHeater|1500|2",
+      "days": 30,
+      "tariffPerKwh": 0.28,
+      "currency": "USD"
+    },
+    "verifiedOutput": {
+      "key": "totalKwh",
+      "label": "Total kWh",
+      "value": 268.8
+    },
+    "videoHook": "Appliance Running Cost Calculator in 20 seconds: Estimate what each appliance costs to run from its wattage, daily hours and your tariff.",
+    "tutorialTitle": "How to use the Appliance Running Cost Calculator (with a real example)",
+    "socialCaption": "Appliance Running Cost Calculator: Estimate what each appliance costs to run from its wattage, daily hours and your tariff. Try it locally at /daily/appliance-running-cost-calculator · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/appliance-running-cost-calculator",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "F9",
+    "group": "F",
+    "groupName": "Household and home management",
+    "name": "Household Chore Planner",
+    "slug": "household-chore-planner",
+    "url": "/daily/household-chore-planner",
+    "question": "How do I use household chore planner for a real day?",
+    "exampleInputs": {
+      "people": "Ana|4\nBen|3\nCy|2",
+      "chores": "Cooking|45|7\nDishes|20|7\nLaundry|40|3\nBathroom|30|1\nGarden|60|1"
+    },
+    "verifiedOutput": {
+      "key": "totalMinutes",
+      "label": "Total minutes",
+      "value": 665
+    },
+    "videoHook": "Household Chore Planner in 15 seconds: Assign weekly chores fairly by each person's capacity, then see per-person hours and whether the split is balanced.",
+    "tutorialTitle": "How to use the Household Chore Planner (with a real example)",
+    "socialCaption": "Household Chore Planner: Assign weekly chores fairly by each person's capacity, then see per-person hours and whether the split is balanced. Try it locally at /daily/household-chore-planner · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/household-chore-planner",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "F10",
+    "group": "F",
+    "groupName": "Household and home management",
+    "name": "Room Organization Planner",
+    "slug": "room-organization-planner",
+    "url": "/daily/room-organization-planner",
+    "question": "How do I use room organization planner for a real day?",
+    "exampleInputs": {
+      "room": "Home office",
+      "zones": "Desk surface|25|4|high\nShelves|40|3|medium\nCables|15|10|high\nFloor corner|12|5|low",
+      "minutesPerDay": 45
+    },
+    "verifiedOutput": {
+      "key": "totalItems",
+      "label": "Items to sort",
+      "value": 92
+    },
+    "videoHook": "Room Organization Planner in 15 seconds: Break a room into zones, sort them by priority and estimate the time and sessions needed to clear each.",
+    "tutorialTitle": "How to use the Room Organization Planner (with a real example)",
+    "socialCaption": "Room Organization Planner: Break a room into zones, sort them by priority and estimate the time and sessions needed to clear each. Try it locally at /daily/room-organization-planner · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/room-organization-planner",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "G1",
+    "group": "G",
+    "groupName": "Cooking and food planning",
+    "name": "Weekly Meal Planner",
+    "slug": "weekly-meal-planner",
+    "url": "/daily/weekly-meal-planner",
+    "question": "How do I plan a week of meals?",
+    "exampleInputs": {
+      "startDate": "2026-12-21",
+      "householdSize": 2,
+      "meals": "Mon|Dinner|Lentil soup\nTue|Dinner|Tacos\nWed|Dinner|Pasta\nThu|Dinner|Rice bowls"
+    },
+    "verifiedOutput": {
+      "key": "plannedDays",
+      "label": "Days planned",
+      "value": 4
+    },
+    "videoHook": "Weekly Meal Planner in 15 seconds: Fill a Monday-to-Sunday meal plan, see which days are empty and list meals by day.",
+    "tutorialTitle": "How to use the Weekly Meal Planner (with a real example)",
+    "socialCaption": "Weekly Meal Planner: Fill a Monday-to-Sunday meal plan, see which days are empty and list meals by day. Try it locally at /daily/weekly-meal-planner · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/weekly-meal-planner",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "G2",
+    "group": "G",
+    "groupName": "Cooking and food planning",
+    "name": "Recipe Organizer",
+    "slug": "recipe-organizer",
+    "url": "/daily/recipe-organizer",
+    "question": "How do I use recipe organizer for a real day?",
+    "exampleInputs": {
+      "recipes": "Lentil soup|4|35|dinner|vegetarian\nPancakes|4|20|breakfast|quick\nTacos|2|25|dinner|family\nSmoothie|2|5|breakfast|quick",
+      "quickMinutes": 20
+    },
+    "verifiedOutput": {
+      "key": "recipeCount",
+      "label": "Recipes",
+      "value": 4
+    },
+    "videoHook": "Recipe Organizer in 15 seconds: Organize recipes by category, spot quick options and see average cooking time.",
+    "tutorialTitle": "How to use the Recipe Organizer (with a real example)",
+    "socialCaption": "Recipe Organizer: Organize recipes by category, spot quick options and see average cooking time. Try it locally at /daily/recipe-organizer · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/recipe-organizer",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "G3",
+    "group": "G",
+    "groupName": "Cooking and food planning",
+    "name": "Recipe Serving Adjuster",
+    "slug": "recipe-serving-adjuster",
+    "url": "/daily/recipe-serving-adjuster",
+    "question": "How do I use recipe serving adjuster for a real day?",
+    "exampleInputs": {
+      "originalServings": 4,
+      "targetServings": 6,
+      "cookMinutes": 30,
+      "ingredients": "Onion|1|large\nOlive oil|2|tbsp\nLentils|200|g\nStock|800|ml"
+    },
+    "verifiedOutput": {
+      "key": "factor",
+      "label": "Scale factor",
+      "value": 1.5
+    },
+    "videoHook": "Recipe Serving Adjuster in 20 seconds: Scale a recipe up or down to your serving count with friendly fractions and a reminder about cooking time.",
+    "tutorialTitle": "How to use the Recipe Serving Adjuster (with a real example)",
+    "socialCaption": "Recipe Serving Adjuster: Scale a recipe up or down to your serving count with friendly fractions and a reminder about cooking time. Try it locally at /daily/recipe-serving-adjuster · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/recipe-serving-adjuster",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "G4",
+    "group": "G",
+    "groupName": "Cooking and food planning",
+    "name": "Ingredient Substitution Reference",
+    "slug": "ingredient-substitution-reference",
+    "url": "/daily/ingredient-substitution-reference",
+    "question": "How do I use ingredient substitution reference for a real day?",
+    "exampleInputs": {
+      "ingredient": "butter",
+      "reason": "any",
+      "amount": 1,
+      "unit": "cup"
+    },
+    "verifiedOutput": {
+      "key": "optionCount",
+      "label": "Options",
+      "value": 2
+    },
+    "videoHook": "Ingredient Substitution Reference in 20 seconds: Find common substitutions for an ingredient with ratios and notes, filtered by why you need one.",
+    "tutorialTitle": "How to use the Ingredient Substitution Reference (with a real example)",
+    "socialCaption": "Ingredient Substitution Reference: Find common substitutions for an ingredient with ratios and notes, filtered by why you need one. Try it locally at /daily/ingredient-substitution-reference · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/ingredient-substitution-reference",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "G5",
+    "group": "G",
+    "groupName": "Cooking and food planning",
+    "name": "Kitchen Timer",
+    "slug": "kitchen-timer",
+    "url": "/daily/kitchen-timer",
+    "question": "How do I use kitchen timer for a real day?",
+    "exampleInputs": {
+      "timers": "Eggs|6:30\nRice|18\nOven|25"
+    },
+    "verifiedOutput": {
+      "key": "timerCount",
+      "label": "Timers",
+      "value": 3
+    },
+    "videoHook": "Kitchen Timer in 15 seconds: Run several cooking timers together, see which finishes first and the total kitchen time.",
+    "tutorialTitle": "How to use the Kitchen Timer (with a real example)",
+    "socialCaption": "Kitchen Timer: Run several cooking timers together, see which finishes first and the total kitchen time. Try it locally at /daily/kitchen-timer · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/kitchen-timer",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "G6",
+    "group": "G",
+    "groupName": "Cooking and food planning",
+    "name": "Cooking Schedule Planner",
+    "slug": "cooking-schedule-planner",
+    "url": "/daily/cooking-schedule-planner",
+    "question": "How do I use cooking schedule planner for a real day?",
+    "exampleInputs": {
+      "serveTime": "18:30",
+      "dishes": "Roast chicken|15|60|10\nPotatoes|10|35|0\nGravy|5|10|0"
+    },
+    "verifiedOutput": {
+      "key": "firstStart",
+      "label": "Start first at",
+      "value": "17:05"
+    },
+    "videoHook": "Cooking Schedule Planner in 15 seconds: Work backwards from serve time: when to start each dish so everything lands together.",
+    "tutorialTitle": "How to use the Cooking Schedule Planner (with a real example)",
+    "socialCaption": "Cooking Schedule Planner: Work backwards from serve time: when to start each dish so everything lands together. Try it locally at /daily/cooking-schedule-planner · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/cooking-schedule-planner",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "G7",
+    "group": "G",
+    "groupName": "Cooking and food planning",
+    "name": "Grocery Quantity Planner",
+    "slug": "grocery-quantity-planner",
+    "url": "/daily/grocery-quantity-planner",
+    "question": "How do I use grocery quantity planner for a real day?",
+    "exampleInputs": {
+      "meals": "Tacos|4\nSoup|6\nTacos|2",
+      "demands": "Tacos|tortillas|2|pieces\nTacos|cheese|30|g\nSoup|lentils|80|g\nSoup|stock|250|ml"
+    },
+    "verifiedOutput": {
+      "key": "totalServings",
+      "label": "Total servings",
+      "value": 12
+    },
+    "videoHook": "Grocery Quantity Planner in 15 seconds: Aggregate ingredient quantities across meals and serving counts into one grocery list.",
+    "tutorialTitle": "How to use the Grocery Quantity Planner (with a real example)",
+    "socialCaption": "Grocery Quantity Planner: Aggregate ingredient quantities across meals and serving counts into one grocery list. Try it locally at /daily/grocery-quantity-planner · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/grocery-quantity-planner",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "G8",
+    "group": "G",
+    "groupName": "Cooking and food planning",
+    "name": "Meal Cost Calculator",
+    "slug": "meal-cost-calculator",
+    "url": "/daily/meal-cost-calculator",
+    "question": "How do I use meal cost calculator for a real day?",
+    "exampleInputs": {
+      "servings": 4,
+      "ingredients": "Pasta|2.2|500|350\nTomato sauce|3.5|400|250\nCheese|5|200|80",
+      "currency": "USD"
+    },
+    "verifiedOutput": {
+      "key": "total",
+      "label": "Total cost",
+      "value": 5.73
+    },
+    "videoHook": "Meal Cost Calculator in 15 seconds: Cost a meal from package prices and the amount actually used, with cost per serving.",
+    "tutorialTitle": "How to use the Meal Cost Calculator (with a real example)",
+    "socialCaption": "Meal Cost Calculator: Cost a meal from package prices and the amount actually used, with cost per serving. Try it locally at /daily/meal-cost-calculator · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/meal-cost-calculator",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "G9",
+    "group": "G",
+    "groupName": "Cooking and food planning",
+    "name": "Pantry Inventory Tracker",
+    "slug": "pantry-inventory-tracker",
+    "url": "/daily/pantry-inventory-tracker",
+    "question": "How do I use pantry inventory tracker for a real day?",
+    "exampleInputs": {
+      "items": "Rice|1.5|kg|2027-08-01\nOlive oil|0.2|L|2027-02-01\nOats|2|kg|2026-11-30\nHoney|0.5|kg|",
+      "lowThreshold": 0.5,
+      "today": "2026-12-23"
+    },
+    "verifiedOutput": {
+      "key": "totalItems",
+      "label": "Items",
+      "value": 4
+    },
+    "videoHook": "Pantry Inventory Tracker in 15 seconds: Track pantry stock, flag low items and expired dates, and keep a use-first list.",
+    "tutorialTitle": "How to use the Pantry Inventory Tracker (with a real example)",
+    "socialCaption": "Pantry Inventory Tracker: Track pantry stock, flag low items and expired dates, and keep a use-first list. Try it locally at /daily/pantry-inventory-tracker · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/pantry-inventory-tracker",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "G10",
+    "group": "G",
+    "groupName": "Cooking and food planning",
+    "name": "Food Expiry Tracker",
+    "slug": "food-expiry-tracker",
+    "url": "/daily/food-expiry-tracker",
+    "question": "How do I use food expiry tracker for a real day?",
+    "exampleInputs": {
+      "today": "2026-12-23",
+      "items": "Milk|2026-12-25|dairy\nSpinach|2026-12-24|produce\nYogurt|2026-12-30|dairy\nLeftovers|2026-12-22|leftovers",
+      "soonDays": 3
+    },
+    "verifiedOutput": {
+      "key": "expiredCount",
+      "label": "Expired",
+      "value": 1
+    },
+    "videoHook": "Food Expiry Tracker in 15 seconds: Sort food by expiry date, see what has expired and what needs using soon.",
+    "tutorialTitle": "How to use the Food Expiry Tracker (with a real example)",
+    "socialCaption": "Food Expiry Tracker: Sort food by expiry date, see what has expired and what needs using soon. Try it locally at /daily/food-expiry-tracker · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/food-expiry-tracker",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "H1",
+    "group": "H",
+    "groupName": "Family and social organization",
+    "name": "Family Schedule Planner",
+    "slug": "family-schedule-planner",
+    "url": "/daily/family-schedule-planner",
+    "question": "How do I use family schedule planner for a real day?",
+    "exampleInputs": {
+      "weekStart": "2026-12-21",
+      "events": "Ana|2026-12-21|09:00|11:00|Work\nBen|2026-12-21|10:00|12:00|School run\nAna|2026-12-21|10:30|11:30|Call\nCy|2026-12-22|15:00|16:00|Football"
+    },
+    "verifiedOutput": {
+      "key": "eventCount",
+      "label": "Events",
+      "value": 4
+    },
+    "videoHook": "Family Schedule Planner in 15 seconds: Combine every family member's events, spot double-bookings and see how busy each person is.",
+    "tutorialTitle": "How to use the Family Schedule Planner (with a real example)",
+    "socialCaption": "Family Schedule Planner: Combine every family member's events, spot double-bookings and see how busy each person is. Try it locally at /daily/family-schedule-planner · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/family-schedule-planner",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "H2",
+    "group": "H",
+    "groupName": "Family and social organization",
+    "name": "Family Chore Assignment Tool",
+    "slug": "family-chore-assignment-tool",
+    "url": "/daily/family-chore-assignment-tool",
+    "question": "How do I use family chore assignment tool for a real day?",
+    "exampleInputs": {
+      "members": "Ana|12\nBen|9\nCy|6",
+      "chores": "Dishes|15|6|7\nLaundry|30|10|2\nGarden|40|8|1\nCooking|45|14|4"
+    },
+    "verifiedOutput": {
+      "key": "totalMinutes",
+      "label": "Total minutes",
+      "value": 385
+    },
+    "videoHook": "Family Chore Assignment Tool in 15 seconds: Assign chores to family members by age eligibility and balance the minutes across everyone.",
+    "tutorialTitle": "How to use the Family Chore Assignment Tool (with a real example)",
+    "socialCaption": "Family Chore Assignment Tool: Assign chores to family members by age eligibility and balance the minutes across everyone. Try it locally at /daily/family-chore-assignment-tool · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/family-chore-assignment-tool",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "H3",
+    "group": "H",
+    "groupName": "Family and social organization",
+    "name": "Gift Idea Organizer",
+    "slug": "gift-idea-organizer",
+    "url": "/daily/gift-idea-organizer",
+    "question": "How do I use gift idea organizer for a real day?",
+    "exampleInputs": {
+      "people": "Maya|50\nSam|40\nAli|30",
+      "ideas": "Maya|Ceramic mug|22|shortlist\nMaya|Book|15|bought\nSam|Headphones|45|shortlist\nAli|Scarf|18|idea",
+      "currency": "USD"
+    },
+    "verifiedOutput": {
+      "key": "totalPlanned",
+      "label": "Total planned",
+      "value": 100
+    },
+    "videoHook": "Gift Idea Organizer in 15 seconds: Keep gift ideas per person with prices and status, and see the cheapest and best idea for each.",
+    "tutorialTitle": "How to use the Gift Idea Organizer (with a real example)",
+    "socialCaption": "Gift Idea Organizer: Keep gift ideas per person with prices and status, and see the cheapest and best idea for each. Try it locally at /daily/gift-idea-organizer · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/gift-idea-organizer",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "H4",
+    "group": "H",
+    "groupName": "Family and social organization",
+    "name": "Gift Budget Planner",
+    "slug": "gift-budget-planner",
+    "url": "/daily/gift-budget-planner",
+    "question": "How do I use gift budget planner for a real day?",
+    "exampleInputs": {
+      "totalBudget": 300,
+      "people": "Maya||60\nSam||0\nAli|80|25\nJo||0",
+      "currency": "USD"
+    },
+    "verifiedOutput": {
+      "key": "allocated",
+      "label": "Allocated",
+      "value": 299.99
+    },
+    "videoHook": "Gift Budget Planner in 15 seconds: Split a gift budget across people automatically, or set allocations, and track what is left.",
+    "tutorialTitle": "How to use the Gift Budget Planner (with a real example)",
+    "socialCaption": "Gift Budget Planner: Split a gift budget across people automatically, or set allocations, and track what is left. Try it locally at /daily/gift-budget-planner · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/gift-budget-planner",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "H5",
+    "group": "H",
+    "groupName": "Family and social organization",
+    "name": "Party Planner",
+    "slug": "party-planner",
+    "url": "/daily/party-planner",
+    "question": "How do I use party planner for a real day?",
+    "exampleInputs": {
+      "guests": 12,
+      "hours": 4,
+      "budget": 180,
+      "meal": "dinner",
+      "date": "2027-02-14",
+      "currency": "USD"
+    },
+    "verifiedOutput": {
+      "key": "drinks",
+      "label": "Drinks",
+      "value": 60
+    },
+    "videoHook": "Party Planner in 30 seconds: Estimate drinks, ice, mains, sides and desserts per guest, plus cost per head, for a party.",
+    "tutorialTitle": "How to use the Party Planner (with a real example)",
+    "socialCaption": "Party Planner: Estimate drinks, ice, mains, sides and desserts per guest, plus cost per head, for a party. Try it locally at /daily/party-planner · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/party-planner",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "H6",
+    "group": "H",
+    "groupName": "Family and social organization",
+    "name": "Wedding Planning Checklist",
+    "slug": "wedding-planning-checklist",
+    "url": "/daily/wedding-planning-checklist",
+    "question": "How do I use wedding planning checklist for a real day?",
+    "exampleInputs": {
+      "weddingDate": "2027-09-18",
+      "today": "2026-12-23"
+    },
+    "verifiedOutput": {
+      "key": "monthsLeft",
+      "label": "Months left",
+      "value": 9
+    },
+    "videoHook": "Wedding Planning Checklist in 15 seconds: Generate a dated wedding checklist from a year out to the final week, with overdue flags.",
+    "tutorialTitle": "How to use the Wedding Planning Checklist (with a real example)",
+    "socialCaption": "Wedding Planning Checklist: Generate a dated wedding checklist from a year out to the final week, with overdue flags. Try it locally at /daily/wedding-planning-checklist · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/wedding-planning-checklist",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "H7",
+    "group": "H",
+    "groupName": "Family and social organization",
+    "name": "Wedding Budget Planner",
+    "slug": "wedding-budget-planner",
+    "url": "/daily/wedding-budget-planner",
+    "question": "Where is my wedding budget going?",
+    "exampleInputs": {
+      "totalBudget": 20000,
+      "guestCount": 80,
+      "categories": "Venue and catering|9500\nPhotography|2200\nAttire and beauty|1400\nFlowers and decor|900\nMusic and entertainment|1200\nRings|800",
+      "currency": "USD"
+    },
+    "verifiedOutput": {
+      "key": "totalActual",
+      "label": "Actual total",
+      "value": 16000
+    },
+    "videoHook": "Wedding Budget Planner in 20 seconds: Compare a total wedding budget against a standard category split, track actual spend and cost per guest.",
+    "tutorialTitle": "How to use the Wedding Budget Planner (with a real example)",
+    "socialCaption": "Wedding Budget Planner: Compare a total wedding budget against a standard category split, track actual spend and cost per guest. Try it locally at /daily/wedding-budget-planner · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/wedding-budget-planner",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "H8",
+    "group": "H",
+    "groupName": "Family and social organization",
+    "name": "Group Expense Organizer",
+    "slug": "group-expense-organizer",
+    "url": "/daily/group-expense-organizer",
+    "question": "How do I use group expense organizer for a real day?",
+    "exampleInputs": {
+      "participants": "Ana, Ben, Cy",
+      "expenses": "Ana|90|Ana+Ben+Cy\nBen|45|Ben+Cy\nCy|20|Ana+Cy",
+      "currency": "USD"
+    },
+    "verifiedOutput": {
+      "key": "total",
+      "label": "Total spent",
+      "value": 155
+    },
+    "videoHook": "Group Expense Organizer in 15 seconds: Split shared expenses among a group and get the fewest transfers to settle up.",
+    "tutorialTitle": "How to use the Group Expense Organizer (with a real example)",
+    "socialCaption": "Group Expense Organizer: Split shared expenses among a group and get the fewest transfers to settle up. Try it locally at /daily/group-expense-organizer · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/group-expense-organizer",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "H9",
+    "group": "H",
+    "groupName": "Family and social organization",
+    "name": "Group Availability Planner",
+    "slug": "group-availability-planner",
+    "url": "/daily/group-availability-planner",
+    "question": "How do I use group availability planner for a real day?",
+    "exampleInputs": {
+      "dates": "2027-01-10, 2027-01-17, 2027-01-24",
+      "members": "Ana|2027-01-10\nBen|2027-01-24\nCy|"
+    },
+    "verifiedOutput": {
+      "key": "candidateCount",
+      "label": "Candidate dates",
+      "value": 3
+    },
+    "videoHook": "Group Availability Planner in 15 seconds: Find the dates when everyone in a group is free from a list of candidates and their busy days.",
+    "tutorialTitle": "How to use the Group Availability Planner (with a real example)",
+    "socialCaption": "Group Availability Planner: Find the dates when everyone in a group is free from a list of candidates and their busy days. Try it locally at /daily/group-availability-planner · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/group-availability-planner",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "H10",
+    "group": "H",
+    "groupName": "Family and social organization",
+    "name": "Secret Santa Assignment Tool",
+    "slug": "secret-santa-assignment-tool",
+    "url": "/daily/secret-santa-assignment-tool",
+    "question": "How do I use secret santa assignment tool for a real day?",
+    "exampleInputs": {
+      "participants": "Ana|Ben\nBen|Ana\nCy|\nDee|",
+      "seed": 2026
+    },
+    "verifiedOutput": {
+      "key": "participantCount",
+      "label": "Participants",
+      "value": 4
+    },
+    "videoHook": "Secret Santa Assignment Tool in 15 seconds: Draw Secret Santa pairs that never self-assign and respect exclusion rules, reproducibly from a seed.",
+    "tutorialTitle": "How to use the Secret Santa Assignment Tool (with a real example)",
+    "socialCaption": "Secret Santa Assignment Tool: Draw Secret Santa pairs that never self-assign and respect exclusion rules, reproducibly from a seed. Try it locally at /daily/secret-santa-assignment-tool · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/secret-santa-assignment-tool",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "I1",
+    "group": "I",
+    "groupName": "Decision-making utilities",
+    "name": "Weighted Decision Matrix",
+    "slug": "weighted-decision-matrix",
+    "url": "/daily/weighted-decision-matrix",
+    "question": "Which option wins when my criteria matter differently?",
+    "exampleInputs": {
+      "criteria": "Price|3\nQuality|5\nSupport|2",
+      "options": "Option A|8,6,4\nOption B|5,9,8\nOption C|7,7,6"
+    },
+    "verifiedOutput": {
+      "key": "best",
+      "label": "Top ranked",
+      "value": "Option B"
+    },
+    "videoHook": "Weighted Decision Matrix in 15 seconds: Score options against weighted criteria, rank them and check whether the winner survives equal weights.",
+    "tutorialTitle": "How to use the Weighted Decision Matrix (with a real example)",
+    "socialCaption": "Weighted Decision Matrix: Score options against weighted criteria, rank them and check whether the winner survives equal weights. Try it locally at /daily/weighted-decision-matrix · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/weighted-decision-matrix",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "I2",
+    "group": "I",
+    "groupName": "Decision-making utilities",
+    "name": "Pros and Cons Analyzer",
+    "slug": "pros-cons-analyzer",
+    "url": "/daily/pros-cons-analyzer",
+    "question": "How do I use pros and cons analyzer for a real day?",
+    "exampleInputs": {
+      "decision": "Move to a bigger flat",
+      "pros": "More space|4\nShort commute|3\nBetter light|2",
+      "cons": "Higher rent|5\nMoving effort|2"
+    },
+    "verifiedOutput": {
+      "key": "proScore",
+      "label": "Pro score",
+      "value": 9
+    },
+    "videoHook": "Pros and Cons Analyzer in 15 seconds: Weigh the pros and cons of a decision, find the strongest arguments and see which way the balance leans.",
+    "tutorialTitle": "How to use the Pros and Cons Analyzer (with a real example)",
+    "socialCaption": "Pros and Cons Analyzer: Weigh the pros and cons of a decision, find the strongest arguments and see which way the balance leans. Try it locally at /daily/pros-cons-analyzer · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/pros-cons-analyzer",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "I3",
+    "group": "I",
+    "groupName": "Decision-making utilities",
+    "name": "Random Activity Picker",
+    "slug": "random-activity-picker",
+    "url": "/daily/random-activity-picker",
+    "question": "How do I use random activity picker for a real day?",
+    "exampleInputs": {
+      "activities": "Walk in the park|3\nBoard game|2\nMuseum|1\nCook something new|2",
+      "count": 2,
+      "seed": 42
+    },
+    "verifiedOutput": {
+      "key": "pool",
+      "label": "Activities",
+      "value": 4
+    },
+    "videoHook": "Random Activity Picker in 15 seconds: Pick activities with optional weights from a seed you can repeat.",
+    "tutorialTitle": "How to use the Random Activity Picker (with a real example)",
+    "socialCaption": "Random Activity Picker: Pick activities with optional weights from a seed you can repeat. Try it locally at /daily/random-activity-picker · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/random-activity-picker",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "I4",
+    "group": "I",
+    "groupName": "Decision-making utilities",
+    "name": "Priority Ranking Tool",
+    "slug": "priority-ranking-tool",
+    "url": "/daily/priority-ranking-tool",
+    "question": "How do I use priority ranking tool for a real day?",
+    "exampleInputs": {
+      "items": "Fix leak|9|9|3\nTax return|6|10|7\nClean inbox|3|4|2\nPlan holiday|2|7|4"
+    },
+    "verifiedOutput": {
+      "key": "top1",
+      "label": "Top priority",
+      "value": "Fix leak"
+    },
+    "videoHook": "Priority Ranking Tool in 15 seconds: Rank tasks by a transparent urgency, importance and effort score, with a quadrant label for each.",
+    "tutorialTitle": "How to use the Priority Ranking Tool (with a real example)",
+    "socialCaption": "Priority Ranking Tool: Rank tasks by a transparent urgency, importance and effort score, with a quadrant label for each. Try it locally at /daily/priority-ranking-tool · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/priority-ranking-tool",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "I5",
+    "group": "I",
+    "groupName": "Decision-making utilities",
+    "name": "Choice Comparison Tool",
+    "slug": "choice-comparison-tool",
+    "url": "/daily/choice-comparison-tool",
+    "question": "How do I use choice comparison tool for a real day?",
+    "exampleInputs": {
+      "choices": "Beach, Mountains, City",
+      "wins": "Beach>Mountains\nMountains>City\nCity>Beach"
+    },
+    "verifiedOutput": {
+      "key": "leader",
+      "label": "Leader",
+      "value": "Beach"
+    },
+    "videoHook": "Choice Comparison Tool in 15 seconds: Rank choices from head-to-head wins using Copeland scoring and show ties honestly.",
+    "tutorialTitle": "How to use the Choice Comparison Tool (with a real example)",
+    "socialCaption": "Choice Comparison Tool: Rank choices from head-to-head wins using Copeland scoring and show ties honestly. Try it locally at /daily/choice-comparison-tool · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/choice-comparison-tool",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "J1",
+    "group": "J",
+    "groupName": "Personal digital organization",
+    "name": "Bookmark Organizer",
+    "slug": "bookmark-organizer",
+    "url": "/daily/bookmark-organizer",
+    "question": "How do I use bookmark organizer for a real day?",
+    "exampleInputs": {
+      "bookmarks": "MDN|https://developer.mozilla.org|Learning|docs\nNext.js|https://nextjs.org|Learning|docs\nMDN again|https://developer.mozilla.org|Reference|docs\nBroken|not-a-url|Other|",
+      "categoryFilter": ""
+    },
+    "verifiedOutput": {
+      "key": "validCount",
+      "label": "Valid bookmarks",
+      "value": 3
+    },
+    "videoHook": "Bookmark Organizer in 15 seconds: Organize bookmarks by category, find duplicates and invalid links, and count domains.",
+    "tutorialTitle": "How to use the Bookmark Organizer (with a real example)",
+    "socialCaption": "Bookmark Organizer: Organize bookmarks by category, find duplicates and invalid links, and count domains. Try it locally at /daily/bookmark-organizer · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/bookmark-organizer",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "J2",
+    "group": "J",
+    "groupName": "Personal digital organization",
+    "name": "Reading List Tracker",
+    "slug": "reading-list-tracker",
+    "url": "/daily/reading-list-tracker",
+    "question": "How do I use reading list tracker for a real day?",
+    "exampleInputs": {
+      "books": "Dune|Frank Herbert|412|180|reading\nBlue Machine|Helen Czerski|320|320|finished\nThe Hobbit|J.R.R. Tolkien|310|0|queued"
+    },
+    "verifiedOutput": {
+      "key": "bookCount",
+      "label": "Books",
+      "value": 3
+    },
+    "videoHook": "Reading List Tracker in 15 seconds: Track pages read across your reading list, see each book's progress and what to read next.",
+    "tutorialTitle": "How to use the Reading List Tracker (with a real example)",
+    "socialCaption": "Reading List Tracker: Track pages read across your reading list, see each book's progress and what to read next. Try it locally at /daily/reading-list-tracker · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/reading-list-tracker",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "J3",
+    "group": "J",
+    "groupName": "Personal digital organization",
+    "name": "Movie and TV Watchlist",
+    "slug": "movie-tv-watchlist",
+    "url": "/daily/movie-tv-watchlist",
+    "question": "How do I use movie and tv watchlist for a real day?",
+    "exampleInputs": {
+      "entries": "Severance|tv|watching|9|10|4\nThe Bear|tv|finished|8|28|28\nDune|movie|watched|8|1|1\nArrival|movie|queued|0|1|0"
+    },
+    "verifiedOutput": {
+      "key": "count",
+      "label": "Titles",
+      "value": 4
+    },
+    "videoHook": "Movie and TV Watchlist in 15 seconds: Track films and series: watch progress per show, statuses and your highest-rated titles.",
+    "tutorialTitle": "How to use the Movie and TV Watchlist (with a real example)",
+    "socialCaption": "Movie and TV Watchlist: Track films and series: watch progress per show, statuses and your highest-rated titles. Try it locally at /daily/movie-tv-watchlist · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/movie-tv-watchlist",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "J4",
+    "group": "J",
+    "groupName": "Personal digital organization",
+    "name": "Personal Collection Tracker",
+    "slug": "personal-collection-tracker",
+    "url": "/daily/personal-collection-tracker",
+    "question": "How do I use personal collection tracker for a real day?",
+    "exampleInputs": {
+      "items": "Amazing Spider-Man #300|Comics|1|450|near mint\nDune first edition|Books|1|1200|good\nVinyl: Blue Train|Records|1|120|very good\nAmazing Spider-Man #300|Comics|1|380|good"
+    },
+    "verifiedOutput": {
+      "key": "itemCount",
+      "label": "Items",
+      "value": 4
+    },
+    "videoHook": "Personal Collection Tracker in 15 seconds: Track any collection by category, quantity, value and condition, with totals and duplicate names.",
+    "tutorialTitle": "How to use the Personal Collection Tracker (with a real example)",
+    "socialCaption": "Personal Collection Tracker: Track any collection by category, quantity, value and condition, with totals and duplicate names. Try it locally at /daily/personal-collection-tracker · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/personal-collection-tracker",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  },
+  {
+    "id": "J5",
+    "group": "J",
+    "groupName": "Personal digital organization",
+    "name": "Digital File Organization Planner",
+    "slug": "digital-file-organization-planner",
+    "url": "/daily/digital-file-organization-planner",
+    "question": "How do I use digital file organization planner for a real day?",
+    "exampleInputs": {
+      "files": "invoice-march.pdf|2.4|pdf|40\nholiday.jpg|4.8|jpg|400\nnotes.txt|0.1|txt|3\nbackup.zip|900|zip|800\npresentation.pptx|12|pptx|90",
+      "scheme": "by-type",
+      "today": "2026-12-23",
+      "largeFileMb": 100,
+      "oldFileDays": 365
+    },
+    "verifiedOutput": {
+      "key": "fileCount",
+      "label": "Files",
+      "value": 5
+    },
+    "videoHook": "Digital File Organization Planner in 25 seconds: Plan a folder scheme for a messy file list: sort by type, project or date, and surface large or old files.",
+    "tutorialTitle": "How to use the Digital File Organization Planner (with a real example)",
+    "socialCaption": "Digital File Organization Planner: Plan a folder scheme for a messy file list: sort by type, project or date, and surface large or old files. Try it locally at /daily/digital-file-organization-planner · #Utilora #EverydayTools",
+    "canonicalUrl": "/daily/digital-file-organization-planner",
+    "disclosure": "Demonstration only. Values are examples, not personal advice, and results depend on your inputs."
+  }
+]

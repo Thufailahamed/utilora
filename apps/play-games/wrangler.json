@@ -1,0 +1,5 @@
+{
+  "name": "utilora-play-games",
+  "compatibility_date": "2025-12-01",
+  "assets": { "directory": "games", "not_found_handling": "404-page" }
+}

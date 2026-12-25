@@ -1,0 +1,24 @@
+{
+  "name": "@utilora/image-engine",
+  "private": true,
+  "type": "module",
+  "exports": "./index.ts",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@jsquash/avif": "2.1.1",
+    "@jsquash/jpeg": "1.6.0",
+    "@jsquash/oxipng": "2.3.0",
+    "@keeratita/heic-converter": "0.8.0",
+    "@napi-rs/canvas": "1.2.1",
+    "@utilora/file-core": "workspace:*",
+    "fflate": "^0.8.4",
+    "gifenc": "1.0.3",
+    "gifuct-js": "2.1.2",
+    "jpeg-js": "^0.4.4",
+    "onnxruntime-web": "1.31.1",
+    "tesseract.js": "7.0.0",
+    "utif": "3.1.0"
+  }
+}

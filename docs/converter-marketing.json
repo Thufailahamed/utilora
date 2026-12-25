@@ -1,0 +1,2675 @@
+[
+  {
+    "capabilityId": "a_length",
+    "label": "Length",
+    "group": "A",
+    "toolId": "unit_converter",
+    "canonicalUrl": "https://utilora.com/converters/length",
+    "demoInput": {
+      "value": 1,
+      "from": "m",
+      "to": "ft"
+    },
+    "expectedResult": "3.28083989501 ft",
+    "verified": true,
+    "videoHook": "Length: 1 m in seconds",
+    "suggestedTitle": "Length Converter — Utilora",
+    "caption": "Length: 1 m → 3.28083989501 ft. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "a_distance",
+    "label": "Distance",
+    "group": "A",
+    "toolId": "unit_converter",
+    "canonicalUrl": "https://utilora.com/converters/length",
+    "demoInput": {
+      "value": 1,
+      "from": "km",
+      "to": "mi"
+    },
+    "expectedResult": "0.621371192237 mi",
+    "verified": true,
+    "videoHook": "Distance: 1 km in seconds",
+    "suggestedTitle": "Distance Converter — Utilora",
+    "caption": "Distance: 1 km → 0.621371192237 mi. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "a_area",
+    "label": "Area",
+    "group": "A",
+    "toolId": "unit_converter",
+    "canonicalUrl": "https://utilora.com/converters/length",
+    "demoInput": {
+      "value": 1,
+      "from": "m2",
+      "to": "ft2"
+    },
+    "expectedResult": "10.7639104167 ft²",
+    "verified": true,
+    "videoHook": "Area: 1 m2 in seconds",
+    "suggestedTitle": "Area Converter — Utilora",
+    "caption": "Area: 1 m2 → 10.7639104167 ft². Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "a_volume",
+    "label": "Volume",
+    "group": "A",
+    "toolId": "unit_converter",
+    "canonicalUrl": "https://utilora.com/converters/length",
+    "demoInput": {
+      "value": 1,
+      "from": "L",
+      "to": "galUS"
+    },
+    "expectedResult": "0.264172052358 US gal",
+    "verified": true,
+    "videoHook": "Volume: 1 L in seconds",
+    "suggestedTitle": "Volume Converter — Utilora",
+    "caption": "Volume: 1 L → 0.264172052358 US gal. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "a_mass",
+    "label": "Mass",
+    "group": "A",
+    "toolId": "unit_converter",
+    "canonicalUrl": "https://utilora.com/converters/length",
+    "demoInput": {
+      "value": 1,
+      "from": "kg",
+      "to": "lb"
+    },
+    "expectedResult": "2.20462262185 lb",
+    "verified": true,
+    "videoHook": "Mass: 1 kg in seconds",
+    "suggestedTitle": "Mass Converter — Utilora",
+    "caption": "Mass: 1 kg → 2.20462262185 lb. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "a_temperature",
+    "label": "Temperature",
+    "group": "A",
+    "toolId": "unit_converter",
+    "canonicalUrl": "https://utilora.com/converters/length",
+    "demoInput": {
+      "value": 1,
+      "from": "C",
+      "to": "F"
+    },
+    "expectedResult": "33.8 °F",
+    "verified": true,
+    "videoHook": "Temperature: 1 C in seconds",
+    "suggestedTitle": "Temperature Converter — Utilora",
+    "caption": "Temperature: 1 C → 33.8 °F. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "a_temperature_difference",
+    "label": "Temperature difference",
+    "group": "A",
+    "toolId": "unit_converter",
+    "canonicalUrl": "https://utilora.com/converters/length",
+    "demoInput": {
+      "value": 1,
+      "from": "C",
+      "to": "F"
+    },
+    "expectedResult": "1.8 °F",
+    "verified": true,
+    "videoHook": "Temperature difference: 1 C in seconds",
+    "suggestedTitle": "Temperature difference Converter — Utilora",
+    "caption": "Temperature difference: 1 C → 1.8 °F. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "a_time",
+    "label": "Time",
+    "group": "A",
+    "toolId": "unit_converter",
+    "canonicalUrl": "https://utilora.com/converters/length",
+    "demoInput": {
+      "value": 1,
+      "from": "h",
+      "to": "min"
+    },
+    "expectedResult": "60 min",
+    "verified": true,
+    "videoHook": "Time: 1 h in seconds",
+    "suggestedTitle": "Time Converter — Utilora",
+    "caption": "Time: 1 h → 60 min. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "a_speed",
+    "label": "Speed",
+    "group": "A",
+    "toolId": "unit_converter",
+    "canonicalUrl": "https://utilora.com/converters/length",
+    "demoInput": {
+      "value": 1,
+      "from": "km/h",
+      "to": "mph"
+    },
+    "expectedResult": "0.621371192237 mph",
+    "verified": true,
+    "videoHook": "Speed: 1 km/h in seconds",
+    "suggestedTitle": "Speed Converter — Utilora",
+    "caption": "Speed: 1 km/h → 0.621371192237 mph. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "a_acceleration",
+    "label": "Acceleration",
+    "group": "A",
+    "toolId": "unit_converter",
+    "canonicalUrl": "https://utilora.com/converters/length",
+    "demoInput": {
+      "value": 1,
+      "from": "m/s2",
+      "to": "ft/s2"
+    },
+    "expectedResult": "3.28083989501 ft/s²",
+    "verified": true,
+    "videoHook": "Acceleration: 1 m/s2 in seconds",
+    "suggestedTitle": "Acceleration Converter — Utilora",
+    "caption": "Acceleration: 1 m/s2 → 3.28083989501 ft/s². Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "a_angle",
+    "label": "Angle",
+    "group": "A",
+    "toolId": "unit_converter",
+    "canonicalUrl": "https://utilora.com/converters/length",
+    "demoInput": {
+      "value": 1,
+      "from": "deg",
+      "to": "rad"
+    },
+    "expectedResult": "0.0174532925199 rad",
+    "verified": true,
+    "videoHook": "Angle: 1 deg in seconds",
+    "suggestedTitle": "Angle Converter — Utilora",
+    "caption": "Angle: 1 deg → 0.0174532925199 rad. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "a_angular_velocity",
+    "label": "Angular velocity",
+    "group": "A",
+    "toolId": "unit_converter",
+    "canonicalUrl": "https://utilora.com/converters/length",
+    "demoInput": {
+      "value": 1,
+      "from": "rpm",
+      "to": "rad/s"
+    },
+    "expectedResult": "0.10471975512 rad/s",
+    "verified": true,
+    "videoHook": "Angular velocity: 1 rpm in seconds",
+    "suggestedTitle": "Angular velocity Converter — Utilora",
+    "caption": "Angular velocity: 1 rpm → 0.10471975512 rad/s. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "a_frequency",
+    "label": "Frequency",
+    "group": "A",
+    "toolId": "unit_converter",
+    "canonicalUrl": "https://utilora.com/converters/length",
+    "demoInput": {
+      "value": 1,
+      "from": "Hz",
+      "to": "kHz"
+    },
+    "expectedResult": "0.001 kHz",
+    "verified": true,
+    "videoHook": "Frequency: 1 Hz in seconds",
+    "suggestedTitle": "Frequency Converter — Utilora",
+    "caption": "Frequency: 1 Hz → 0.001 kHz. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "a_pressure",
+    "label": "Pressure",
+    "group": "A",
+    "toolId": "unit_converter",
+    "canonicalUrl": "https://utilora.com/converters/length",
+    "demoInput": {
+      "value": 1,
+      "from": "bar",
+      "to": "psi"
+    },
+    "expectedResult": "14.503773773 psi",
+    "verified": true,
+    "videoHook": "Pressure: 1 bar in seconds",
+    "suggestedTitle": "Pressure Converter — Utilora",
+    "caption": "Pressure: 1 bar → 14.503773773 psi. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "a_density",
+    "label": "Density",
+    "group": "A",
+    "toolId": "unit_converter",
+    "canonicalUrl": "https://utilora.com/converters/length",
+    "demoInput": {
+      "value": 1,
+      "from": "kg/m3",
+      "to": "g/cm3"
+    },
+    "expectedResult": "0.001 g/cm³",
+    "verified": true,
+    "videoHook": "Density: 1 kg/m3 in seconds",
+    "suggestedTitle": "Density Converter — Utilora",
+    "caption": "Density: 1 kg/m3 → 0.001 g/cm³. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "a_force",
+    "label": "Force",
+    "group": "A",
+    "toolId": "unit_converter",
+    "canonicalUrl": "https://utilora.com/converters/length",
+    "demoInput": {
+      "value": 1,
+      "from": "N",
+      "to": "lbf"
+    },
+    "expectedResult": "0.2248089431 lbf",
+    "verified": true,
+    "videoHook": "Force: 1 N in seconds",
+    "suggestedTitle": "Force Converter — Utilora",
+    "caption": "Force: 1 N → 0.2248089431 lbf. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "a_energy",
+    "label": "Energy",
+    "group": "A",
+    "toolId": "unit_converter",
+    "canonicalUrl": "https://utilora.com/converters/length",
+    "demoInput": {
+      "value": 1,
+      "from": "kJ",
+      "to": "kcal"
+    },
+    "expectedResult": "0.239005736138 kcal",
+    "verified": true,
+    "videoHook": "Energy: 1 kJ in seconds",
+    "suggestedTitle": "Energy Converter — Utilora",
+    "caption": "Energy: 1 kJ → 0.239005736138 kcal. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "a_power",
+    "label": "Power",
+    "group": "A",
+    "toolId": "unit_converter",
+    "canonicalUrl": "https://utilora.com/converters/length",
+    "demoInput": {
+      "value": 1,
+      "from": "kW",
+      "to": "hp"
+    },
+    "expectedResult": "1.3410220896 hp",
+    "verified": true,
+    "videoHook": "Power: 1 kW in seconds",
+    "suggestedTitle": "Power Converter — Utilora",
+    "caption": "Power: 1 kW → 1.3410220896 hp. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "a_torque",
+    "label": "Torque",
+    "group": "A",
+    "toolId": "unit_converter",
+    "canonicalUrl": "https://utilora.com/converters/length",
+    "demoInput": {
+      "value": 1,
+      "from": "N.m",
+      "to": "lbf.ft"
+    },
+    "expectedResult": "0.737562149277 lbf·ft",
+    "verified": true,
+    "videoHook": "Torque: 1 N.m in seconds",
+    "suggestedTitle": "Torque Converter — Utilora",
+    "caption": "Torque: 1 N.m → 0.737562149277 lbf·ft. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "a_momentum",
+    "label": "Momentum",
+    "group": "A",
+    "toolId": "unit_converter",
+    "canonicalUrl": "https://utilora.com/converters/length",
+    "demoInput": {
+      "value": 1,
+      "from": "kg.m/s",
+      "to": "lb.ft/s"
+    },
+    "expectedResult": "7.23301385121 lb·ft/s",
+    "verified": true,
+    "videoHook": "Momentum: 1 kg.m/s in seconds",
+    "suggestedTitle": "Momentum Converter — Utilora",
+    "caption": "Momentum: 1 kg.m/s → 7.23301385121 lb·ft/s. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "b_wavelength",
+    "label": "Wavelength",
+    "group": "B",
+    "toolId": "scientific_converter",
+    "canonicalUrl": "https://utilora.com/converters/scientific",
+    "demoInput": {
+      "value": 1,
+      "from": "nm",
+      "to": "THz",
+      "context": {
+        "propagationSpeed": 299792458
+      }
+    },
+    "expectedResult": "299,792.458 THz",
+    "verified": true,
+    "videoHook": "Wavelength: 1 nm in seconds",
+    "suggestedTitle": "Wavelength Converter — Utilora",
+    "caption": "Wavelength: 1 nm → 299,792.458 THz. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "b_frequency_to_wavelength",
+    "label": "Frequency to wavelength",
+    "group": "B",
+    "toolId": "scientific_converter",
+    "canonicalUrl": "https://utilora.com/converters/scientific",
+    "demoInput": {
+      "value": 500,
+      "from": "THz",
+      "to": "nm",
+      "context": {
+        "propagationSpeed": 299792458
+      }
+    },
+    "expectedResult": "599.584916 nm",
+    "verified": true,
+    "videoHook": "Frequency to wavelength: 500 THz in seconds",
+    "suggestedTitle": "Frequency to wavelength Converter — Utilora",
+    "caption": "Frequency to wavelength: 500 THz → 599.584916 nm. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "b_photon_energy",
+    "label": "Photon energy",
+    "group": "B",
+    "toolId": "scientific_converter",
+    "canonicalUrl": "https://utilora.com/converters/scientific",
+    "demoInput": {
+      "value": 1,
+      "from": "nm",
+      "to": "eV"
+    },
+    "expectedResult": "1,239.84198433 eV",
+    "verified": true,
+    "videoHook": "Photon energy: 1 nm in seconds",
+    "suggestedTitle": "Photon energy Converter — Utilora",
+    "caption": "Photon energy: 1 nm → 1,239.84198433 eV. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "b_wave_number",
+    "label": "Wave number",
+    "group": "B",
+    "toolId": "scientific_converter",
+    "canonicalUrl": "https://utilora.com/converters/scientific",
+    "demoInput": {
+      "value": 1,
+      "from": "1/cm",
+      "to": "1/m"
+    },
+    "expectedResult": "100 m⁻¹",
+    "verified": true,
+    "videoHook": "Wave number: 1 1/cm in seconds",
+    "suggestedTitle": "Wave number Converter — Utilora",
+    "caption": "Wave number: 1 1/cm → 100 m⁻¹. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "b_magnetic_flux",
+    "label": "Magnetic flux",
+    "group": "B",
+    "toolId": "scientific_converter",
+    "canonicalUrl": "https://utilora.com/converters/scientific",
+    "demoInput": {
+      "value": 1,
+      "from": "Wb",
+      "to": "Mx"
+    },
+    "expectedResult": "100,000,000 Mx",
+    "verified": true,
+    "videoHook": "Magnetic flux: 1 Wb in seconds",
+    "suggestedTitle": "Magnetic flux Converter — Utilora",
+    "caption": "Magnetic flux: 1 Wb → 100,000,000 Mx. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "b_magnetic_flux_density",
+    "label": "Magnetic flux density",
+    "group": "B",
+    "toolId": "scientific_converter",
+    "canonicalUrl": "https://utilora.com/converters/scientific",
+    "demoInput": {
+      "value": 1,
+      "from": "T",
+      "to": "G"
+    },
+    "expectedResult": "10,000 G",
+    "verified": true,
+    "videoHook": "Magnetic flux density: 1 T in seconds",
+    "suggestedTitle": "Magnetic flux density Converter — Utilora",
+    "caption": "Magnetic flux density: 1 T → 10,000 G. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "b_magnetic_field_strength",
+    "label": "Magnetic field strength",
+    "group": "B",
+    "toolId": "scientific_converter",
+    "canonicalUrl": "https://utilora.com/converters/scientific",
+    "demoInput": {
+      "value": 1,
+      "from": "A/m",
+      "to": "Oe"
+    },
+    "expectedResult": "0.0125663706144 Oe",
+    "verified": true,
+    "videoHook": "Magnetic field strength: 1 A/m in seconds",
+    "suggestedTitle": "Magnetic field strength Converter — Utilora",
+    "caption": "Magnetic field strength: 1 A/m → 0.0125663706144 Oe. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "b_radioactivity",
+    "label": "Radioactivity",
+    "group": "B",
+    "toolId": "scientific_converter",
+    "canonicalUrl": "https://utilora.com/converters/scientific",
+    "demoInput": {
+      "value": 1,
+      "from": "Bq",
+      "to": "Ci"
+    },
+    "expectedResult": "0.000000000027027027027 Ci",
+    "verified": true,
+    "videoHook": "Radioactivity: 1 Bq in seconds",
+    "suggestedTitle": "Radioactivity Converter — Utilora",
+    "caption": "Radioactivity: 1 Bq → 0.000000000027027027027 Ci. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "b_absorbed_radiation_dose",
+    "label": "Absorbed radiation dose",
+    "group": "B",
+    "toolId": "scientific_converter",
+    "canonicalUrl": "https://utilora.com/converters/scientific",
+    "demoInput": {
+      "value": 1,
+      "from": "Gy",
+      "to": "rad"
+    },
+    "expectedResult": "100 rad",
+    "verified": true,
+    "videoHook": "Absorbed radiation dose: 1 Gy in seconds",
+    "suggestedTitle": "Absorbed radiation dose Converter — Utilora",
+    "caption": "Absorbed radiation dose: 1 Gy → 100 rad. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "b_equivalent_radiation_dose_units",
+    "label": "Equivalent radiation dose units",
+    "group": "B",
+    "toolId": "scientific_converter",
+    "canonicalUrl": "https://utilora.com/converters/scientific",
+    "demoInput": {
+      "value": 1,
+      "from": "Sv",
+      "to": "rem"
+    },
+    "expectedResult": "100 rem",
+    "verified": true,
+    "videoHook": "Equivalent radiation dose units: 1 Sv in seconds",
+    "suggestedTitle": "Equivalent radiation dose units Converter — Utilora",
+    "caption": "Equivalent radiation dose units: 1 Sv → 100 rem. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "b_dynamic_viscosity",
+    "label": "Dynamic viscosity",
+    "group": "B",
+    "toolId": "scientific_converter",
+    "canonicalUrl": "https://utilora.com/converters/scientific",
+    "demoInput": {
+      "value": 1,
+      "from": "Pa.s",
+      "to": "cP"
+    },
+    "expectedResult": "1,000 cP",
+    "verified": true,
+    "videoHook": "Dynamic viscosity: 1 Pa.s in seconds",
+    "suggestedTitle": "Dynamic viscosity Converter — Utilora",
+    "caption": "Dynamic viscosity: 1 Pa.s → 1,000 cP. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "b_kinematic_viscosity",
+    "label": "Kinematic viscosity",
+    "group": "B",
+    "toolId": "scientific_converter",
+    "canonicalUrl": "https://utilora.com/converters/scientific",
+    "demoInput": {
+      "value": 1,
+      "from": "m2/s",
+      "to": "cSt"
+    },
+    "expectedResult": "1,000,000 cSt",
+    "verified": true,
+    "videoHook": "Kinematic viscosity: 1 m2/s in seconds",
+    "suggestedTitle": "Kinematic viscosity Converter — Utilora",
+    "caption": "Kinematic viscosity: 1 m2/s → 1,000,000 cSt. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "b_surface_tension",
+    "label": "Surface tension",
+    "group": "B",
+    "toolId": "scientific_converter",
+    "canonicalUrl": "https://utilora.com/converters/scientific",
+    "demoInput": {
+      "value": 1,
+      "from": "N/m",
+      "to": "dyn/cm"
+    },
+    "expectedResult": "1,000 dyn/cm",
+    "verified": true,
+    "videoHook": "Surface tension: 1 N/m in seconds",
+    "suggestedTitle": "Surface tension Converter — Utilora",
+    "caption": "Surface tension: 1 N/m → 1,000 dyn/cm. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "b_moment_of_inertia",
+    "label": "Moment of inertia",
+    "group": "B",
+    "toolId": "scientific_converter",
+    "canonicalUrl": "https://utilora.com/converters/scientific",
+    "demoInput": {
+      "value": 1,
+      "from": "kg.m2",
+      "to": "lb.ft2"
+    },
+    "expectedResult": "23.7303604042 lb·ft²",
+    "verified": true,
+    "videoHook": "Moment of inertia: 1 kg.m2 in seconds",
+    "suggestedTitle": "Moment of inertia Converter — Utilora",
+    "caption": "Moment of inertia: 1 kg.m2 → 23.7303604042 lb·ft². Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "b_angular_momentum",
+    "label": "Angular momentum",
+    "group": "B",
+    "toolId": "scientific_converter",
+    "canonicalUrl": "https://utilora.com/converters/scientific",
+    "demoInput": {
+      "value": 1,
+      "from": "kg.m2/s",
+      "to": "N.m.s"
+    },
+    "expectedResult": "1 N·m·s",
+    "verified": true,
+    "videoHook": "Angular momentum: 1 kg.m2/s in seconds",
+    "suggestedTitle": "Angular momentum Converter — Utilora",
+    "caption": "Angular momentum: 1 kg.m2/s → 1 N·m·s. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "c_current",
+    "label": "Current",
+    "group": "C",
+    "toolId": "electronics_converter",
+    "canonicalUrl": "https://utilora.com/converters/electronics",
+    "demoInput": {
+      "value": 1,
+      "from": "A",
+      "to": "mA"
+    },
+    "expectedResult": "1,000 mA",
+    "verified": true,
+    "videoHook": "Current: 1 A in seconds",
+    "suggestedTitle": "Current Converter — Utilora",
+    "caption": "Current: 1 A → 1,000 mA. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "c_voltage",
+    "label": "Voltage",
+    "group": "C",
+    "toolId": "electronics_converter",
+    "canonicalUrl": "https://utilora.com/converters/electronics",
+    "demoInput": {
+      "value": 1,
+      "from": "V",
+      "to": "mV"
+    },
+    "expectedResult": "1,000 mV",
+    "verified": true,
+    "videoHook": "Voltage: 1 V in seconds",
+    "suggestedTitle": "Voltage Converter — Utilora",
+    "caption": "Voltage: 1 V → 1,000 mV. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "c_resistance",
+    "label": "Resistance",
+    "group": "C",
+    "toolId": "electronics_converter",
+    "canonicalUrl": "https://utilora.com/converters/electronics",
+    "demoInput": {
+      "value": 1,
+      "from": "ohm",
+      "to": "kohm"
+    },
+    "expectedResult": "0.001 kΩ",
+    "verified": true,
+    "videoHook": "Resistance: 1 ohm in seconds",
+    "suggestedTitle": "Resistance Converter — Utilora",
+    "caption": "Resistance: 1 ohm → 0.001 kΩ. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "c_conductance",
+    "label": "Conductance",
+    "group": "C",
+    "toolId": "electronics_converter",
+    "canonicalUrl": "https://utilora.com/converters/electronics",
+    "demoInput": {
+      "value": 1,
+      "from": "S",
+      "to": "mS"
+    },
+    "expectedResult": "1,000 mS",
+    "verified": true,
+    "videoHook": "Conductance: 1 S in seconds",
+    "suggestedTitle": "Conductance Converter — Utilora",
+    "caption": "Conductance: 1 S → 1,000 mS. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "c_charge",
+    "label": "Charge",
+    "group": "C",
+    "toolId": "electronics_converter",
+    "canonicalUrl": "https://utilora.com/converters/electronics",
+    "demoInput": {
+      "value": 1,
+      "from": "C",
+      "to": "mAh"
+    },
+    "expectedResult": "0.277777777778 mAh",
+    "verified": true,
+    "videoHook": "Charge: 1 C in seconds",
+    "suggestedTitle": "Charge Converter — Utilora",
+    "caption": "Charge: 1 C → 0.277777777778 mAh. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "c_capacitance",
+    "label": "Capacitance",
+    "group": "C",
+    "toolId": "electronics_converter",
+    "canonicalUrl": "https://utilora.com/converters/electronics",
+    "demoInput": {
+      "value": 1,
+      "from": "uF",
+      "to": "nF"
+    },
+    "expectedResult": "1,000 nF",
+    "verified": true,
+    "videoHook": "Capacitance: 1 uF in seconds",
+    "suggestedTitle": "Capacitance Converter — Utilora",
+    "caption": "Capacitance: 1 uF → 1,000 nF. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "c_inductance",
+    "label": "Inductance",
+    "group": "C",
+    "toolId": "electronics_converter",
+    "canonicalUrl": "https://utilora.com/converters/electronics",
+    "demoInput": {
+      "value": 1,
+      "from": "mH",
+      "to": "uH"
+    },
+    "expectedResult": "1,000 µH",
+    "verified": true,
+    "videoHook": "Inductance: 1 mH in seconds",
+    "suggestedTitle": "Inductance Converter — Utilora",
+    "caption": "Inductance: 1 mH → 1,000 µH. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "c_resistivity",
+    "label": "Resistivity",
+    "group": "C",
+    "toolId": "electronics_converter",
+    "canonicalUrl": "https://utilora.com/converters/electronics",
+    "demoInput": {
+      "value": 1,
+      "from": "ohm.m",
+      "to": "ohm.cm"
+    },
+    "expectedResult": "100 Ω·cm",
+    "verified": true,
+    "videoHook": "Resistivity: 1 ohm.m in seconds",
+    "suggestedTitle": "Resistivity Converter — Utilora",
+    "caption": "Resistivity: 1 ohm.m → 100 Ω·cm. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "c_conductivity",
+    "label": "Conductivity",
+    "group": "C",
+    "toolId": "electronics_converter",
+    "canonicalUrl": "https://utilora.com/converters/electronics",
+    "demoInput": {
+      "value": 1,
+      "from": "S/m",
+      "to": "mS/cm"
+    },
+    "expectedResult": "10 mS/cm",
+    "verified": true,
+    "videoHook": "Conductivity: 1 S/m in seconds",
+    "suggestedTitle": "Conductivity Converter — Utilora",
+    "caption": "Conductivity: 1 S/m → 10 mS/cm. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "c_electric_field_strength",
+    "label": "Electric field strength",
+    "group": "C",
+    "toolId": "electronics_converter",
+    "canonicalUrl": "https://utilora.com/converters/electronics",
+    "demoInput": {
+      "value": 1,
+      "from": "V/m",
+      "to": "kV/m"
+    },
+    "expectedResult": "0.001 kV/m",
+    "verified": true,
+    "videoHook": "Electric field strength: 1 V/m in seconds",
+    "suggestedTitle": "Electric field strength Converter — Utilora",
+    "caption": "Electric field strength: 1 V/m → 0.001 kV/m. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "c_potential_gradient",
+    "label": "Potential gradient",
+    "group": "C",
+    "toolId": "electronics_converter",
+    "canonicalUrl": "https://utilora.com/converters/electronics",
+    "demoInput": {
+      "value": 1,
+      "from": "V/cm",
+      "to": "V/m"
+    },
+    "expectedResult": "100 V/m",
+    "verified": true,
+    "videoHook": "Potential gradient: 1 V/cm in seconds",
+    "suggestedTitle": "Potential gradient Converter — Utilora",
+    "caption": "Potential gradient: 1 V/cm → 100 V/m. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "c_current_density",
+    "label": "Current density",
+    "group": "C",
+    "toolId": "electronics_converter",
+    "canonicalUrl": "https://utilora.com/converters/electronics",
+    "demoInput": {
+      "value": 1,
+      "from": "A/mm2",
+      "to": "A/m2"
+    },
+    "expectedResult": "1,000,000 A/m²",
+    "verified": true,
+    "videoHook": "Current density: 1 A/mm2 in seconds",
+    "suggestedTitle": "Current density Converter — Utilora",
+    "caption": "Current density: 1 A/mm2 → 1,000,000 A/m². Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "c_ampere_hour_to_coulomb",
+    "label": "Ampere-hour to coulomb",
+    "group": "C",
+    "toolId": "electronics_converter",
+    "canonicalUrl": "https://utilora.com/converters/electronics",
+    "demoInput": {
+      "value": 1,
+      "from": "Ah",
+      "to": "C"
+    },
+    "expectedResult": "3,600 C",
+    "verified": true,
+    "videoHook": "Ampere-hour to coulomb: 1 Ah in seconds",
+    "suggestedTitle": "Ampere-hour to coulomb Converter — Utilora",
+    "caption": "Ampere-hour to coulomb: 1 Ah → 3,600 C. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "c_watt_hour_to_joule",
+    "label": "Watt-hour to joule",
+    "group": "C",
+    "toolId": "electronics_converter",
+    "canonicalUrl": "https://utilora.com/converters/electronics",
+    "demoInput": {
+      "value": 1,
+      "from": "Wh",
+      "to": "J"
+    },
+    "expectedResult": "3,600 J",
+    "verified": true,
+    "videoHook": "Watt-hour to joule: 1 Wh in seconds",
+    "suggestedTitle": "Watt-hour to joule Converter — Utilora",
+    "caption": "Watt-hour to joule: 1 Wh → 3,600 J. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "c_dbm_to_power",
+    "label": "dBm to power",
+    "group": "C",
+    "toolId": "electronics_converter",
+    "canonicalUrl": "https://utilora.com/converters/electronics",
+    "demoInput": {
+      "value": 1,
+      "from": "dBm",
+      "to": "mW"
+    },
+    "expectedResult": "1.25892541179 mW",
+    "verified": true,
+    "videoHook": "dBm to power: 1 dBm in seconds",
+    "suggestedTitle": "dBm to power Converter — Utilora",
+    "caption": "dBm to power: 1 dBm → 1.25892541179 mW. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "d_volumetric_flow",
+    "label": "Volumetric flow",
+    "group": "D",
+    "toolId": "engineering_converter",
+    "canonicalUrl": "https://utilora.com/converters/engineering",
+    "demoInput": {
+      "value": 1,
+      "from": "L/min",
+      "to": "galUS/min"
+    },
+    "expectedResult": "0.264172052358 US gal/min",
+    "verified": true,
+    "videoHook": "Volumetric flow: 1 L/min in seconds",
+    "suggestedTitle": "Volumetric flow Converter — Utilora",
+    "caption": "Volumetric flow: 1 L/min → 0.264172052358 US gal/min. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "d_mass_flow",
+    "label": "Mass flow",
+    "group": "D",
+    "toolId": "engineering_converter",
+    "canonicalUrl": "https://utilora.com/converters/engineering",
+    "demoInput": {
+      "value": 1,
+      "from": "kg/h",
+      "to": "lb/h"
+    },
+    "expectedResult": "2.20462262185 lb/h",
+    "verified": true,
+    "videoHook": "Mass flow: 1 kg/h in seconds",
+    "suggestedTitle": "Mass flow Converter — Utilora",
+    "caption": "Mass flow: 1 kg/h → 2.20462262185 lb/h. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "d_thermal_conductivity",
+    "label": "Thermal conductivity",
+    "group": "D",
+    "toolId": "engineering_converter",
+    "canonicalUrl": "https://utilora.com/converters/engineering",
+    "demoInput": {
+      "value": 1,
+      "from": "W/(m.K)",
+      "to": "BTU/(h.ft.F)"
+    },
+    "expectedResult": "0.577789316543 BTU/(h·ft·°F)",
+    "verified": true,
+    "videoHook": "Thermal conductivity: 1 W/(m.K) in seconds",
+    "suggestedTitle": "Thermal conductivity Converter — Utilora",
+    "caption": "Thermal conductivity: 1 W/(m.K) → 0.577789316543 BTU/(h·ft·°F). Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "d_thermal_resistance",
+    "label": "Thermal resistance",
+    "group": "D",
+    "toolId": "engineering_converter",
+    "canonicalUrl": "https://utilora.com/converters/engineering",
+    "demoInput": {
+      "value": 1,
+      "from": "K/W",
+      "to": "F.h/BTU"
+    },
+    "expectedResult": "0.527527926484 °F·h/BTU",
+    "verified": true,
+    "videoHook": "Thermal resistance: 1 K/W in seconds",
+    "suggestedTitle": "Thermal resistance Converter — Utilora",
+    "caption": "Thermal resistance: 1 K/W → 0.527527926484 °F·h/BTU. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "d_thermal_resistivity",
+    "label": "Thermal resistivity",
+    "group": "D",
+    "toolId": "engineering_converter",
+    "canonicalUrl": "https://utilora.com/converters/engineering",
+    "demoInput": {
+      "value": 1,
+      "from": "m.K/W",
+      "to": "ft.h.F/BTU"
+    },
+    "expectedResult": "1.73073561456 ft·h·°F/BTU",
+    "verified": true,
+    "videoHook": "Thermal resistivity: 1 m.K/W in seconds",
+    "suggestedTitle": "Thermal resistivity Converter — Utilora",
+    "caption": "Thermal resistivity: 1 m.K/W → 1.73073561456 ft·h·°F/BTU. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "d_heat_transfer_coefficient",
+    "label": "Heat transfer coefficient",
+    "group": "D",
+    "toolId": "engineering_converter",
+    "canonicalUrl": "https://utilora.com/converters/engineering",
+    "demoInput": {
+      "value": 1,
+      "from": "W/(m2.K)",
+      "to": "BTU/(h.ft2.F)"
+    },
+    "expectedResult": "0.176110183686 BTU/(h·ft²·°F)",
+    "verified": true,
+    "videoHook": "Heat transfer coefficient: 1 W/(m2.K) in seconds",
+    "suggestedTitle": "Heat transfer coefficient Converter — Utilora",
+    "caption": "Heat transfer coefficient: 1 W/(m2.K) → 0.176110183686 BTU/(h·ft²·°F). Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "d_specific_heat_capacity",
+    "label": "Specific heat capacity",
+    "group": "D",
+    "toolId": "engineering_converter",
+    "canonicalUrl": "https://utilora.com/converters/engineering",
+    "demoInput": {
+      "value": 1,
+      "from": "J/(kg.K)",
+      "to": "BTU/(lb.F)"
+    },
+    "expectedResult": "0.000238845896627 BTU/(lb·°F)",
+    "verified": true,
+    "videoHook": "Specific heat capacity: 1 J/(kg.K) in seconds",
+    "suggestedTitle": "Specific heat capacity Converter — Utilora",
+    "caption": "Specific heat capacity: 1 J/(kg.K) → 0.000238845896627 BTU/(lb·°F). Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "d_heat_capacity",
+    "label": "Heat capacity",
+    "group": "D",
+    "toolId": "engineering_converter",
+    "canonicalUrl": "https://utilora.com/converters/engineering",
+    "demoInput": {
+      "value": 1,
+      "from": "kJ/K",
+      "to": "BTU/F"
+    },
+    "expectedResult": "0.526565066841 BTU/°F",
+    "verified": true,
+    "videoHook": "Heat capacity: 1 kJ/K in seconds",
+    "suggestedTitle": "Heat capacity Converter — Utilora",
+    "caption": "Heat capacity: 1 kJ/K → 0.526565066841 BTU/°F. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "d_heat_flux",
+    "label": "Heat flux",
+    "group": "D",
+    "toolId": "engineering_converter",
+    "canonicalUrl": "https://utilora.com/converters/engineering",
+    "demoInput": {
+      "value": 1,
+      "from": "W/m2",
+      "to": "BTU/(h.ft2)"
+    },
+    "expectedResult": "0.316998330634 BTU/(h·ft²)",
+    "verified": true,
+    "videoHook": "Heat flux: 1 W/m2 in seconds",
+    "suggestedTitle": "Heat flux Converter — Utilora",
+    "caption": "Heat flux: 1 W/m2 → 0.316998330634 BTU/(h·ft²). Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "d_specific_energy",
+    "label": "Specific energy",
+    "group": "D",
+    "toolId": "engineering_converter",
+    "canonicalUrl": "https://utilora.com/converters/engineering",
+    "demoInput": {
+      "value": 1,
+      "from": "MJ/kg",
+      "to": "kWh/kg"
+    },
+    "expectedResult": "0.277777777778 kWh/kg",
+    "verified": true,
+    "videoHook": "Specific energy: 1 MJ/kg in seconds",
+    "suggestedTitle": "Specific energy Converter — Utilora",
+    "caption": "Specific energy: 1 MJ/kg → 0.277777777778 kWh/kg. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "d_specific_volume",
+    "label": "Specific volume",
+    "group": "D",
+    "toolId": "engineering_converter",
+    "canonicalUrl": "https://utilora.com/converters/engineering",
+    "demoInput": {
+      "value": 1,
+      "from": "m3/kg",
+      "to": "ft3/lb"
+    },
+    "expectedResult": "16.018463374 ft³/lb",
+    "verified": true,
+    "videoHook": "Specific volume: 1 m3/kg in seconds",
+    "suggestedTitle": "Specific volume Converter — Utilora",
+    "caption": "Specific volume: 1 m3/kg → 16.018463374 ft³/lb. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "d_thermal_diffusivity",
+    "label": "Thermal diffusivity",
+    "group": "D",
+    "toolId": "engineering_converter",
+    "canonicalUrl": "https://utilora.com/converters/engineering",
+    "demoInput": {
+      "value": 1,
+      "from": "m2/s",
+      "to": "ft2/s"
+    },
+    "expectedResult": "10.7639104167 ft²/s",
+    "verified": true,
+    "videoHook": "Thermal diffusivity: 1 m2/s in seconds",
+    "suggestedTitle": "Thermal diffusivity Converter — Utilora",
+    "caption": "Thermal diffusivity: 1 m2/s → 10.7639104167 ft²/s. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "d_permeability",
+    "label": "Permeability",
+    "group": "D",
+    "toolId": "engineering_converter",
+    "canonicalUrl": "https://utilora.com/converters/engineering",
+    "demoInput": {
+      "value": 1,
+      "from": "H/m",
+      "to": "uH/m"
+    },
+    "expectedResult": "1,000,000 µH/m",
+    "verified": true,
+    "videoHook": "Permeability: 1 H/m in seconds",
+    "suggestedTitle": "Permeability Converter — Utilora",
+    "caption": "Permeability: 1 H/m → 1,000,000 µH/m. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "d_fuel_economy",
+    "label": "Fuel economy",
+    "group": "D",
+    "toolId": "engineering_converter",
+    "canonicalUrl": "https://utilora.com/converters/engineering",
+    "demoInput": {
+      "value": 1,
+      "from": "L/100km",
+      "to": "mpgUS"
+    },
+    "expectedResult": "235.214583 mpg US",
+    "verified": true,
+    "videoHook": "Fuel economy: 1 L/100km in seconds",
+    "suggestedTitle": "Fuel economy Converter — Utilora",
+    "caption": "Fuel economy: 1 L/100km → 235.214583 mpg US. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "d_heating_cooling_capacity",
+    "label": "Heating/cooling capacity",
+    "group": "D",
+    "toolId": "engineering_converter",
+    "canonicalUrl": "https://utilora.com/converters/engineering",
+    "demoInput": {
+      "value": 1,
+      "from": "kW",
+      "to": "BTU/h"
+    },
+    "expectedResult": "3,412.14163313 BTU/h",
+    "verified": true,
+    "videoHook": "Heating/cooling capacity: 1 kW in seconds",
+    "suggestedTitle": "Heating/cooling capacity Converter — Utilora",
+    "caption": "Heating/cooling capacity: 1 kW → 3,412.14163313 BTU/h. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "e_land_area",
+    "label": "Land area",
+    "group": "E",
+    "toolId": "construction_converter",
+    "canonicalUrl": "https://utilora.com/converters/construction",
+    "demoInput": {
+      "value": 1,
+      "from": "acre",
+      "to": "ha"
+    },
+    "expectedResult": "0.40468564224 ha",
+    "verified": true,
+    "videoHook": "Land area: 1 acre in seconds",
+    "suggestedTitle": "Land area Converter — Utilora",
+    "caption": "Land area: 1 acre → 0.40468564224 ha. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "e_square_feet_to_square_metres",
+    "label": "Square feet to square metres",
+    "group": "E",
+    "toolId": "construction_converter",
+    "canonicalUrl": "https://utilora.com/converters/construction",
+    "demoInput": {
+      "value": 1,
+      "from": "ft2",
+      "to": "m2"
+    },
+    "expectedResult": "0.09290304 m²",
+    "verified": true,
+    "videoHook": "Square feet to square metres: 1 ft2 in seconds",
+    "suggestedTitle": "Square feet to square metres Converter — Utilora",
+    "caption": "Square feet to square metres: 1 ft2 → 0.09290304 m². Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "e_acres_to_hectares",
+    "label": "Acres to hectares",
+    "group": "E",
+    "toolId": "construction_converter",
+    "canonicalUrl": "https://utilora.com/converters/construction",
+    "demoInput": {
+      "value": 1,
+      "from": "acre",
+      "to": "ha"
+    },
+    "expectedResult": "0.40468564224 ha",
+    "verified": true,
+    "videoHook": "Acres to hectares: 1 acre in seconds",
+    "suggestedTitle": "Acres to hectares Converter — Utilora",
+    "caption": "Acres to hectares: 1 acre → 0.40468564224 ha. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "e_perches_to_acres",
+    "label": "Perches to acres",
+    "group": "E",
+    "toolId": "construction_converter",
+    "canonicalUrl": "https://utilora.com/converters/construction",
+    "demoInput": {
+      "value": 1,
+      "from": "perch",
+      "to": "acre"
+    },
+    "expectedResult": "0.00625 ac",
+    "verified": true,
+    "videoHook": "Perches to acres: 1 perch in seconds",
+    "suggestedTitle": "Perches to acres Converter — Utilora",
+    "caption": "Perches to acres: 1 perch → 0.00625 ac. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "e_roods_to_perches",
+    "label": "Roods to perches",
+    "group": "E",
+    "toolId": "construction_converter",
+    "canonicalUrl": "https://utilora.com/converters/construction",
+    "demoInput": {
+      "value": 1,
+      "from": "rood",
+      "to": "perch"
+    },
+    "expectedResult": "40 perch",
+    "verified": true,
+    "videoHook": "Roods to perches: 1 rood in seconds",
+    "suggestedTitle": "Roods to perches Converter — Utilora",
+    "caption": "Roods to perches: 1 rood → 40 perch. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "e_cubic_feet_to_cubic_metres",
+    "label": "Cubic feet to cubic metres",
+    "group": "E",
+    "toolId": "construction_converter",
+    "canonicalUrl": "https://utilora.com/converters/construction",
+    "demoInput": {
+      "value": 1,
+      "from": "ft3",
+      "to": "m3"
+    },
+    "expectedResult": "0.028316846592 m³",
+    "verified": true,
+    "videoHook": "Cubic feet to cubic metres: 1 ft3 in seconds",
+    "suggestedTitle": "Cubic feet to cubic metres Converter — Utilora",
+    "caption": "Cubic feet to cubic metres: 1 ft3 → 0.028316846592 m³. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "e_cubic_yards_to_cubic_metres",
+    "label": "Cubic yards to cubic metres",
+    "group": "E",
+    "toolId": "construction_converter",
+    "canonicalUrl": "https://utilora.com/converters/construction",
+    "demoInput": {
+      "value": 1,
+      "from": "yd3",
+      "to": "m3"
+    },
+    "expectedResult": "0.764554857984 m³",
+    "verified": true,
+    "videoHook": "Cubic yards to cubic metres: 1 yd3 in seconds",
+    "suggestedTitle": "Cubic yards to cubic metres Converter — Utilora",
+    "caption": "Cubic yards to cubic metres: 1 yd3 → 0.764554857984 m³. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "e_material_volume_to_mass",
+    "label": "Material volume-to-mass",
+    "group": "E",
+    "toolId": "construction_converter",
+    "canonicalUrl": "https://utilora.com/converters/construction",
+    "demoInput": {
+      "value": 1,
+      "from": "m3",
+      "to": "kg",
+      "context": {
+        "density": 2400
+      }
+    },
+    "expectedResult": "2,400 kg",
+    "verified": true,
+    "videoHook": "Material volume-to-mass: 1 m3 in seconds",
+    "suggestedTitle": "Material volume-to-mass Converter — Utilora",
+    "caption": "Material volume-to-mass: 1 m3 → 2,400 kg. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "e_material_mass_to_volume",
+    "label": "Material mass-to-volume",
+    "group": "E",
+    "toolId": "construction_converter",
+    "canonicalUrl": "https://utilora.com/converters/construction",
+    "demoInput": {
+      "value": 1,
+      "from": "kg",
+      "to": "m3",
+      "context": {
+        "density": 2400
+      }
+    },
+    "expectedResult": "0.000416666666667 m³",
+    "verified": true,
+    "videoHook": "Material mass-to-volume: 1 kg in seconds",
+    "suggestedTitle": "Material mass-to-volume Converter — Utilora",
+    "caption": "Material mass-to-volume: 1 kg → 0.000416666666667 m³. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "e_stress_units",
+    "label": "Stress units",
+    "group": "E",
+    "toolId": "construction_converter",
+    "canonicalUrl": "https://utilora.com/converters/construction",
+    "demoInput": {
+      "value": 1,
+      "from": "MPa",
+      "to": "ksi"
+    },
+    "expectedResult": "0.14503773773 ksi",
+    "verified": true,
+    "videoHook": "Stress units: 1 MPa in seconds",
+    "suggestedTitle": "Stress units Converter — Utilora",
+    "caption": "Stress units: 1 MPa → 0.14503773773 ksi. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "e_section_modulus",
+    "label": "Section modulus",
+    "group": "E",
+    "toolId": "construction_converter",
+    "canonicalUrl": "https://utilora.com/converters/construction",
+    "demoInput": {
+      "value": 1,
+      "from": "cm3",
+      "to": "in3"
+    },
+    "expectedResult": "0.0610237440947 in³",
+    "verified": true,
+    "videoHook": "Section modulus: 1 cm3 in seconds",
+    "suggestedTitle": "Section modulus Converter — Utilora",
+    "caption": "Section modulus: 1 cm3 → 0.0610237440947 in³. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "e_second_moment_of_area",
+    "label": "Second moment of area",
+    "group": "E",
+    "toolId": "construction_converter",
+    "canonicalUrl": "https://utilora.com/converters/construction",
+    "demoInput": {
+      "value": 1,
+      "from": "cm4",
+      "to": "in4"
+    },
+    "expectedResult": "0.0240250961003 in⁴",
+    "verified": true,
+    "videoHook": "Second moment of area: 1 cm4 in seconds",
+    "suggestedTitle": "Second moment of area Converter — Utilora",
+    "caption": "Second moment of area: 1 cm4 → 0.0240250961003 in⁴. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "e_rainfall_depth",
+    "label": "Rainfall depth",
+    "group": "E",
+    "toolId": "construction_converter",
+    "canonicalUrl": "https://utilora.com/converters/construction",
+    "demoInput": {
+      "value": 1,
+      "from": "mm",
+      "to": "in"
+    },
+    "expectedResult": "0.0393700787402 in",
+    "verified": true,
+    "videoHook": "Rainfall depth: 1 mm in seconds",
+    "suggestedTitle": "Rainfall depth Converter — Utilora",
+    "caption": "Rainfall depth: 1 mm → 0.0393700787402 in. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "e_agricultural_yield",
+    "label": "Agricultural yield",
+    "group": "E",
+    "toolId": "construction_converter",
+    "canonicalUrl": "https://utilora.com/converters/construction",
+    "demoInput": {
+      "value": 1,
+      "from": "t/ha",
+      "to": "lb/acre"
+    },
+    "expectedResult": "892.180041932 lb/ac",
+    "verified": true,
+    "videoHook": "Agricultural yield: 1 t/ha in seconds",
+    "suggestedTitle": "Agricultural yield Converter — Utilora",
+    "caption": "Agricultural yield: 1 t/ha → 892.180041932 lb/ac. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "e_seed_application_rate",
+    "label": "Seed application rate",
+    "group": "E",
+    "toolId": "construction_converter",
+    "canonicalUrl": "https://utilora.com/converters/construction",
+    "demoInput": {
+      "value": 1,
+      "from": "kg/ha",
+      "to": "lb/acre"
+    },
+    "expectedResult": "0.892180041932 lb/ac",
+    "verified": true,
+    "videoHook": "Seed application rate: 1 kg/ha in seconds",
+    "suggestedTitle": "Seed application rate Converter — Utilora",
+    "caption": "Seed application rate: 1 kg/ha → 0.892180041932 lb/ac. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "f_digital_storage",
+    "label": "Digital storage",
+    "group": "F",
+    "toolId": "digital_converter",
+    "canonicalUrl": "https://utilora.com/converters/digital",
+    "demoInput": {
+      "value": 1,
+      "from": "GB",
+      "to": "GiB"
+    },
+    "expectedResult": "0.931322574615 GiB",
+    "verified": true,
+    "videoHook": "Digital storage: 1 GB in seconds",
+    "suggestedTitle": "Digital storage Converter — Utilora",
+    "caption": "Digital storage: 1 GB → 0.931322574615 GiB. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "f_bits_to_bytes",
+    "label": "Bits to bytes",
+    "group": "F",
+    "toolId": "digital_converter",
+    "canonicalUrl": "https://utilora.com/converters/digital",
+    "demoInput": {
+      "value": 1,
+      "from": "bit",
+      "to": "B"
+    },
+    "expectedResult": "0.125 B",
+    "verified": true,
+    "videoHook": "Bits to bytes: 1 bit in seconds",
+    "suggestedTitle": "Bits to bytes Converter — Utilora",
+    "caption": "Bits to bytes: 1 bit → 0.125 B. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "f_decimal_binary_storage_units",
+    "label": "Decimal/binary storage units",
+    "group": "F",
+    "toolId": "digital_converter",
+    "canonicalUrl": "https://utilora.com/converters/digital",
+    "demoInput": {
+      "value": 1,
+      "from": "MB",
+      "to": "MiB"
+    },
+    "expectedResult": "0.953674316406 MiB",
+    "verified": true,
+    "videoHook": "Decimal/binary storage units: 1 MB in seconds",
+    "suggestedTitle": "Decimal/binary storage units Converter — Utilora",
+    "caption": "Decimal/binary storage units: 1 MB → 0.953674316406 MiB. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "f_data_transfer_rate",
+    "label": "Data transfer rate",
+    "group": "F",
+    "toolId": "digital_converter",
+    "canonicalUrl": "https://utilora.com/converters/digital",
+    "demoInput": {
+      "value": 1,
+      "from": "Mbit/s",
+      "to": "MB/s"
+    },
+    "expectedResult": "0.125 MB/s",
+    "verified": true,
+    "videoHook": "Data transfer rate: 1 Mbit/s in seconds",
+    "suggestedTitle": "Data transfer rate Converter — Utilora",
+    "caption": "Data transfer rate: 1 Mbit/s → 0.125 MB/s. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "f_bandwidth",
+    "label": "Bandwidth",
+    "group": "F",
+    "toolId": "digital_converter",
+    "canonicalUrl": "https://utilora.com/converters/digital",
+    "demoInput": {
+      "value": 1,
+      "from": "Gbit/s",
+      "to": "MiB/s"
+    },
+    "expectedResult": "119.209289551 MiB/s",
+    "verified": true,
+    "videoHook": "Bandwidth: 1 Gbit/s in seconds",
+    "suggestedTitle": "Bandwidth Converter — Utilora",
+    "caption": "Bandwidth: 1 Gbit/s → 119.209289551 MiB/s. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "f_binary",
+    "label": "Binary",
+    "group": "F",
+    "toolId": "digital_converter",
+    "canonicalUrl": "https://utilora.com/converters/digital",
+    "demoInput": {
+      "value": "11111111",
+      "from": "binary",
+      "to": "decimal"
+    },
+    "expectedResult": "255",
+    "verified": true,
+    "videoHook": "Binary: 11111111 binary in seconds",
+    "suggestedTitle": "Binary Converter — Utilora",
+    "caption": "Binary: 11111111 binary → 255. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "f_decimal",
+    "label": "Decimal",
+    "group": "F",
+    "toolId": "digital_converter",
+    "canonicalUrl": "https://utilora.com/converters/digital",
+    "demoInput": {
+      "value": "255",
+      "from": "decimal",
+      "to": "binary"
+    },
+    "expectedResult": "11111111",
+    "verified": true,
+    "videoHook": "Decimal: 255 decimal in seconds",
+    "suggestedTitle": "Decimal Converter — Utilora",
+    "caption": "Decimal: 255 decimal → 11111111. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "f_octal",
+    "label": "Octal",
+    "group": "F",
+    "toolId": "digital_converter",
+    "canonicalUrl": "https://utilora.com/converters/digital",
+    "demoInput": {
+      "value": "377",
+      "from": "octal",
+      "to": "decimal"
+    },
+    "expectedResult": "255",
+    "verified": true,
+    "videoHook": "Octal: 377 octal in seconds",
+    "suggestedTitle": "Octal Converter — Utilora",
+    "caption": "Octal: 377 octal → 255. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "f_hexadecimal",
+    "label": "Hexadecimal",
+    "group": "F",
+    "toolId": "digital_converter",
+    "canonicalUrl": "https://utilora.com/converters/digital",
+    "demoInput": {
+      "value": "FF",
+      "from": "hex",
+      "to": "decimal"
+    },
+    "expectedResult": "255",
+    "verified": true,
+    "videoHook": "Hexadecimal: FF hex in seconds",
+    "suggestedTitle": "Hexadecimal Converter — Utilora",
+    "caption": "Hexadecimal: FF hex → 255. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "f_universal_number_base",
+    "label": "Universal number base",
+    "group": "F",
+    "toolId": "digital_converter",
+    "canonicalUrl": "https://utilora.com/converters/digital",
+    "demoInput": {
+      "value": "ZZ",
+      "from": "base36",
+      "to": "decimal",
+      "context": {
+        "fromBase": 36,
+        "toBase": 10
+      }
+    },
+    "expectedResult": "1295",
+    "verified": true,
+    "videoHook": "Universal number base: ZZ base36 in seconds",
+    "suggestedTitle": "Universal number base Converter — Utilora",
+    "caption": "Universal number base: ZZ base36 → 1295. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "f_integer_representation",
+    "label": "Integer representation",
+    "group": "F",
+    "toolId": "digital_converter",
+    "canonicalUrl": "https://utilora.com/converters/digital",
+    "demoInput": {
+      "value": 255,
+      "from": "uint8",
+      "to": "hex",
+      "context": {
+        "bits": 8
+      }
+    },
+    "expectedResult": "0x000000FF",
+    "verified": true,
+    "videoHook": "Integer representation: 255 uint8 in seconds",
+    "suggestedTitle": "Integer representation Converter — Utilora",
+    "caption": "Integer representation: 255 uint8 → 0x000000FF. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "f_signed_unsigned_integers",
+    "label": "Signed/unsigned integers",
+    "group": "F",
+    "toolId": "digital_converter",
+    "canonicalUrl": "https://utilora.com/converters/digital",
+    "demoInput": {
+      "value": -1,
+      "from": "int16",
+      "to": "uint16",
+      "context": {
+        "bits": 16
+      }
+    },
+    "expectedResult": "65535",
+    "verified": true,
+    "videoHook": "Signed/unsigned integers: -1 int16 in seconds",
+    "suggestedTitle": "Signed/unsigned integers Converter — Utilora",
+    "caption": "Signed/unsigned integers: -1 int16 → 65535. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "f_ieee_754_floating_point_representation",
+    "label": "IEEE 754 floating-point representation",
+    "group": "F",
+    "toolId": "digital_converter",
+    "canonicalUrl": "https://utilora.com/converters/digital",
+    "demoInput": {
+      "value": 1,
+      "from": "float32",
+      "to": "hex"
+    },
+    "expectedResult": "0x3F800000",
+    "verified": true,
+    "videoHook": "IEEE 754 floating-point representation: 1 float32 in seconds",
+    "suggestedTitle": "IEEE 754 floating-point representation Converter — Utilora",
+    "caption": "IEEE 754 floating-point representation: 1 float32 → 0x3F800000. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "f_unix_timestamps",
+    "label": "Unix timestamps",
+    "group": "F",
+    "toolId": "digital_converter",
+    "canonicalUrl": "https://utilora.com/converters/digital",
+    "demoInput": {
+      "value": 1705320000,
+      "from": "unix",
+      "to": "iso"
+    },
+    "expectedResult": "2024-01-15T12:00:00.000Z",
+    "verified": true,
+    "videoHook": "Unix timestamps: 1705320000 unix in seconds",
+    "suggestedTitle": "Unix timestamps Converter — Utilora",
+    "caption": "Unix timestamps: 1705320000 unix → 2024-01-15T12:00:00.000Z. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "f_iso_8601",
+    "label": "ISO 8601",
+    "group": "F",
+    "toolId": "digital_converter",
+    "canonicalUrl": "https://utilora.com/converters/digital",
+    "demoInput": {
+      "value": "2024-01-15T12:00:00Z",
+      "from": "iso",
+      "to": "unix"
+    },
+    "expectedResult": "1705320000 (Monday, January 15, 2024 at 12:00:00 PM UTC)",
+    "verified": true,
+    "videoHook": "ISO 8601: 2024-01-15T12:00:00Z iso in seconds",
+    "suggestedTitle": "ISO 8601 Converter — Utilora",
+    "caption": "ISO 8601: 2024-01-15T12:00:00Z iso → 1705320000 (Monday, January 15, 2024 at 12:00:00 PM UTC). Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "g_cooking_volume",
+    "label": "Cooking volume",
+    "group": "G",
+    "toolId": "cooking_converter",
+    "canonicalUrl": "https://utilora.com/converters/cooking",
+    "demoInput": {
+      "value": 1,
+      "from": "cupUS",
+      "to": "mL"
+    },
+    "expectedResult": "236.5882365 mL",
+    "verified": true,
+    "videoHook": "Cooking volume: 1 cupUS in seconds",
+    "suggestedTitle": "Cooking volume Converter — Utilora",
+    "caption": "Cooking volume: 1 cupUS → 236.5882365 mL. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "g_cooking_weight",
+    "label": "Cooking weight",
+    "group": "G",
+    "toolId": "cooking_converter",
+    "canonicalUrl": "https://utilora.com/converters/cooking",
+    "demoInput": {
+      "value": 1,
+      "from": "oz",
+      "to": "g"
+    },
+    "expectedResult": "28.349523125 g",
+    "verified": true,
+    "videoHook": "Cooking weight: 1 oz in seconds",
+    "suggestedTitle": "Cooking weight Converter — Utilora",
+    "caption": "Cooking weight: 1 oz → 28.349523125 g. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "g_cups_to_grams",
+    "label": "Cups to grams",
+    "group": "G",
+    "toolId": "cooking_converter",
+    "canonicalUrl": "https://utilora.com/converters/cooking",
+    "demoInput": {
+      "value": 1,
+      "from": "cupUS",
+      "to": "g",
+      "context": {
+        "ingredient": "flour"
+      }
+    },
+    "expectedResult": "125.391765345 g",
+    "verified": true,
+    "videoHook": "Cups to grams: 1 cupUS in seconds",
+    "suggestedTitle": "Cups to grams Converter — Utilora",
+    "caption": "Cups to grams: 1 cupUS → 125.391765345 g. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "g_grams_to_cups",
+    "label": "Grams to cups",
+    "group": "G",
+    "toolId": "cooking_converter",
+    "canonicalUrl": "https://utilora.com/converters/cooking",
+    "demoInput": {
+      "value": 1,
+      "from": "g",
+      "to": "cupUS",
+      "context": {
+        "ingredient": "flour"
+      }
+    },
+    "expectedResult": "0.00797500535421 US cup",
+    "verified": true,
+    "videoHook": "Grams to cups: 1 g in seconds",
+    "suggestedTitle": "Grams to cups Converter — Utilora",
+    "caption": "Grams to cups: 1 g → 0.00797500535421 US cup. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "g_tablespoons_to_millilitres",
+    "label": "Tablespoons to millilitres",
+    "group": "G",
+    "toolId": "cooking_converter",
+    "canonicalUrl": "https://utilora.com/converters/cooking",
+    "demoInput": {
+      "value": 1,
+      "from": "tbspUS",
+      "to": "mL"
+    },
+    "expectedResult": "14.7867647813 mL",
+    "verified": true,
+    "videoHook": "Tablespoons to millilitres: 1 tbspUS in seconds",
+    "suggestedTitle": "Tablespoons to millilitres Converter — Utilora",
+    "caption": "Tablespoons to millilitres: 1 tbspUS → 14.7867647813 mL. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "g_teaspoons_to_millilitres",
+    "label": "Teaspoons to millilitres",
+    "group": "G",
+    "toolId": "cooking_converter",
+    "canonicalUrl": "https://utilora.com/converters/cooking",
+    "demoInput": {
+      "value": 1,
+      "from": "tspUS",
+      "to": "mL"
+    },
+    "expectedResult": "4.92892159375 mL",
+    "verified": true,
+    "videoHook": "Teaspoons to millilitres: 1 tspUS in seconds",
+    "suggestedTitle": "Teaspoons to millilitres Converter — Utilora",
+    "caption": "Teaspoons to millilitres: 1 tspUS → 4.92892159375 mL. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "g_oven_temperature",
+    "label": "Oven temperature",
+    "group": "G",
+    "toolId": "cooking_converter",
+    "canonicalUrl": "https://utilora.com/converters/cooking",
+    "demoInput": {
+      "value": 1,
+      "from": "C",
+      "to": "F"
+    },
+    "expectedResult": "33.8 °F",
+    "verified": true,
+    "videoHook": "Oven temperature: 1 C in seconds",
+    "suggestedTitle": "Oven temperature Converter — Utilora",
+    "caption": "Oven temperature: 1 C → 33.8 °F. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "g_recipe_serving_scaling",
+    "label": "Recipe serving scaling",
+    "group": "G",
+    "toolId": "cooking_converter",
+    "canonicalUrl": "https://utilora.com/converters/cooking",
+    "demoInput": {
+      "value": 2,
+      "from": "servings",
+      "to": "servings",
+      "context": {
+        "originalServings": 4,
+        "targetServings": 6
+      }
+    },
+    "expectedResult": "3 (×1.5)",
+    "verified": true,
+    "videoHook": "Recipe serving scaling: 2 servings in seconds",
+    "suggestedTitle": "Recipe serving scaling Converter — Utilora",
+    "caption": "Recipe serving scaling: 2 servings → 3 (×1.5). Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "g_butter_measurements",
+    "label": "Butter measurements",
+    "group": "G",
+    "toolId": "cooking_converter",
+    "canonicalUrl": "https://utilora.com/converters/cooking",
+    "demoInput": {
+      "value": 1,
+      "from": "tbspUS",
+      "to": "g",
+      "context": {
+        "ingredient": "butter"
+      }
+    },
+    "expectedResult": "13.4707427157 g",
+    "verified": true,
+    "videoHook": "Butter measurements: 1 tbspUS in seconds",
+    "suggestedTitle": "Butter measurements Converter — Utilora",
+    "caption": "Butter measurements: 1 tbspUS → 13.4707427157 g. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "g_ingredient_volume_to_weight",
+    "label": "Ingredient volume-to-weight",
+    "group": "G",
+    "toolId": "cooking_converter",
+    "canonicalUrl": "https://utilora.com/converters/cooking",
+    "demoInput": {
+      "value": 1,
+      "from": "cupUS",
+      "to": "g",
+      "context": {
+        "ingredient": "sugar"
+      }
+    },
+    "expectedResult": "199.917059843 g",
+    "verified": true,
+    "videoHook": "Ingredient volume-to-weight: 1 cupUS in seconds",
+    "suggestedTitle": "Ingredient volume-to-weight Converter — Utilora",
+    "caption": "Ingredient volume-to-weight: 1 cupUS → 199.917059843 g. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "h_metric_to_imperial",
+    "label": "Metric to imperial",
+    "group": "H",
+    "toolId": "regional_converter",
+    "canonicalUrl": "https://utilora.com/converters/international",
+    "demoInput": {
+      "value": 1,
+      "from": "cm",
+      "to": "in"
+    },
+    "expectedResult": "0.393700787402 in",
+    "verified": true,
+    "videoHook": "Metric to imperial: 1 cm in seconds",
+    "suggestedTitle": "Metric to imperial Converter — Utilora",
+    "caption": "Metric to imperial: 1 cm → 0.393700787402 in. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "h_imperial_to_metric",
+    "label": "Imperial to metric",
+    "group": "H",
+    "toolId": "regional_converter",
+    "canonicalUrl": "https://utilora.com/converters/international",
+    "demoInput": {
+      "value": 1,
+      "from": "ft",
+      "to": "m"
+    },
+    "expectedResult": "0.3048 m",
+    "verified": true,
+    "videoHook": "Imperial to metric: 1 ft in seconds",
+    "suggestedTitle": "Imperial to metric Converter — Utilora",
+    "caption": "Imperial to metric: 1 ft → 0.3048 m. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "h_us_customary_to_metric",
+    "label": "US customary to metric",
+    "group": "H",
+    "toolId": "regional_converter",
+    "canonicalUrl": "https://utilora.com/converters/international",
+    "demoInput": {
+      "value": 1,
+      "from": "galUS",
+      "to": "L"
+    },
+    "expectedResult": "3.785411784 L",
+    "verified": true,
+    "videoHook": "US customary to metric: 1 galUS in seconds",
+    "suggestedTitle": "US customary to metric Converter — Utilora",
+    "caption": "US customary to metric: 1 galUS → 3.785411784 L. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "h_shoe_sizes",
+    "label": "Shoe sizes",
+    "group": "H",
+    "toolId": "regional_converter",
+    "canonicalUrl": "https://utilora.com/converters/international",
+    "demoInput": {
+      "value": 1,
+      "from": "US men",
+      "to": "EU",
+      "context": {
+        "chart": "shoe"
+      }
+    },
+    "expectedResult": "34 EU (approximate)",
+    "verified": true,
+    "videoHook": "Shoe sizes: 1 US men in seconds",
+    "suggestedTitle": "Shoe sizes Converter — Utilora",
+    "caption": "Shoe sizes: 1 US men → 34 EU (approximate). Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "h_clothing_sizes",
+    "label": "Clothing sizes",
+    "group": "H",
+    "toolId": "regional_converter",
+    "canonicalUrl": "https://utilora.com/converters/international",
+    "demoInput": {
+      "value": 1,
+      "from": "US women",
+      "to": "EU",
+      "context": {
+        "chart": "clothing"
+      }
+    },
+    "expectedResult": "31 EU (approximate)",
+    "verified": true,
+    "videoHook": "Clothing sizes: 1 US women in seconds",
+    "suggestedTitle": "Clothing sizes Converter — Utilora",
+    "caption": "Clothing sizes: 1 US women → 31 EU (approximate). Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "h_ring_sizes",
+    "label": "Ring sizes",
+    "group": "H",
+    "toolId": "regional_converter",
+    "canonicalUrl": "https://utilora.com/converters/international",
+    "demoInput": {
+      "value": 1,
+      "from": "US",
+      "to": "EU",
+      "context": {
+        "chart": "ring"
+      }
+    },
+    "expectedResult": "11 EU (approximate)",
+    "verified": true,
+    "videoHook": "Ring sizes: 1 US in seconds",
+    "suggestedTitle": "Ring sizes Converter — Utilora",
+    "caption": "Ring sizes: 1 US → 11 EU (approximate). Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "h_paper_sizes",
+    "label": "Paper sizes",
+    "group": "H",
+    "toolId": "regional_converter",
+    "canonicalUrl": "https://utilora.com/converters/international",
+    "demoInput": {
+      "value": 1,
+      "from": "A4",
+      "to": "Letter"
+    },
+    "expectedResult": "A4 is 210 × 297 mm; Letter is 215.9 × 279.4 mm (94.1% linear fit)",
+    "verified": true,
+    "videoHook": "Paper sizes: 1 A4 in seconds",
+    "suggestedTitle": "Paper sizes Converter — Utilora",
+    "caption": "Paper sizes: 1 A4 → A4 is 210 × 297 mm; Letter is 215.9 × 279.4 mm (94.1% linear fit). Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "h_international_date_formats",
+    "label": "International date formats",
+    "group": "H",
+    "toolId": "regional_converter",
+    "canonicalUrl": "https://utilora.com/converters/international",
+    "demoInput": {
+      "value": "2024-01-15",
+      "from": "iso",
+      "to": "us",
+      "context": {
+        "locale": "en-US"
+      }
+    },
+    "expectedResult": "01/15/2024",
+    "verified": true,
+    "videoHook": "International date formats: 2024-01-15 iso in seconds",
+    "suggestedTitle": "International date formats Converter — Utilora",
+    "caption": "International date formats: 2024-01-15 iso → 01/15/2024. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "h_international_number_formats",
+    "label": "International number formats",
+    "group": "H",
+    "toolId": "regional_converter",
+    "canonicalUrl": "https://utilora.com/converters/international",
+    "demoInput": {
+      "value": 1234567.89,
+      "from": "en-US",
+      "to": "de-DE",
+      "context": {
+        "locale": "de-DE"
+      }
+    },
+    "expectedResult": "1.234.567,89 (de-DE)",
+    "verified": true,
+    "videoHook": "International number formats: 1234567.89 en-US in seconds",
+    "suggestedTitle": "International number formats Converter — Utilora",
+    "caption": "International number formats: 1234567.89 en-US → 1.234.567,89 (de-DE). Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "h_time_zones",
+    "label": "Time zones",
+    "group": "H",
+    "toolId": "regional_converter",
+    "canonicalUrl": "https://utilora.com/converters/international",
+    "demoInput": {
+      "value": "2024-03-10T06:30:00Z",
+      "from": "UTC",
+      "to": "America/New_York",
+      "context": {
+        "dateTime": "2024-03-10T06:30:00Z"
+      }
+    },
+    "expectedResult": "Mar 10, 2024, 1:30:00 AM EST",
+    "verified": true,
+    "videoHook": "Time zones: 2024-03-10T06:30:00Z UTC in seconds",
+    "suggestedTitle": "Time zones Converter — Utilora",
+    "caption": "Time zones: 2024-03-10T06:30:00Z UTC → Mar 10, 2024, 1:30:00 AM EST. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "i_molar_concentration",
+    "label": "Molar concentration",
+    "group": "I",
+    "toolId": "chemistry_converter",
+    "canonicalUrl": "https://utilora.com/converters/chemistry",
+    "demoInput": {
+      "value": 1,
+      "from": "M",
+      "to": "mmol/L"
+    },
+    "expectedResult": "1,000 mmol/L",
+    "verified": true,
+    "videoHook": "Molar concentration: 1 M in seconds",
+    "suggestedTitle": "Molar concentration Converter — Utilora",
+    "caption": "Molar concentration: 1 M → 1,000 mmol/L. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "i_mass_concentration",
+    "label": "Mass concentration",
+    "group": "I",
+    "toolId": "chemistry_converter",
+    "canonicalUrl": "https://utilora.com/converters/chemistry",
+    "demoInput": {
+      "value": 1,
+      "from": "g/L",
+      "to": "mg/L"
+    },
+    "expectedResult": "1,000 mg/L",
+    "verified": true,
+    "videoHook": "Mass concentration: 1 g/L in seconds",
+    "suggestedTitle": "Mass concentration Converter — Utilora",
+    "caption": "Mass concentration: 1 g/L → 1,000 mg/L. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "i_molality_units",
+    "label": "Molality units",
+    "group": "I",
+    "toolId": "chemistry_converter",
+    "canonicalUrl": "https://utilora.com/converters/chemistry",
+    "demoInput": {
+      "value": 1,
+      "from": "mol/kg",
+      "to": "mmol/kg"
+    },
+    "expectedResult": "1,000 mmol/kg",
+    "verified": true,
+    "videoHook": "Molality units: 1 mol/kg in seconds",
+    "suggestedTitle": "Molality units Converter — Utilora",
+    "caption": "Molality units: 1 mol/kg → 1,000 mmol/kg. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "i_ppm",
+    "label": "ppm",
+    "group": "I",
+    "toolId": "chemistry_converter",
+    "canonicalUrl": "https://utilora.com/converters/chemistry",
+    "demoInput": {
+      "value": 1,
+      "from": "ppm",
+      "to": "percent"
+    },
+    "expectedResult": "0.0001 %",
+    "verified": true,
+    "videoHook": "ppm: 1 ppm in seconds",
+    "suggestedTitle": "ppm Converter — Utilora",
+    "caption": "ppm: 1 ppm → 0.0001 %. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "i_ppb",
+    "label": "ppb",
+    "group": "I",
+    "toolId": "chemistry_converter",
+    "canonicalUrl": "https://utilora.com/converters/chemistry",
+    "demoInput": {
+      "value": 1,
+      "from": "ppb",
+      "to": "ppm"
+    },
+    "expectedResult": "0.001 ppm",
+    "verified": true,
+    "videoHook": "ppb: 1 ppb in seconds",
+    "suggestedTitle": "ppb Converter — Utilora",
+    "caption": "ppb: 1 ppb → 0.001 ppm. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "i_percentage_concentration",
+    "label": "Percentage concentration",
+    "group": "I",
+    "toolId": "chemistry_converter",
+    "canonicalUrl": "https://utilora.com/converters/chemistry",
+    "demoInput": {
+      "value": 1,
+      "from": "percent",
+      "to": "ppm"
+    },
+    "expectedResult": "10,000 ppm",
+    "verified": true,
+    "videoHook": "Percentage concentration: 1 percent in seconds",
+    "suggestedTitle": "Percentage concentration Converter — Utilora",
+    "caption": "Percentage concentration: 1 percent → 10,000 ppm. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "i_mole_fraction",
+    "label": "Mole fraction",
+    "group": "I",
+    "toolId": "chemistry_converter",
+    "canonicalUrl": "https://utilora.com/converters/chemistry",
+    "demoInput": {
+      "value": 1,
+      "from": "1",
+      "to": "percent"
+    },
+    "expectedResult": "100 %",
+    "verified": true,
+    "videoHook": "Mole fraction: 1 1 in seconds",
+    "suggestedTitle": "Mole fraction Converter — Utilora",
+    "caption": "Mole fraction: 1 1 → 100 %. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "i_gas_volume_reference_conditions",
+    "label": "Gas volume reference conditions",
+    "group": "I",
+    "toolId": "chemistry_converter",
+    "canonicalUrl": "https://utilora.com/converters/chemistry",
+    "demoInput": {
+      "value": 1,
+      "from": "m3_STP",
+      "to": "mol",
+      "context": {
+        "temperature": 273.15,
+        "pressure": 101325
+      }
+    },
+    "expectedResult": "0.022413969545 m³ at 273.15 K and 101325 Pa",
+    "verified": true,
+    "videoHook": "Gas volume reference conditions: 1 m3_STP in seconds",
+    "suggestedTitle": "Gas volume reference conditions Converter — Utilora",
+    "caption": "Gas volume reference conditions: 1 m3_STP → 0.022413969545 m³ at 273.15 K and 101325 Pa. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "i_mass_to_mole",
+    "label": "Mass-to-mole",
+    "group": "I",
+    "toolId": "chemistry_converter",
+    "canonicalUrl": "https://utilora.com/converters/chemistry",
+    "demoInput": {
+      "value": 1,
+      "from": "g",
+      "to": "mol",
+      "context": {
+        "molarMass": 18.01528
+      }
+    },
+    "expectedResult": "0.0555084350618 mol",
+    "verified": true,
+    "videoHook": "Mass-to-mole: 1 g in seconds",
+    "suggestedTitle": "Mass-to-mole Converter — Utilora",
+    "caption": "Mass-to-mole: 1 g → 0.0555084350618 mol. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "i_mole_to_mass",
+    "label": "Mole-to-mass",
+    "group": "I",
+    "toolId": "chemistry_converter",
+    "canonicalUrl": "https://utilora.com/converters/chemistry",
+    "demoInput": {
+      "value": 1,
+      "from": "mol",
+      "to": "g",
+      "context": {
+        "molarMass": 18.01528
+      }
+    },
+    "expectedResult": "18.01528 g",
+    "verified": true,
+    "videoHook": "Mole-to-mass: 1 mol in seconds",
+    "suggestedTitle": "Mole-to-mass Converter — Utilora",
+    "caption": "Mole-to-mass: 1 mol → 18.01528 g. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "j_pixels_to_centimetres",
+    "label": "Pixels to centimetres",
+    "group": "J",
+    "toolId": "design_converter",
+    "canonicalUrl": "https://utilora.com/converters/design",
+    "demoInput": {
+      "value": 1,
+      "from": "px",
+      "to": "cm",
+      "context": {
+        "ppi": 96
+      }
+    },
+    "expectedResult": "0.0264583333333 cm",
+    "verified": true,
+    "videoHook": "Pixels to centimetres: 1 px in seconds",
+    "suggestedTitle": "Pixels to centimetres Converter — Utilora",
+    "caption": "Pixels to centimetres: 1 px → 0.0264583333333 cm. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "j_pixels_to_inches",
+    "label": "Pixels to inches",
+    "group": "J",
+    "toolId": "design_converter",
+    "canonicalUrl": "https://utilora.com/converters/design",
+    "demoInput": {
+      "value": 1,
+      "from": "px",
+      "to": "in",
+      "context": {
+        "ppi": 96
+      }
+    },
+    "expectedResult": "0.0104166666667 in",
+    "verified": true,
+    "videoHook": "Pixels to inches: 1 px in seconds",
+    "suggestedTitle": "Pixels to inches Converter — Utilora",
+    "caption": "Pixels to inches: 1 px → 0.0104166666667 in. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "j_centimetres_to_pixels",
+    "label": "Centimetres to pixels",
+    "group": "J",
+    "toolId": "design_converter",
+    "canonicalUrl": "https://utilora.com/converters/design",
+    "demoInput": {
+      "value": 1,
+      "from": "cm",
+      "to": "px",
+      "context": {
+        "ppi": 96
+      }
+    },
+    "expectedResult": "37.7952755906 px",
+    "verified": true,
+    "videoHook": "Centimetres to pixels: 1 cm in seconds",
+    "suggestedTitle": "Centimetres to pixels Converter — Utilora",
+    "caption": "Centimetres to pixels: 1 cm → 37.7952755906 px. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "j_inches_to_pixels",
+    "label": "Inches to pixels",
+    "group": "J",
+    "toolId": "design_converter",
+    "canonicalUrl": "https://utilora.com/converters/design",
+    "demoInput": {
+      "value": 1,
+      "from": "in",
+      "to": "px",
+      "context": {
+        "ppi": 96
+      }
+    },
+    "expectedResult": "96 px",
+    "verified": true,
+    "videoHook": "Inches to pixels: 1 in in seconds",
+    "suggestedTitle": "Inches to pixels Converter — Utilora",
+    "caption": "Inches to pixels: 1 in → 96 px. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "j_dpi_ppi",
+    "label": "DPI/PPI",
+    "group": "J",
+    "toolId": "design_converter",
+    "canonicalUrl": "https://utilora.com/converters/design",
+    "demoInput": {
+      "value": 96,
+      "from": "dpi",
+      "to": "ppcm",
+      "context": {
+        "ppi": 96
+      }
+    },
+    "expectedResult": "37.7952755906 ppcm",
+    "verified": true,
+    "videoHook": "DPI/PPI: 96 dpi in seconds",
+    "suggestedTitle": "DPI/PPI Converter — Utilora",
+    "caption": "DPI/PPI: 96 dpi → 37.7952755906 ppcm. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "j_typography_units",
+    "label": "Typography units",
+    "group": "J",
+    "toolId": "design_converter",
+    "canonicalUrl": "https://utilora.com/converters/design",
+    "demoInput": {
+      "value": 1,
+      "from": "pt",
+      "to": "px"
+    },
+    "expectedResult": "1.33333333333 px",
+    "verified": true,
+    "videoHook": "Typography units: 1 pt in seconds",
+    "suggestedTitle": "Typography units Converter — Utilora",
+    "caption": "Typography units: 1 pt → 1.33333333333 px. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "j_css_units",
+    "label": "CSS units",
+    "group": "J",
+    "toolId": "design_converter",
+    "canonicalUrl": "https://utilora.com/converters/design",
+    "demoInput": {
+      "value": 1,
+      "from": "px",
+      "to": "rem",
+      "context": {
+        "rootFontSize": 16,
+        "viewportWidth": 1440
+      }
+    },
+    "expectedResult": "0.0625 rem",
+    "verified": true,
+    "videoHook": "CSS units: 1 px in seconds",
+    "suggestedTitle": "CSS units Converter — Utilora",
+    "caption": "CSS units: 1 px → 0.0625 rem. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "j_aspect_ratios",
+    "label": "Aspect ratios",
+    "group": "J",
+    "toolId": "design_converter",
+    "canonicalUrl": "https://utilora.com/converters/design",
+    "demoInput": {
+      "value": "16:9",
+      "from": "16:9",
+      "to": "4:3"
+    },
+    "expectedResult": "16:9 = 1.7778; 4:3 = 1.3333",
+    "verified": true,
+    "videoHook": "Aspect ratios: 16:9 16:9 in seconds",
+    "suggestedTitle": "Aspect ratios Converter — Utilora",
+    "caption": "Aspect ratios: 16:9 16:9 → 16:9 = 1.7778; 4:3 = 1.3333. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "j_screen_resolution_references",
+    "label": "Screen resolution references",
+    "group": "J",
+    "toolId": "design_converter",
+    "canonicalUrl": "https://utilora.com/converters/design",
+    "demoInput": {
+      "value": 1,
+      "from": "1080p",
+      "to": "1440p"
+    },
+    "expectedResult": "1440p: 2560 × 1440 (3.69 MP, 1.7778:1)",
+    "verified": true,
+    "videoHook": "Screen resolution references: 1 1080p in seconds",
+    "suggestedTitle": "Screen resolution references Converter — Utilora",
+    "caption": "Screen resolution references: 1 1080p → 1440p: 2560 × 1440 (3.69 MP, 1.7778:1). Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "j_print_dimensions",
+    "label": "Print dimensions",
+    "group": "J",
+    "toolId": "design_converter",
+    "canonicalUrl": "https://utilora.com/converters/design",
+    "demoInput": {
+      "value": 1,
+      "from": "A4",
+      "to": "px",
+      "context": {
+        "dpi": 300
+      }
+    },
+    "expectedResult": "2480 × 3508 px at 300 DPI",
+    "verified": true,
+    "videoHook": "Print dimensions: 1 A4 in seconds",
+    "suggestedTitle": "Print dimensions Converter — Utilora",
+    "caption": "Print dimensions: 1 A4 → 2480 × 3508 px at 300 DPI. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "k_nautical_miles",
+    "label": "Nautical miles",
+    "group": "K",
+    "toolId": "aviation_converter",
+    "canonicalUrl": "https://utilora.com/converters/aviation",
+    "demoInput": {
+      "value": 1,
+      "from": "nmi",
+      "to": "km"
+    },
+    "expectedResult": "1.852 km",
+    "verified": true,
+    "videoHook": "Nautical miles: 1 nmi in seconds",
+    "suggestedTitle": "Nautical miles Converter — Utilora",
+    "caption": "Nautical miles: 1 nmi → 1.852 km. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "k_knots",
+    "label": "Knots",
+    "group": "K",
+    "toolId": "aviation_converter",
+    "canonicalUrl": "https://utilora.com/converters/aviation",
+    "demoInput": {
+      "value": 1,
+      "from": "kn",
+      "to": "km/h"
+    },
+    "expectedResult": "1.852 km/h",
+    "verified": true,
+    "videoHook": "Knots: 1 kn in seconds",
+    "suggestedTitle": "Knots Converter — Utilora",
+    "caption": "Knots: 1 kn → 1.852 km/h. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "k_altitude_units",
+    "label": "Altitude units",
+    "group": "K",
+    "toolId": "aviation_converter",
+    "canonicalUrl": "https://utilora.com/converters/aviation",
+    "demoInput": {
+      "value": 1,
+      "from": "ft",
+      "to": "m"
+    },
+    "expectedResult": "0.3048 m",
+    "verified": true,
+    "videoHook": "Altitude units: 1 ft in seconds",
+    "suggestedTitle": "Altitude units Converter — Utilora",
+    "caption": "Altitude units: 1 ft → 0.3048 m. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "k_flight_speed_units",
+    "label": "Flight speed units",
+    "group": "K",
+    "toolId": "aviation_converter",
+    "canonicalUrl": "https://utilora.com/converters/aviation",
+    "demoInput": {
+      "value": 1,
+      "from": "kn",
+      "to": "mph"
+    },
+    "expectedResult": "1.15077944802 mph",
+    "verified": true,
+    "videoHook": "Flight speed units: 1 kn in seconds",
+    "suggestedTitle": "Flight speed units Converter — Utilora",
+    "caption": "Flight speed units: 1 kn → 1.15077944802 mph. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "k_mach_number",
+    "label": "Mach number",
+    "group": "K",
+    "toolId": "aviation_converter",
+    "canonicalUrl": "https://utilora.com/converters/aviation",
+    "demoInput": {
+      "value": "Mach 1",
+      "from": "Mach 1",
+      "to": "km/h",
+      "context": {
+        "speedOfSound": 343
+      }
+    },
+    "expectedResult": "1,234.8 km/h",
+    "verified": true,
+    "videoHook": "Mach number: Mach 1 Mach 1 in seconds",
+    "suggestedTitle": "Mach number Converter — Utilora",
+    "caption": "Mach number: Mach 1 Mach 1 → 1,234.8 km/h. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "k_geographic_coordinate_formats",
+    "label": "Geographic coordinate formats",
+    "group": "K",
+    "toolId": "aviation_converter",
+    "canonicalUrl": "https://utilora.com/converters/aviation",
+    "demoInput": {
+      "value": "40.7128,-74.006",
+      "from": "decimal",
+      "to": "dms"
+    },
+    "expectedResult": "lat 40° 42′ 46.080″ N/E, lon 74° 0′ 21.600″ S/W",
+    "verified": true,
+    "videoHook": "Geographic coordinate formats: 40.7128,-74.006 decimal in seconds",
+    "suggestedTitle": "Geographic coordinate formats Converter — Utilora",
+    "caption": "Geographic coordinate formats: 40.7128,-74.006 decimal → lat 40° 42′ 46.080″ N/E, lon 74° 0′ 21.600″ S/W. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "k_decimal_degrees_to_dms",
+    "label": "Decimal degrees to DMS",
+    "group": "K",
+    "toolId": "aviation_converter",
+    "canonicalUrl": "https://utilora.com/converters/aviation",
+    "demoInput": {
+      "value": "40.7128",
+      "from": "decimal",
+      "to": "dms"
+    },
+    "expectedResult": "40° 42′ 46.080″ N/E",
+    "verified": true,
+    "videoHook": "Decimal degrees to DMS: 40.7128 decimal in seconds",
+    "suggestedTitle": "Decimal degrees to DMS Converter — Utilora",
+    "caption": "Decimal degrees to DMS: 40.7128 decimal → 40° 42′ 46.080″ N/E. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "k_dms_to_decimal_degrees",
+    "label": "DMS to decimal degrees",
+    "group": "K",
+    "toolId": "aviation_converter",
+    "canonicalUrl": "https://utilora.com/converters/aviation",
+    "demoInput": {
+      "value": "40° 42′ 46.08″ N",
+      "from": "dms",
+      "to": "decimal"
+    },
+    "expectedResult": "40.7128",
+    "verified": true,
+    "videoHook": "DMS to decimal degrees: 40° 42′ 46.08″ N dms in seconds",
+    "suggestedTitle": "DMS to decimal degrees Converter — Utilora",
+    "caption": "DMS to decimal degrees: 40° 42′ 46.08″ N dms → 40.7128. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "k_map_distance",
+    "label": "Map distance",
+    "group": "K",
+    "toolId": "aviation_converter",
+    "canonicalUrl": "https://utilora.com/converters/aviation",
+    "demoInput": {
+      "value": 1,
+      "from": "cm",
+      "to": "km",
+      "context": {
+        "mapScale": 50000
+      }
+    },
+    "expectedResult": "0.5 km",
+    "verified": true,
+    "videoHook": "Map distance: 1 cm in seconds",
+    "suggestedTitle": "Map distance Converter — Utilora",
+    "caption": "Map distance: 1 cm → 0.5 km. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "k_geographic_distance_units",
+    "label": "Geographic distance units",
+    "group": "K",
+    "toolId": "aviation_converter",
+    "canonicalUrl": "https://utilora.com/converters/aviation",
+    "demoInput": {
+      "value": 1,
+      "from": "km",
+      "to": "nmi"
+    },
+    "expectedResult": "0.539956803456 nmi",
+    "verified": true,
+    "videoHook": "Geographic distance units: 1 km in seconds",
+    "suggestedTitle": "Geographic distance units Converter — Utilora",
+    "caption": "Geographic distance units: 1 km → 0.539956803456 nmi. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "l_currency_converter",
+    "label": "Currency converter",
+    "group": "L",
+    "toolId": "currency_converter",
+    "canonicalUrl": "https://utilora.com/converters/currency",
+    "demoInput": {
+      "value": 100,
+      "from": "USD",
+      "to": "EUR",
+      "context": {
+        "rates": {
+          "EUR": 0.92,
+          "GBP": 0.79,
+          "JPY": 157
+        },
+        "rateTimestamp": "2024-01-15T00:00:00Z",
+        "rateProvider": "Example fixture (not live)"
+      }
+    },
+    "expectedResult": "100 USD = 92 EUR",
+    "verified": true,
+    "videoHook": "Currency converter: 100 USD in seconds",
+    "suggestedTitle": "Currency converter Converter — Utilora",
+    "caption": "Currency converter: 100 USD → 100 USD = 92 EUR. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "l_multi_currency_converter",
+    "label": "Multi-currency converter",
+    "group": "L",
+    "toolId": "currency_converter",
+    "canonicalUrl": "https://utilora.com/converters/currency",
+    "demoInput": {
+      "value": 100,
+      "from": "USD",
+      "to": "EUR,GBP,JPY",
+      "context": {
+        "rates": {
+          "EUR": 0.92,
+          "GBP": 0.79,
+          "JPY": 157
+        },
+        "rateTimestamp": "2024-01-15T00:00:00Z",
+        "rateProvider": "Example fixture (not live)"
+      }
+    },
+    "expectedResult": "100 USD = 92 EUR; 100 USD = 79 GBP; 100 USD = 15,700 JPY",
+    "verified": true,
+    "videoHook": "Multi-currency converter: 100 USD in seconds",
+    "suggestedTitle": "Multi-currency converter Converter — Utilora",
+    "caption": "Multi-currency converter: 100 USD → 100 USD = 92 EUR; 100 USD = 79 GBP; 100 USD = 15,700 JPY. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "l_historical_currency_converter",
+    "label": "Historical currency converter",
+    "group": "L",
+    "toolId": "currency_converter",
+    "canonicalUrl": "https://utilora.com/converters/currency",
+    "demoInput": {
+      "value": 100,
+      "from": "USD",
+      "to": "EUR",
+      "context": {
+        "rates": {
+          "EUR": 0.91
+        },
+        "rateTimestamp": "2020-01-15T00:00:00Z",
+        "rateProvider": "Example fixture (not live)",
+        "date": "2020-01-15"
+      }
+    },
+    "expectedResult": "100 USD = 91 EUR",
+    "verified": true,
+    "videoHook": "Historical currency converter: 100 USD in seconds",
+    "suggestedTitle": "Historical currency converter Converter — Utilora",
+    "caption": "Historical currency converter: 100 USD → 100 USD = 91 EUR. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "l_currency_minor_units",
+    "label": "Currency minor units",
+    "group": "L",
+    "toolId": "currency_converter",
+    "canonicalUrl": "https://utilora.com/converters/currency",
+    "demoInput": {
+      "value": 100,
+      "from": "USD",
+      "to": "JPY"
+    },
+    "expectedResult": "100 USD = 10,000 minor units; 1 JPY = 1 minor units",
+    "verified": true,
+    "videoHook": "Currency minor units: 100 USD in seconds",
+    "suggestedTitle": "Currency minor units Converter — Utilora",
+    "caption": "Currency minor units: 100 USD → 100 USD = 10,000 minor units; 1 JPY = 1 minor units. Convert instantly at Utilora."
+  },
+  {
+    "capabilityId": "l_international_currency_formatting",
+    "label": "International currency formatting",
+    "group": "L",
+    "toolId": "currency_converter",
+    "canonicalUrl": "https://utilora.com/converters/currency",
+    "demoInput": {
+      "value": 1234.5,
+      "from": "USD",
+      "to": "EUR",
+      "context": {
+        "locale": "de-DE"
+      }
+    },
+    "expectedResult": "1.234,50 €",
+    "verified": true,
+    "videoHook": "International currency formatting: 1234.5 USD in seconds",
+    "suggestedTitle": "International currency formatting Converter — Utilora",
+    "caption": "International currency formatting: 1234.5 USD → 1.234,50 €. Convert instantly at Utilora."
+  }
+]

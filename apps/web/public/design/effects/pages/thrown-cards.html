@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Thrown cards</title>
+<!-- Thrown cards by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+html {
+  background: #d3fa72;
+}
+main {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+.card {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: min(30vw, 52vh);
+  aspect-ratio: 4/5;
+  margin: calc(min(30vw, 52vh) * -0.625) calc(min(30vw, 52vh) * -0.5);
+  padding: 10px;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 14px 40px #0003;
+  will-change: transform;
+}
+.card img {
+  border-radius: 7px;
+  pointer-events: none;
+}
+</style>
+</head>
+<body>
+<main tabindex="0" aria-label="Drag to throw a card">
+  <div class="card"><img src="/design/effects/img/aurora.webp" alt="" /></div>
+  <div class="card"><img src="/design/effects/img/savanna.webp" alt="" /></div>
+  <div class="card"><img src="/design/effects/img/surf.webp" alt="" /></div>
+  <div class="card"><img src="/design/effects/img/bus.webp" alt="" /></div>
+  <div class="card"><img src="/design/effects/img/petals.webp" alt="" /></div>
+  <div class="card"><img src="/design/effects/img/train.webp" alt="" /></div>
+</main>
+<script>
+const lerp = (a, b, t) => a + (b - a) * t;
+
+const one = (s, root = document) => root.querySelector(s);
+
+const all = (s, root = document) => [...root.querySelectorAll(s)];
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Calls fn(seconds, delta) on every frame. Time stands still for people who
+// prefer reduced motion; input still works.
+const frame = (fn) => {
+  let last = performance.now();
+  let time = 0;
+  const step = (now) => {
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    if (!still) time += dt;
+    fn(time, dt);
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+};
+
+// Drag with inertia. x and y grow without limit; vx and vy are the speed.
+// Arrow keys move it too.
+const drag = (area, friction = 0.94) => {
+  const d = { x: 0, y: 0, vx: 0, vy: 0, down: false };
+  let px = 0;
+  let py = 0;
+  area.style.cursor = "grab";
+  area.style.touchAction = "none";
+  area.style.userSelect = "none";
+  area.addEventListener("dragstart", (e) => e.preventDefault());
+  area.addEventListener("pointerdown", (e) => {
+    d.down = true;
+    px = e.clientX;
+    py = e.clientY;
+    area.style.cursor = "grabbing";
+  });
+  addEventListener("pointermove", (e) => {
+    if (!d.down) return;
+    d.vx = e.clientX - px;
+    d.vy = e.clientY - py;
+    d.x += d.vx;
+    d.y += d.vy;
+    px = e.clientX;
+    py = e.clientY;
+  });
+  const up = () => {
+    d.down = false;
+    area.style.cursor = "grab";
+  };
+  addEventListener("pointerup", up);
+  addEventListener("pointercancel", up);
+  addEventListener("keydown", (e) => {
+    const step = {
+      ArrowLeft: [22, 0],
+      ArrowRight: [-22, 0],
+      ArrowUp: [0, 22],
+      ArrowDown: [0, -22],
+    }[e.key];
+    if (!step) return;
+    e.preventDefault();
+    [d.vx, d.vy] = step;
+  });
+  frame(() => {
+    if (d.down) return;
+    d.x += d.vx;
+    d.y += d.vy;
+    d.vx *= friction;
+    d.vy *= friction;
+  });
+  return d;
+};
+
+const main = one("main");
+const d = drag(main, 0.9);
+// The last card in this list lies on top.
+let pile = all(".card").map((el, i) => ({
+  el,
+  lean: Math.sin(i * 5.3) * 7,
+  x: 0,
+  y: 0,
+  out: 0,
+}));
+let held = null;
+main.addEventListener("pointerdown", () => {
+  d.x = d.y = 0;
+  held = pile[pile.length - 1];
+  held.out = 0;
+});
+frame(() => {
+  if (held) {
+    held.x = d.x;
+    held.y = d.y;
+    if (!d.down) {
+      if (Math.abs(d.x) + Math.abs(d.vx) * 8 > innerWidth * 0.14) {
+        held.out = Math.sign(d.x);
+        held.vx = Math.sign(d.x) * Math.max(26, Math.abs(d.vx));
+      }
+      held = null;
+    }
+  }
+  for (const card of [...pile]) {
+    if (card.out) {
+      card.x += card.vx;
+      if (Math.abs(card.x) > innerWidth * 0.8) {
+        card.out = 0;
+        pile = [card, ...pile.filter((c) => c !== card)];
+      }
+    } else if (card !== held) {
+      card.x = lerp(card.x, 0, 0.13);
+      card.y = lerp(card.y, 0, 0.13);
+    }
+  }
+  pile.forEach((card, i) => {
+    card.el.style.zIndex = i;
+    card.el.style.transform = `translate(${card.x}px, ${card.y}px) rotate(${card.lean + card.x * 0.035}deg)`;
+  });
+});
+</script>
+</body>
+</html>

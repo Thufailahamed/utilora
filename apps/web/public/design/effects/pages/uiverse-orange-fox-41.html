@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Soft material tooltip</title>
+<!--
+Soft material tooltip by SteveBloX, from Uiverse
+https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Tooltips/SteveBloX_orange-fox-41.html
+Demo pictures were replaced with public domain ones.
+
+MIT License
+
+Copyright (c) 2023 Uiverse.io
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+html { background: #212121; color: #111; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; overflow-x: hidden; }
+@media (min-width: 600px) { body { zoom: 1.46; min-height: 68.61vh; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+/* Material Design 3 tooltip */
+.tooltip-container {
+  position: relative;
+  background: #e8def8;
+  color: #1d192b;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 17px;
+  padding: 0.7em 1.8em;
+  font-family: Montserrat, sans-serif;
+  border-radius: 50px;
+}
+.tooltip-container .text {
+  font-weight: bold;
+}
+
+.tooltip {
+  transform-origin: center left;
+  scale: 0;
+  position: absolute;
+  top: 130%;
+  left: 50%;
+  transform: translate(-50%, -10px);
+  transition: all 0.25s;
+  background: #f3edf7;
+  box-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.3),
+    0 2px 6px 2px rgba(0, 0, 0, 0.15);
+  padding: 17px;
+  border-radius: 12px;
+  color: #49454f;
+  min-width: 312px;
+}
+
+.tooltip-container:hover .tooltip {
+  scale: 1;
+}
+
+.tooltip .title {
+  font-weight: bold;
+  font-size: 1em;
+}
+
+.tooltip .content {
+  font-size: 0.85em;
+  font-weight: semibold;
+}
+</style>
+</head>
+<body>
+<div class="tooltip-container">
+  <span class="tooltip">
+    <p class="title">Title</p>
+    <p class="content">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit.
+    </p>
+  </span>
+  <span class="text">Material Design Tooltip</span>
+</div>
+</body>
+</html>

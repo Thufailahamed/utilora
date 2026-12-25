@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Back of the pile</title>
+<!-- Back of the pile by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+html {
+  background: #2b2d5b;
+}
+button {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100vh;
+  border: 0;
+  background: none;
+  overflow: hidden;
+  perspective: 1400px;
+}
+.print {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: min(52vw, 84vh);
+  aspect-ratio: 3/2;
+  translate: -50% -50%;
+  padding: 1.1vw;
+  background: #fff;
+  box-shadow: 0 1vw 3vw #0005;
+}
+</style>
+</head>
+<body>
+<button data-tap aria-label="Next print">
+  <div class="print"><img src="/design/effects/img/aurora.webp" alt="" /></div>
+  <div class="print"><img src="/design/effects/img/savanna.webp" alt="" /></div>
+  <div class="print"><img src="/design/effects/img/surf.webp" alt="" /></div>
+  <div class="print"><img src="/design/effects/img/bus.webp" alt="" /></div>
+  <div class="print"><img src="/design/effects/img/petals.webp" alt="" /></div>
+</button>
+<script>
+const one = (s, root = document) => root.querySelector(s);
+
+const all = (s, root = document) => [...root.querySelectorAll(s)];
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+let pile = all(".print").reverse();
+const lean = pile.map((_, i) => [
+  Math.sin(i * 4.1) * 7,
+  Math.sin(i * 2.7) * 2.4,
+  Math.cos(i * 3.3) * 2,
+]);
+const rest = (i, k) =>
+  `translate(${lean[i][1]}vw, ${lean[i][2]}vw) rotate(${lean[i][0]}deg) translateZ(${-k * 12}px)`;
+const order = [...pile];
+const spot = (el) => order.indexOf(el);
+const lay = () =>
+  pile.forEach((el, k) => {
+    el.style.zIndex = 10 - k;
+    el.style.transform = rest(spot(el), k);
+  });
+lay();
+let busy = false;
+one("button").addEventListener("click", async () => {
+  if (busy) return;
+  busy = true;
+  const top_ = pile[0];
+  const from = rest(spot(top_), 0);
+  const side = spot(top_) % 2 ? -1 : 1;
+  const far = `translate(${side * 62}vw, -4vw) rotate(${side * 18}deg) rotateY(${-side * 24}deg)`;
+  const how = { duration: still ? 0 : 520, fill: "forwards" };
+  await top_.animate(
+    { transform: [from, far] },
+    { ...how, easing: "cubic-bezier(.6,0,.4,1)" },
+  ).finished;
+  pile = [...pile.slice(1), top_];
+  lay();
+  await top_.animate(
+    { transform: [far, rest(spot(top_), pile.length - 1)] },
+    { ...how, easing: "cubic-bezier(.3,0,.2,1)" },
+  ).finished;
+  top_.getAnimations().forEach((a) => a.cancel());
+  busy = false;
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Schedule a call button</title>
+<!--
+Schedule a call button by nkhlrjrs, from Uiverse
+https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/nkhlrjrs_hungry-pig-21.html
+Demo pictures were replaced with public domain ones.
+
+MIT License
+
+Copyright (c) 2023 Uiverse.io
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+html { background: #212121; color: #111; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; overflow-x: hidden; }
+@media (min-width: 600px) { body { zoom: 2.37; min-height: 42.22vh; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+/* CSS code */
+.schedule-button {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #c49ff5;
+  color: #ffffff;
+  font-size: 16px;
+  text-decoration: none;
+  border-radius: 20px;
+  /* Rounded corners */
+  transition:
+    background-color 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275),
+    transform 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+  /* Smooth transitions */
+  font-family: "Poppins", sans-serif;
+  /* Change font to Poppins */
+}
+
+.schedule-button:hover {
+  background-color: #6d21f2;
+  transform: translateX(-5px);
+  /* Move button to the left */
+}
+
+.schedule-button .arrow {
+  display: none;
+  width: 20px;
+  height: 20px;
+  fill: #ffffff;
+  opacity: 0;
+  /* Initial opacity */
+  transform: translateX(-20px) rotate(-45deg);
+  /* Initial position */
+  transition:
+    opacity 0.3s cubic-bezier(0.645, 0.045, 0.355, 1),
+    transform 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+  /* Smooth transitions */
+}
+
+.schedule-button:hover .arrow {
+  display: inline-block;
+  opacity: 1;
+  /* Fade in on hover */
+  animation: slide-in 0.4s forwards;
+}
+
+@keyframes slide-in {
+  from {
+    transform: translateX(-50px) rotate(-45deg);
+    opacity: 0.1;
+    /* Slightly visible */
+  }
+
+  to {
+    transform: translateX(0) rotate(-45deg);
+    opacity: 1;
+    /* Fully visible */
+  }
+}
+</style>
+</head>
+<body>
+<a class="schedule-button" href="#">
+  Schedule a Call
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="arrow">
+    <path fill="none" d="M0 0h24v24H0z"></path>
+    <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"></path>
+  </svg>
+</a>
+</body>
+</html>

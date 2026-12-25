@@ -1,0 +1,62 @@
+{
+  "source": {
+    "id": "dezeen",
+    "name": "Dezeen, headlines",
+    "category": "houses",
+    "url": "https://feeds.feedburner.com/dezeen",
+    "method": "Public RSS feed",
+    "license": "External link",
+    "evidence": "Headline and address only; article text and pictures are not copied",
+    "found": 9,
+    "published": 2,
+    "duplicates": 0,
+    "rejected": { "Not about homes": 7 },
+    "importedAt": "2026-12-24T09:24:28.660Z"
+  },
+  "items": [
+    {
+      "category": "houses",
+      "type": "external",
+      "name": "Bricault Design shapes house to \"share a language with the surrounding peaks\" in Canada",
+      "author": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/2026/05/12/whistler-hideaway-bricault-design-vancouver-cabin/",
+      "kind": "Project feature",
+      "styles": [],
+      "tags": ["article", "architecture"],
+      "description": "Project feature published by Dezeen. Opens the original article.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Dezeen",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "bricault-design-shapes-house-to-share-a-language-with-th-dezeen",
+      "source": "dezeen"
+    },
+    {
+      "category": "houses",
+      "type": "external",
+      "name": "António Bessa Cruz Architects replaces Porto car workshop with industrial-themed home",
+      "author": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/2026/05/12/antonio-bessa-cruz-architects-agramonte-house/",
+      "kind": "Project feature",
+      "styles": [],
+      "tags": ["article", "architecture"],
+      "description": "Project feature published by Dezeen. Opens the original article.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "Dezeen",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "anto-nio-bessa-cruz-architects-replaces-porto-car-worksh-dezeen",
+      "source": "dezeen"
+    }
+  ]
+}

@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="en" class="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Dither, patterns</title>
+<!--
+Dither, patterns by Magic UI, from Magic UI
+https://github.com/magicuidesign/magicui/blob/d14087cfba7c74ad9ac8d2bc5a4f161292269578/apps/www/registry/example/dither-patterns-demo.tsx
+Demo pictures were replaced with public domain ones. Bundled for the browser.
+This page also contains React, clsx, tailwind-merge. Their notices: "/design/effects/licenses/packages.txt"
+
+MIT License
+
+Copyright (c) Magic UI
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style>/*! tailwindcss v4.3.5 | MIT License | https://tailwindcss.com */
+@layer properties{@supports (((-webkit-hyphens:none)) and (not (margin-trim:block))) or ((-moz-orient:inline) and (not (color:rgb(from red r g b)))){*,:before,:after,::backdrop{--tw-border-style:solid;--tw-shadow:0 0 #0000;--tw-shadow-color:initial;--tw-shadow-alpha:100%;--tw-inset-shadow:0 0 #0000;--tw-inset-shadow-color:initial;--tw-inset-shadow-alpha:100%;--tw-ring-color:initial;--tw-ring-shadow:0 0 #0000;--tw-inset-ring-color:initial;--tw-inset-ring-shadow:0 0 #0000;--tw-ring-inset:initial;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-offset-shadow:0 0 #0000;--tw-backdrop-blur:initial;--tw-backdrop-brightness:initial;--tw-backdrop-contrast:initial;--tw-backdrop-grayscale:initial;--tw-backdrop-hue-rotate:initial;--tw-backdrop-invert:initial;--tw-backdrop-opacity:initial;--tw-backdrop-saturate:initial;--tw-backdrop-sepia:initial;--tw-duration:initial;--tw-animation-delay:0s;--tw-animation-direction:normal;--tw-animation-duration:initial;--tw-animation-fill-mode:none;--tw-animation-iteration-count:1;--tw-enter-blur:initial;--tw-enter-opacity:1;--tw-enter-rotate:0deg;--tw-enter-scale:1;--tw-enter-translate-x:0;--tw-enter-translate-y:0;--tw-exit-blur:initial;--tw-exit-opacity:1;--tw-exit-rotate:0deg;--tw-exit-scale:1;--tw-exit-translate-x:0;--tw-exit-translate-y:0}}}@layer theme{:root,:host{--color-red-500:oklch(63.7% .237 25.331);--spacing:.25rem;--text-xs:.75rem;--text-xs--line-height:calc(1 / .75);--default-transition-duration:.15s;--default-transition-timing-function:cubic-bezier(.4, 0, .2, 1);--default-font-family:var(--font-geist-sans);--default-mono-font-family:var(--font-geist-mono);--font-inter:var(--font-inter)}}@layer base{*,:after,:before,::backdrop{box-sizing:border-box;border:0 solid;margin:0;padding:0}::file-selector-button{box-sizing:border-box;border:0 solid;margin:0;padding:0}html,:host{-webkit-text-size-adjust:100%;tab-size:4;line-height:1.5;font-family:var(--default-font-family,-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji");font-feature-settings:var(--default-font-feature-settings,normal);font-variation-settings:var(--default-font-variation-settings,normal);-webkit-tap-highlight-color:transparent}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;-webkit-text-decoration:inherit;-webkit-text-decoration:inherit;-webkit-text-decoration:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,samp,pre{font-family:var(--default-mono-font-family,ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace);font-feature-settings:var(--default-mono-font-feature-settings,normal);font-variation-settings:var(--default-mono-font-variation-settings,normal);font-size:1em}small{font-size:80%}sub,sup{vertical-align:baseline;font-size:75%;line-height:0;position:relative}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}:-moz-focusring:where(:not(iframe)){outline:auto}progress{vertical-align:baseline}summary{display:list-item}ol,ul,menu{list-style:none}img,svg,video,canvas,audio,iframe,embed,object{vertical-align:middle;display:block}img,video{max-width:100%;height:auto}button,input,select,optgroup,textarea{font:inherit;font-feature-settings:inherit;font-variation-settings:inherit;letter-spacing:inherit;color:inherit;opacity:1;background-color:#0000;border-radius:0}::file-selector-button{font:inherit;font-feature-settings:inherit;font-variation-settings:inherit;letter-spacing:inherit;color:inherit;opacity:1;background-color:#0000;border-radius:0}:where(select:is([multiple],[size])) optgroup{font-weight:bolder}:where(select:is([multiple],[size])) optgroup option{padding-inline-start:20px}::file-selector-button{margin-inline-end:4px}::placeholder{opacity:1}@supports (not ((-webkit-appearance:-apple-pay-button))) or (contain-intrinsic-size:1px){::placeholder{color:currentColor}@supports (color:color-mix(in lab, red, red)){::placeholder{color:color-mix(in oklab, currentcolor 50%, transparent)}}}textarea{resize:vertical}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-date-and-time-value{min-height:1lh;text-align:inherit}::-webkit-datetime-edit{display:inline-flex}::-webkit-datetime-edit-fields-wrapper{padding:0}::-webkit-datetime-edit{padding-block:0}::-webkit-datetime-edit-year-field{padding-block:0}::-webkit-datetime-edit-month-field{padding-block:0}::-webkit-datetime-edit-day-field{padding-block:0}::-webkit-datetime-edit-hour-field{padding-block:0}::-webkit-datetime-edit-minute-field{padding-block:0}::-webkit-datetime-edit-second-field{padding-block:0}::-webkit-datetime-edit-millisecond-field{padding-block:0}::-webkit-datetime-edit-meridiem-field{padding-block:0}::-webkit-calendar-picker-indicator{line-height:1}:-moz-ui-invalid{box-shadow:none}button,input:where([type=button],[type=reset],[type=submit]){appearance:button}::file-selector-button{appearance:button}::-webkit-inner-spin-button{height:auto}::-webkit-outer-spin-button{height:auto}[hidden]:where(:not([hidden=until-found])){display:none!important}:root{overscroll-behavior:none;overflow-x:hidden}*{border-color:var(--border);outline-color:var(--ring)}@supports (color:color-mix(in lab, red, red)){*{outline-color:color-mix(in oklab, var(--ring) 50%, transparent)}}*,:before,:after{border-color:var(--border,currentColor)}}@layer components;@layer utilities{.pointer-events-none{pointer-events:none}.visible{visibility:visible}.absolute{position:absolute}.fixed{position:fixed}.relative{position:relative}.inset-0{inset:0}.top-0{top:0}.left-0{left:0}.flex{display:flex}.grid{display:grid}.hidden{display:none}.table{display:table}.aspect-4\/3{aspect-ratio:4/3}.w-full{width:100%}.shrink{flex-shrink:1}.resize{resize:both}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.items-end{align-items:flex-end}.gap-3{gap:calc(var(--spacing) * 3)}.overflow-hidden{overflow:hidden}.rounded-\[inherit\]{border-radius:inherit}.rounded-lg{border-radius:var(--radius)}.rounded-md{border-radius:calc(var(--radius) - 2px)}.border{border-style:var(--tw-border-style);border-width:1px}.bg-background,.bg-background\/80{background-color:var(--background)}@supports (color:color-mix(in lab, red, red)){.bg-background\/80{background-color:color-mix(in oklab, var(--background) 80%, transparent)}}.p-2{padding:calc(var(--spacing) * 2)}.px-1\.5{padding-inline:calc(var(--spacing) * 1.5)}.py-0\.5{padding-block:calc(var(--spacing) * .5)}.font-mono{font-family:var(--font-geist-mono)}.text-xs{font-size:var(--text-xs);line-height:var(--tw-leading,var(--text-xs--line-height))}.text-foreground{color:var(--foreground)}.text-red-500{color:var(--color-red-500)}.opacity-0{opacity:0}.shadow{--tw-shadow:0 1px 3px 0 var(--tw-shadow-color,#0000001a), 0 1px 2px -1px var(--tw-shadow-color,#0000001a);box-shadow:var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow)}.ring{--tw-ring-shadow:var(--tw-ring-inset, ) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color,currentcolor);box-shadow:var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow)}.backdrop-blur{--tw-backdrop-blur:blur(8px);-webkit-backdrop-filter:var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, );backdrop-filter:var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, )}.transition-opacity{transition-property:opacity;transition-timing-function:var(--tw-ease,var(--default-transition-timing-function));transition-duration:var(--tw-duration,var(--default-transition-duration))}.duration-700{--tw-duration:.7s;transition-duration:.7s}.select-none{-webkit-user-select:none;user-select:none}.\[image-rendering\:pixelated\]{image-rendering:pixelated}.running{animation-play-state:running}.data-\[ready\]\:opacity-100[data-ready]{opacity:1}@media (prefers-reduced-motion:reduce){.motion-reduce\:transition-none{transition-property:none}}}@property --tw-animation-delay{syntax:"*";inherits:false;initial-value:0s}@property --tw-animation-direction{syntax:"*";inherits:false;initial-value:normal}@property --tw-animation-duration{syntax:"*";inherits:false}@property --tw-animation-fill-mode{syntax:"*";inherits:false;initial-value:none}@property --tw-animation-iteration-count{syntax:"*";inherits:false;initial-value:1}@property --tw-enter-blur{syntax:"*";inherits:false}@property --tw-enter-opacity{syntax:"*";inherits:false;initial-value:1}@property --tw-enter-rotate{syntax:"<angle>";inherits:false;initial-value:0deg}@property --tw-enter-scale{syntax:"<number>|<percentage>";inherits:false;initial-value:1}@property --tw-enter-translate-x{syntax:"<length-percentage>";inherits:false;initial-value:0}@property --tw-enter-translate-y{syntax:"<length-percentage>";inherits:false;initial-value:0}@property --tw-exit-blur{syntax:"*";inherits:false}@property --tw-exit-opacity{syntax:"*";inherits:false;initial-value:1}@property --tw-exit-rotate{syntax:"<angle>";inherits:false;initial-value:0deg}@property --tw-exit-scale{syntax:"<number>|<percentage>";inherits:false;initial-value:1}@property --tw-exit-translate-x{syntax:"<length-percentage>";inherits:false;initial-value:0}@property --tw-exit-translate-y{syntax:"<length-percentage>";inherits:false;initial-value:0}:root{--font-geist-sans:"Geist", sans-serif;--font-geist-mono:"Geist Mono", monospace;--radius:.625rem;--background:oklch(100% 0 0);--foreground:oklch(14.5% 0 0);--card:oklch(100% 0 0);--card-foreground:oklch(14.5% 0 0);--popover:oklch(100% 0 0);--popover-foreground:oklch(14.5% 0 0);--primary:oklch(20.5% 0 0);--primary-foreground:oklch(98.5% 0 0);--secondary:oklch(97% 0 0);--secondary-foreground:oklch(20.5% 0 0);--muted:oklch(97% 0 0);--muted-foreground:oklch(55.6% 0 0);--accent:oklch(97% 0 0);--accent-foreground:oklch(20.5% 0 0);--destructive:oklch(57.7% .245 27.325);--border:oklch(92.2% 0 0);--input:oklch(92.2% 0 0);--ring:oklch(70.8% 0 0);--chart-1:oklch(64.6% .222 41.116);--chart-2:oklch(60% .118 184.704);--chart-3:oklch(39.8% .07 227.392);--chart-4:oklch(82.8% .189 84.429);--chart-5:oklch(76.9% .188 70.08);--sidebar:oklch(98.5% 0 0);--sidebar-foreground:oklch(14.5% 0 0);--sidebar-primary:oklch(20.5% 0 0);--sidebar-primary-foreground:oklch(98.5% 0 0);--sidebar-accent:oklch(97% 0 0);--sidebar-accent-foreground:oklch(20.5% 0 0);--sidebar-border:oklch(92.2% 0 0);--sidebar-ring:oklch(70.8% 0 0);--surface:oklch(98% 0 0);--surface-foreground:var(--foreground);--code:var(--surface);--code-foreground:var(--surface-foreground);--code-highlight:oklch(96% 0 0);--code-number:oklch(56% 0 0);--selection:oklch(14.5% 0 0);--selection-foreground:oklch(100% 0 0);--color-1:oklch(66.2% .225 25.9);--color-2:oklch(60.4% .26 302);--color-3:oklch(69.6% .165 251);--color-4:oklch(80.2% .134 225);--color-5:oklch(90.7% .231 133)}.dark{--background:oklch(14.5% 0 0);--foreground:oklch(98.5% 0 0);--card:oklch(20.5% 0 0);--card-foreground:oklch(98.5% 0 0);--popover:oklch(20.5% 0 0);--popover-foreground:oklch(98.5% 0 0);--primary:oklch(92.2% 0 0);--primary-foreground:oklch(20.5% 0 0);--secondary:oklch(26.9% 0 0);--secondary-foreground:oklch(98.5% 0 0);--muted:oklch(26.9% 0 0);--muted-foreground:oklch(70.8% 0 0);--accent:oklch(26.9% 0 0);--accent-foreground:oklch(98.5% 0 0);--destructive:oklch(70.4% .191 22.216);--border:oklch(100% 0 0/.1);--input:oklch(100% 0 0/.15);--ring:oklch(55.6% 0 0);--chart-1:oklch(48.8% .243 264.376);--chart-2:oklch(69.6% .17 162.48);--chart-3:oklch(76.9% .188 70.08);--chart-4:oklch(62.7% .265 303.9);--chart-5:oklch(64.5% .246 16.439);--sidebar:oklch(20.5% 0 0);--sidebar-foreground:oklch(98.5% 0 0);--sidebar-primary:oklch(48.8% .243 264.376);--sidebar-primary-foreground:oklch(98.5% 0 0);--sidebar-accent:oklch(26.9% 0 0);--sidebar-accent-foreground:oklch(98.5% 0 0);--sidebar-border:oklch(100% 0 0/.1);--sidebar-ring:oklch(55.6% 0 0);--surface:oklch(20% 0 0);--surface-foreground:oklch(70.8% 0 0);--code:var(--surface);--code-foreground:var(--surface-foreground);--code-highlight:oklch(27% 0 0);--code-number:oklch(72% 0 0);--selection:oklch(92.2% 0 0);--selection-foreground:oklch(20.5% 0 0)}@property --tw-border-style{syntax:"*";inherits:false;initial-value:solid}@property --tw-shadow{syntax:"*";inherits:false;initial-value:0 0 #0000}@property --tw-shadow-color{syntax:"*";inherits:false}@property --tw-shadow-alpha{syntax:"<percentage>";inherits:false;initial-value:100%}@property --tw-inset-shadow{syntax:"*";inherits:false;initial-value:0 0 #0000}@property --tw-inset-shadow-color{syntax:"*";inherits:false}@property --tw-inset-shadow-alpha{syntax:"<percentage>";inherits:false;initial-value:100%}@property --tw-ring-color{syntax:"*";inherits:false}@property --tw-ring-shadow{syntax:"*";inherits:false;initial-value:0 0 #0000}@property --tw-inset-ring-color{syntax:"*";inherits:false}@property --tw-inset-ring-shadow{syntax:"*";inherits:false;initial-value:0 0 #0000}@property --tw-ring-inset{syntax:"*";inherits:false}@property --tw-ring-offset-width{syntax:"<length>";inherits:false;initial-value:0}@property --tw-ring-offset-color{syntax:"*";inherits:false;initial-value:#fff}@property --tw-ring-offset-shadow{syntax:"*";inherits:false;initial-value:0 0 #0000}@property --tw-backdrop-blur{syntax:"*";inherits:false}@property --tw-backdrop-brightness{syntax:"*";inherits:false}@property --tw-backdrop-contrast{syntax:"*";inherits:false}@property --tw-backdrop-grayscale{syntax:"*";inherits:false}@property --tw-backdrop-hue-rotate{syntax:"*";inherits:false}@property --tw-backdrop-invert{syntax:"*";inherits:false}@property --tw-backdrop-opacity{syntax:"*";inherits:false}@property --tw-backdrop-saturate{syntax:"*";inherits:false}@property --tw-backdrop-sepia{syntax:"*";inherits:false}@property --tw-duration{syntax:"*";inherits:false}</style>
+<style>
+html { background: #0b0b0c; color: #fafafa; }
+body { margin: 0; background: none; overflow-x: hidden; }
+#root { min-height: 100vh; display: grid; place-items: center; grid-template-columns: minmax(0, 1fr); }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="/design/effects/vendor/react.js"></script>
+<script>(()=>{var Jt=Object.create;var Oe=Object.defineProperty;var Zt=Object.getOwnPropertyDescriptor;var eo=Object.getOwnPropertyNames;var to=Object.getPrototypeOf,oo=Object.prototype.hasOwnProperty;var ro=(e,r,o)=>()=>{if(o)throw o[0];try{return e&&(r=e(e=0)),r}catch(t){throw o=[t],t}};var nt=(e,r)=>()=>{try{return r||e((r={exports:{}}).exports,r),r.exports}catch(o){throw r=0,o}},no=(e,r)=>{for(var o in r)Oe(e,o,{get:r[o],enumerable:!0})},ao=(e,r,o,t)=>{if(r&&typeof r=="object"||typeof r=="function")for(let n of eo(r))!oo.call(e,n)&&n!==o&&Oe(e,n,{get:()=>r[n],enumerable:!(t=Zt(r,n))||t.enumerable});return e};var xe=(e,r,o)=>(o=e!=null?Jt(to(e)):{},ao(r||!e||!e.__esModule?Oe(o,"default",{value:e,enumerable:!0}):o,e));var L=ro(()=>{});var He=nt((Ur,at)=>{L();at.exports=window.fxLib.react});var Re=nt((sn,zt)=>{L();zt.exports=window.fxLib["react/jsx-runtime"]});L();var Yt=xe(He());var je={};no(je,{default:()=>Ie});L();L();var N=xe(He());L();L();var so={env:{}};var Vr=so.env;L();function st(e){var r,o,t="";if(typeof e=="string"||typeof e=="number")t+=e;else if(typeof e=="object")if(Array.isArray(e)){var n=e.length;for(r=0;r<n;r++)e[r]&&(o=st(e[r]))&&(t&&(t+=" "),t+=o)}else for(o in e)e[o]&&(t&&(t+=" "),t+=o);return t}function io(){for(var e,r,o=0,t="",n=arguments.length;o<n;o++)(e=arguments[o])&&(r=st(e))&&(t&&(t+=" "),t+=r);return t}var it=io;L();var lo=(e,r)=>{let o=new Array(e.length+r.length);for(let t=0;t<e.length;t++)o[t]=e[t];for(let t=0;t<r.length;t++)o[e.length+t]=r[t];return o},co=(e,r)=>({classGroupId:e,validator:r}),ut=(e=new Map,r=null,o)=>({nextPart:e,validators:r,classGroupId:o});var lt=[],uo="arbitrary..",fo=e=>{let r=po(e),{conflictingClassGroups:o,conflictingClassGroupModifiers:t}=e;return{getClassGroupId:a=>{if(a.startsWith("[")&&a.endsWith("]"))return mo(a);let l=a.split("-"),u=l[0]===""&&l.length>1?1:0;return ft(l,u,r)},getConflictingClassGroupIds:(a,l)=>{if(l){let u=t[a],f=o[a];return u?f?lo(f,u):u:f||lt}return o[a]||lt}}},ft=(e,r,o)=>{if(e.length-r===0)return o.classGroupId;let n=e[r],s=o.nextPart.get(n);if(s){let f=ft(e,r+1,s);if(f)return f}let a=o.validators;if(a===null)return;let l=r===0?e.join("-"):e.slice(r).join("-"),u=a.length;for(let f=0;f<u;f++){let b=a[f];if(b.validator(l))return b.classGroupId}},mo=e=>e.slice(1,-1).indexOf(":")===-1?void 0:(()=>{let r=e.slice(1,-1),o=r.indexOf(":"),t=r.slice(0,o);return t?uo+t:void 0})(),po=e=>{let{theme:r,classGroups:o}=e;return go(o,r)},go=(e,r)=>{let o=ut();for(let t in e){let n=e[t];We(n,o,t,r)}return o},We=(e,r,o,t)=>{let n=e.length;for(let s=0;s<n;s++){let a=e[s];bo(a,r,o,t)}},bo=(e,r,o,t)=>{if(typeof e=="string"){ho(e,r,o);return}if(typeof e=="function"){vo(e,r,o,t);return}xo(e,r,o,t)},ho=(e,r,o)=>{let t=e===""?r:mt(r,e);t.classGroupId=o},vo=(e,r,o,t)=>{if(yo(e)){We(e(t),r,o,t);return}r.validators===null&&(r.validators=[]),r.validators.push(co(o,e))},xo=(e,r,o,t)=>{let n=Object.entries(e),s=n.length;for(let a=0;a<s;a++){let[l,u]=n[a];We(u,mt(r,l),o,t)}},mt=(e,r)=>{let o=e,t=r.split("-"),n=t.length;for(let s=0;s<n;s++){let a=t[s],l=o.nextPart.get(a);l||(l=ut(),o.nextPart.set(a,l)),o=l}return o},yo=e=>"isThemeGetter"in e&&e.isThemeGetter===!0,wo=e=>{if(e<1)return{get:()=>{},set:()=>{}};let r=0,o=Object.create(null),t=Object.create(null),n=(s,a)=>{o[s]=a,r++,r>e&&(r=0,t=o,o=Object.create(null))};return{get(s){let a=o[s];if(a!==void 0)return a;if((a=t[s])!==void 0)return n(s,a),a},set(s,a){s in o?o[s]=a:n(s,a)}}};var ko=[],ct=(e,r,o,t,n)=>({modifiers:e,hasImportantModifier:r,baseClassName:o,maybePostfixModifierPosition:t,isExternal:n}),Eo=e=>{let{prefix:r,experimentalParseClassName:o}=e,t=n=>{let s=[],a=0,l=0,u=0,f,b=n.length;for(let z=0;z<b;z++){let x=n[z];if(a===0&&l===0){if(x===":"){s.push(n.slice(u,z)),u=z+1;continue}if(x==="/"){f=z;continue}}if(x==="[")a++;else if(x==="]")a--;else if(x==="(")l++;else if(x===")")l--;else if(x==="\\")z++;else if(x==='"'||x==="'")for(;++z<b;){let y=n[z];if(y==="\\")z++;else if(y===x)break}}let h=s.length===0?n:n.slice(u),k=h,S=!1;h.endsWith("!")?(k=h.slice(0,-1),S=!0):h.startsWith("!")&&(k=h.slice(1),S=!0);let _=S&&h.startsWith("!")?1:0,R=f&&f>u?f-u-_:void 0;return ct(s,S,k,R)};if(r){let n=r+":",s=t;t=a=>a.startsWith(n)?s(a.slice(n.length)):ct(ko,!1,a,void 0,!0)}if(o){let n=t;t=s=>o({className:s,parseClassName:n})}return t},So=e=>{let r=new Map;return e.orderSensitiveModifiers.forEach((o,t)=>{r.set(o,1e6+t)}),o=>{let t=[],n=[];for(let s=0;s<o.length;s++){let a=o[s],l=a[0]==="[",u=r.has(a);l||u?(n.length>0&&(n.sort(),t.push(...n),n=[]),t.push(a)):n.push(a)}return n.length>0&&(n.sort(),t.push(...n)),t}},Ro=e=>({cache:wo(e.cacheSize),parseClassName:Eo(e),sortModifiers:So(e),postfixLookupClassGroupIds:To(e),...fo(e)}),To=e=>{let r=Object.create(null),o=e.postfixLookupClassGroups;if(o)for(let t=0;t<o.length;t++)r[o[t]]=!0;return r},Mo=/\s+/,Ao=(e,r)=>{let{parseClassName:o,getClassGroupId:t,getConflictingClassGroupIds:n,sortModifiers:s,postfixLookupClassGroupIds:a}=r,l=[],u=e.trim().split(Mo),f="";for(let b=u.length-1;b>=0;b-=1){let h=u[b],{isExternal:k,modifiers:S,hasImportantModifier:_,baseClassName:R,maybePostfixModifierPosition:z}=o(h);if(k){f=h+(f.length>0?" "+f:f);continue}let x=!!z,y;if(x){let O=R.substring(0,z);y=t(O);let m=y&&a[y]?t(R):void 0;m&&m!==y&&(y=m,x=!1)}else y=t(R);if(!y){if(!x){f=h+(f.length>0?" "+f:f);continue}if(y=t(R),!y){f=h+(f.length>0?" "+f:f);continue}x=!1}let G=S.length===0?"":S.length===1?S[0]:s(S).join(":"),H=_?G+"!":G,P=H+y;if(l.indexOf(P)>-1)continue;l.push(P);let D=n(y,x);for(let O=0;O<D.length;++O){let m=D[O];l.push(H+m)}f=h+(f.length>0?" "+f:f)}return f},zo=(...e)=>{let r=0,o,t,n="";for(;r<e.length;)(o=e[r++])&&(t=pt(o))&&(n&&(n+=" "),n+=t);return n},pt=e=>{if(typeof e=="string")return e;let r,o="";for(let t=0;t<e.length;t++)e[t]&&(r=pt(e[t]))&&(o&&(o+=" "),o+=r);return o},Po=(e,...r)=>{let o,t,n,s,a=u=>{let f=r.reduce((b,h)=>h(b),e());return o=Ro(f),t=o.cache.get,n=o.cache.set,s=l,l(u)},l=u=>{let f=t(u);if(f)return f;let b=Ao(u,o);return n(u,b),b};return s=a,(...u)=>s(zo(...u))},Lo=[],F=e=>{let r=o=>o[e]||Lo;return r.isThemeGetter=!0,r.themeKey=e,r},gt=/^\[(?:(\w[\w-]*):)?(.+)\]$/i,bt=/^\((?:(\w[\w-]*):)?(.+)\)$/i,Co=/^\d+(?:\.\d+)?\/\d+(?:\.\d+)?$/,Io=/^(\d+(\.\d+)?)?(xs|sm|md|lg|xl)$/,Fo=/\d+(%|px|r?em|[sdl]?v([hwib]|min|max)|pt|pc|in|cm|mm|Q|cap|ch|ex|r?lh|cq(w|h|i|b|min|max))|\b(calc|min|max|clamp)\(.+\)|^--spacing\(.+\)|^0$/,No=/^[+-]?(?:\d*\.)?\d+(?:[eE][+-]?\d+)?(?:r?ic|r(?:cap|ch|ex))$/,ht=/^(rgba?|hsla?|hwb|(ok)?(lab|lch)|color-mix|color|light-dark|contrast-color|device-cmyk|--alpha)\(.+\)$/i,_o=/^(?:_*[+-]?(?:\d|\.\d)|[\w-]+\(|_*(?:inherit|initial|revert(?:-layer)?|unset)_*$)/i,Do=/^(inset_)?-?((\d+)?\.?(\d+)[a-z]+|0)_-?((\d+)?\.?(\d+)[a-z]+|0)/,Go=/^(url|image|image-set|cross-fade|element|(repeating-)?(linear|radial|conic)-gradient)\(.+\)$/,ae=e=>Co.test(e),g=e=>!!e&&!Number.isNaN(Number(e)),X=e=>!!e&&Number.isInteger(Number(e)),Ue=e=>e.endsWith("%")&&g(e.slice(0,-1)),K=e=>Io.test(e),vt=()=>!0,Oo=e=>(Fo.test(e)||No.test(e))&&!ht.test(e),Ho=e=>_o.test(e)&&!ht.test(e),Ve=()=>!1,Uo=e=>Do.test(e),Wo=e=>Go.test(e),Vo=e=>!c(e)&&!d(e),qo=e=>e.startsWith("@container")&&(e[10]==="/"&&e[11]!==void 0||e[11]==="s"&&e[16]!==void 0&&e.startsWith("-size/",10)||e[11]==="n"&&e[18]!==void 0&&e.startsWith("-normal/",10)),Xo=e=>Q(e,wt,Ve),c=e=>gt.test(e),me=e=>Q(e,kt,Oo),Bo=e=>Q(e,Et,Ho),jo=e=>Q(e,rr,g),Yo=e=>Q(e,Rt,vt),Ko=e=>Q(e,St,Ve),Qo=e=>Q(e,xt,Ve),$o=e=>Q(e,yt,Wo),Le=e=>Q(e,Tt,Uo),d=e=>bt.test(e),ye=e=>se(e,kt),Jo=e=>se(e,Et,!0),Zo=e=>se(e,St),dt=e=>se(e,xt),er=e=>se(e,wt),tr=e=>se(e,yt),Ce=e=>se(e,Tt,!0),or=e=>se(e,Rt,!0),Q=(e,r,o)=>{let t=gt.exec(e);return t?t[1]?r(t[1]):o(t[2]):!1},se=(e,r,o=!1)=>{let t=bt.exec(e);return t?t[1]?r(t[1]):o:!1},xt=e=>e==="position"||e==="percentage",yt=e=>e==="image"||e==="url",wt=e=>e==="length"||e==="size"||e==="bg-size",kt=e=>e==="length",Et=e=>e!=="color",rr=e=>e==="number",St=e=>e==="family-name",Rt=e=>e==="number"||e==="weight",Tt=e=>e==="shadow";var nr=()=>{let e=F("color"),r=F("font"),o=F("text"),t=F("font-weight"),n=F("tracking"),s=F("leading"),a=F("breakpoint"),l=F("container"),u=F("spacing"),f=F("radius"),b=F("shadow"),h=F("inset-shadow"),k=F("text-shadow"),S=F("drop-shadow"),_=F("blur"),R=F("perspective"),z=F("aspect"),x=F("ease"),y=F("animate"),G=()=>["auto","avoid","all","avoid-page","page","left","right","column"],H=()=>["center","top","bottom","left","right","top-left","left-top","top-right","right-top","bottom-right","right-bottom","bottom-left","left-bottom"],P=()=>[...H(),d,c],D=()=>["auto","hidden","clip","visible","scroll"],O=()=>["auto","contain","none"],m=()=>[d,c,u],C=()=>[ae,"full","auto",...m()],pe=()=>[X,"none","subgrid",d,c],ke=()=>["auto",{span:["full",X,d,c]},X,d,c],$=()=>[X,"auto",d,c],Te=()=>["auto","min","max","fr",g,d,c],Ee=()=>["start","end","center","between","around","evenly","stretch","baseline","center-safe","end-safe"],E=()=>["start","end","center","stretch","center-safe","end-safe"],v=()=>["auto",...m()],w=()=>[ae,"auto","full","dvw","dvh","lvw","lvh","svw","svh","min","max","fit",...m()],J=()=>[l,ae,"screen","full","dvw","lvw","svw","min","max","fit",...m()],ie=()=>[ae,"screen","full","lh","dvh","lvh","svh","min","max","fit",...m()],i=()=>[e,d,c],U=()=>[...H(),dt,Qo,{position:[d,c]}],j=()=>["no-repeat",{repeat:["","x","y","space","round"]}],W=()=>["auto","cover","contain",er,Xo,{size:[d,c]}],Z=()=>[Ue,ye,me],I=()=>["","none","full",f,d,c],A=()=>["",g,ye,me],le=()=>["solid","dashed","dotted","double"],ge=()=>["normal","multiply","screen","overlay","darken","lighten","color-dodge","color-burn","hard-light","soft-light","difference","exclusion","hue","saturation","color","luminosity"],T=()=>[g,Ue,Jo,Bo],be=()=>["","none",_,d,c],ee=()=>["none",g,d,c],ce=()=>["none",g,d,c],V=()=>[g,d,c],te=()=>[ae,"full",...m()];return{cacheSize:500,theme:{animate:["spin","ping","pulse","bounce"],aspect:["video"],blur:[K],breakpoint:[K],color:[vt],container:[K],"drop-shadow":[K],ease:["in","out","in-out"],font:[Vo],"font-weight":["thin","extralight","light","normal","medium","semibold","bold","extrabold","black"],"inset-shadow":[K],leading:["none","tight","snug","normal","relaxed","loose"],perspective:["dramatic","near","normal","midrange","distant","none"],radius:[K],shadow:[K],spacing:["px",g],text:[K],"text-shadow":[K],tracking:["tighter","tight","normal","wide","wider","widest"]},classGroups:{aspect:[{aspect:["auto","square",ae,c,d,z]}],container:["container"],"container-type":[{"@container":["","normal","size",d,c]}],"container-named":[qo],columns:[{columns:[g,"auto",c,d,l]}],"break-after":[{"break-after":G()}],"break-before":[{"break-before":G()}],"break-inside":[{"break-inside":["auto","avoid","avoid-page","avoid-column"]}],"box-decoration":[{"box-decoration":["slice","clone"]}],box:[{box:["border","content"]}],display:["block","inline-block","inline","flex","inline-flex","table","inline-table","table-caption","table-cell","table-column","table-column-group","table-footer-group","table-header-group","table-row-group","table-row","flow-root","grid","inline-grid","contents","list-item","hidden"],sr:["sr-only"],"not-sr":["not-sr-only"],float:[{float:["right","left","none","start","end"]}],clear:[{clear:["left","right","both","none","start","end"]}],isolation:["isolate","isolation-auto"],contain:[{contain:["none","content","strict",d,c]}],"contain-size":[{contain:["size","inline-size"]}],"contain-layout":["contain-layout"],"contain-paint":["contain-paint"],"contain-style":["contain-style"],"object-fit":[{object:["contain","cover","fill","none","scale-down"]}],"object-position":[{object:P()}],overflow:[{overflow:D()}],"overflow-x":[{"overflow-x":D()}],"overflow-y":[{"overflow-y":D()}],overscroll:[{overscroll:O()}],"overscroll-x":[{"overscroll-x":O()}],"overscroll-y":[{"overscroll-y":O()}],position:["static","fixed","absolute","relative","sticky"],inset:[{inset:C()}],"inset-x":[{"inset-x":C()}],"inset-y":[{"inset-y":C()}],start:[{"inset-s":C(),start:C()}],end:[{"inset-e":C(),end:C()}],"inset-bs":[{"inset-bs":C()}],"inset-be":[{"inset-be":C()}],top:[{top:C()}],right:[{right:C()}],bottom:[{bottom:C()}],left:[{left:C()}],visibility:["visible","invisible","collapse"],z:[{z:[X,"auto",d,c]}],basis:[{basis:[ae,"full","auto",l,...m()]}],"flex-direction":[{flex:["row","row-reverse","col","col-reverse"]}],"flex-wrap":[{flex:["nowrap","wrap","wrap-reverse"]}],flex:[{flex:[g,ae,"auto","initial","none",d,c]}],grow:[{grow:["",g,d,c]}],shrink:[{shrink:["",g,d,c]}],order:[{order:[X,"first","last","none",d,c]}],"grid-cols":[{"grid-cols":pe()}],"col-start-end":[{col:ke()}],"col-start":[{"col-start":$()}],"col-end":[{"col-end":$()}],"grid-rows":[{"grid-rows":pe()}],"row-start-end":[{row:ke()}],"row-start":[{"row-start":$()}],"row-end":[{"row-end":$()}],"grid-flow":[{"grid-flow":["row","col","dense","row-dense","col-dense"]}],"auto-cols":[{"auto-cols":Te()}],"auto-rows":[{"auto-rows":Te()}],gap:[{gap:m()}],"gap-x":[{"gap-x":m()}],"gap-y":[{"gap-y":m()}],"justify-content":[{justify:[...Ee(),"normal"]}],"justify-items":[{"justify-items":[...E(),"normal"]}],"justify-self":[{"justify-self":["auto",...E()]}],"align-content":[{content:["normal",...Ee()]}],"align-items":[{items:[...E(),{baseline:["","last"]}]}],"align-self":[{self:["auto",...E(),{baseline:["","last"]}]}],"place-content":[{"place-content":Ee()}],"place-items":[{"place-items":[...E(),"baseline"]}],"place-self":[{"place-self":["auto",...E()]}],p:[{p:m()}],px:[{px:m()}],py:[{py:m()}],ps:[{ps:m()}],pe:[{pe:m()}],pbs:[{pbs:m()}],pbe:[{pbe:m()}],pt:[{pt:m()}],pr:[{pr:m()}],pb:[{pb:m()}],pl:[{pl:m()}],m:[{m:v()}],mx:[{mx:v()}],my:[{my:v()}],ms:[{ms:v()}],me:[{me:v()}],mbs:[{mbs:v()}],mbe:[{mbe:v()}],mt:[{mt:v()}],mr:[{mr:v()}],mb:[{mb:v()}],ml:[{ml:v()}],"space-x":[{"space-x":m()}],"space-x-reverse":["space-x-reverse"],"space-y":[{"space-y":m()}],"space-y-reverse":["space-y-reverse"],size:[{size:w()}],"inline-size":[{inline:["auto",...J()]}],"min-inline-size":[{"min-inline":["auto",...J()]}],"max-inline-size":[{"max-inline":["none",...J()]}],"block-size":[{block:["auto",...ie()]}],"min-block-size":[{"min-block":["auto",...ie()]}],"max-block-size":[{"max-block":["none",...ie()]}],w:[{w:[l,"screen",...w()]}],"min-w":[{"min-w":[l,"screen","none",...w()]}],"max-w":[{"max-w":[l,"screen","none","prose",{screen:[a]},...w()]}],h:[{h:["screen","lh",...w()]}],"min-h":[{"min-h":["screen","lh","none",...w()]}],"max-h":[{"max-h":["screen","lh","none",...w()]}],"font-size":[{text:["base",o,ye,me]}],"font-smoothing":["antialiased","subpixel-antialiased"],"font-style":["italic","not-italic"],"font-weight":[{font:[t,or,Yo]}],"font-stretch":[{"font-stretch":["ultra-condensed","extra-condensed","condensed","semi-condensed","normal","semi-expanded","expanded","extra-expanded","ultra-expanded",Ue,d,c]}],"font-family":[{font:[Zo,Ko,r]}],"font-features":[{"font-features":[d,c]}],"fvn-normal":["normal-nums"],"fvn-ordinal":["ordinal"],"fvn-slashed-zero":["slashed-zero"],"fvn-figure":["lining-nums","oldstyle-nums"],"fvn-spacing":["proportional-nums","tabular-nums"],"fvn-fraction":["diagonal-fractions","stacked-fractions"],tracking:[{tracking:[n,d,c]}],"line-clamp":[{"line-clamp":[g,"none",d,c]}],leading:[{leading:["none",s,...m()]}],"list-image":[{"list-image":["none",d,c]}],"list-style-position":[{list:["inside","outside"]}],"list-style-type":[{list:["disc","decimal","none",d,c]}],"text-alignment":[{text:["left","center","right","justify","start","end"]}],"placeholder-color":[{placeholder:i()}],"text-color":[{text:i()}],"text-decoration":["underline","overline","line-through","no-underline"],"text-decoration-style":[{decoration:[...le(),"wavy"]}],"text-decoration-thickness":[{decoration:[g,"from-font","auto",ye,dt,me]}],"text-decoration-color":[{decoration:i()}],"underline-offset":[{"underline-offset":[g,"auto",d,c]}],"text-transform":["uppercase","lowercase","capitalize","normal-case"],"text-overflow":["text-ellipsis","text-clip"],truncate:["truncate"],"text-wrap":[{text:["wrap","nowrap","balance","pretty"]}],indent:[{indent:m()}],"tab-size":[{tab:[X,d,c]}],"vertical-align":[{align:["baseline","top","middle","bottom","text-top","text-bottom","sub","super",d,c]}],whitespace:[{whitespace:["normal","nowrap","pre","pre-line","pre-wrap","break-spaces"]}],break:[{break:["normal","words","all","keep"]}],wrap:[{wrap:["break-word","anywhere","normal"]}],hyphens:[{hyphens:["none","manual","auto"]}],content:[{content:["none",d,c]}],"bg-attachment":[{bg:["fixed","local","scroll"]}],"bg-clip":[{"bg-clip":["border","padding","content","text"]}],"bg-origin":[{"bg-origin":["border","padding","content"]}],"bg-position":[{bg:U()}],"bg-repeat":[{bg:j()}],"bg-size":[{bg:W()}],"bg-image":[{bg:["none",{linear:[{to:["t","tr","r","br","b","bl","l","tl"]},X,d,c],radial:["",d,c],conic:["",X,d,c]},tr,$o]}],"bg-color":[{bg:i()}],"gradient-from-pos":[{from:Z()}],"gradient-via-pos":[{via:Z()}],"gradient-to-pos":[{to:Z()}],"gradient-from":[{from:i()}],"gradient-via":[{via:i()}],"gradient-to":[{to:i()}],rounded:[{rounded:I()}],"rounded-s":[{"rounded-s":I()}],"rounded-e":[{"rounded-e":I()}],"rounded-t":[{"rounded-t":I()}],"rounded-r":[{"rounded-r":I()}],"rounded-b":[{"rounded-b":I()}],"rounded-l":[{"rounded-l":I()}],"rounded-ss":[{"rounded-ss":I()}],"rounded-se":[{"rounded-se":I()}],"rounded-ee":[{"rounded-ee":I()}],"rounded-es":[{"rounded-es":I()}],"rounded-tl":[{"rounded-tl":I()}],"rounded-tr":[{"rounded-tr":I()}],"rounded-br":[{"rounded-br":I()}],"rounded-bl":[{"rounded-bl":I()}],"border-w":[{border:A()}],"border-w-x":[{"border-x":A()}],"border-w-y":[{"border-y":A()}],"border-w-s":[{"border-s":A()}],"border-w-e":[{"border-e":A()}],"border-w-bs":[{"border-bs":A()}],"border-w-be":[{"border-be":A()}],"border-w-t":[{"border-t":A()}],"border-w-r":[{"border-r":A()}],"border-w-b":[{"border-b":A()}],"border-w-l":[{"border-l":A()}],"divide-x":[{"divide-x":A()}],"divide-x-reverse":["divide-x-reverse"],"divide-y":[{"divide-y":A()}],"divide-y-reverse":["divide-y-reverse"],"border-style":[{border:[...le(),"hidden","none"]}],"divide-style":[{divide:[...le(),"hidden","none"]}],"border-color":[{border:i()}],"border-color-x":[{"border-x":i()}],"border-color-y":[{"border-y":i()}],"border-color-s":[{"border-s":i()}],"border-color-e":[{"border-e":i()}],"border-color-bs":[{"border-bs":i()}],"border-color-be":[{"border-be":i()}],"border-color-t":[{"border-t":i()}],"border-color-r":[{"border-r":i()}],"border-color-b":[{"border-b":i()}],"border-color-l":[{"border-l":i()}],"divide-color":[{divide:i()}],"outline-style":[{outline:[...le(),"none","hidden"]}],"outline-offset":[{"outline-offset":[g,d,c]}],"outline-w":[{outline:["",g,ye,me]}],"outline-color":[{outline:i()}],shadow:[{shadow:["","inner","none",b,Ce,Le]}],"shadow-color":[{shadow:i()}],"inset-shadow":[{"inset-shadow":["none",h,Ce,Le]}],"inset-shadow-color":[{"inset-shadow":i()}],"ring-w":[{ring:A()}],"ring-w-inset":["ring-inset"],"ring-color":[{ring:i()}],"ring-offset-w":[{"ring-offset":[g,me]}],"ring-offset-color":[{"ring-offset":i()}],"inset-ring-w":[{"inset-ring":A()}],"inset-ring-color":[{"inset-ring":i()}],"text-shadow":[{"text-shadow":["none",k,Ce,Le]}],"text-shadow-color":[{"text-shadow":i()}],opacity:[{opacity:[g,d,c]}],"mix-blend":[{"mix-blend":[...ge(),"plus-darker","plus-lighter"]}],"bg-blend":[{"bg-blend":ge()}],"mask-clip":[{"mask-clip":["border","padding","content","fill","stroke","view"]},"mask-no-clip"],"mask-composite":[{mask:["add","subtract","intersect","exclude"]}],"mask-image-linear-pos":[{"mask-linear":[g,d,c]}],"mask-image-linear-from-pos":[{"mask-linear-from":T()}],"mask-image-linear-to-pos":[{"mask-linear-to":T()}],"mask-image-linear-from-color":[{"mask-linear-from":i()}],"mask-image-linear-to-color":[{"mask-linear-to":i()}],"mask-image-t-from-pos":[{"mask-t-from":T()}],"mask-image-t-to-pos":[{"mask-t-to":T()}],"mask-image-t-from-color":[{"mask-t-from":i()}],"mask-image-t-to-color":[{"mask-t-to":i()}],"mask-image-r-from-pos":[{"mask-r-from":T()}],"mask-image-r-to-pos":[{"mask-r-to":T()}],"mask-image-r-from-color":[{"mask-r-from":i()}],"mask-image-r-to-color":[{"mask-r-to":i()}],"mask-image-b-from-pos":[{"mask-b-from":T()}],"mask-image-b-to-pos":[{"mask-b-to":T()}],"mask-image-b-from-color":[{"mask-b-from":i()}],"mask-image-b-to-color":[{"mask-b-to":i()}],"mask-image-l-from-pos":[{"mask-l-from":T()}],"mask-image-l-to-pos":[{"mask-l-to":T()}],"mask-image-l-from-color":[{"mask-l-from":i()}],"mask-image-l-to-color":[{"mask-l-to":i()}],"mask-image-x-from-pos":[{"mask-x-from":T()}],"mask-image-x-to-pos":[{"mask-x-to":T()}],"mask-image-x-from-color":[{"mask-x-from":i()}],"mask-image-x-to-color":[{"mask-x-to":i()}],"mask-image-y-from-pos":[{"mask-y-from":T()}],"mask-image-y-to-pos":[{"mask-y-to":T()}],"mask-image-y-from-color":[{"mask-y-from":i()}],"mask-image-y-to-color":[{"mask-y-to":i()}],"mask-image-radial":[{"mask-radial":[d,c]}],"mask-image-radial-from-pos":[{"mask-radial-from":T()}],"mask-image-radial-to-pos":[{"mask-radial-to":T()}],"mask-image-radial-from-color":[{"mask-radial-from":i()}],"mask-image-radial-to-color":[{"mask-radial-to":i()}],"mask-image-radial-shape":[{mask:["circle","ellipse"]}],"mask-image-radial-size":[{"mask-radial":[{closest:["side","corner"],farthest:["side","corner"]}]}],"mask-image-radial-pos":[{"mask-radial-at":P()}],"mask-image-conic-pos":[{"mask-conic":[g,d,c]}],"mask-image-conic-from-pos":[{"mask-conic-from":T()}],"mask-image-conic-to-pos":[{"mask-conic-to":T()}],"mask-image-conic-from-color":[{"mask-conic-from":i()}],"mask-image-conic-to-color":[{"mask-conic-to":i()}],"mask-mode":[{mask:["alpha","luminance","match"]}],"mask-origin":[{"mask-origin":["border","padding","content","fill","stroke","view"]}],"mask-position":[{mask:U()}],"mask-repeat":[{mask:j()}],"mask-size":[{mask:W()}],"mask-type":[{"mask-type":["alpha","luminance"]}],"mask-image":[{mask:["none",d,c]}],filter:[{filter:["","none",d,c]}],blur:[{blur:be()}],brightness:[{brightness:[g,d,c]}],contrast:[{contrast:[g,d,c]}],"drop-shadow":[{"drop-shadow":["","none",S,Ce,Le]}],"drop-shadow-color":[{"drop-shadow":i()}],grayscale:[{grayscale:["",g,d,c]}],"hue-rotate":[{"hue-rotate":[g,d,c]}],invert:[{invert:["",g,d,c]}],saturate:[{saturate:[g,d,c]}],sepia:[{sepia:["",g,d,c]}],"backdrop-filter":[{"backdrop-filter":["","none",d,c]}],"backdrop-blur":[{"backdrop-blur":be()}],"backdrop-brightness":[{"backdrop-brightness":[g,d,c]}],"backdrop-contrast":[{"backdrop-contrast":[g,d,c]}],"backdrop-grayscale":[{"backdrop-grayscale":["",g,d,c]}],"backdrop-hue-rotate":[{"backdrop-hue-rotate":[g,d,c]}],"backdrop-invert":[{"backdrop-invert":["",g,d,c]}],"backdrop-opacity":[{"backdrop-opacity":[g,d,c]}],"backdrop-saturate":[{"backdrop-saturate":[g,d,c]}],"backdrop-sepia":[{"backdrop-sepia":["",g,d,c]}],"border-collapse":[{border:["collapse","separate"]}],"border-spacing":[{"border-spacing":m()}],"border-spacing-x":[{"border-spacing-x":m()}],"border-spacing-y":[{"border-spacing-y":m()}],"table-layout":[{table:["auto","fixed"]}],caption:[{caption:["top","bottom"]}],transition:[{transition:["","all","colors","opacity","shadow","transform","none",d,c]}],"transition-behavior":[{transition:["normal","discrete"]}],duration:[{duration:[g,"initial",d,c]}],ease:[{ease:["linear","initial",x,d,c]}],delay:[{delay:[g,d,c]}],animate:[{animate:["none",y,d,c]}],backface:[{backface:["hidden","visible"]}],perspective:[{perspective:[R,d,c]}],"perspective-origin":[{"perspective-origin":P()}],rotate:[{rotate:ee()}],"rotate-x":[{"rotate-x":ee()}],"rotate-y":[{"rotate-y":ee()}],"rotate-z":[{"rotate-z":ee()}],scale:[{scale:ce()}],"scale-x":[{"scale-x":ce()}],"scale-y":[{"scale-y":ce()}],"scale-z":[{"scale-z":ce()}],"scale-3d":["scale-3d"],skew:[{skew:V()}],"skew-x":[{"skew-x":V()}],"skew-y":[{"skew-y":V()}],transform:[{transform:[d,c,"","none","gpu","cpu"]}],"transform-origin":[{origin:P()}],"transform-style":[{transform:["3d","flat"]}],"transform-box":[{transform:["content","border","fill","stroke","view"]}],translate:[{translate:te()}],"translate-x":[{"translate-x":te()}],"translate-y":[{"translate-y":te()}],"translate-z":[{"translate-z":te()}],"translate-none":["translate-none"],"translate-3d":["translate-3d"],zoom:[{zoom:[X,d,c]}],accent:[{accent:i()}],appearance:[{appearance:["none","auto"]}],"caret-color":[{caret:i()}],"color-scheme":[{scheme:["normal","dark","light","light-dark","only-dark","only-light"]}],cursor:[{cursor:["auto","default","pointer","wait","text","move","help","not-allowed","none","context-menu","progress","cell","crosshair","vertical-text","alias","copy","no-drop","grab","grabbing","all-scroll","col-resize","row-resize","n-resize","e-resize","s-resize","w-resize","ne-resize","nw-resize","se-resize","sw-resize","ew-resize","ns-resize","nesw-resize","nwse-resize","zoom-in","zoom-out",d,c]}],"field-sizing":[{"field-sizing":["fixed","content"]}],"pointer-events":[{"pointer-events":["auto","none"]}],resize:[{resize:["none","","y","x"]}],"scroll-behavior":[{scroll:["auto","smooth"]}],"scrollbar-thumb-color":[{"scrollbar-thumb":i()}],"scrollbar-track-color":[{"scrollbar-track":i()}],"scrollbar-gutter":[{"scrollbar-gutter":["auto","stable","both"]}],"scrollbar-w":[{scrollbar:["auto","thin","none"]}],"scroll-m":[{"scroll-m":m()}],"scroll-mx":[{"scroll-mx":m()}],"scroll-my":[{"scroll-my":m()}],"scroll-ms":[{"scroll-ms":m()}],"scroll-me":[{"scroll-me":m()}],"scroll-mbs":[{"scroll-mbs":m()}],"scroll-mbe":[{"scroll-mbe":m()}],"scroll-mt":[{"scroll-mt":m()}],"scroll-mr":[{"scroll-mr":m()}],"scroll-mb":[{"scroll-mb":m()}],"scroll-ml":[{"scroll-ml":m()}],"scroll-p":[{"scroll-p":m()}],"scroll-px":[{"scroll-px":m()}],"scroll-py":[{"scroll-py":m()}],"scroll-ps":[{"scroll-ps":m()}],"scroll-pe":[{"scroll-pe":m()}],"scroll-pbs":[{"scroll-pbs":m()}],"scroll-pbe":[{"scroll-pbe":m()}],"scroll-pt":[{"scroll-pt":m()}],"scroll-pr":[{"scroll-pr":m()}],"scroll-pb":[{"scroll-pb":m()}],"scroll-pl":[{"scroll-pl":m()}],"snap-align":[{snap:["start","end","center","align-none"]}],"snap-stop":[{snap:["normal","always"]}],"snap-type":[{snap:["none","x","y","both"]}],"snap-strictness":[{snap:["mandatory","proximity"]}],touch:[{touch:["auto","none","manipulation"]}],"touch-x":[{"touch-pan":["x","left","right"]}],"touch-y":[{"touch-pan":["y","up","down"]}],"touch-pz":["touch-pinch-zoom"],select:[{select:["none","text","all","auto"]}],"will-change":[{"will-change":["auto","scroll","contents","transform",d,c]}],fill:[{fill:["none",...i()]}],"stroke-w":[{stroke:[g,ye,me,jo]}],stroke:[{stroke:["none",...i()]}],"forced-color-adjust":[{"forced-color-adjust":["auto","none"]}]},conflictingClassGroups:{"container-named":["container-type"],overflow:["overflow-x","overflow-y"],overscroll:["overscroll-x","overscroll-y"],inset:["inset-x","inset-y","inset-bs","inset-be","start","end","top","right","bottom","left"],"inset-x":["start","end","right","left"],"inset-y":["inset-bs","inset-be","top","bottom"],flex:["basis","grow","shrink"],gap:["gap-x","gap-y"],"place-content":["align-content","justify-content"],"place-items":["align-items","justify-items"],"place-self":["align-self","justify-self"],p:["px","py","ps","pe","pbs","pbe","pt","pr","pb","pl"],px:["ps","pe","pr","pl"],py:["pbs","pbe","pt","pb"],m:["mx","my","ms","me","mbs","mbe","mt","mr","mb","ml"],mx:["ms","me","mr","ml"],my:["mbs","mbe","mt","mb"],size:["w","h"],"font-size":["leading"],"fvn-normal":["fvn-ordinal","fvn-slashed-zero","fvn-figure","fvn-spacing","fvn-fraction"],"fvn-ordinal":["fvn-normal"],"fvn-slashed-zero":["fvn-normal"],"fvn-figure":["fvn-normal"],"fvn-spacing":["fvn-normal"],"fvn-fraction":["fvn-normal"],"line-clamp":["display","overflow"],truncate:["text-overflow","overflow","overflow-x","overflow-y","whitespace"],sr:["not-sr","position","size","w","h","p","px","py","ps","pe","pbs","pbe","pt","pr","pb","pl","m","mx","my","ms","me","mbs","mbe","mt","mr","mb","ml","overflow","overflow-x","overflow-y","whitespace"],"not-sr":["sr"],rounded:["rounded-s","rounded-e","rounded-t","rounded-r","rounded-b","rounded-l","rounded-ss","rounded-se","rounded-ee","rounded-es","rounded-tl","rounded-tr","rounded-br","rounded-bl"],"rounded-s":["rounded-ss","rounded-es"],"rounded-e":["rounded-se","rounded-ee"],"rounded-t":["rounded-tl","rounded-tr"],"rounded-r":["rounded-tr","rounded-br"],"rounded-b":["rounded-br","rounded-bl"],"rounded-l":["rounded-tl","rounded-bl"],"border-spacing":["border-spacing-x","border-spacing-y"],"border-w":["border-w-x","border-w-y","border-w-s","border-w-e","border-w-bs","border-w-be","border-w-t","border-w-r","border-w-b","border-w-l"],"border-w-x":["border-w-s","border-w-e","border-w-r","border-w-l"],"border-w-y":["border-w-bs","border-w-be","border-w-t","border-w-b"],"border-color":["border-color-x","border-color-y","border-color-s","border-color-e","border-color-bs","border-color-be","border-color-t","border-color-r","border-color-b","border-color-l"],"border-color-x":["border-color-s","border-color-e","border-color-r","border-color-l"],"border-color-y":["border-color-bs","border-color-be","border-color-t","border-color-b"],"mask-image-x-from-pos":["mask-image-r-from-pos","mask-image-l-from-pos"],"mask-image-x-to-pos":["mask-image-r-to-pos","mask-image-l-to-pos"],"mask-image-x-from-color":["mask-image-r-from-color","mask-image-l-from-color"],"mask-image-x-to-color":["mask-image-r-to-color","mask-image-l-to-color"],"mask-image-y-from-pos":["mask-image-t-from-pos","mask-image-b-from-pos"],"mask-image-y-to-pos":["mask-image-t-to-pos","mask-image-b-to-pos"],"mask-image-y-from-color":["mask-image-t-from-color","mask-image-b-from-color"],"mask-image-y-to-color":["mask-image-t-to-color","mask-image-b-to-color"],translate:["translate-x","translate-y","translate-none"],"translate-none":["translate","translate-x","translate-y","translate-z","translate-3d"],"translate-x":["translate-none"],"translate-y":["translate-none"],"translate-z":["translate-none"],"translate-3d":["translate-none"],"scroll-m":["scroll-mx","scroll-my","scroll-ms","scroll-me","scroll-mbs","scroll-mbe","scroll-mt","scroll-mr","scroll-mb","scroll-ml"],"scroll-mx":["scroll-ms","scroll-me","scroll-mr","scroll-ml"],"scroll-my":["scroll-mbs","scroll-mbe","scroll-mt","scroll-mb"],"scroll-p":["scroll-px","scroll-py","scroll-ps","scroll-pe","scroll-pbs","scroll-pbe","scroll-pt","scroll-pr","scroll-pb","scroll-pl"],"scroll-px":["scroll-ps","scroll-pe","scroll-pr","scroll-pl"],"scroll-py":["scroll-pbs","scroll-pbe","scroll-pt","scroll-pb"],contain:["contain-size","contain-layout","contain-paint","contain-style"],"contain-size":["contain"],"contain-layout":["contain"],"contain-paint":["contain"],"contain-style":["contain"],touch:["touch-x","touch-y","touch-pz"],"touch-x":["touch"],"touch-y":["touch"],"touch-pz":["touch"]},conflictingClassGroupModifiers:{"font-size":["leading"]},postfixLookupClassGroups:["container-type"],orderSensitiveModifiers:["*","**","after","backdrop","before","details-content","file","first-letter","first-line","marker","placeholder","selection"]}};var Mt=Po(nr);L();function At(...e){return Mt(it(e))}var jt=xe(Re()),Nt=["horizon","glow","aurora","waves","clouds","sunset","planet","moonrise","orbit","meridian","eclipse","ridgeline","contour","dunes","corona","orb","veil"],ar={11:"goQ2w/RYi3UkakR4a9LzHhmb912vxHS0W8EmReyg1FPw6dEzPty6eq3tRhhsn5wwJQ/HqYkhpH00Uk9wl74rzSCrAR0NShE5ecAvCJPW+xLMFLxQP0cDgKLq+oZ/ss+ot2XLI7U8hZhk/arnWusiF5UVYQm45tAWkqcGYDoM2Zot2qVmSeHJj6Yn/4H1ux9yoe5uSP6s43v4OPEOQG/vvSlpxQteTQdV5N2DSxqjrsYEnXOH/OhxHAUsX9hBMc62bZHIji5DuT3lyvZXiLOWCjJCjOAbKmgA8mKemQK/wlHX4n4odxNj1ds7VpBcsUxZlHY3NflU342w0958imcQTsii5sFMpFe/YiffsL6PyHKQEI7QtM1/4RzfXxeedG3ZI51qh38ig9wsAxF1+Av9iR9rNbaKSUHdw29nvPgUKVyBEg44Yr2cBwtz3+ld4u1ovl0nkxapzulyHube95esXy9KuFOwgHL3Knwp731VK5dmIAhklYTm6O/MeoZlZgvMPwd3t29dqCoDl4fdasgFB5k6ESFgVpDiXS+TAWJRYw2Nn7/0WqdxN+O+8NHqIQQzaa9wg8ISrQw/uK5nS9NGCD8Fzx/4Nk6VT2EbYwY56EhFreFLYLbKnS4uwbTlx2si47GTrmJYk3u179hjX+xlzBhzhM7gJ52gJ9WN9TCGUqQ=",5:"rE8+VuhkVChfFxEVsyKSA2+kmmc5PZ3r9roEobFdGv1CegfFasZyWFqTFpErL+RXLhQMUTx9oOBg86OAlhvS/KdJXu+5Y7xGTf7/HcmE3sPljh47nIhwMSwnRPHRJgE2Zcr5IOJmHxk1YjffAm4F2NNBE2F3qnE6m+oAr3X3i/toKtvaCa7BtqtLe1ui1UCYnykQid1SzMuyGIby3M+38EyN7EXImdSmnhxzg2wLUIwjDZU45nlpqePXsILHBhK7lHTW6Vm4XErC4Yf0zb4kSC34R+eXMw+K+jRrfq1T0A542SFDML8IvU5tf1WBkKW0tc4yxIWPCu18dj/AJfXuqD/cKrBAETGtgIx0Rn3rM7tAMVMY710tAA83a5n64z6c6xraZcdSoIEbwtJ7Y/Jf4GtfXA9HOxCKcQYo6iJf8h1pzAUR7a5Dej/k8hKGL2e9tjBVbGOuyVZxEV7xgI6bkc1CUeJ/9SPIeXnhIYNAV9BmyAP/9K0ypzFfCRIoLtY+0gIPEO7QBO46Q5U0+V2Skki7/ZgVzqp9p0NNgxGWL0Hllj6y/uXMVZWVF7GFhbwUNvxMQRJQjwpKQSfK9elwEVmGYbq95Xg96OEgNqjR9QUwbIzGjoQ9ppXxMCBaU3QstNIC6BdOfGw3utY6KoQm8NnVaclkdRsKqzH0kJPkTAM=",23:"Cuf5FSbQduNd7C30tQF7pbrksFfx0+08nlsq/SmGJGXrbIq/1mjOrWdpRtR/rJIjZvrFmHDoWT0nAr5Dp2D8wa8sl/9VEVq3R+G9/sL4ekm4SFz3UvbgEowPGNziS3Qbh8oDjRcWOdiIw1NKoICxnz9EnDIHlY9rHhkFtscumTe00mTbc6b7MwCBs6vPnXKL119eIY5iVhzR80JMTc2Jy6MUKHyb3dqoaqKQqQmCVFHlcZMabaQIWFD1b6odfmGuMeY7Yw1OdZqWMKG5xsw6331PEAZ3JYVAg8gMlNlB7tW7wMlued41DiITBCsLPjhFxPIfeDbq77KE6fC8IJEvNCpgjfhG28hekwf6fifK3rz7R41wo0iud2KyRVT+Y1b27+sZzTal2r4PmCzTOjVbjeYu1mv9ojiCvdR3YLwatGWxFkBKTvfaFpPyzw29x+aUby+YR0mHE3xAdjC+3LHk4pbAJI73vvdQJhAFl7Qs80g8tAd3q487zo2SY/kPQbZOwL5p17Gsi5Hr1D/jm3mJi3v1wBtIXvqPoPTTPEGZgQSK8K4jsy34i+PF94R+EKw9Q5apIIgCCpGzbKDViuJ50aWhfcmi3NiqXPGeRtM6A+M+W3obgGEKXK3sm/WdZJ+f0HrON05uQk5Zwng7Fdy0rhUHUgg1+XK/6H7Gl3TIMT8="},sr={horizon:{field:`
+float field(vec2 uv, float t) {
+  vec2 p = uv * uSize;
+  vec2 size = uSize;
+  float r = max(min(size.x * 0.42, size.y * 0.8), 90.0);
+  vec2 d = (p - vec2(0.5 * size.x, -0.15 * r)) / vec2(1.25 * r, r);
+  float wobble = fbm(vec2(atan(d.y, d.x) * 1.8, t * 0.04)) - 0.5;
+  float rim = length(d) * (1.0 + 0.14 * wobble);
+  float sun = exp(-3.4 * max(rim - 0.42, 0.0)) * 0.78;
+  float h = p.y / r;
+  float drift = (fbm(vec2(p.x / 320.0, t * 0.03)) - 0.5) * 2.4;
+  float band = 0.5 + 0.5 * sin(log(1.0 + 7.0 * h) * 8.0 - t * 0.45 + drift);
+  float haze = smoothstep(0.25, 0.95, band) * exp(-1.9 * h) * 0.5;
+  float ground = exp(-p.y / 22.0) * 0.32;
+  float sides = smoothstep(0.0, 0.2, uv.x) * smoothstep(1.0, 0.8, uv.x);
+  return (sun * (1.0 + haze) + haze * 0.35 + ground) * sides * (1.0 + 0.04 * sin(t * 0.4));
+}`},glow:{field:`
+float field(vec2 uv, float t) {
+  vec2 p = uv * uSize;
+  vec2 c = 0.5 * uSize + vec2(sin(t * 0.21), cos(t * 0.17)) * 0.05 * uSize;
+  float r = 0.5 * min(uSize.x, uSize.y);
+  float d = length(p - c) / r;
+  float n = fbm(p / 170.0 + vec2(t * 0.05, -t * 0.04));
+  return exp(-1.7 * d * d) * (0.75 + 0.45 * n) + 0.12 * n * exp(-d);
+}`},aurora:{field:`
+float field(vec2 uv, float t) {
+  vec2 p = uv * uSize;
+  float sway = fbm(vec2(p.x / 600.0, t * 0.05));
+  float d = uv.y - (0.45 + 0.35 * (sway - 0.5));
+  float curtain = d > 0.0 ? exp(-d * 4.0) : exp(d * 22.0);
+  float rays = fbm(vec2(p.x / 70.0 + sway * 6.0, p.y / 900.0 - t * 0.08));
+  float shimmer = fbm(vec2(p.x / 40.0 - t * 0.05, 3.0));
+  return curtain * (0.25 + 0.75 * smoothstep(0.3, 0.75, rays)) * (0.6 + 0.5 * shimmer);
+}`},waves:{field:`
+float field(vec2 uv, float t) {
+  vec2 q = uv * uSize / 32.0;
+  float warp = fbm(q * 0.09 + vec2(t * 0.035, t * 0.02));
+  float s = 0.5 + 0.5 * sin(q.x * 0.9 + q.y * 0.6 + warp * 5.0 - t * 0.4);
+  float crest = s * s * s * s;
+  return crest * (0.5 + 0.5 * uv.y) + 0.12 * warp;
+}`},clouds:{field:`
+float field(vec2 uv, float t) {
+  vec2 p = uv * uSize;
+  float n = fbm(p / 210.0 + vec2(t * 0.03, t * 0.012));
+  float m = fbm(p / 80.0 - vec2(t * 0.02, 0.0));
+  return smoothstep(0.28, 0.78, n) * (0.7 + 0.5 * m);
+}`},sunset:{palette:["#1d2021","#3c3836","#b16286","#d65d0e","#fabd2f"],matrix:8,field:`
+float field(vec2 uv, float t) {
+  float rise = 4.0 * (0.5 - 0.5 * cos(6.2831853 * t / 90.0));
+  vec2 p = vec2(uv.x, 1.0 - uv.y) * uSize;
+  float x = p.x, y = p.y, w = uSize.x, h = uSize.y;
+  float hy = h * 0.80;
+  float r = w * 0.30;
+  float cx = w * 0.5;
+  float cy = hy - r * (0.42 - 0.10 * rise);
+  float sky = 2.95 * pow(ss(hy * 0.30, hy, y), 2.3);
+  float d = length(vec2(x - cx, y - cy));
+  sky += 0.6 * exp(-max(d - r, 0.0) / (r * 0.8)) * (y < hy ? 1.0 : 0.0);
+  sky = min(sky, 2.9);
+  float sun = 4.4 - 1.6 * ss(cy - r, cy + r * 0.6, y);
+  float rel = (y - cy) / r;
+  bool gap = false;
+  float starts[5] = float[5](0.02, 0.14, 0.24, 0.32, 0.38);
+  for (int i = 0; i < 5; i++) {
+    gap = gap || (rel > starts[i] && rel < starts[i] + 0.025 + 0.012 * float(i));
+  }
+  bool inside = d < r && !gap && y < hy;
+  float f = inside ? sun : ((d < r && gap) ? sky - 1.3 : sky);
+  if (y < hy) return f / 4.0;
+  float ground = 1.15 * (1.0 - ss(hy, hy + (h - hy) * 0.9, y));
+  float down = (y - hy) / (h - hy);
+  float ry = (y - hy) / 4.0;
+  bool reflection = abs(x - cx) < r * (1.0 - down * 0.6)
+    && sin(ry * 0.9 + pow(max(ry, 0.0), 1.3) * 0.12) > 0.55;
+  if (reflection && y < hy + (h - hy) * 0.7) ground += 1.0;
+  return ground / 4.0;
+}`},planet:{palette:["#2e3440","#3b4252","#434c5e","#5e81ac","#88c0d0"],matrix:8,field:`
+float field(vec2 uv, float t) {
+  float rise = 4.0 * (0.5 - 0.5 * cos(6.2831853 * t / 90.0));
+  vec2 p = vec2(uv.x, 1.0 - uv.y) * uSize;
+  float x = p.x, y = p.y, w = uSize.x, h = uSize.y;
+  float R = w * 1.25;
+  float cx = w * 0.62;
+  float cy = h + R * 0.72 - rise * h * 0.012;
+  float d = length(vec2(x - cx, y - cy));
+  float edge = d - R;
+  float sky = 1.25 * pow(ss(h * 0.18, h, y), 2.4);
+  sky += 1.9 * exp(-max(edge, 0.0) / (h * 0.10));
+  float ang = atan(y - cy, x - cx);
+  float light = 0.55 + 0.45 * cos(ang - (-1.5707963 - 0.35));
+  float limb = 4.6 * exp(-max(-edge, 0.0) / (h * 0.018));
+  float body = 0.1 + limb * light + 0.5 * ss(R * 0.96, R, d) * light;
+  return (edge < 0.0 ? min(body, 4.6) : min(sky, 3.2)) / 4.0;
+}`},moonrise:{palette:["#16161d","#223249","#2d4f67","#7e9cd8","#dcd7ba"],matrix:8,field:`
+float field(vec2 uv, float t) {
+  float drift = 3.0 * (0.5 - 0.5 * cos(6.2831853 * t / 90.0));
+  float shimmer = t * 0.4 * 1.6;
+  vec2 p = vec2(uv.x, 1.0 - uv.y) * uSize;
+  float x = p.x, y = p.y, w = uSize.x, h = uSize.y;
+  float hy = h * 0.84;
+  float r = w * 0.15;
+  float cx = w * 0.58 + drift * r * 0.25;
+  float cy = h * 0.52;
+  float sky = 1.75 * pow(ss(h * 0.2, hy, y), 2.4);
+  float d = length(vec2(x - cx, y - cy));
+  sky = min(sky + 1.0 * exp(-max(d - r, 0.0) / (r * 1.5)), 2.5);
+  bool shadow = length(vec2(x - (cx - r * 0.42), y - (cy - r * 0.22))) < r * 0.92;
+  bool lit = d < r && !shadow;
+  float f = lit ? 4.2 : (d < r ? min(sky, 1.2) + 0.25 : sky);
+  if (y < hy) return f / 4.0;
+  float depth = (y - hy) / (h - hy);
+  float sea = 1.6 - 1.3 * ss(0.0, 0.85, depth);
+  float width = r * (0.55 + depth * 0.6);
+  float wob = sin(depth * 22.0 + shimmer);
+  bool column = abs(x - cx) < width * (1.0 - 0.35 * wob * wob);
+  bool dash = sin((y - hy) / 4.0 * 0.7 + shimmer + sin(x / 4.0 * 0.05) * 0.6) > 0.15;
+  if (column && dash) sea += 1.6 * (1.0 - depth * 0.7);
+  return sea / 4.0;
+}`},orbit:{palette:["#2e3440","#3b4252","#88c0d0"],matrix:4,field:`
+float field(vec2 uv, float t) {
+  vec2 p = vec2(uv.x, 1.0 - uv.y) * uSize;
+  float x = p.x, y = p.y, w = uSize.x, h = uSize.y;
+  float cx = w * 0.5, cy = h * 0.98, s = w * 1.6;
+  float r = w * 0.62 * (1.0 + 0.04 * sin(6.2831853 * t / 16.0));
+  float d = length(vec2(x - cx, y - cy));
+  float ring = exp(-pow((d - r) / (0.035 * s), 2.0));
+  float halo = exp(-pow((d - r) / (0.22 * s), 2.0));
+  float f = 0.9 * halo + 1.8 * ring;
+  return f * (0.6 + 0.4 * ss(h * 0.55, h * 0.92, y)) / 2.0;
+}`},meridian:{palette:["#272e33","#374145","#a7c080"],matrix:4,field:`
+float field(vec2 uv, float t) {
+  vec2 p = vec2(uv.x, 1.0 - uv.y) * uSize;
+  float x = p.x, y = p.y, w = uSize.x, h = uSize.y;
+  float u = x * 0.866 + y * 0.5;
+  float unit = w * 0.16;
+  vec2 ref = vec2(w * 0.40, h * 0.86);
+  float c0 = ref.x * 0.866 + ref.y * 0.5 + unit * 0.6 * sin(6.2831853 * t / 20.0);
+  float f = 0.0;
+  float amps[3] = float[3](1.0, 0.72, 0.46);
+  for (int k = 0; k < 3; k++) {
+    float c = c0 + float(k) * unit * 1.6;
+    float e = abs(u - c);
+    f = max(f, amps[k] * (1.0 - ss(unit * 0.42, unit * 0.52, e)));
+  }
+  return f * ss(h * 0.55, h * 1.02, y);
+}`},eclipse:{palette:["#191724","#26233a","#c4a7e7","#ebbcba"],matrix:4,field:`
+float field(vec2 uv, float t) {
+  vec2 p = vec2(uv.x, 1.0 - uv.y) * uSize;
+  float x = p.x, y = p.y, w = uSize.x, h = uSize.y;
+  float cx = w * 0.62, cy = h * 0.86, r = w * 0.36;
+  float ox = r * (0.20 + 0.10 * sin(6.2831853 * t / 24.0));
+  float oy = -r * 0.12;
+  float d1 = length(vec2(x - cx, y - cy));
+  float d2 = length(vec2(x - cx - ox, y - cy - oy));
+  float disc = 1.0 - ss(r * 0.96, r * 1.04, d1);
+  float shadow = ss(r * 0.80, r * 1.10, d2);
+  float lit = disc * shadow;
+  float grad = ss(cy + r, cy - r, y);
+  float glow = exp(-pow(max(d1 - r, 0.0) / (r * 0.55), 2.0)) * (1.0 - disc);
+  float f = lit * (1.6 + 1.4 * grad) + 0.9 * glow + disc * 0.6;
+  return min(f, 1.0 + 2.0 * ss(h * 0.6, h * 0.75, y)) / 3.0;
+}`},ridgeline:{palette:["#1e2326","#272e33","#2e383c","#374145","#4f585e","#7a8478"],matrix:4,seed:11,field:`
+vec4 ridgeShape(int i) {
+  return i == 0 ? vec4(0.76, 0.06, 2.0, 3.4) : (i == 1 ? vec4(0.82, 0.055, 2.6, 2.6) : (i == 2 ? vec4(0.88, 0.05, 3.2, 1.9) : vec4(0.945, 0.04, 3.8, 1.2)));
+}
+float ridgeAt(float x, float k, int i) {
+  vec4 L = ridgeShape(i);
+  float fi = float(i);
+  float drift = k * 0.02 * (fi + 1.0);
+  float r = fbmN(vec2((x + drift) * L.z + 7.7 * fi, 3.1 * fi), 5, 0.55);
+  return L.x - L.y * (r - 0.5) * 3.0;
+}
+float field(vec2 uv, float t) {
+  float k = t * 0.1;
+  float x = uv.x * uAspect, y = 1.0 - uv.y, W = uAspect;
+  float horizon = 0.85;
+  float above = max(horizon - y, 0.0);
+  float cx = (x - W * 0.5) / max(W, 1.0);
+  float glow = ss(0.25, 0.0, above + 0.25 * cx * cx);
+  float v = 0.05 + 1.6 * pow(ss(horizon * 0.9, 0.0, above), 2.0) + 1.4 * pow(glow, 3.0);
+  float px = 1.0 / uSize.y;
+  for (int i = 0; i < 4; i++) {
+    vec4 L = ridgeShape(i);
+    float ridge = ridgeAt(x, k, i);
+    float slope = abs(ridgeAt(x + px, k, i) - ridgeAt(x - px, k, i)) * 0.5;
+    float depth = y - ridge;
+    float val = L.w - 0.9 * ss(0.0, 0.22, depth);
+    bool rim = depth >= 0.0 && depth < 4.0 * max(px, slope * 1.1);
+    if (rim) val = 4.6 - 0.9 * float(i);
+    if (depth >= 0.0) v = val;
+  }
+  return v / 5.0;
+}`},contour:{palette:["#2e3440","#3b4252","#434c5e","#4c566a","#5e81ac","#88c0d0"],matrix:2,seed:5,field:`
+float level(vec2 q, float k) {
+  float sc = 0.9;
+  float wx = fbmN(vec2(q.x * sc + 4.0, q.y * sc), 3, 0.5);
+  float wy = fbmN(vec2(q.x * sc, q.y * sc + 9.0), 3, 0.5);
+  float e = fbmN(vec2(q.x * 1.1 * sc + wx * 0.8, q.y * 1.1 * sc + wy * 0.8), 4, 0.4);
+  e = ss(0.36, 0.80, e);
+  e *= 0.15 + 0.85 * ss(0.30, 0.95, q.y);
+  return e * 10.0 + k * 0.25;
+}
+float field(vec2 uv, float t) {
+  float k = t * 0.25;
+  vec2 q = vec2(uv.x * uAspect, 1.0 - uv.y);
+  float px = 1.0 / uSize.y;
+  float lv = level(q, k);
+  float terrace = floor(lv);
+  float frac = lv - terrace;
+  float tl = clamp(terrace / 10.0, 0.0, 1.0);
+  float base = floor(tl * 22.0) / 4.0;
+  float gx = (level(q + vec2(px, 0.0), k) - level(q - vec2(px, 0.0), k)) * 0.5;
+  float gy = (level(q + vec2(0.0, px), k) - level(q - vec2(0.0, px), k)) * 0.5;
+  float g = length(vec2(gx, gy));
+  bool edge = frac < clamp(g * 2.0, 0.02, 0.5);
+  if (edge && terrace >= 1.0) base += 1.0;
+  return base / 5.0;
+}`},dunes:{palette:["#191724","#1f1d2e","#26233a","#403d52","#6e6a86","#c4a7e7"],matrix:4,seed:23,field:`
+float field(vec2 uv, float t) {
+  float k = t * 0.15;
+  float x = uv.x * uAspect, y = 1.0 - uv.y;
+  float u = x * cos(1.18) + y * sin(1.18);
+  float warp = fbmN(vec2(x * 0.8, y * 0.8 + 2.0), 4, 0.5) * 2.4;
+  float wave = (u + warp * 0.45) * 7.0 + k * 0.35;
+  float f = wave - floor(wave);
+  float lit = ss(0.0, 0.78, f) * ss(1.0, 0.80, f);
+  float crest = ss(0.6, 0.80, f) * ss(0.86, 0.80, f);
+  float amp = ss(0.32, 0.72, fbmN(vec2(x * 0.7 + 30.0, y * 0.7), 3, 0.5));
+  amp = (0.35 + 0.65 * amp) * pow(ss(0.18, 1.0, y), 1.5) * 2.0;
+  return (0.15 + amp * (2.6 * lit + 2.2 * crest)) / 5.0;
+}`},corona:{palette:["#2e3440","#88c0d0"],matrix:8,field:`
+float field(vec2 uv, float t) {
+  vec2 p = vec2(uv.x, 1.0 - uv.y) * uSize;
+  float W = uSize.x, H = uSize.y;
+  float cx = W * 0.50, cy = H * 0.79, R = W * 0.36;
+  float wd = R * 0.38 * (1.0 + 0.18 * sin(6.2831853 * t / 20.0));
+  float d = length(p - vec2(cx, cy)) - R;
+  float corona = d > 0.0 ? exp(-d / wd) : 0.0;
+  float rim = d <= 0.0 ? exp(d / (R * 0.035)) * 0.9 : 0.0;
+  float f = (0.92 * corona + rim) * ss(H * 0.30, H * 0.85, p.y);
+  return clamp((clamp(f, 0.0, 1.0) - 0.035) / 0.965, 0.0, 1.0);
+}`},orb:{palette:["#282828","#d79921"],matrix:8,field:`
+float field(vec2 uv, float t) {
+  vec2 p = vec2(uv.x, 1.0 - uv.y) * uSize;
+  float W = uSize.x, H = uSize.y;
+  float cx = W * 0.66, cy = H * 0.82, R = W * 0.52;
+  float a = 6.2831853 * t / 30.0;
+  vec3 L = normalize(vec3(-0.55 + 0.25 * cos(a), -0.55 + 0.20 * sin(a), 0.62));
+  float dx = (p.x - cx) / R, dy = (p.y - cy) / R;
+  float r2 = dx * dx + dy * dy;
+  if (r2 >= 1.0) return 0.0;
+  float nz = sqrt(clamp(1.0 - r2, 0.0, 1.0));
+  float lam = clamp(dx * L.x + dy * L.y + nz * L.z, 0.0, 1.0);
+  float f = 0.04 + 0.96 * pow(lam, 1.6);
+  float back = clamp(-(dx * L.x + dy * L.y) / sqrt(r2 + 1e-9), 0.0, 1.0);
+  float rim = exp(-(1.0 - sqrt(r2)) / 0.05) * back * 0.75;
+  f = max(f, rim);
+  return clamp((clamp(f, 0.0, 1.0) - 0.035) / 0.965, 0.0, 1.0);
+}`},veil:{palette:["#191724","#c4a7e7"],matrix:8,field:`
+float field(vec2 uv, float t) {
+  vec2 p = vec2(uv.x, 1.0 - uv.y) * uSize;
+  float W = uSize.x, H = uSize.y;
+  float ang = radians(-70.0);
+  float S = max(W, H);
+  float along = (p.x * cos(ang) + p.y * sin(ang)) / S;
+  vec4 beams[4] = vec4[4](vec4(0.07, 0.045, 0.40, 1.0), vec4(-0.13, 0.090, 0.30, -1.0), vec4(-0.30, 0.035, 0.60, 2.0), vec4(-0.40, 0.070, 0.30, -1.0));
+  float acc = 1.0;
+  for (int i = 0; i < 4; i++) {
+    vec4 b = beams[i];
+    float cc = b.x - 0.5 + 0.03 * b.w * sin(6.2831853 * t / 25.0);
+    acc *= 1.0 - b.z * exp(-pow((along - cc) / b.y, 2.0));
+  }
+  float f = 1.0 - acc;
+  f *= 0.35 + 0.65 * ss(-0.1, 1.0, p.y / H);
+  f *= ss(H * 0.25, H * 0.8, p.y);
+  return clamp((clamp(f, 0.0, 1.0) - 0.035) / 0.965, 0.0, 1.0);
+}`}},ir=`#version 300 es
+void main() {
+  vec2 corner = vec2(gl_VertexID == 1 ? 3.0 : -1.0, gl_VertexID == 2 ? 3.0 : -1.0);
+  gl_Position = vec4(corner, 0.0, 1.0);
+}`,_t=`
+uniform int uMatrix;
+
+float bayer(vec2 cell) {
+  vec2 c = floor(cell);
+  float sum = 0.0;
+  float cells = float(uMatrix * uMatrix);
+  float weight = cells * 0.25;
+  int levels = uMatrix == 8 ? 3 : (uMatrix == 4 ? 2 : 1);
+  for (int i = 0; i < 3; i++) {
+    if (i >= levels) break;
+    vec2 b = mod(c, 2.0);
+    sum += weight * mod(2.0 * b.x + 3.0 * b.y, 4.0);
+    c = floor(c * 0.5);
+    weight *= 0.25;
+  }
+  return (sum + 0.5) / cells;
+}
+`,lr=`precision highp float;
+precision highp sampler2D;
+uniform vec2 uView;
+uniform vec2 uSize;
+uniform float uAspect;
+uniform float uDot;
+uniform float uTime;
+uniform vec2 uPointer;
+uniform float uPointerOn;
+uniform sampler2D uNoise;
+out vec4 outColor;
+
+float hash(vec2 p) {
+  return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453);
+}
+
+float noise(vec2 p) {
+  vec2 i = floor(p);
+  vec2 f = fract(p);
+  f = f * f * (3.0 - 2.0 * f);
+  float a = hash(i);
+  float b = hash(i + vec2(1.0, 0.0));
+  float c = hash(i + vec2(0.0, 1.0));
+  float d = hash(i + vec2(1.0, 1.0));
+  return mix(mix(a, b, f.x), mix(c, d, f.x), f.y);
+}
+
+float fbm(vec2 p) {
+  float sum = 0.0;
+  float amp = 0.5;
+  mat2 turn = mat2(0.8, 0.6, -0.6, 0.8);
+  for (int i = 0; i < 5; i++) {
+    sum += amp * noise(p);
+    p = turn * p * 2.0 + 11.7;
+    amp *= 0.5;
+  }
+  return sum;
+}
+
+float ss(float a, float b, float x) {
+  float t = clamp((x - a) / (b - a), 0.0, 1.0);
+  return t * t * (3.0 - 2.0 * t);
+}
+
+// Value noise over a 256 x 256 lattice read from a texture.
+float hv(ivec2 p) { return texelFetch(uNoise, ivec2(p.x & 255, p.y & 255), 0).r; }
+float v2(vec2 p) {
+  vec2 i = floor(p);
+  vec2 f = p - i;
+  vec2 s = f * f * (3.0 - 2.0 * f);
+  ivec2 ii = ivec2(i);
+  float a = hv(ii);
+  float b = hv(ii + ivec2(1, 0));
+  float c = hv(ii + ivec2(0, 1));
+  float d = hv(ii + ivec2(1, 1));
+  return (a + (b - a) * s.x) * (1.0 - s.y) + (c + (d - c) * s.x) * s.y;
+}
+float fbmN(vec2 p, int octaves, float gain) {
+  float total = 0.0;
+  float amp = 1.0;
+  float norm = 0.0;
+  float f = 1.0;
+  for (int o = 0; o < 5; o++) {
+    if (o >= octaves) break;
+    float fo = float(o);
+    total += amp * v2(vec2(p.x * f + 17.3 * fo, p.y * f - 9.1 * fo));
+    norm += amp;
+    amp *= gain;
+    f *= 2.03;
+  }
+  return total / norm;
+}
+`,cr=`
+void main() {
+  float v = field(gl_FragCoord.xy / uView, uTime);
+  outColor = vec4(clamp(v, 0.0, 1.0), 0.0, 0.0, 1.0);
+}`,dr=`
+uniform float uGain;
+uniform int uColours;
+uniform vec4 uPal[6];
+${_t}
+void main() {
+  vec2 uv = gl_FragCoord.xy / uView;
+  float f = clamp(field(uv, uTime), 0.0, 1.0) * float(uColours - 1) * uGain;
+  vec2 away = (uv - uPointer) * uSize;
+  float glow = uPointerOn * exp(-dot(away, away) / 28000.0);
+  float threshold = bayer(vec2(floor(gl_FragCoord.x), uView.y - 1.0 - floor(gl_FragCoord.y)));
+#ifdef ONE_BIT
+  f += glow * 0.55;
+  int idx = f > threshold ? 1 : 0;
+#else
+  f += glow * 1.4;
+  int idx = int(clamp(floor(f + threshold), 0.0, float(uColours - 1)));
+#endif
+  outColor = uPal[idx];
+}`,ur=`
+uniform sampler2D uMedia;
+uniform vec2 uMediaSize;
+
+float field(vec2 uv, float t) {
+  float scale = max(uSize.x / uMediaSize.x, uSize.y / uMediaSize.y);
+  vec2 q = (uv - 0.5) * uSize / (uMediaSize * scale) + 0.5;
+  vec4 c = texture(uMedia, vec2(q.x, 1.0 - q.y));
+  return dot(c.rgb, vec3(0.2126, 0.7152, 0.0722));
+}`,fr=`#version 300 es
+precision highp float;
+uniform sampler2D uField;
+uniform vec2 uView;
+uniform vec2 uSize;
+uniform vec4 uStops[8];
+uniform int uCount;
+uniform float uIntensity;
+uniform vec2 uPointer;
+uniform float uPointerOn;
+out vec4 outColor;
+${_t}
+void main() {
+  vec2 uv = gl_FragCoord.xy / uView;
+  float base = texture(uField, uv).r;
+  float halo = textureLod(uField, uv, 1.0).r * 0.45
+    + textureLod(uField, uv, 2.2).r * 0.35
+    + textureLod(uField, uv, 3.4).r * 0.2;
+  float v = base + 0.55 * halo;
+  float over = max(v - 0.85, 0.0);
+  v = min(v, 0.85) + over / (1.0 + 4.0 * over);
+  v = clamp(v * uIntensity, 0.0, 1.0);
+  // The pointer glow comes after intensity, so it shows on quiet fields too.
+  vec2 away = (uv - uPointer) * uSize;
+  v = min(v + uPointerOn * exp(-dot(away, away) / 28000.0) * (0.35 + 0.5 * v), 1.0);
+  // Drop the faintest light, so empty areas stay empty instead of showing
+  // a sparse, even grid.
+  v = max(v - 0.02, 0.0) / 0.98;
+  float on = step(bayer(gl_FragCoord.xy), v);
+  float at = v * float(uCount - 1);
+  int i = int(min(floor(at), float(uCount - 2)));
+  outColor = mix(uStops[i], uStops[i + 1], at - float(i)) * on;
+}`;function Dt(e,r,o=""){let t=`#version 300 es
+${o}${lr}`;return{text:`${t}${e}
+${r}`,field:{source:e,offset:t.split(`
+`).length-1}}}var Pt=.6,Lt=6,Gt=.75,mr=10,pr=6,Ot=8,gr=[.35,.75,1],br=4096,hr=2e3,vr=37297,xr=/^data:video\/|\.(mp4|webm|ogv|mov|m4v)(\?|#|$)/i,yr=/^ERROR: \d+:(\d+): (.*)$/,Ht=["uView","uSize","uAspect","uDot","uTime","uPointer","uPointerOn","uMediaSize"],wr=[...Ht,"uGain","uColours","uPal","uMatrix"],kr=["uView","uSize","uStops","uCount","uIntensity","uPointer","uPointerOn","uMatrix"],B=null;function Er(){let e=document.createElement("canvas");e.width=1,e.height=1;let r=e.getContext("webgl2",{alpha:!0,premultipliedAlpha:!0,antialias:!1,depth:!1,stencil:!1,powerPreference:"low-power"});if(!r)return null;let o=new Set,t=a=>{a.preventDefault(),B===s&&(B=null);for(let l of o)l("lost")},n=()=>{for(let a of o)a("restored")};e.addEventListener("webglcontextlost",t),e.addEventListener("webglcontextrestored",n);let s={canvas:e,gl:r,parallel:!!r.getExtension("KHR_parallel_shader_compile"),maxDots:Math.min(br,r.getParameter(r.MAX_TEXTURE_SIZE)),programs:new Map,noise:new Map,refs:0,timer:0,members:new Set,owner:null,listeners:o,destroy(){B===s&&(B=null),e.removeEventListener("webglcontextlost",t),e.removeEventListener("webglcontextrestored",n),r.getExtension("WEBGL_lose_context")?.loseContext()}};return s}function Sr(){return B??=Er(),B?(window.clearTimeout(B.timer),B.refs+=1,B.owner?.detach(),B):null}function Ct(e,r){if(r&&e.members.delete(r),e.refs-=1,e.refs===1)for(let o of e.members)o.attach();e.refs>0||(e.timer=window.setTimeout(()=>{e.refs<=0&&e.destroy()},hr))}function Xe(e,r,{text:o,field:t},n,s){let a=e.programs.get(r);if(a)return a;let{gl:l}=e,u={program:l.createProgram(),shaders:[],state:"pending",uniforms:n,samplers:s,loc:{},field:t};if(e.programs.set(r,u),!u.program)return u.state="failed",u;for(let[f,b]of[[l.VERTEX_SHADER,ir],[l.FRAGMENT_SHADER,o]]){let h=l.createShader(f);if(!h){u.state="failed";continue}l.shaderSource(h,b),l.compileShader(h),l.attachShader(u.program,h),u.shaders.push(h)}return l.linkProgram(u.program),u}function Rr(e,r){let o=r?.source.split(`
+`)??[],t=e.trim().split(`
+`).map(n=>{let s=yr.exec(n.trim()),a=s&&r?Number(s[1])-r.offset:0,l=o[a-1];return!s||l===void 0?n:`line ${a}: ${s[2]}
+    ${l.trim()}`});console.error(`Dither: the shader did not compile.
+${t.join(`
+`)}`)}function Tr(e,r){let{gl:o,parallel:t}=e,{program:n}=r;if(r.state!=="pending"||!n)return r.state;if(t&&!o.getProgramParameter(n,vr))return"pending";let s=!!o.getProgramParameter(n,o.LINK_STATUS);if(!s){let a=r.shaders.map(l=>o.getShaderInfoLog(l)??"").join(`
+`).trim();Rr(a||(o.getProgramInfoLog(n)??""),r.field)}for(let a of r.shaders)o.deleteShader(a);if(r.shaders=[],!s)return r.state="failed","failed";for(let a of r.uniforms)r.loc[a]=o.getUniformLocation(n,a);o.useProgram(n);for(let[a,l]of Object.entries(r.samplers))o.uniform1i(o.getUniformLocation(n,a),l);return r.state="ready","ready"}function Ut(e,r){let o=r.map(t=>Tr(e,t));return o.includes("failed")?"failed":o.includes("pending")?"pending":"ok"}function Be(e,r){let o=e.createTexture();e.bindTexture(e.TEXTURE_2D,o);let t=r?e.LINEAR_MIPMAP_LINEAR:e.LINEAR;return e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MIN_FILTER,t),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MAG_FILTER,e.LINEAR),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_WRAP_S,e.CLAMP_TO_EDGE),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_WRAP_T,e.CLAMP_TO_EDGE),o}function Wt(e,r){let{gl:o}=e;o.activeTexture(o.TEXTURE2);let t=e.noise.get(r);if(t){o.bindTexture(o.TEXTURE_2D,t);return}let n=Uint8Array.from(atob(ar[r]),l=>l.charCodeAt(0)),s=new Uint8Array(256*256);for(let l=0;l<256;l+=1)for(let u=0;u<256;u+=1)s[l*256+u]=n[256+(n[u]+l)%256];let a=Be(o,!1);o.pixelStorei(o.UNPACK_ALIGNMENT,1),o.texImage2D(o.TEXTURE_2D,0,o.R8,256,256,0,o.RED,o.UNSIGNED_BYTE,s),e.noise.set(r,a)}function Vt(e,r,o){let{canvas:t,maxDots:n}=e;t.width<r&&(t.width=Math.min(Math.ceil(r/256)*256,n)),t.height<o&&(t.height=Math.min(Math.ceil(o/256)*256,n))}function qt(e,{ctx:r},o,t){r&&(r.globalCompositeOperation="copy",r.drawImage(e.canvas,0,e.canvas.height-t,o,t,0,0,o,t))}function Xt(e,r,o,t,n,{time:s,pointer:a}){e.uniform2f(r.uView,o[0],o[1]),e.uniform2f(r.uSize,t[0],t[1]),e.uniform1f(r.uAspect,t[0]/t[1]),e.uniform1f(r.uDot,n),e.uniform1f(r.uTime,s),e.uniform2f(r.uPointer,a[0],a[1]),e.uniform1f(r.uPointerOn,a[2])}function Mr(e,r,o){let{gl:t}=e,n=Xe(e,o.key,Dt(o.field,cr),Ht,{uMedia:1,uNoise:2}),s=Xe(e,"dither",{text:fr},kr,{uField:0}),a=Be(t,!0),l=Be(t,!1),u=t.createFramebuffer(),f=new Float32Array(Ot*4),b=null,h=!1,k=[1,1],S=[1,1],_=[1,1];return{resize(R,z,x,y){k=[R,z],_=[x,y],S=[Math.max(1,Math.round(x*Pt)),Math.max(1,Math.round(y*Pt))],t.activeTexture(t.TEXTURE0),t.bindTexture(t.TEXTURE_2D,a),t.texImage2D(t.TEXTURE_2D,0,t.RGBA,S[0],S[1],0,t.RGBA,t.UNSIGNED_BYTE,null),t.bindFramebuffer(t.FRAMEBUFFER,u),t.framebufferTexture2D(t.FRAMEBUFFER,t.COLOR_ATTACHMENT0,t.TEXTURE_2D,a,0),t.bindFramebuffer(t.FRAMEBUFFER,null)},setMedia(R){b=R,h=!0},draw(R){let z=Ut(e,[n,s]);if(z!=="ok")return z;Vt(e,k[0],k[1]),t.useProgram(n.program);let x=b;if(x){let y=x instanceof HTMLVideoElement,G=y?x.videoWidth:x.naturalWidth,H=y?x.videoHeight:x.naturalHeight;if(!G||!H)return"pending";t.activeTexture(t.TEXTURE1),t.bindTexture(t.TEXTURE_2D,l),(h||y)&&(t.texImage2D(t.TEXTURE_2D,0,t.RGBA,t.RGBA,t.UNSIGNED_BYTE,x),h=!1),t.uniform2f(n.loc.uMediaSize,G,H)}Wt(e,11),Xt(t,n.loc,S,_,_[0]/k[0],R),t.bindFramebuffer(t.FRAMEBUFFER,u),t.viewport(0,0,S[0],S[1]),t.drawArrays(t.TRIANGLES,0,3),t.bindFramebuffer(t.FRAMEBUFFER,null),t.activeTexture(t.TEXTURE0),t.bindTexture(t.TEXTURE_2D,a),t.generateMipmap(t.TEXTURE_2D);for(let[y,G]of R.stops.entries())f.set(G,y*4);return t.useProgram(s.program),t.uniform2f(s.loc.uView,k[0],k[1]),t.uniform2f(s.loc.uSize,_[0],_[1]),t.uniform4fv(s.loc.uStops,f),t.uniform1i(s.loc.uCount,R.stops.length),t.uniform1f(s.loc.uIntensity,R.intensity),t.uniform1i(s.loc.uMatrix,R.matrix),t.uniform2f(s.loc.uPointer,R.pointer[0],R.pointer[1]),t.uniform1f(s.loc.uPointerOn,R.pointer[2]),t.viewport(0,0,k[0],k[1]),t.drawArrays(t.TRIANGLES,0,3),qt(e,r,k[0],k[1]),"ok"},dispose(){t.deleteTexture(a),t.deleteTexture(l),t.deleteFramebuffer(u)}}}function Ar(e,r,o,t){let{gl:n}=e,s=t.palette.length===2?`#define ONE_BIT
+`:"",a=Xe(e,o.key,Dt(o.field,dr,s),wr,{uNoise:2}),l=new Float32Array(24),u=[1,1],f=[1,1];return{resize(b,h,k,S){u=[b,h],f=[k,S]},draw(b){let h=Ut(e,[a]);if(h!=="ok")return h;Vt(e,u[0],u[1]),n.useProgram(a.program),Wt(e,t.seed??11);for(let[k,S]of b.stops.entries())l.set(S,k*4);return Xt(n,a.loc,u,f,f[0]/u[0],b),n.uniform1f(a.loc.uGain,b.intensity/Gt),n.uniform1i(a.loc.uColours,b.stops.length),n.uniform4fv(a.loc.uPal,l),n.uniform1i(a.loc.uMatrix,b.matrix),n.viewport(0,0,u[0],u[1]),n.drawArrays(n.TRIANGLES,0,3),qt(e,r,u[0],u[1]),"ok"}}}function zr(e,r,o){if(r)return{key:"field:media",field:ur,start:0,palette:null,media:r};if(o)return{key:`field:shader:${o}`,field:o,start:0,palette:null,media:null};let t=sr[e];return"palette"in t?{key:`palette:${e}`,field:t.field,start:pr,palette:t,media:null}:{key:`field:${e}`,field:t.field,start:mr,palette:null,media:null}}function Pr(e,r){let o=typeof e=="string"?[e]:e;return r?o?.length?o.length===1?["transparent",o[0]]:o:r.palette:o?.length?o:["currentColor"]}var It=null;function Lr(e,r){It??=document.createElement("canvas").getContext("2d",{willReadFrequently:!0});let o=It,t=document.createElement("span");t.style.display="none",e.appendChild(t);let n=r.map(s=>{if(t.style.color="",t.style.color=s,!o)return[.5,.5,.5,1];o.clearRect(0,0,1,1),o.fillStyle="#808080",o.fillStyle=getComputedStyle(t).color,o.fillRect(0,0,1,1);let[a,l,u,f]=o.getImageData(0,0,1,1).data;return[a/255,l/255,u/255,f/255]});return t.remove(),n}function Cr(e,r){let o=e.length-1;return Array.from({length:r},(t,n)=>{let s=n/Math.max(r-1,1)*o,a=Math.floor(s),l=e[a],u=e[Math.min(a+1,o)],f=s-a,b=h=>l[h]+(u[h]-l[h])*f;return[b(0),b(1),b(2),b(3)]})}function Ir(e,r,o){let t=Lr(e,r);if(!o&&t.length===1){let[a,l,u,f]=t[0];t=gr.map(b=>[a,l,u,f*b])}let n=t.map(([a,l,u,f])=>[a*f,l*f,u*f,f]),s=o?o.palette.length:Math.min(n.length,Ot);return Cr(n,s)}function Fr(e,r,o){if(xr.test(e)){let n=document.createElement("video");return n.crossOrigin="anonymous",n.muted=!0,n.loop=!0,n.playsInline=!0,n.preload="auto",n.addEventListener("loadeddata",()=>r(n),{once:!0}),n.addEventListener("error",o,{once:!0}),n.src=e,n}let t=new Image;return t.crossOrigin="anonymous",t.decoding="async",t.addEventListener("load",()=>r(t),{once:!0}),t.addEventListener("error",o,{once:!0}),t.src=e,t}var Nr="absolute top-0 left-0 opacity-0 transition-opacity duration-700 [image-rendering:pixelated] data-[ready]:opacity-100 motion-reduce:transition-none",_r=e=>({canvas:e.canvas,ctx:null});function Ft(){let e=document.createElement("canvas"),r=e.getContext("2d");return r?{canvas:e,ctx:r}:null}var qe=(e,r,o,t)=>e+(r-e)*(1-Math.exp(-o*t));function Bt({pattern:e="horizon",src:r,shader:o,colors:t,matrix:n,dotSize:s=1,intensity:a=.75,speed:l=1,fps:u=30,interactive:f=!1,className:b,style:h,ref:k,...S}){let _=(0,N.useRef)(null),[R,z]=(0,N.useState)(!1),[x,y]=(0,N.useState)("pending"),[G,H]=(0,N.useState)(0),P=(0,N.useMemo)(()=>zr(e,r,o),[e,r,o]),D=Pr(t,P.palette),O=D.join("|"),m=n??P.palette?.matrix??8,C=(0,N.useRef)({stops:D,matrix:m,intensity:a,speed:l,fps:u,interactive:f});(0,N.useEffect)(()=>{C.current={stops:D,matrix:m,intensity:a,speed:l,fps:u,interactive:f}});let pe=(0,N.useRef)(null),ke=(0,N.useRef)(0),$=(0,N.useRef)(!1),Te=(0,N.useCallback)(E=>{_.current=E,typeof k=="function"?k(E):k&&(k.current=E)},[k]);(0,N.useEffect)(()=>{let E=_.current;if(!E)return;let v=new IntersectionObserver(w=>z(w.at(-1)?.isIntersecting??!1),{rootMargin:"100px"});return v.observe(E),()=>v.disconnect()},[]),(0,N.useEffect)(()=>{let E=_.current;if(!R||!E)return;let v=Sr(),w=v&&(v.refs===1?_r(v):Ft());if(!v||!w){v&&Ct(v,null),y("dots");return}w.canvas.className=Nr;let J=P.palette?Ar(v,w,P,P.palette):Mr(v,w,P);y($.current?"ready":"pending"),$.current?w.canvas.dataset.ready="":w.canvas.removeAttribute("data-ready"),E.appendChild(w.canvas);let ie=window.matchMedia("(prefers-reduced-motion: reduce)"),i={x:0,y:0,clientX:0,clientY:0,on:!1,hover:0},U={stops:[],intensity:C.current.intensity,matrix:8,time:0,pointer:[0,0,0]},j=0,W=0,Z=0,I=0,A=0,le=!1,ge=!P.media,T=!1,be=!1,ee=!1,ce=()=>Ir(E,C.current.stops,P.palette),V=()=>{if(!ge||!A||T)return;U.intensity=C.current.intensity,U.matrix=C.current.matrix,U.time=P.start+ke.current,U.pointer=[i.x/I,i.y/A,i.hover];let p=J.draw(U);p==="ok"?(w.canvas.dataset.ready="",ee||y("ready"),$.current=!0,ee=!0):p==="failed"?(T=!0,oe(),y("blank")):Z||(Z=requestAnimationFrame(()=>{Z=0,ee||V()}))},te=()=>{T=!0,w.canvas.removeAttribute("data-ready"),oe(),y("dots")},Ye=()=>{U.stops=ce(),V()};pe.current=Ye;let Fe=0,Ne=()=>{cancelAnimationFrame(Fe),Fe=requestAnimationFrame(Ye)},Me=()=>{let p=E.clientWidth,M=E.clientHeight;if(!p||!M)return;let re=window.devicePixelRatio||1,ne=Math.max(1,Math.round(s*re));for(;Math.ceil(p*re/ne)>v.maxDots||Math.ceil(M*re/ne)>v.maxDots;)ne+=1;let ue=ne/re,q=Math.ceil(p*re/ne),fe=Math.ceil(M*re/ne);I=q*ue,A=fe*ue;let{canvas:he}=w;he.width=q,he.height=fe,he.style.width=`${I}px`,he.style.height=`${A}px`,J.resize(q,fe,I,A),V()},oe=()=>{let p=ge&&!T&&!document.hidden&&!ie.matches;p&&!W?(j=0,W=requestAnimationFrame(Ke),de?.play().catch(()=>{})):!p&&W&&(cancelAnimationFrame(W),W=0,de?.pause())},Ke=p=>{W=requestAnimationFrame(Ke);let{speed:M,fps:re,interactive:ne}=C.current;if(j&&p-j<1e3/Math.max(re,1)-2)return;let ue=j?Math.min((p-j)/1e3,2):0;j=p,ke.current+=ue*M;let q=!1;if(ne&&i.on){let ve=E.getBoundingClientRect(),Qt=ve.left+E.clientLeft,$t=ve.top+E.clientTop;q=i.clientX>=ve.left&&i.clientX<=ve.right&&i.clientY>=ve.top&&i.clientY<=ve.bottom;let tt=i.clientX-Qt,ot=$t+A-i.clientY,rt=q||i.hover>.002;i.x=rt?qe(i.x,tt,Lt,ue):tt,i.y=rt?qe(i.y,ot,Lt,ue):ot}let fe=i.hover>.002;i.hover=qe(i.hover,q?1:0,4,ue),!q&&!fe&&(i.hover=0);let he=!!de||!P.media&&M!==0,Kt=q||fe||le;le=q||fe,(he||Kt)&&V()},_e=P.media?Fr(P.media,p=>{be||(J.setMedia?.(p),ge=!0,V(),oe())},()=>{be||te()}):null,de=_e instanceof HTMLVideoElement?_e:null,Ae=p=>{if(!(p.pointerType==="touch"&&p.buttons===0)){if(!i.on){let M=E.getBoundingClientRect();i.x=p.clientX-M.left-E.clientLeft,i.y=M.top+E.clientTop+A-p.clientY}i.clientX=p.clientX,i.clientY=p.clientY,i.on=!0}},Qe=()=>{i.on=!1},ze=p=>{p.pointerType==="touch"&&(i.on=!1)},Pe=null,$e=()=>{Pe?.removeEventListener("change",De),Pe=window.matchMedia(`(resolution: ${window.devicePixelRatio}dppx)`),Pe.addEventListener("change",De)},De=()=>{Me(),$e()},Je=p=>{p==="restored"?H(M=>M+1):te()};v.listeners.add(Je);let Se={detach:()=>{v.owner=null;let p=Ft();if(!p){te();return}let{canvas:M}=w;p.canvas.className=M.className,p.canvas.style.cssText=M.style.cssText,p.canvas.width=M.width,p.canvas.height=M.height,M.dataset.ready!==void 0&&(p.canvas.dataset.ready=""),M.replaceWith(p.canvas),w.canvas=p.canvas,w.ctx=p.ctx,V()},attach:()=>{if(T||!w.ctx)return;let p=w.canvas,{canvas:M}=v;M.className=p.className,p.dataset.ready!==void 0?M.dataset.ready="":M.removeAttribute("data-ready"),p.replaceWith(M),w.canvas=M,w.ctx=null,v.owner=Se,Me()}};v.members.add(Se),w.ctx||(v.owner=Se);let Ze=new ResizeObserver(Me),Ge=new MutationObserver(Ne),et=window.matchMedia("(prefers-color-scheme: dark)");return U.stops=ce(),Me(),oe(),$e(),Ze.observe(E),Ge.observe(document.documentElement,{attributes:!0,attributeFilter:["class","data-theme"]}),Ge.observe(E,{attributes:!0,attributeFilter:["class","style"]}),et.addEventListener("change",Ne),ie.addEventListener("change",oe),document.addEventListener("visibilitychange",oe),window.addEventListener("pointerdown",Ae,{passive:!0}),window.addEventListener("pointermove",Ae,{passive:!0}),window.addEventListener("pointerup",ze,{passive:!0}),window.addEventListener("pointercancel",ze,{passive:!0}),document.documentElement.addEventListener("pointerleave",Qe),()=>{be=!0,cancelAnimationFrame(W),cancelAnimationFrame(Z),cancelAnimationFrame(Fe),pe.current=null,Ze.disconnect(),Ge.disconnect(),Pe?.removeEventListener("change",De),et.removeEventListener("change",Ne),ie.removeEventListener("change",oe),document.removeEventListener("visibilitychange",oe),window.removeEventListener("pointerdown",Ae),window.removeEventListener("pointermove",Ae),window.removeEventListener("pointerup",ze),window.removeEventListener("pointercancel",ze),document.documentElement.removeEventListener("pointerleave",Qe),v.listeners.delete(Je),de?(de.pause(),de.removeAttribute("src"),de.load()):_e?.removeAttribute("src"),J.dispose?.(),v.owner===Se&&(v.owner=null),Ct(v,Se),w.canvas.remove()}},[R,P,s,G]),(0,N.useEffect)(()=>{pe.current?.()},[O,a,m]);let Ee=P.palette?{backgroundColor:D[0],backgroundImage:`radial-gradient(${D.at(-1)} 0.6px, transparent 0.9px)`,backgroundSize:`${3*s}px ${3*s}px`,opacity:Math.min(1,a/Gt)}:{backgroundImage:`radial-gradient(${D.at(-1)} 0.6px, transparent 0.9px)`,backgroundSize:`${3*s}px ${3*s}px`,maskImage:"radial-gradient(ellipse at 50% 70%, black, transparent 75%)",WebkitMaskImage:"radial-gradient(ellipse at 50% 70%, black, transparent 75%)",opacity:Math.min(1,a)};return(0,jt.jsx)("div",{ref:Te,"data-slot":"dither","data-state":x==="dots"||x==="blank"?"fallback":x,"aria-hidden":"true",className:At("pointer-events-none absolute inset-0 overflow-hidden rounded-[inherit]",b),style:x==="dots"?{...h,...Ee}:h,...S})}var we=xe(Re(),1);function Ie(){return(0,we.jsx)("div",{className:"grid w-full grid-cols-2 gap-3",children:Nt.map(e=>(0,we.jsxs)("div",{className:"bg-background relative flex aspect-4/3 items-end overflow-hidden rounded-lg border p-2 select-none",children:[(0,we.jsx)(Bt,{pattern:e}),(0,we.jsx)("code",{className:"bg-background/80 text-foreground relative rounded-md border px-1.5 py-0.5 font-mono text-xs backdrop-blur",children:e})]},e))})}var Dr=Ie||Object.entries(je).find(([e,r])=>/^[A-Z]/.test(e)&&typeof r!="string")?.[1];window.fxShow(Yt.createElement(Dr));})();</script>
+</body>
+</html>

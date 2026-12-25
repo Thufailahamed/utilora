@@ -1,0 +1,857 @@
+{
+  "generatedAt": "2026-12-24T07:33:00.001Z",
+  "baseUrl": "http://127.0.0.1:5490",
+  "environment": {
+    "browser": "Google Chrome (Playwright Chromium channel)",
+    "viewport": "1440x900 desktop, overflow sweep 320-1920",
+    "note": "Local production build with ads disabled by default. Lab measurements only; INP is not a field measurement and Core Web Vitals field data requires real users."
+  },
+  "summary": {
+    "pagesTested": 32,
+    "pagesOk": 32,
+    "averageLcpMs": 86,
+    "maxLcpMs": 716,
+    "lcpWithinTarget": 32,
+    "maxCls": 0.0036,
+    "clsWithinTarget": 32,
+    "totalLongTasks": 4,
+    "maxLongTaskMs": 79,
+    "overflowChecks": 112,
+    "overflowFailures": 0,
+    "axeScans": 18,
+    "axeViolations": 0,
+    "axeViolationNodes": 0,
+    "interaction": {
+      "page": "/calculators/percentage",
+      "action": "calculate 20% of 150",
+      "clickToResultMs": 848.9,
+      "resultText": "30"
+    }
+  },
+  "pages": [
+    {
+      "name": "home",
+      "path": "/",
+      "status": 200,
+      "durationMs": 1047,
+      "lcpMs": 88,
+      "cls": 0,
+      "longTasks": 0,
+      "longTaskMs": 0,
+      "transferBytes": 974841,
+      "jsBytes": 299928,
+      "domNodes": 1451,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    },
+    {
+      "name": "tools",
+      "path": "/tools",
+      "status": 200,
+      "durationMs": 977,
+      "lcpMs": 112,
+      "cls": 0,
+      "longTasks": 0,
+      "longTaskMs": 0,
+      "transferBytes": 696834,
+      "jsBytes": 509016,
+      "domNodes": 894,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    },
+    {
+      "name": "category-pdf",
+      "path": "/pdf",
+      "status": 200,
+      "durationMs": 963,
+      "lcpMs": 48,
+      "cls": 0,
+      "longTasks": 0,
+      "longTaskMs": 0,
+      "transferBytes": 612502,
+      "jsBytes": 342952,
+      "domNodes": 1344,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    },
+    {
+      "name": "category-image",
+      "path": "/image",
+      "status": 200,
+      "durationMs": 959,
+      "lcpMs": 76,
+      "cls": 0,
+      "longTasks": 0,
+      "longTaskMs": 0,
+      "transferBytes": 656388,
+      "jsBytes": 351951,
+      "domNodes": 2178,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    },
+    {
+      "name": "category-calculators",
+      "path": "/calculators",
+      "status": 200,
+      "durationMs": 1014,
+      "lcpMs": 124,
+      "cls": 0,
+      "longTasks": 0,
+      "longTaskMs": 0,
+      "transferBytes": 544506,
+      "jsBytes": 326554,
+      "domNodes": 1054,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    },
+    {
+      "name": "category-converters",
+      "path": "/converters",
+      "status": 200,
+      "durationMs": 952,
+      "lcpMs": 48,
+      "cls": 0,
+      "longTasks": 1,
+      "longTaskMs": 79,
+      "transferBytes": 1474118,
+      "jsBytes": 1279128,
+      "domNodes": 1274,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    },
+    {
+      "name": "category-text",
+      "path": "/text",
+      "status": 200,
+      "durationMs": 991,
+      "lcpMs": 96,
+      "cls": 0,
+      "longTasks": 0,
+      "longTaskMs": 0,
+      "transferBytes": 461600,
+      "jsBytes": 327944,
+      "domNodes": 1443,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    },
+    {
+      "name": "category-developer",
+      "path": "/developer",
+      "status": 200,
+      "durationMs": 961,
+      "lcpMs": 56,
+      "cls": 0,
+      "longTasks": 0,
+      "longTaskMs": 0,
+      "transferBytes": 703954,
+      "jsBytes": 555765,
+      "domNodes": 1354,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    },
+    {
+      "name": "category-generators",
+      "path": "/generators",
+      "status": 200,
+      "durationMs": 1006,
+      "lcpMs": 192,
+      "cls": 0,
+      "longTasks": 0,
+      "longTaskMs": 0,
+      "transferBytes": 760350,
+      "jsBytes": 585781,
+      "domNodes": 1265,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    },
+    {
+      "name": "category-finance",
+      "path": "/finance",
+      "status": 200,
+      "durationMs": 935,
+      "lcpMs": 68,
+      "cls": 0,
+      "longTasks": 0,
+      "longTaskMs": 0,
+      "transferBytes": 763410,
+      "jsBytes": 519957,
+      "domNodes": 2756,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    },
+    {
+      "name": "category-daily",
+      "path": "/daily",
+      "status": 200,
+      "durationMs": 965,
+      "lcpMs": 64,
+      "cls": 0.0002,
+      "longTasks": 0,
+      "longTaskMs": 0,
+      "transferBytes": 799268,
+      "jsBytes": 531152,
+      "domNodes": 1406,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    },
+    {
+      "name": "category-video",
+      "path": "/video",
+      "status": 200,
+      "durationMs": 963,
+      "lcpMs": 76,
+      "cls": 0,
+      "longTasks": 0,
+      "longTaskMs": 0,
+      "transferBytes": 2755579,
+      "jsBytes": 324489,
+      "domNodes": 927,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    },
+    {
+      "name": "category-audio",
+      "path": "/audio",
+      "status": 200,
+      "durationMs": 966,
+      "lcpMs": 72,
+      "cls": 0,
+      "longTasks": 0,
+      "longTaskMs": 0,
+      "transferBytes": 459004,
+      "jsBytes": 327154,
+      "domNodes": 1105,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    },
+    {
+      "name": "tool-percentage",
+      "path": "/calculators/percentage",
+      "status": 200,
+      "durationMs": 948,
+      "lcpMs": 72,
+      "cls": 0,
+      "longTasks": 0,
+      "longTaskMs": 0,
+      "transferBytes": 1444010,
+      "jsBytes": 1306403,
+      "domNodes": 749,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    },
+    {
+      "name": "tool-pdf-compress",
+      "path": "/pdf/compress-to-size",
+      "status": 200,
+      "durationMs": 929,
+      "lcpMs": 24,
+      "cls": 0,
+      "longTasks": 0,
+      "longTaskMs": 0,
+      "transferBytes": 1402374,
+      "jsBytes": 1258475,
+      "domNodes": 602,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    },
+    {
+      "name": "tool-image-compress",
+      "path": "/image/compress",
+      "status": 200,
+      "durationMs": 944,
+      "lcpMs": 44,
+      "cls": 0.0029,
+      "longTasks": 0,
+      "longTaskMs": 0,
+      "transferBytes": 1467454,
+      "jsBytes": 1304983,
+      "domNodes": 988,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    },
+    {
+      "name": "tool-jpg-to-png",
+      "path": "/image/jpg-to-png",
+      "status": 200,
+      "durationMs": 952,
+      "lcpMs": 56,
+      "cls": 0.0036,
+      "longTasks": 0,
+      "longTaskMs": 0,
+      "transferBytes": 1469326,
+      "jsBytes": 1304983,
+      "domNodes": 879,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    },
+    {
+      "name": "tool-word-count",
+      "path": "/text/word-counter",
+      "status": 200,
+      "durationMs": 958,
+      "lcpMs": 64,
+      "cls": 0,
+      "longTasks": 0,
+      "longTaskMs": 0,
+      "transferBytes": 1449223,
+      "jsBytes": 1301626,
+      "domNodes": 736,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    },
+    {
+      "name": "tool-heic",
+      "path": "/image/heic-to-jpg",
+      "status": 200,
+      "durationMs": 960,
+      "lcpMs": 56,
+      "cls": 0,
+      "longTasks": 0,
+      "longTaskMs": 0,
+      "transferBytes": 1476022,
+      "jsBytes": 1304983,
+      "domNodes": 917,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    },
+    {
+      "name": "pair-inches-cm",
+      "path": "/converters/pairs/inches-to-centimeters",
+      "status": 200,
+      "durationMs": 945,
+      "lcpMs": 48,
+      "cls": 0,
+      "longTasks": 1,
+      "longTaskMs": 55,
+      "transferBytes": 1319181,
+      "jsBytes": 1166599,
+      "domNodes": 483,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    },
+    {
+      "name": "landing-compress-pdf-100",
+      "path": "/compress-pdf-to-100kb",
+      "status": 200,
+      "durationMs": 936,
+      "lcpMs": 92,
+      "cls": 0,
+      "longTasks": 0,
+      "longTaskMs": 0,
+      "transferBytes": 1368656,
+      "jsBytes": 1236725,
+      "domNodes": 646,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    },
+    {
+      "name": "landing-compress-pdf-200",
+      "path": "/compress-pdf-to-200kb",
+      "status": 200,
+      "durationMs": 962,
+      "lcpMs": 48,
+      "cls": 0,
+      "longTasks": 0,
+      "longTaskMs": 0,
+      "transferBytes": 1368645,
+      "jsBytes": 1236725,
+      "domNodes": 646,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    },
+    {
+      "name": "landing-compress-image-100",
+      "path": "/compress-image-to-100kb",
+      "status": 200,
+      "durationMs": 945,
+      "lcpMs": 40,
+      "cls": 0.0029,
+      "longTasks": 0,
+      "longTaskMs": 0,
+      "transferBytes": 1393724,
+      "jsBytes": 1245424,
+      "domNodes": 706,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    },
+    {
+      "name": "landing-jpg-to-png",
+      "path": "/jpg-to-png",
+      "status": 200,
+      "durationMs": 954,
+      "lcpMs": 60,
+      "cls": 0.0036,
+      "longTasks": 0,
+      "longTaskMs": 0,
+      "transferBytes": 1392421,
+      "jsBytes": 1245424,
+      "domNodes": 696,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    },
+    {
+      "name": "landing-heic-to-jpg",
+      "path": "/heic-to-jpg",
+      "status": 200,
+      "durationMs": 949,
+      "lcpMs": 56,
+      "cls": 0,
+      "longTasks": 0,
+      "longTaskMs": 0,
+      "transferBytes": 1394211,
+      "jsBytes": 1245424,
+      "domNodes": 709,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    },
+    {
+      "name": "landing-remove-background",
+      "path": "/remove-image-background",
+      "status": 200,
+      "durationMs": 943,
+      "lcpMs": 40,
+      "cls": 0.0029,
+      "longTasks": 0,
+      "longTaskMs": 0,
+      "transferBytes": 1392611,
+      "jsBytes": 1245424,
+      "domNodes": 660,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    },
+    {
+      "name": "landing-wifi-qr",
+      "path": "/wifi-qr-code-generator",
+      "status": 200,
+      "durationMs": 945,
+      "lcpMs": 716,
+      "cls": 0,
+      "longTasks": 1,
+      "longTaskMs": 69,
+      "transferBytes": 1359092,
+      "jsBytes": 1212983,
+      "domNodes": 689,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    },
+    {
+      "name": "landing-monthly-loan",
+      "path": "/monthly-loan-payment-calculator",
+      "status": 200,
+      "durationMs": 936,
+      "lcpMs": 40,
+      "cls": 0,
+      "longTasks": 0,
+      "longTaskMs": 0,
+      "transferBytes": 1374591,
+      "jsBytes": 1249029,
+      "domNodes": 593,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    },
+    {
+      "name": "landing-mortgage",
+      "path": "/mortgage-payment-calculator",
+      "status": 200,
+      "durationMs": 959,
+      "lcpMs": 52,
+      "cls": 0,
+      "longTasks": 0,
+      "longTaskMs": 0,
+      "transferBytes": 1374762,
+      "jsBytes": 1249029,
+      "domNodes": 604,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    },
+    {
+      "name": "blog-index",
+      "path": "/blog",
+      "status": 200,
+      "durationMs": 946,
+      "lcpMs": 40,
+      "cls": 0,
+      "longTasks": 0,
+      "longTaskMs": 0,
+      "transferBytes": 1261068,
+      "jsBytes": 1141998,
+      "domNodes": 358,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    },
+    {
+      "name": "developers",
+      "path": "/developers",
+      "status": 200,
+      "durationMs": 1022,
+      "lcpMs": 44,
+      "cls": 0,
+      "longTasks": 1,
+      "longTaskMs": 52,
+      "transferBytes": 3439947,
+      "jsBytes": 1147218,
+      "domNodes": 725,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    },
+    {
+      "name": "agents",
+      "path": "/agents",
+      "status": 200,
+      "durationMs": 929,
+      "lcpMs": 24,
+      "cls": 0,
+      "longTasks": 0,
+      "longTaskMs": 0,
+      "transferBytes": 1276175,
+      "jsBytes": 1149298,
+      "domNodes": 547,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    }
+  ],
+  "overflow": [
+    {
+      "path": "/",
+      "widths": {
+        "320": 0,
+        "360": 0,
+        "390": 0,
+        "768": 0,
+        "1024": 0,
+        "1280": 0,
+        "1440": 0,
+        "1920": 0
+      },
+      "failures": []
+    },
+    {
+      "path": "/tools",
+      "widths": {
+        "320": 0,
+        "360": 0,
+        "390": 0,
+        "768": 0,
+        "1024": 0,
+        "1280": 0,
+        "1440": 0,
+        "1920": 0
+      },
+      "failures": []
+    },
+    {
+      "path": "/pdf",
+      "widths": {
+        "320": 0,
+        "360": 0,
+        "390": 0,
+        "768": 0,
+        "1024": 0,
+        "1280": 0,
+        "1440": 0,
+        "1920": 0
+      },
+      "failures": []
+    },
+    {
+      "path": "/calculators/percentage",
+      "widths": {
+        "320": 0,
+        "360": 0,
+        "390": 0,
+        "768": 0,
+        "1024": 0,
+        "1280": 0,
+        "1440": 0,
+        "1920": 0
+      },
+      "failures": []
+    },
+    {
+      "path": "/pdf/compress-to-size",
+      "widths": {
+        "320": 0,
+        "360": 0,
+        "390": 0,
+        "768": 0,
+        "1024": 0,
+        "1280": 0,
+        "1440": 0,
+        "1920": 0
+      },
+      "failures": []
+    },
+    {
+      "path": "/image/compress",
+      "widths": {
+        "320": 0,
+        "360": 0,
+        "390": 0,
+        "768": 0,
+        "1024": 0,
+        "1280": 0,
+        "1440": 0,
+        "1920": 0
+      },
+      "failures": []
+    },
+    {
+      "path": "/compress-pdf-to-100kb",
+      "widths": {
+        "320": 0,
+        "360": 0,
+        "390": 0,
+        "768": 0,
+        "1024": 0,
+        "1280": 0,
+        "1440": 0,
+        "1920": 0
+      },
+      "failures": []
+    },
+    {
+      "path": "/compress-pdf-to-200kb",
+      "widths": {
+        "320": 0,
+        "360": 0,
+        "390": 0,
+        "768": 0,
+        "1024": 0,
+        "1280": 0,
+        "1440": 0,
+        "1920": 0
+      },
+      "failures": []
+    },
+    {
+      "path": "/jpg-to-png",
+      "widths": {
+        "320": 0,
+        "360": 0,
+        "390": 0,
+        "768": 0,
+        "1024": 0,
+        "1280": 0,
+        "1440": 0,
+        "1920": 0
+      },
+      "failures": []
+    },
+    {
+      "path": "/heic-to-jpg",
+      "widths": {
+        "320": 0,
+        "360": 0,
+        "390": 0,
+        "768": 0,
+        "1024": 0,
+        "1280": 0,
+        "1440": 0,
+        "1920": 0
+      },
+      "failures": []
+    },
+    {
+      "path": "/wifi-qr-code-generator",
+      "widths": {
+        "320": 0,
+        "360": 0,
+        "390": 0,
+        "768": 0,
+        "1024": 0,
+        "1280": 0,
+        "1440": 0,
+        "1920": 0
+      },
+      "failures": []
+    },
+    {
+      "path": "/monthly-loan-payment-calculator",
+      "widths": {
+        "320": 0,
+        "360": 0,
+        "390": 0,
+        "768": 0,
+        "1024": 0,
+        "1280": 0,
+        "1440": 0,
+        "1920": 0
+      },
+      "failures": []
+    },
+    {
+      "path": "/mortgage-payment-calculator",
+      "widths": {
+        "320": 0,
+        "360": 0,
+        "390": 0,
+        "768": 0,
+        "1024": 0,
+        "1280": 0,
+        "1440": 0,
+        "1920": 0
+      },
+      "failures": []
+    },
+    {
+      "path": "/converters/pairs/inches-to-centimeters",
+      "widths": {
+        "320": 0,
+        "360": 0,
+        "390": 0,
+        "768": 0,
+        "1024": 0,
+        "1280": 0,
+        "1440": 0,
+        "1920": 0
+      },
+      "failures": []
+    }
+  ],
+  "accessibility": [
+    {
+      "name": "home",
+      "path": "/",
+      "theme": "light",
+      "violations": [],
+      "passes": 31,
+      "incomplete": 2
+    },
+    {
+      "name": "tools",
+      "path": "/tools",
+      "theme": "light",
+      "violations": [],
+      "passes": 28,
+      "incomplete": 2
+    },
+    {
+      "name": "tool-percentage",
+      "path": "/calculators/percentage",
+      "theme": "light",
+      "violations": [],
+      "passes": 31,
+      "incomplete": 2
+    },
+    {
+      "name": "tool-pdf-compress",
+      "path": "/pdf/compress-to-size",
+      "theme": "light",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "name": "landing-compress-pdf-200",
+      "path": "/compress-pdf-to-200kb",
+      "theme": "light",
+      "violations": [],
+      "passes": 30,
+      "incomplete": 1
+    },
+    {
+      "name": "landing-wifi-qr",
+      "path": "/wifi-qr-code-generator",
+      "theme": "light",
+      "violations": [],
+      "passes": 31,
+      "incomplete": 1
+    },
+    {
+      "name": "landing-monthly-loan",
+      "path": "/monthly-loan-payment-calculator",
+      "theme": "light",
+      "violations": [],
+      "passes": 31,
+      "incomplete": 1
+    },
+    {
+      "name": "category-image",
+      "path": "/image",
+      "theme": "light",
+      "violations": [],
+      "passes": 33,
+      "incomplete": 1
+    },
+    {
+      "name": "search",
+      "path": "/search",
+      "theme": "light",
+      "violations": [],
+      "passes": 27,
+      "incomplete": 1
+    },
+    {
+      "name": "home",
+      "path": "/",
+      "theme": "dark",
+      "violations": [],
+      "passes": 31,
+      "incomplete": 2
+    },
+    {
+      "name": "tools",
+      "path": "/tools",
+      "theme": "dark",
+      "violations": [],
+      "passes": 28,
+      "incomplete": 2
+    },
+    {
+      "name": "tool-percentage",
+      "path": "/calculators/percentage",
+      "theme": "dark",
+      "violations": [],
+      "passes": 31,
+      "incomplete": 2
+    },
+    {
+      "name": "tool-pdf-compress",
+      "path": "/pdf/compress-to-size",
+      "theme": "dark",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "name": "landing-compress-pdf-200",
+      "path": "/compress-pdf-to-200kb",
+      "theme": "dark",
+      "violations": [],
+      "passes": 30,
+      "incomplete": 1
+    },
+    {
+      "name": "landing-wifi-qr",
+      "path": "/wifi-qr-code-generator",
+      "theme": "dark",
+      "violations": [],
+      "passes": 31,
+      "incomplete": 1
+    },
+    {
+      "name": "landing-monthly-loan",
+      "path": "/monthly-loan-payment-calculator",
+      "theme": "dark",
+      "violations": [],
+      "passes": 31,
+      "incomplete": 1
+    },
+    {
+      "name": "category-image",
+      "path": "/image",
+      "theme": "dark",
+      "violations": [],
+      "passes": 33,
+      "incomplete": 1
+    },
+    {
+      "name": "search",
+      "path": "/search",
+      "theme": "dark",
+      "violations": [],
+      "passes": 27,
+      "incomplete": 1
+    }
+  ]
+}

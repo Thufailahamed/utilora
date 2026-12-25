@@ -1,0 +1,3655 @@
+[
+  {
+    "name": "yt-dlp/yt-dlp",
+    "sha": "86991dfea6bcfd83eb25c29579026f60460aed13",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/yt-dlp/2026.12.12/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/yt-dlp/2026.12.12/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/yt-dlp/yt-dlp/blob/86991dfea6bcfd83eb25c29579026f60460aed13/README.md",
+        "line": 2076
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/yt-dlp/yt-dlp/blob/86991dfea6bcfd83eb25c29579026f60460aed13/README.md",
+        "hash": "02fcb0600b776401f49cb51b402e99891135f683523870352b6f196f2b2caccd"
+      },
+      {
+        "url": "https://pypi.org/pypi/yt-dlp/2026.12.12/json",
+        "hash": "c7f4e850a230d5c30cc5893071a3e7d4765bcf7d994680ea2f0a8ccf483eda00"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "ollama/ollama",
+    "sha": "e26e8ad74e547a85e3c723c7410cee2ffe87cedf",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "kind": "project-example",
+        "source": "https://github.com/ollama/ollama/blob/e26e8ad74e547a85e3c723c7410cee2ffe87cedf/README.md",
+        "line": 83
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/ollama/ollama/blob/e26e8ad74e547a85e3c723c7410cee2ffe87cedf/README.md",
+        "hash": "02904cdfc8865b25f7f9946af07e45acb3d257a11ec2730d75c3e4f3b5c793f5"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "huggingface/transformers",
+    "sha": "7c10499824af65dad91c0f7e0122ab6282d5994c",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/transformers/5.27.1/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/transformers/5.27.1/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/huggingface/transformers/blob/7c10499824af65dad91c0f7e0122ab6282d5994c/README.md",
+        "line": 111
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/huggingface/transformers/blob/7c10499824af65dad91c0f7e0122ab6282d5994c/README.md",
+        "hash": "79d656bac5a82cca071d525fa18e807ecd0f1211e4c9fca539eda18848999e81"
+      },
+      {
+        "url": "https://pypi.org/pypi/transformers/5.27.1/json",
+        "hash": "1564f73383841f6ddbe583318628697d7780e283ecdfe3089c79a5b6dd2f17de"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "browser-use/browser-use",
+    "sha": "6cc0b70b6d20d43d41d20fd9c30e4e4888c78feb",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/browser-use/1.0.12/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/browser-use/1.0.12/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/browser-use/browser-use/blob/6cc0b70b6d20d43d41d20fd9c30e4e4888c78feb/README.md",
+        "line": 132
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/browser-use/browser-use/blob/6cc0b70b6d20d43d41d20fd9c30e4e4888c78feb/README.md",
+        "hash": "391e5266689c04f68017c28f968560f54ae7cee17c811468c76eb341ea21a659"
+      },
+      {
+        "url": "https://pypi.org/pypi/browser-use/1.0.12/json",
+        "hash": "57548871aa0d38330862aedb8e8361cd664b92b8055a6a7700d6a1ed13a62c24"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "D4Vinci/Scrapling",
+    "sha": "47eb841fe5c8873d629f9dc5b5a09dddedc0f259",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/scrapling/0.5.4/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/scrapling/0.5.4/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/D4Vinci/Scrapling/blob/47eb841fe5c8873d629f9dc5b5a09dddedc0f259/README.md",
+        "line": 81
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/D4Vinci/Scrapling/blob/47eb841fe5c8873d629f9dc5b5a09dddedc0f259/README.md",
+        "hash": "6664703a36c5b0e75dbd9e696c6548594f0d937754d9bb6b010a86dcf56932c4"
+      },
+      {
+        "url": "https://pypi.org/pypi/scrapling/0.5.4/json",
+        "hash": "2ea56b7f830c187bcc9f4f0444c0b687a3941b736f40af5cf34aad8dc12795b7"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "fastapi/fastapi",
+    "sha": "7cc661ea2f63568045e62e654fb1f5dc7beabc71",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "kind": "project-example",
+        "source": "https://github.com/fastapi/fastapi/blob/7cc661ea2f63568045e62e654fb1f5dc7beabc71/README.md",
+        "line": 134
+      },
+      {
+        "step": 2,
+        "kind": "project-example",
+        "source": "https://github.com/fastapi/fastapi/blob/7cc661ea2f63568045e62e654fb1f5dc7beabc71/README.md",
+        "line": 201
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/fastapi/fastapi/blob/7cc661ea2f63568045e62e654fb1f5dc7beabc71/README.md",
+        "hash": "fbe3bbc979f655d2c9887aaf1e72621339f6518f99626eeaaf0fb86ebd4b77e4"
+      },
+      {
+        "url": "https://github.com/fastapi/fastapi/blob/7cc661ea2f63568045e62e654fb1f5dc7beabc71/pyproject.toml",
+        "hash": "66607ab1002e90a3439b14a3dc55addae0eb400ec380cf083d850077031561d4"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "django/django",
+    "sha": "839abf0081a919cce3b73c11830df1a3482f2443",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/Django/6.1.4/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/Django/6.1.4/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/django/django/blob/839abf0081a919cce3b73c11830df1a3482f2443/docs/intro/tutorial01.txt",
+        "line": 21
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/django/django/blob/839abf0081a919cce3b73c11830df1a3482f2443/README.rst",
+        "hash": "17c3550b268b902983fd4a4decd9a475bb8725c0941e016d29c6b7bf62273eab"
+      },
+      {
+        "url": "https://pypi.org/pypi/Django/6.1.4/json",
+        "hash": "8d494f08415d1ff6d0dec73a82a2fa2c4f9c5e6071a6c83c2aad0cc434c96a90"
+      },
+      {
+        "url": "https://github.com/django/django/blob/839abf0081a919cce3b73c11830df1a3482f2443/docs/intro/tutorial01.txt",
+        "hash": "1cf1817e6211b7c0fa9e8044ee808fde1e8f16ca5f9d5ab5358510a5c9591b96"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "unclecode/crawl4ai",
+    "sha": "7fc14a5a715636cebb0cb1620be55b292f3db910",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/Crawl4AI/0.9.6/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/Crawl4AI/0.9.6/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/unclecode/crawl4ai/blob/7fc14a5a715636cebb0cb1620be55b292f3db910/README.md",
+        "line": 123
+      },
+      {
+        "step": 4,
+        "kind": "project-example",
+        "source": "https://github.com/unclecode/crawl4ai/blob/7fc14a5a715636cebb0cb1620be55b292f3db910/README.md",
+        "line": 258
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/unclecode/crawl4ai/blob/7fc14a5a715636cebb0cb1620be55b292f3db910/README.md",
+        "hash": "25a90f48a14277bd5d99d409fcc15d6f901292e41ea7be17929960c7545ca06b"
+      },
+      {
+        "url": "https://pypi.org/pypi/Crawl4AI/0.9.6/json",
+        "hash": "7ac4691bcc665c5f83a849d67163a06bc62d2dd737874ceaabe6987f48f31548"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "hiyouga/LlamaFactory",
+    "sha": "7af909522a951e3ad9f022ea6f88b6755257eaa5",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/llamafactory/0.9.5/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/llamafactory/0.9.5/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/hiyouga/LlamaFactory/blob/7af909522a951e3ad9f022ea6f88b6755257eaa5/README.md",
+        "line": 644
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/hiyouga/LlamaFactory/blob/7af909522a951e3ad9f022ea6f88b6755257eaa5/README.md",
+        "hash": "9d7ef4094e8162388827d00265515aaf7e02a8470d9cbb237e64b8b35e37f9eb"
+      },
+      {
+        "url": "https://pypi.org/pypi/llamafactory/0.9.5/json",
+        "hash": "f3842f35c88086a395c367c118790b3a1472b11efab6ce0acc92e98aaa6edc15"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "pallets/flask",
+    "sha": "49943b5a94413a530761350f04e896f76e8d620e",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "kind": "project-example",
+        "source": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/docs/installation.rst",
+        "line": 140
+      },
+      {
+        "step": 2,
+        "kind": "project-example",
+        "source": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/README.md",
+        "line": 34
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/README.md",
+        "hash": "1f2de14735b1ee9d3a342fa7c5d5e87b95727276c0a56c8a9d77221f37880602"
+      },
+      {
+        "url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/pyproject.toml",
+        "hash": "4a55dd7e69bca85ecba232489bda7f89bb8620dde35e8f5eb08a92f4087d74cb"
+      },
+      {
+        "url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/docs/installation.rst",
+        "hash": "94364ce57b3c9cd58f703b351e3c8c51931c832c0df2308a8050b8ebb1879134"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "scikit-learn/scikit-learn",
+    "sha": "6bc0bbcca5e0d30fec68ec4be8363e5a1a787516",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/scikit-learn/1.10.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/scikit-learn/1.10.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/scikit-learn/scikit-learn/blob/6bc0bbcca5e0d30fec68ec4be8363e5a1a787516/doc/getting_started.rst",
+        "line": 26
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/scikit-learn/scikit-learn/blob/6bc0bbcca5e0d30fec68ec4be8363e5a1a787516/README.rst",
+        "hash": "c891ecc17387075524899a1287deacc95445299904bb47484b35e7ececc2f544"
+      },
+      {
+        "url": "https://pypi.org/pypi/scikit-learn/1.10.0/json",
+        "hash": "72a6ea56736f88dee9b4c235e065c7c68783274ac9dd03cbd53e89c800accefa"
+      },
+      {
+        "url": "https://github.com/scikit-learn/scikit-learn/blob/6bc0bbcca5e0d30fec68ec4be8363e5a1a787516/doc/getting_started.rst",
+        "hash": "72f544744add4c089967e562a9e4a0fa38d60a49e2c6585d3010c6f7189438c5"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "scrapy/scrapy",
+    "sha": "4a421e451845ac0b3047402e43dc285a37ca7664",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/Scrapy/2.20.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/Scrapy/2.20.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/scrapy/scrapy/blob/4a421e451845ac0b3047402e43dc285a37ca7664/docs/intro/tutorial.rst",
+        "line": 54
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/scrapy/scrapy/blob/4a421e451845ac0b3047402e43dc285a37ca7664/README.rst",
+        "hash": "fe4a631dfdfa11d6643373f22d25e48ac7c0d43d96187e998597e725ba65c36e"
+      },
+      {
+        "url": "https://pypi.org/pypi/Scrapy/2.20.0/json",
+        "hash": "bfb80161c38ec9b8cce7011604bc474cf058e31bf119fa927e510c12b6f0c228"
+      },
+      {
+        "url": "https://github.com/scrapy/scrapy/blob/4a421e451845ac0b3047402e43dc285a37ca7664/docs/intro/tutorial.rst",
+        "hash": "c5c212ca8c0f58892126b44ee130012f7f8346fd63b8ca295a1d60df90245bef"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "ultralytics/ultralytics",
+    "sha": "3633e0106344e57d294c49d76a50f2506bb137d0",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/ultralytics/8.4.254/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/ultralytics/8.4.254/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/ultralytics/ultralytics/blob/3633e0106344e57d294c49d76a50f2506bb137d0/README.md",
+        "line": 95
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/ultralytics/ultralytics/blob/3633e0106344e57d294c49d76a50f2506bb137d0/README.md",
+        "hash": "6b287e2ede69760eb930bf54522ce5e57b85adb9d3bc50fff4bb88b324039c48"
+      },
+      {
+        "url": "https://pypi.org/pypi/ultralytics/8.4.254/json",
+        "hash": "69938838a21094c2d99334f2e01da1747f990474249f8c0231469ca7f42e076e"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "keras-team/keras",
+    "sha": "fc7249af7e57c4046aae39f0ac2edd3983ebe441",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/keras/3.16.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/keras/3.16.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/keras-team/keras/blob/fc7249af7e57c4046aae39f0ac2edd3983ebe441/README.md",
+        "line": 107
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/keras-team/keras/blob/fc7249af7e57c4046aae39f0ac2edd3983ebe441/README.md",
+        "hash": "b2b5691ec6d6b6322b40cf8fe045a1b1f19ba4e6418864c29d08040d1b3ee916"
+      },
+      {
+        "url": "https://pypi.org/pypi/keras/3.16.0/json",
+        "hash": "18b8c2686eda305d3bf0f23fd439b99570e986ec58b68d1b4364c96b5b992ea8"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "Textualize/rich",
+    "sha": "6ac483cbea39cab124dfd3483bba70ffafb71050",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/rich/15.0.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/rich/15.0.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/Textualize/rich/blob/6ac483cbea39cab124dfd3483bba70ffafb71050/README.md",
+        "line": 57
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/Textualize/rich/blob/6ac483cbea39cab124dfd3483bba70ffafb71050/README.md",
+        "hash": "ab62fd9a6401828eeca791191580d32399de1e16c84a19f6399f315c3244cf48"
+      },
+      {
+        "url": "https://pypi.org/pypi/rich/15.0.0/json",
+        "hash": "455015cb0b237a24819d91236152ad0e71b2be39a83cbe6afa0e29ea8aafa550"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "psf/requests",
+    "sha": "76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "kind": "project-example",
+        "source": "https://github.com/psf/requests/blob/76dfda3dbbe33933fa68700320ad889a3b97aa6a/README.md",
+        "line": 35
+      },
+      {
+        "step": 2,
+        "kind": "project-example",
+        "source": "https://github.com/psf/requests/blob/76dfda3dbbe33933fa68700320ad889a3b97aa6a/README.md",
+        "line": 12
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/psf/requests/blob/76dfda3dbbe33933fa68700320ad889a3b97aa6a/README.md",
+        "hash": "2a9268c9be5f4dc9abe9105740be7c5234babc3dd2b25eb11ca376c538a0c67b"
+      },
+      {
+        "url": "https://github.com/psf/requests/blob/76dfda3dbbe33933fa68700320ad889a3b97aa6a/pyproject.toml",
+        "hash": "345f26b9f691435e39d0eb6f7f4150a390f43175b22f8d61ac95e7f2827f0a77"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "roboflow/supervision",
+    "sha": "85ce398650fbe437d837d0fd7ac5a171d627077a",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/supervision/0.34.2/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/supervision/0.34.2/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/roboflow/supervision/blob/85ce398650fbe437d837d0fd7ac5a171d627077a/README.md",
+        "line": 62
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/roboflow/supervision/blob/85ce398650fbe437d837d0fd7ac5a171d627077a/README.md",
+        "hash": "8cda7e0f24e7000997b1cc481afe0d4dfebaa4f42df36e46c483d1d687398ae8"
+      },
+      {
+        "url": "https://pypi.org/pypi/supervision/0.34.2/json",
+        "hash": "e7ef85d8182ceec2d72880f87d9e6138050a74af3070d07e3fb5a41334f9d523"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "astral-sh/ruff",
+    "sha": "c43b2afd786a3169a2dae50238f41932bfa81474",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "kind": "project-example",
+        "source": "https://github.com/astral-sh/ruff/blob/c43b2afd786a3169a2dae50238f41932bfa81474/README.md",
+        "line": 137
+      },
+      {
+        "step": 2,
+        "kind": "project-example",
+        "source": "https://github.com/astral-sh/ruff/blob/c43b2afd786a3169a2dae50238f41932bfa81474/README.md",
+        "line": 165
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/astral-sh/ruff/blob/c43b2afd786a3169a2dae50238f41932bfa81474/README.md",
+        "hash": "847d8fad641d4931b20b1a72135d96f33eaca494517c8835a0b685c2a4b84490"
+      },
+      {
+        "url": "https://github.com/astral-sh/ruff/blob/c43b2afd786a3169a2dae50238f41932bfa81474/pyproject.toml",
+        "hash": "5e3b0ef6084e356e29e963d7b50fad76e57f482b63bb3b15a9b3a44790c52edf"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "pandas-dev/pandas",
+    "sha": "c00460c6f8607524c07f0b506fb232256e1dded2",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/pandas/3.1.2/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/pandas/3.1.2/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/pandas-dev/pandas/blob/c00460c6f8607524c07f0b506fb232256e1dded2/doc/source/user_guide/10min.rst",
+        "line": 17
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/pandas-dev/pandas/blob/c00460c6f8607524c07f0b506fb232256e1dded2/README.md",
+        "hash": "5c63b18d017b2200be7474166621177a311f461a9a5cf15813b865bacb4f2b9b"
+      },
+      {
+        "url": "https://pypi.org/pypi/pandas/3.1.2/json",
+        "hash": "709ea18dd3c2fb904892fed13689d8d43ca5b899e8c0eb59c93635fad70447b8"
+      },
+      {
+        "url": "https://github.com/pandas-dev/pandas/blob/c00460c6f8607524c07f0b506fb232256e1dded2/doc/source/user_guide/10min.rst",
+        "hash": "b680fe9090fafb9554a2edd0d8cfbe64e69fdbcabdc48bd41d269d3a68292684"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "streamlit/streamlit",
+    "sha": "4cb44c5edf18b3e64a3c20e1fe621522ff203c26",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/streamlit/1.69.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/streamlit/1.69.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/streamlit/streamlit/blob/4cb44c5edf18b3e64a3c20e1fe621522ff203c26/README.md",
+        "line": 97
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/streamlit/streamlit/blob/4cb44c5edf18b3e64a3c20e1fe621522ff203c26/README.md",
+        "hash": "abcbd614c8aec49865c7fb38a91dafcf423b24e7681f9bba6b82ab8160905005"
+      },
+      {
+        "url": "https://pypi.org/pypi/streamlit/1.69.0/json",
+        "hash": "7a9beae022feb4ec9f31eea359787d934afaa74e57b219067f197008453a4f9b"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "coqui-ai/TTS",
+    "sha": "fa28f99f1508b5b5366539b2149963edcb80ba62",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/TTS/0.22.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/TTS/0.22.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/coqui-ai/TTS/blob/fa28f99f1508b5b5366539b2149963edcb80ba62/README.md",
+        "line": 284
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/coqui-ai/TTS/blob/fa28f99f1508b5b5366539b2149963edcb80ba62/README.md",
+        "hash": "ffeb47ffc215f8e058176427ebb389711f370b7cddbfc8453eb3f681d3166b1f"
+      },
+      {
+        "url": "https://pypi.org/pypi/TTS/0.22.0/json",
+        "hash": "d81a16862bace0b328bdb99f9657a4394e5f4d241822a411fd6ae86b66d2e073"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "gradio-app/gradio",
+    "sha": "9482133f6e64dfa87af9af30e16c01a877c60395",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/gradio/6.34.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/gradio/6.34.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/gradio-app/gradio/blob/9482133f6e64dfa87af9af30e16c01a877c60395/README.md",
+        "line": 62,
+        "releaseLine": 62
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/gradio-app/gradio/blob/9482133f6e64dfa87af9af30e16c01a877c60395/README.md",
+        "hash": "1c10a6a19ae8736e3ce0a1d7e3e64c3208240c3c27a1d50ec90a2cc00112fa38"
+      },
+      {
+        "url": "https://pypi.org/pypi/gradio/6.34.0/json",
+        "hash": "5fc0e1201896588909cb3b5d8c57ae943fc4aea4bdaf7aa3e727b0426b896eea"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "deepspeedai/DeepSpeed",
+    "sha": "9c9d227f7e301cfc26c3dfd12979e2f1f8116fc0",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/deepspeed/0.20.4/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/deepspeed/0.20.4/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/deepspeedai/DeepSpeed/blob/9c9d227f7e301cfc26c3dfd12979e2f1f8116fc0/README.md",
+        "line": 171
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/deepspeedai/DeepSpeed/blob/9c9d227f7e301cfc26c3dfd12979e2f1f8116fc0/README.md",
+        "hash": "bd9dfe3f930585fdd017508a02cd210785a325fc9450146abbd9887ed06c2542"
+      },
+      {
+        "url": "https://pypi.org/pypi/deepspeed/0.20.4/json",
+        "hash": "ddd22e1986e9f9ee1c00fe6000072ca590757f93519247ecb5767568f91fd4d8"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "psf/black",
+    "sha": "d90b523343f036139c25bec90a5f3cc13945b33f",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/black/26.12.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/black/26.12.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/psf/black/blob/d90b523343f036139c25bec90a5f3cc13945b33f/README.md",
+        "line": 60
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/psf/black/blob/d90b523343f036139c25bec90a5f3cc13945b33f/README.md",
+        "hash": "c927c6843f8a93345f3ac6fe137b9163c4e4d4a8d544d2da0919d86ca420b567"
+      },
+      {
+        "url": "https://pypi.org/pypi/black/26.12.0/json",
+        "hash": "83a653e7e87279056efa1f1088d5a5350f0bf8dd33db4fff9ab06f64883a4dc8"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "datalab-to/marker",
+    "sha": "32c374bfa01fb74e7ded42fa09f80f1a3e7f8a29",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/marker-pdf/2.2.1/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/marker-pdf/2.2.1/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/datalab-to/marker/blob/32c374bfa01fb74e7ded42fa09f80f1a3e7f8a29/README.md",
+        "line": 205
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/datalab-to/marker/blob/32c374bfa01fb74e7ded42fa09f80f1a3e7f8a29/README.md",
+        "hash": "7fa5d75410fdc9170ce20250d2aca54b12faa5c3fbe48d31113553085a572dc5"
+      },
+      {
+        "url": "https://pypi.org/pypi/marker-pdf/2.2.1/json",
+        "hash": "1310250b718fb282ebe2b0520a8f42f925c40b3b2f9e57b8cd84cb68a32c7ba7"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "google/langextract",
+    "sha": "004ce2197b72d068fda8eafe94da3b10a32181fd",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/langextract/1.7.3/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/langextract/1.7.3/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/google/langextract/blob/004ce2197b72d068fda8eafe94da3b10a32181fd/README.md",
+        "line": 72
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/google/langextract/blob/004ce2197b72d068fda8eafe94da3b10a32181fd/README.md",
+        "hash": "94e3bc80c96336a97a21281b596fd2e00b28acc5410ea0920bae398c741190e4"
+      },
+      {
+        "url": "https://pypi.org/pypi/langextract/1.7.3/json",
+        "hash": "6f6c7ce40ff6b1a97a640b9345a81222f1c0050c20a6571d6653e3d1e4be7a7b"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "Textualize/textual",
+    "sha": "1d99508b928a771b51e1a527319c6b87dcff9e05",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/textual/8.2.8/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/textual/8.2.8/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/Textualize/textual/blob/1d99508b928a771b51e1a527319c6b87dcff9e05/README.md",
+        "line": 148
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/Textualize/textual/blob/1d99508b928a771b51e1a527319c6b87dcff9e05/README.md",
+        "hash": "44580f1b4d6707cec4c2f563a378be1e73ec2a6489f7d9f28a2238cfa61ee113"
+      },
+      {
+        "url": "https://pypi.org/pypi/textual/8.2.8/json",
+        "hash": "0ab55d653714e7dfbe32fa5888b919032737888f55e52e4692ee8868cf32dd21"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "agentscope-ai/agentscope",
+    "sha": "2a736ad65c8be91f59717bb6093af0d8f7633a98",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/agentscope/2.0.13/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/agentscope/2.0.13/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/agentscope-ai/agentscope/blob/2a736ad65c8be91f59717bb6093af0d8f7633a98/README.md",
+        "line": 141
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/agentscope-ai/agentscope/blob/2a736ad65c8be91f59717bb6093af0d8f7633a98/README.md",
+        "hash": "da3142131c2e1d7c564ee67b35e1a10aba391def43c696aa24d67c925307029b"
+      },
+      {
+        "url": "https://pypi.org/pypi/agentscope/2.0.13/json",
+        "hash": "88e3fc148289948b9691832ffb6d5ba4ab61b70468e3f1c0b1908992860779c6"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "explosion/spaCy",
+    "sha": "cb8edd4394654eaa430ad217d5a6beed189e34cd",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/spacy/3.8.21/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/spacy/3.8.21/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/explosion/spaCy/blob/cb8edd4394654eaa430ad217d5a6beed189e34cd/README.md",
+        "line": 216,
+        "releaseLine": 216
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/explosion/spaCy/blob/cb8edd4394654eaa430ad217d5a6beed189e34cd/README.md",
+        "hash": "f7a66a3473456b6d28520c9aa8baafa57ac4404994808118f1a6ae8e9440c9ce"
+      },
+      {
+        "url": "https://pypi.org/pypi/spacy/3.8.21/json",
+        "hash": "d13a9817fa5751750f7338f952676ed31052fba1ebc3f46b19334462bcd08d16"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "JaidedAI/EasyOCR",
+    "sha": "c4f3cd7225efd4f85451bd8b4a7646ae9a092420",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/easyocr/1.7.2/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/easyocr/1.7.2/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/JaidedAI/EasyOCR/blob/c4f3cd7225efd4f85451bd8b4a7646ae9a092420/README.md",
+        "line": 57
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/JaidedAI/EasyOCR/blob/c4f3cd7225efd4f85451bd8b4a7646ae9a092420/README.md",
+        "hash": "ded38cc6dc8599530b5711c5d48339ea683383c36396bb8946576fe43ca1a301"
+      },
+      {
+        "url": "https://pypi.org/pypi/easyocr/1.7.2/json",
+        "hash": "4879798dad4087c0066c6d395f1614a01dd4ee7e377e81aea5e36fb26aeb6559"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "mlflow/mlflow",
+    "sha": "07ebabf4878426771cb360ca7febdf2b6ad497a3",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/mlflow/3.19.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/mlflow/3.19.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/mlflow/mlflow/blob/07ebabf4878426771cb360ca7febdf2b6ad497a3/README.md",
+        "line": 66
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/mlflow/mlflow/blob/07ebabf4878426771cb360ca7febdf2b6ad497a3/README.md",
+        "hash": "718bae6db750d8a4ddaf61f67021d7f3b9b21f08ef801dd836d66d848b486793"
+      },
+      {
+        "url": "https://pypi.org/pypi/mlflow/3.19.0/json",
+        "hash": "9fc56c823624b0059d0e367be922e7fbe78890c733e1565deaadbb5ad52eaefc"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "lucidrains/vit-pytorch",
+    "sha": "27d491b722c2189dd96a60ddb34280425fbfd975",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/vit-pytorch/1.27.5/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/vit-pytorch/1.27.5/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/lucidrains/vit-pytorch/blob/27d491b722c2189dd96a60ddb34280425fbfd975/README.md",
+        "line": 72,
+        "releaseLine": 72
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/lucidrains/vit-pytorch/blob/27d491b722c2189dd96a60ddb34280425fbfd975/README.md",
+        "hash": "6897bf92be3a1f86dd73305b6b5c29747cb7124766ec89a79ebf2a420a4e316c"
+      },
+      {
+        "url": "https://pypi.org/pypi/vit-pytorch/1.27.5/json",
+        "hash": "a3563193c16e13f8cf171bd129d55fd33be5c0ed8e7227e06d1914ba3cb0ef5a"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "modelcontextprotocol/python-sdk",
+    "sha": "8472c8a24364fe3015cae5948de5f58904edd708",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/mcp/2.4.1/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/mcp/2.4.1/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/modelcontextprotocol/python-sdk/blob/8472c8a24364fe3015cae5948de5f58904edd708/README.md",
+        "line": 58
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/modelcontextprotocol/python-sdk/blob/8472c8a24364fe3015cae5948de5f58904edd708/README.md",
+        "hash": "00a07234db37f4ddb51ae976a3d23e3b98c6509befcaca75f2aee327912edd09"
+      },
+      {
+        "url": "https://pypi.org/pypi/mcp/2.4.1/json",
+        "hash": "5c82be3281d77150fc39a507d8df7ee15a4af9ff00f39bd635b79f12a46e4f9e"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "marimo-team/marimo",
+    "sha": "9fcf34d611ce4dcd3bac728fdef514499f0e1fe0",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/marimo/0.26.1/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/marimo/0.26.1/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/marimo-team/marimo/blob/9fcf34d611ce4dcd3bac728fdef514499f0e1fe0/README.md",
+        "line": 156
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/marimo-team/marimo/blob/9fcf34d611ce4dcd3bac728fdef514499f0e1fe0/README.md",
+        "hash": "94bb360b2959b035e69985268c68ab024e4f252c0f609e0b88d2878595cdfd55"
+      },
+      {
+        "url": "https://pypi.org/pypi/marimo/0.26.1/json",
+        "hash": "5ad6dda6cac390c21c20b4558f191a2e29d00c52012f2cdb003c7a1747c09605"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "huggingface/datasets",
+    "sha": "e45c5b38100d0a39f7d29e31431075051b97485b",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/datasets/5.2.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/datasets/5.2.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/huggingface/datasets/blob/e45c5b38100d0a39f7d29e31431075051b97485b/README.md",
+        "line": 180
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/huggingface/datasets/blob/e45c5b38100d0a39f7d29e31431075051b97485b/README.md",
+        "hash": "b44ee0cc106481037c92a7a3e045ee12c288c6f9963329081ff6e6744e39f344"
+      },
+      {
+        "url": "https://pypi.org/pypi/datasets/5.2.0/json",
+        "hash": "38b467aa4956adb5e86597f2d1cfded46d126fc50116f6b2c0e97f3cef586b26"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "onnx/onnx",
+    "sha": "1cdc48478a72bc507b0a1efce4188383ce28b22e",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/onnx/1.24.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/onnx/1.24.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/onnx/onnx/blob/1cdc48478a72bc507b0a1efce4188383ce28b22e/docs/PythonAPIOverview.md",
+        "line": 14
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/onnx/onnx/blob/1cdc48478a72bc507b0a1efce4188383ce28b22e/README.md",
+        "hash": "09f465473c707f20a26b326db950806f2cf44d3d2f7621041508e1f1c35cb631"
+      },
+      {
+        "url": "https://pypi.org/pypi/onnx/1.24.0/json",
+        "hash": "1bf1a0fab248ec94047baa95eaecdbae1d2a3f3bab3b40b1987985f7ed1e8038"
+      },
+      {
+        "url": "https://github.com/onnx/onnx/blob/1cdc48478a72bc507b0a1efce4188383ce28b22e/docs/PythonAPIOverview.md",
+        "hash": "1530c5d30cece61193dc8420cae9382a1305c2daa6dc5b5ef406fa230c0a5fcb"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "fastapi/typer",
+    "sha": "301cc98fec57a3a35b22eab93ae15d52b976791b",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/typer/0.29.5/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/typer/0.29.5/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/fastapi/typer/blob/301cc98fec57a3a35b22eab93ae15d52b976791b/README.md",
+        "line": 126
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/fastapi/typer/blob/301cc98fec57a3a35b22eab93ae15d52b976791b/README.md",
+        "hash": "9b49b10d2db727c5e77c6693c54223bd5d94f76f1e312daf79b6cfac920a32ab"
+      },
+      {
+        "url": "https://pypi.org/pypi/typer/0.29.5/json",
+        "hash": "0637d940556df69c9db1785401f2ae1f81dec250e1c204f220f67aeeb3e02c62"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "kivy/kivy",
+    "sha": "ec09ee880c666e70de42501f36dbc43e349e3712",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/Kivy/2.3.2/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/Kivy/2.3.2/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/kivy/kivy/blob/ec09ee880c666e70de42501f36dbc43e349e3712/examples/guide/firstwidget/1_skeleton.py",
+        "line": 1
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/kivy/kivy/blob/ec09ee880c666e70de42501f36dbc43e349e3712/README.md",
+        "hash": "b79fe946587a752597086df3c76b9e2703437c7ece41423c16abf3210edd6a45"
+      },
+      {
+        "url": "https://pypi.org/pypi/Kivy/2.3.2/json",
+        "hash": "1b34d0e660ac04a6ef3fcc25dc939cb406f6d42652b8f61ba2b19b3c0d540fa9"
+      },
+      {
+        "url": "https://github.com/kivy/kivy/blob/ec09ee880c666e70de42501f36dbc43e349e3712/examples/guide/firstwidget/1_skeleton.py",
+        "hash": "4991534530df0a8cdf8dcc3d97242737f1e1e9400d2731377064f097e7d5b282"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "camel-ai/camel",
+    "sha": "deb286f36702ab15a2cb890c6e223a79e4ce4284",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/camel-ai/0.2.90/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/camel-ai/0.2.90/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/camel-ai/camel/blob/deb286f36702ab15a2cb890c6e223a79e4ce4284/README.md",
+        "line": 268
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/camel-ai/camel/blob/deb286f36702ab15a2cb890c6e223a79e4ce4284/README.md",
+        "hash": "988498b1b043501100b559730915f790104285620e69a9ec19bd1f9ba953ea5c"
+      },
+      {
+        "url": "https://pypi.org/pypi/camel-ai/0.2.90/json",
+        "hash": "2be107c82acccd475075a1d1340663839854760c2769a02850d3d03a7349feb6"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "pallets/click",
+    "sha": "656c391b60c93f2cb052967f7e9c66a8d678900d",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "kind": "project-example",
+        "source": "https://github.com/pallets/click/blob/656c391b60c93f2cb052967f7e9c66a8d678900d/docs/quickstart.md",
+        "line": 11
+      },
+      {
+        "step": 2,
+        "kind": "project-example",
+        "source": "https://github.com/pallets/click/blob/656c391b60c93f2cb052967f7e9c66a8d678900d/README.md",
+        "line": 39
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/pallets/click/blob/656c391b60c93f2cb052967f7e9c66a8d678900d/README.md",
+        "hash": "4c3de4aa0918deac2f712facacd1dc30a8cc4627d0118dd290292ab0af65ca0b"
+      },
+      {
+        "url": "https://github.com/pallets/click/blob/656c391b60c93f2cb052967f7e9c66a8d678900d/pyproject.toml",
+        "hash": "28a3fbc2c4daa98084433780790c2b0223eb95593036c0a41784eaefa5370a30"
+      },
+      {
+        "url": "https://github.com/pallets/click/blob/656c391b60c93f2cb052967f7e9c66a8d678900d/docs/quickstart.md",
+        "hash": "4918f3664f0c2f13654200c03537745fbd0cefcff0c87cc7452ee4ed14586a37"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "flet-dev/flet",
+    "sha": "3bd87665dfe103ebcaceb88fa8b6d460e516a492",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/flet/1.1.4/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/flet/1.1.4/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/flet-dev/flet/blob/3bd87665dfe103ebcaceb88fa8b6d460e516a492/README.md",
+        "line": 78
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/flet-dev/flet/blob/3bd87665dfe103ebcaceb88fa8b6d460e516a492/README.md",
+        "hash": "c2b1fef4d6019bb09c76da34a36df7ea50d2e8c89ae780de5b51dedb4a7711b1"
+      },
+      {
+        "url": "https://pypi.org/pypi/flet/1.1.4/json",
+        "hash": "eb2032d08db6b6313b63989297fcb23b905415cc7ee5cad4997d0545a5a05ba5"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "lukas-blecher/LaTeX-OCR",
+    "sha": "5c1ac929bd19a7ecf86d5fb8d94771c8969fcb80",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/pix2tex/0.1.4/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/pix2tex/0.1.4/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/lukas-blecher/LaTeX-OCR/blob/5c1ac929bd19a7ecf86d5fb8d94771c8969fcb80/README.md",
+        "line": 52,
+        "releaseLine": 52
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/lukas-blecher/LaTeX-OCR/blob/5c1ac929bd19a7ecf86d5fb8d94771c8969fcb80/README.md",
+        "hash": "04467957dab6d4ccc1819b18ba7fcb32d64619bc8eca9f2eb4db3977cf77c1ac"
+      },
+      {
+        "url": "https://pypi.org/pypi/pix2tex/0.1.4/json",
+        "hash": "4b858e27373ab80794e8bff3f522de484a097cd70a31614c7ad7aa145f6d94fa"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "zauberzeug/nicegui",
+    "sha": "68f79ee3fcd5f357e55501d97b589bc6f2d73c4f",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/nicegui/4.2.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/nicegui/4.2.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/zauberzeug/nicegui/blob/68f79ee3fcd5f357e55501d97b589bc6f2d73c4f/README.md",
+        "line": 77
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/zauberzeug/nicegui/blob/68f79ee3fcd5f357e55501d97b589bc6f2d73c4f/README.md",
+        "hash": "d1986bb43b97091e5e491f377ddae81a7cd57169080c8286f3774fa2cced76c9"
+      },
+      {
+        "url": "https://pypi.org/pypi/nicegui/4.2.0/json",
+        "hash": "9e6ad2dca64021d68c67c9cbb0cb792a6f57c1f61195ee6c52750f080e4a0365"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "encode/httpx",
+    "sha": "e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "kind": "project-example",
+        "source": "https://github.com/encode/httpx/blob/e347fb5e93b91f7cf63a575f595f33db8d90fe20/README.md",
+        "line": 23
+      },
+      {
+        "step": 2,
+        "kind": "project-example",
+        "source": "https://github.com/encode/httpx/blob/e347fb5e93b91f7cf63a575f595f33db8d90fe20/README.md",
+        "line": 29
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/encode/httpx/blob/e347fb5e93b91f7cf63a575f595f33db8d90fe20/README.md",
+        "line": 30
+      },
+      {
+        "step": 4,
+        "kind": "project-example",
+        "source": "https://github.com/encode/httpx/blob/e347fb5e93b91f7cf63a575f595f33db8d90fe20/README.md",
+        "line": 33
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/encode/httpx/blob/e347fb5e93b91f7cf63a575f595f33db8d90fe20/README.md",
+        "hash": "d58f476c1273c9c06c978467c6596620d3840ea8c99ba9d32300ab3286f0e0c3"
+      },
+      {
+        "url": "https://github.com/encode/httpx/blob/e347fb5e93b91f7cf63a575f595f33db8d90fe20/pyproject.toml",
+        "hash": "6879a987747f1d03a2e437ca5cc5111c909bd513db6471dd4dd8f4db8586edfe"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "scipy/scipy",
+    "sha": "e4e854eaa8f18d807cd3496028e257e36caa93cc",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/scipy/1.18.1/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/scipy/1.18.1/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/scipy/scipy/blob/e4e854eaa8f18d807cd3496028e257e36caa93cc/doc/source/tutorial/integrate.rst",
+        "line": 76
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/scipy/scipy/blob/e4e854eaa8f18d807cd3496028e257e36caa93cc/README.rst",
+        "hash": "4fe965fa12b6c7856b31b730091f4039080c00ae7a8098bf74b3b650c53f3335"
+      },
+      {
+        "url": "https://pypi.org/pypi/scipy/1.18.1/json",
+        "hash": "8fd7175c767d76afa9c67c0f17be9918844f6000fa9a7c57a97d37e38d9161b3"
+      },
+      {
+        "url": "https://github.com/scipy/scipy/blob/e4e854eaa8f18d807cd3496028e257e36caa93cc/doc/source/tutorial/integrate.rst",
+        "hash": "444cdb3a83b3d460cf8498a5ac14bc51193fe7e44ae3b76165421cb1d3fe35bb"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "optuna/optuna",
+    "sha": "b4450efc8239f1d180c023c9cee92cf675932bee",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/optuna/5.1.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/optuna/5.1.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/optuna/optuna/blob/b4450efc8239f1d180c023c9cee92cf675932bee/tutorial/10_key_features/001_first.py",
+        "line": 22,
+        "releaseLine": 71
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/optuna/optuna/blob/b4450efc8239f1d180c023c9cee92cf675932bee/README.md",
+        "hash": "e2198e71a522bb89ee96ff0805d6aaa896892bbf2c1bd35518b0bd5834165293"
+      },
+      {
+        "url": "https://pypi.org/pypi/optuna/5.1.0/json",
+        "hash": "4712fc91ad8e60fc41402a19dc91e86c5156f0a88e986e4470f372b9e2696829"
+      },
+      {
+        "url": "https://github.com/optuna/optuna/blob/b4450efc8239f1d180c023c9cee92cf675932bee/tutorial/10_key_features/001_first.py",
+        "hash": "f2cdbfb1edcce5ff2c2fcfb74299c31a11e63edf6b069ea0126b565c5f09b447"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "nltk/nltk",
+    "sha": "5c41fc04a45e95577a83f3914acda211a994be00",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/nltk/3.10.4/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/nltk/3.10.4/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/nltk/nltk/blob/5c41fc04a45e95577a83f3914acda211a994be00/nltk/tokenize/__init__.py",
+        "line": 28
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/nltk/nltk/blob/5c41fc04a45e95577a83f3914acda211a994be00/README.md",
+        "hash": "53dfc73d06be2e5a9397aaa611d3bcf278f353e451a7656be9c6bbdb7806a181"
+      },
+      {
+        "url": "https://pypi.org/pypi/nltk/3.10.4/json",
+        "hash": "e983d8955efd43d4df90d3022f75f8da86b6c3d304e87e84149350ccf23e5103"
+      },
+      {
+        "url": "https://github.com/nltk/nltk/blob/5c41fc04a45e95577a83f3914acda211a994be00/nltk/tokenize/__init__.py",
+        "hash": "a020531b1bdeaf4b52cbf8118884d48d98a4a680e79cd2b227ff4622f25c9fde"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "aleju/imgaug",
+    "sha": "14b85e2209de0107c250e4d9dd6507dec1eae826",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/imgaug/0.4.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/imgaug/0.4.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/aleju/imgaug/blob/14b85e2209de0107c250e4d9dd6507dec1eae826/README.md",
+        "line": 712
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/aleju/imgaug/blob/14b85e2209de0107c250e4d9dd6507dec1eae826/README.md",
+        "hash": "1b807a3219d4d7ce36bbfafa491f77cc4a8939ec3cd3095f540dfa114dfd43de"
+      },
+      {
+        "url": "https://pypi.org/pypi/imgaug/0.4.0/json",
+        "hash": "006cc9534ae21ebcffd41b4fe836e666675213cb719ee2f8ce78b660dfefbe11"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "gunthercox/ChatterBot",
+    "sha": "d79d9ebb155e9827fbf974e1204c3fbef886b55f",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/ChatterBot/1.2.19/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/ChatterBot/1.2.19/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/gunthercox/ChatterBot/blob/d79d9ebb155e9827fbf974e1204c3fbef886b55f/README.md",
+        "line": 44
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/gunthercox/ChatterBot/blob/d79d9ebb155e9827fbf974e1204c3fbef886b55f/README.md",
+        "hash": "827de335056908621d110f36d8bc4fe9ffd18f7e72973be2d972e2dbb65bf734"
+      },
+      {
+        "url": "https://pypi.org/pypi/ChatterBot/1.2.19/json",
+        "hash": "7b056eb966646017292db8ad3346183bba74194d3a9d60b543daa7675b6737f8"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "DLR-RM/stable-baselines3",
+    "sha": "0cdcd200deef06b9ad0af72f6ddfb07c06c6df39",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/stable-baselines3/2.9.2/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/stable-baselines3/2.9.2/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/DLR-RM/stable-baselines3/blob/0cdcd200deef06b9ad0af72f6ddfb07c06c6df39/README.md",
+        "line": 135
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/DLR-RM/stable-baselines3/blob/0cdcd200deef06b9ad0af72f6ddfb07c06c6df39/README.md",
+        "hash": "ad3bef2a8c57b53dbd1ef5dbc864d110444f5d5ed6fcddb447866928602675bd"
+      },
+      {
+        "url": "https://pypi.org/pypi/stable-baselines3/2.9.2/json",
+        "hash": "a2f79da46035d6085ab66a37dd21768bee351b37100db35fcfdbb4c9d25259b5"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "Lightning-AI/litgpt",
+    "sha": "26857050fe3ff627cd714fe92f5838f51a3d5efa",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/litgpt/0.5.13/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/litgpt/0.5.13/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/Lightning-AI/litgpt/blob/26857050fe3ff627cd714fe92f5838f51a3d5efa/README.md",
+        "line": 70
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/Lightning-AI/litgpt/blob/26857050fe3ff627cd714fe92f5838f51a3d5efa/README.md",
+        "hash": "8ec0eaffe4023395b810c0beedd70cd3bca2dac71d5a7f869d7500d5c66d4cf3"
+      },
+      {
+        "url": "https://pypi.org/pypi/litgpt/0.5.13/json",
+        "hash": "c9fcd1504d2be7ef93d7ca7956516c6611a8fa6640b16cc2bc7c9c72deef2aed"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "dbcli/pgcli",
+    "sha": "101e523eb2987ada87231c4533f0ab701c4c3124",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/pgcli/4.7.1/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/pgcli/4.7.1/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/dbcli/pgcli/blob/101e523eb2987ada87231c4533f0ab701c4c3124/README.rst",
+        "line": 72
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/dbcli/pgcli/blob/101e523eb2987ada87231c4533f0ab701c4c3124/README.rst",
+        "hash": "5b2b3f4afe851103ed6593b62fd28645035aa5cec5cf233ef60a0e3c0778fbfb"
+      },
+      {
+        "url": "https://pypi.org/pypi/pgcli/4.7.1/json",
+        "hash": "fb9b7eab73b7ffdeb2a481d5d124f3a00a3d945cf982ff335176392076d686e3"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "jacobgil/pytorch-grad-cam",
+    "sha": "1be7f1c9622aae430c970921377eea569b159100",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/grad-cam/1.5.7/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/grad-cam/1.5.7/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/jacobgil/pytorch-grad-cam/blob/1be7f1c9622aae430c970921377eea569b159100/README.md",
+        "line": 114,
+        "releaseLine": 114
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/jacobgil/pytorch-grad-cam/blob/1be7f1c9622aae430c970921377eea569b159100/README.md",
+        "hash": "6ff3c3b1a41a562e2572105767df6c8276520e616af7defdbaee748eefde624d"
+      },
+      {
+        "url": "https://pypi.org/pypi/grad-cam/1.5.7/json",
+        "hash": "f00bd65209e203d63939c3edad9ad78adfce0e433efe9c19232afe763164c1ef"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "kornia/kornia",
+    "sha": "0de67ad8f09aa3146ff2fcae57c5ff2970f774bd",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/kornia/0.9.2/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/kornia/0.9.2/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/kornia/kornia/blob/0de67ad8f09aa3146ff2fcae57c5ff2970f774bd/README.md",
+        "line": 223
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/kornia/kornia/blob/0de67ad8f09aa3146ff2fcae57c5ff2970f774bd/README.md",
+        "hash": "ec7df57d245b1ac6672b6ea60168361fff3073086a94b7aa3937878c79d912d7"
+      },
+      {
+        "url": "https://pypi.org/pypi/kornia/0.9.2/json",
+        "hash": "948f455bbb68ef32927446229cfccb3e8d9796d71f2c8702d9e0b5f24454aaac"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "nerfstudio-project/nerfstudio",
+    "sha": "6b60855003011b2ca23c2fe3f8e2ca6314c69924",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/nerfstudio/1.1.5/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/nerfstudio/1.1.5/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/nerfstudio-project/nerfstudio/blob/6b60855003011b2ca23c2fe3f8e2ca6314c69924/README.md",
+        "line": 164
+      },
+      {
+        "step": 4,
+        "kind": "project-example",
+        "source": "https://github.com/nerfstudio-project/nerfstudio/blob/6b60855003011b2ca23c2fe3f8e2ca6314c69924/README.md",
+        "line": 166
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/nerfstudio-project/nerfstudio/blob/6b60855003011b2ca23c2fe3f8e2ca6314c69924/README.md",
+        "hash": "f44e12d6890a1bc425ffe5235ab56b17deb72ad755c08a049143b211e1bfde50"
+      },
+      {
+        "url": "https://pypi.org/pypi/nerfstudio/1.1.5/json",
+        "hash": "02e11e4b38264ce4fe410f9d442bd47d88f58a0639ff151a48843c4c75115e4b"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "streamlink/streamlink",
+    "sha": "a685512a746a99a429b2678e2718c1ee85ba9f6c",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/streamlink/8.6.3/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/streamlink/8.6.3/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/streamlink/streamlink/blob/a685512a746a99a429b2678e2718c1ee85ba9f6c/README.md",
+        "line": 45
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/streamlink/streamlink/blob/a685512a746a99a429b2678e2718c1ee85ba9f6c/README.md",
+        "hash": "056fac73455027f143a518dab81a6d012ef93ef26aa5d2f39531aa5287083f2e"
+      },
+      {
+        "url": "https://pypi.org/pypi/streamlink/8.6.3/json",
+        "hash": "a29a7e06f7d24533f030102eccb6c81e22994ed433ef7d921d66337b6fb0951a"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "tadata-org/fastapi_mcp",
+    "sha": "4cd0c0a884bcefa80ccb173e19345c3f545805bf",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/fastapi-mcp/0.4.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/fastapi-mcp/0.4.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/tadata-org/fastapi_mcp/blob/4cd0c0a884bcefa80ccb173e19345c3f545805bf/README.md",
+        "line": 67
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/tadata-org/fastapi_mcp/blob/4cd0c0a884bcefa80ccb173e19345c3f545805bf/README.md",
+        "hash": "cdc5a35ca7267886da00cd95e47db780cdd68a81435674bdf6ce706573afa845"
+      },
+      {
+        "url": "https://pypi.org/pypi/fastapi-mcp/0.4.0/json",
+        "hash": "21d39e2881b405a35939ab8d6403678fd32240a07151581fff6aa520d2a8a3d5"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "dbcli/mycli",
+    "sha": "ef98fe4d8b1567c9a0b6aea56cd5affd949b5b8e",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/mycli/2.34.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/mycli/2.34.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/dbcli/mycli/blob/ef98fe4d8b1567c9a0b6aea56cd5affd949b5b8e/README.md",
+        "line": 118
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/dbcli/mycli/blob/ef98fe4d8b1567c9a0b6aea56cd5affd949b5b8e/README.md",
+        "hash": "695fcdb80304f40067c80372ba62780cc4f3b0652c777c647518b91f0a1437ed"
+      },
+      {
+        "url": "https://pypi.org/pypi/mycli/2.34.0/json",
+        "hash": "5f904fadd793e8580603e0987ed7469498e239a03d3d0ea103f1a53786f70558"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "cleanlab/cleanlab",
+    "sha": "750625747de1b26d8530954f51f0530bd0b51d3c",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/cleanlab/2.9.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/cleanlab/2.9.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/cleanlab/cleanlab/blob/750625747de1b26d8530954f51f0530bd0b51d3c/cleanlab/classification.py",
+        "line": 41
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/cleanlab/cleanlab/blob/750625747de1b26d8530954f51f0530bd0b51d3c/README.md",
+        "hash": "0f36173459bc0f106ef939203827925fd59a01650534caa0cc8477042982e8ee"
+      },
+      {
+        "url": "https://pypi.org/pypi/cleanlab/2.9.0/json",
+        "hash": "854788bc7960130c180cbf5333a5fab6d37cc8ed9a6bf927e06c9b68ba2bbd49"
+      },
+      {
+        "url": "https://github.com/cleanlab/cleanlab/blob/750625747de1b26d8530954f51f0530bd0b51d3c/cleanlab/classification.py",
+        "hash": "dabe00de3ecd287a7cfd58594b6ec502b9af200e4e34476c1bba762970f2c53b"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "ludwig-ai/ludwig",
+    "sha": "2967960883f948dad96dc249f1e952c0ea36c42b",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/ludwig/0.18.3/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/ludwig/0.18.3/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/ludwig-ai/ludwig/blob/2967960883f948dad96dc249f1e952c0ea36c42b/examples/mnist/simple_model_training.py",
+        "line": 12
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/ludwig-ai/ludwig/blob/2967960883f948dad96dc249f1e952c0ea36c42b/README.md",
+        "hash": "05be29cf42b0ceab915dd03d1313933f856744b29f95b401dafea0fa97f5427c"
+      },
+      {
+        "url": "https://pypi.org/pypi/ludwig/0.18.3/json",
+        "hash": "cffcb263c53772ad32c8663e4bc540179c2b8139795dfce732a95da40565d0fd"
+      },
+      {
+        "url": "https://github.com/ludwig-ai/ludwig/blob/2967960883f948dad96dc249f1e952c0ea36c42b/examples/mnist/simple_model_training.py",
+        "hash": "98562b73bd6ac6949dff3fa8e2ce539d82659c5b7451f14aa62cc79477582384"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "wandb/wandb",
+    "sha": "b00f70ceaab6921b021c309c229053e09a244e8d",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/wandb/0.32.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/wandb/0.32.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/wandb/wandb/blob/b00f70ceaab6921b021c309c229053e09a244e8d/README.md",
+        "line": 51
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/wandb/wandb/blob/b00f70ceaab6921b021c309c229053e09a244e8d/README.md",
+        "hash": "b66ef7ae75a85f5d78e9d033050f79e7f672b626c62e4245458d8e8854df8764"
+      },
+      {
+        "url": "https://pypi.org/pypi/wandb/0.32.0/json",
+        "hash": "e601cda1da1c29dc9f75ab705741a0b3e4c207a8aa00d430ac9d1b17ad27d872"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "lucidrains/DALLE2-pytorch",
+    "sha": "dab2f7465092fa8d9aad171ded29182943e6c1ca",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/dalle2-pytorch/1.15.6/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/dalle2-pytorch/1.15.6/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/lucidrains/DALLE2-pytorch/blob/dab2f7465092fa8d9aad171ded29182943e6c1ca/README.md",
+        "line": 72
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/lucidrains/DALLE2-pytorch/blob/dab2f7465092fa8d9aad171ded29182943e6c1ca/README.md",
+        "hash": "d7a5d7e3c6cb465a78c8222a30a9f91875dd9b91d23bfd0f0482e8bc7ff9afd1"
+      },
+      {
+        "url": "https://pypi.org/pypi/dalle2-pytorch/1.15.6/json",
+        "hash": "d95297e68bc087ad65ce0e10b7489ae84acf18b31a56108cdde390ec9dc563cf"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "autogluon/autogluon",
+    "sha": "b4476e368aa6ee5165bbb4cc653ed748a3d11d42",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/autogluon/1.6.4/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/autogluon/1.6.4/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/autogluon/autogluon/blob/b4476e368aa6ee5165bbb4cc653ed748a3d11d42/README.md",
+        "line": 42
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/autogluon/autogluon/blob/b4476e368aa6ee5165bbb4cc653ed748a3d11d42/README.md",
+        "hash": "06cf1c3d6184932d00e09874e55e64e886e847cd014bba0ae46ef8a5a046c692"
+      },
+      {
+        "url": "https://pypi.org/pypi/autogluon/1.6.4/json",
+        "hash": "f40d5842770403de58a28417df07978e26ae51ad53a6f2a7e05430ecbd786fe8"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "lucidrains/denoising-diffusion-pytorch",
+    "sha": "c8155b1dc622e3f1ef0d53dc6e5a570ca105bcec",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/denoising-diffusion-pytorch/2.3.4/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/denoising-diffusion-pytorch/2.3.4/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/lucidrains/denoising-diffusion-pytorch/blob/c8155b1dc622e3f1ef0d53dc6e5a570ca105bcec/README.md",
+        "line": 31,
+        "releaseLine": 31
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/lucidrains/denoising-diffusion-pytorch/blob/c8155b1dc622e3f1ef0d53dc6e5a570ca105bcec/README.md",
+        "hash": "f5da81ad6b0bb307a9734addc09a325f79b5c9807660a8a3d5a359d95db153a2"
+      },
+      {
+        "url": "https://pypi.org/pypi/denoising-diffusion-pytorch/2.3.4/json",
+        "hash": "5880be08b2d80e79a6075d6085ecd11620f7848316fabb9d6ea147bf5ab21708"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "Netflix/metaflow",
+    "sha": "76ad41d72a28b2caa4ed2fed80f5a8f9c1503bb7",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/metaflow/2.19.41/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/metaflow/2.19.41/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/Netflix/metaflow/blob/76ad41d72a28b2caa4ed2fed80f5a8f9c1503bb7/metaflow/tutorials/00-helloworld/helloworld.py",
+        "line": 1
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/Netflix/metaflow/blob/76ad41d72a28b2caa4ed2fed80f5a8f9c1503bb7/README.md",
+        "hash": "1d3e61395c642b755c3045a702af28af3052a82781f5e94dc84244e311b13f36"
+      },
+      {
+        "url": "https://pypi.org/pypi/metaflow/2.19.41/json",
+        "hash": "9d60dc67f0f05c3ec7b38f4017d40d68470b32848adb38b007a0f190472467dd"
+      },
+      {
+        "url": "https://github.com/Netflix/metaflow/blob/76ad41d72a28b2caa4ed2fed80f5a8f9c1503bb7/metaflow/tutorials/00-helloworld/helloworld.py",
+        "hash": "8e2d2fed3163555474553b3eb2140eb3087565dd183f9ad9c6e77f2c49ac8c75"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "drivendataorg/cookiecutter-data-science",
+    "sha": "0f6b163cdbe3918a2c65ab57ad9fefda93976d9e",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/cookiecutter-data-science/2.3.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/cookiecutter-data-science/2.3.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/drivendataorg/cookiecutter-data-science/blob/0f6b163cdbe3918a2c65ab57ad9fefda93976d9e/README.md",
+        "line": 14
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/drivendataorg/cookiecutter-data-science/blob/0f6b163cdbe3918a2c65ab57ad9fefda93976d9e/README.md",
+        "hash": "dc3c0c354ea2fdaad70589227fea1002d072e8061dc64beb1bd93999f40c0470"
+      },
+      {
+        "url": "https://pypi.org/pypi/cookiecutter-data-science/2.3.0/json",
+        "hash": "0c9d91fc5ad2a7c13051326bbb1c0c7b74049c4c76377eed32cf4d2d97804b7b"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "sktime/sktime",
+    "sha": "e5409fed396fffeb4f046817c298d4740548c210",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/sktime/1.3.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/sktime/1.3.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/sktime/sktime/blob/e5409fed396fffeb4f046817c298d4740548c210/README.md",
+        "line": 171
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/sktime/sktime/blob/e5409fed396fffeb4f046817c298d4740548c210/README.md",
+        "hash": "356bc3bbc995d941f109d479be53bb01079bd0e33477a5dfff3aa7528b0f1109"
+      },
+      {
+        "url": "https://pypi.org/pypi/sktime/1.3.0/json",
+        "hash": "45cd85b51dbfa038efb2c2d8d9964e26198c11ce8142f93cd61fb0dcfb2df0e5"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "yzhao062/pyod",
+    "sha": "5bccebf5083ec3ffdbd10cffbd726037316d1066",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/pyod/3.6.10/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/pyod/3.6.10/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/yzhao062/pyod/blob/5bccebf5083ec3ffdbd10cffbd726037316d1066/README.rst",
+        "line": 128
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/yzhao062/pyod/blob/5bccebf5083ec3ffdbd10cffbd726037316d1066/README.rst",
+        "hash": "54d9b17e3d17002a442f47f52ad0ae42aa3036b8285214ffc4f11a883efc2962"
+      },
+      {
+        "url": "https://pypi.org/pypi/pyod/3.6.10/json",
+        "hash": "1ef1db85d31c06cdb2f90747d9e61878a9fbc362261008ed2955eb73140fd501"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "unit8co/darts",
+    "sha": "dcdde2414f07f13b3bbb095428d9c6cc41492588",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/darts/0.48.1/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/darts/0.48.1/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/unit8co/darts/blob/dcdde2414f07f13b3bbb095428d9c6cc41492588/README.md",
+        "line": 73
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/unit8co/darts/blob/dcdde2414f07f13b3bbb095428d9c6cc41492588/README.md",
+        "hash": "43a2dc91a81a9e5694878bb80e51114dd30f3e65f0917991a8757df14fb06c15"
+      },
+      {
+        "url": "https://pypi.org/pypi/darts/0.48.1/json",
+        "hash": "f8d3ea78bb31536994146418295ad2e1a3efe1b60e7874bf970541a6c3fafcd7"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "saulpw/visidata",
+    "sha": "1ae5da7a4d395f53e7502a06709785e82c107178",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/visidata/3.5.1/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/visidata/3.5.1/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/saulpw/visidata/blob/1ae5da7a4d395f53e7502a06709785e82c107178/README.md",
+        "line": 58
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/saulpw/visidata/blob/1ae5da7a4d395f53e7502a06709785e82c107178/README.md",
+        "hash": "10087c7ecce459b511c7fb4b8e7475a2e3efedbc9d00585785da2571a390f970"
+      },
+      {
+        "url": "https://pypi.org/pypi/visidata/3.5.1/json",
+        "hash": "088fbf9c127bb5815f062f019227e03a0db8aa164fbbc88ba94d0d90ba556b72"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "keras-team/autokeras",
+    "sha": "205af5baea0519e6709a6e1c3aca9a1f9ff1874d",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/autokeras/3.0.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/autokeras/3.0.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/keras-team/autokeras/blob/205af5baea0519e6709a6e1c3aca9a1f9ff1874d/README.md",
+        "line": 22
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/keras-team/autokeras/blob/205af5baea0519e6709a6e1c3aca9a1f9ff1874d/README.md",
+        "hash": "ad87497e47ee96cacd215e9f858be80558a7868c3d710ca37a4b4b5dec47a95a"
+      },
+      {
+        "url": "https://pypi.org/pypi/autokeras/3.0.0/json",
+        "hash": "91e51e930b26b1440f8d5e60c924a94b7a6f68b6820d3a8b2fefd7550f98179f"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "modelscope/modelscope",
+    "sha": "53525f503f795e6d7d941b42c075b48824b497d9",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/modelscope/1.40.3/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/modelscope/1.40.3/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/modelscope/modelscope/blob/53525f503f795e6d7d941b42c075b48824b497d9/README.md",
+        "line": 138
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/modelscope/modelscope/blob/53525f503f795e6d7d941b42c075b48824b497d9/README.md",
+        "hash": "b25eed73ab6136ceeb5749d8e891d682045511c9bce1fb1271aa9fdcc11ea4a8"
+      },
+      {
+        "url": "https://pypi.org/pypi/modelscope/1.40.3/json",
+        "hash": "75b0beaccae174136b408137a49885ea4154f9e803e26197d5db8dda53e61c11"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "jdepoix/youtube-transcript-api",
+    "sha": "4658ea5d76baad8f302d7c4d03ea0b235852886e",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/youtube-transcript-api/1.2.6/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/youtube-transcript-api/1.2.6/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/jdepoix/youtube-transcript-api/blob/4658ea5d76baad8f302d7c4d03ea0b235852886e/README.md",
+        "line": 128
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/jdepoix/youtube-transcript-api/blob/4658ea5d76baad8f302d7c4d03ea0b235852886e/README.md",
+        "hash": "2089288e1cac4c7df2ce3dd04731bf0246ab96c6503d862a83c5f52e42beaa4e"
+      },
+      {
+        "url": "https://pypi.org/pypi/youtube-transcript-api/1.2.6/json",
+        "hash": "4a5233e64470ab000b2abf60e468531d53de1d4532f8e139e69ed3e52130fad3"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "kellyjonbrazil/jc",
+    "sha": "c1c44c421938631c8f1de172a9b6afe6f670c314",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/jc/1.27.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/jc/1.27.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/kellyjonbrazil/jc/blob/c1c44c421938631c8f1de172a9b6afe6f670c314/README.md",
+        "line": 38
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/kellyjonbrazil/jc/blob/c1c44c421938631c8f1de172a9b6afe6f670c314/README.md",
+        "hash": "77e1bfcee6797b64db578b87194f5b5c1aaf6fdd554b12282a0197420a4d854d"
+      },
+      {
+        "url": "https://pypi.org/pypi/jc/1.27.0/json",
+        "hash": "2cc7b2a57ea2610caa85abc6422bb1984f19303f60ccf78b42e8bdfff87c9623"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "lucidrains/imagen-pytorch",
+    "sha": "192f8b924ba8ebd7b5d2b02422d6b2755e123b1d",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/imagen-pytorch/2.1.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/imagen-pytorch/2.1.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/lucidrains/imagen-pytorch/blob/192f8b924ba8ebd7b5d2b02422d6b2755e123b1d/README.md",
+        "line": 59
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/lucidrains/imagen-pytorch/blob/192f8b924ba8ebd7b5d2b02422d6b2755e123b1d/README.md",
+        "hash": "12b1288d860549e8e7fa5a403ed16dd3defa369d5724200be5576658428b79c9"
+      },
+      {
+        "url": "https://pypi.org/pypi/imagen-pytorch/2.1.0/json",
+        "hash": "d643e2a90a7a117223374bac259fd5e0725dbc56a36277d74b72bbbf7689e281"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "alirezamika/autoscraper",
+    "sha": "26bc6bf78a14753f5dca6856999d96d5374dc64d",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/autoscraper/1.1.14/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/autoscraper/1.1.14/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/alirezamika/autoscraper/blob/26bc6bf78a14753f5dca6856999d96d5374dc64d/README.md",
+        "line": 35
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/alirezamika/autoscraper/blob/26bc6bf78a14753f5dca6856999d96d5374dc64d/README.md",
+        "hash": "5f0a5519495b63a975cd9c7474bb63c4da482cc16cf54794fd1895782b058812"
+      },
+      {
+        "url": "https://pypi.org/pypi/autoscraper/1.1.14/json",
+        "hash": "174f7bc9dce809bdc973bc44420f3b249cb073d4809e1e15f064fe0ffc87256a"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "jrnl-org/jrnl",
+    "sha": "1179c703e31c6c04d7219e7da845dc59e3923414",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/jrnl/4.6/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/jrnl/4.6/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/jrnl-org/jrnl/blob/1179c703e31c6c04d7219e7da845dc59e3923414/README.md",
+        "line": 12
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/jrnl-org/jrnl/blob/1179c703e31c6c04d7219e7da845dc59e3923414/README.md",
+        "hash": "dda4ff716349d2ba4d4928fcd2ce8694c508050c0b3bdebbb78474f43a82ec52"
+      },
+      {
+        "url": "https://pypi.org/pypi/jrnl/4.6/json",
+        "hash": "256fcaef8318e9f3f39dbb1a3d2a9cce7ad4b9082314c3e8ee98e58434d848e6"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "jarun/buku",
+    "sha": "9f7064d042e736da5fc517468674256e706eae36",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/buku/5.1/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/buku/5.1/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/jarun/buku/blob/9f7064d042e736da5fc517468674256e706eae36/README.md",
+        "line": 378
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/jarun/buku/blob/9f7064d042e736da5fc517468674256e706eae36/README.md",
+        "hash": "3cd10c6a1dc135c0feb4953e40ee5f741ab22657536cf2a90756d15e97a646fa"
+      },
+      {
+        "url": "https://pypi.org/pypi/buku/5.1/json",
+        "hash": "2f9c576d0f4368e778e605767805a589d2bbc90d15bdf1982166ed1874abf66f"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "amoffat/sh",
+    "sha": "21217a039115c86c527290d0e6e7b790fd7216ad",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/sh/2.4.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/sh/2.4.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/amoffat/sh/blob/21217a039115c86c527290d0e6e7b790fd7216ad/README.rst",
+        "line": 25
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/amoffat/sh/blob/21217a039115c86c527290d0e6e7b790fd7216ad/README.rst",
+        "hash": "343dc9483e5e192330e76d32dbc6fdbf23595db1b4012e789b0034737dbcb497"
+      },
+      {
+        "url": "https://pypi.org/pypi/sh/2.4.0/json",
+        "hash": "ec18bbec01ddb8b5f79d09c3468206be0a0ce146bdc11859cec2c2587a34411a"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "clearml/clearml",
+    "sha": "08621b9953545d5bdc3eeac713068dd9db6510ec",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/clearml/2.4.2/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/clearml/2.4.2/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/clearml/clearml/blob/08621b9953545d5bdc3eeac713068dd9db6510ec/README.md",
+        "line": 149
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/clearml/clearml/blob/08621b9953545d5bdc3eeac713068dd9db6510ec/README.md",
+        "hash": "6d5781a868d182b20eb68cdfca9d322d8ffc5e34be49751ab75aac475a5de29e"
+      },
+      {
+        "url": "https://pypi.org/pypi/clearml/2.4.2/json",
+        "hash": "18326c613f7bf673bec30f8be3b91b07c4460ab8674f1496069d1819822d67d8"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "PyCQA/isort",
+    "sha": "9f905615631c545f5aea2516508109350d1d2f7d",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/isort/9.0.2/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/isort/9.0.2/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/PyCQA/isort/blob/9f905615631c545f5aea2516508109350d1d2f7d/README.md",
+        "line": 112
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/PyCQA/isort/blob/9f905615631c545f5aea2516508109350d1d2f7d/README.md",
+        "hash": "0feaa2929549b0d4f1f5a7a2ff444048af47761682c8688d9f80cf741e366415"
+      },
+      {
+        "url": "https://pypi.org/pypi/isort/9.0.2/json",
+        "hash": "eb832bfdda19adf6be389b12e1b4639d3b47ff06d8b83b5fda1257e5d329761e"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "tconbeer/harlequin",
+    "sha": "96c2b011247b1a9a011b21c3cb7afe9e358353e5",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/harlequin/2.18.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/harlequin/2.18.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/tconbeer/harlequin/blob/96c2b011247b1a9a011b21c3cb7afe9e358353e5/README.md",
+        "line": 83
+      },
+      {
+        "step": 4,
+        "kind": "project-example",
+        "source": "https://github.com/tconbeer/harlequin/blob/96c2b011247b1a9a011b21c3cb7afe9e358353e5/README.md",
+        "line": 93
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/tconbeer/harlequin/blob/96c2b011247b1a9a011b21c3cb7afe9e358353e5/README.md",
+        "hash": "b2915c7d16a8198df5e402baa07c8e31c5c4bb8e698360b48167d47827c74747"
+      },
+      {
+        "url": "https://pypi.org/pypi/harlequin/2.18.0/json",
+        "hash": "0f7d61a6f9813456d86f2557cc3d0f9826cd03cef6b091eb7dd5da250dbb740f"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "rsalmei/alive-progress",
+    "sha": "71bfcb230bc3765aeca3719cf486ac9aca1b2f97",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/alive-progress/3.3.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/alive-progress/3.3.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/rsalmei/alive-progress/blob/71bfcb230bc3765aeca3719cf486ac9aca1b2f97/README.md",
+        "line": 359
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/rsalmei/alive-progress/blob/71bfcb230bc3765aeca3719cf486ac9aca1b2f97/README.md",
+        "hash": "dcf341e8bc27981fdbee92380d55c9ad4b752e3b6b05a26b8ef7adee7e10358f"
+      },
+      {
+        "url": "https://pypi.org/pypi/alive-progress/3.3.0/json",
+        "hash": "b2b039781d565eff46f02f3c4309f0f40654f74925ce355edb4affe5cc42d751"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "JerBouma/FinanceToolkit",
+    "sha": "b84000ceccbd6f10ead132c9b28a75cf9f41ecb8",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/financetoolkit/2.4.5/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/financetoolkit/2.4.5/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/JerBouma/FinanceToolkit/blob/b84000ceccbd6f10ead132c9b28a75cf9f41ecb8/README.md",
+        "line": 71
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/JerBouma/FinanceToolkit/blob/b84000ceccbd6f10ead132c9b28a75cf9f41ecb8/README.md",
+        "hash": "7c4c68e641303a63ed68465e5fb4531988a911a0de648346ad10720ebd1b51d5"
+      },
+      {
+        "url": "https://pypi.org/pypi/financetoolkit/2.4.5/json",
+        "hash": "967bea99ae59ae7c31c3e8fe6699f463757a4357e1cc8b7de743496f8490f04d"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "mangiucugna/json_repair",
+    "sha": "27a20f73a6c05d4910f9f4e412aad3235bc465f6",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/json-repair/0.64.10/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/json-repair/0.64.10/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/mangiucugna/json_repair/blob/27a20f73a6c05d4910f9f4e412aad3235bc465f6/README.md",
+        "line": 87
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/mangiucugna/json_repair/blob/27a20f73a6c05d4910f9f4e412aad3235bc465f6/README.md",
+        "hash": "c1fd2c860f6185f1bd2035e9b329112eacd724ca747ea7bea60c77652f40a24c"
+      },
+      {
+        "url": "https://pypi.org/pypi/json-repair/0.64.10/json",
+        "hash": "b7e52470a49f17f14dbb8e7531fe0e2692afcde03187629e2a8a6498db127580"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "amanusk/s-tui",
+    "sha": "a10e661e05f8c0855507d191203ad664683ae9f0",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/s-tui/1.5.1/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/s-tui/1.5.1/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/amanusk/s-tui/blob/a10e661e05f8c0855507d191203ad664683ae9f0/README.md",
+        "line": 52
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/amanusk/s-tui/blob/a10e661e05f8c0855507d191203ad664683ae9f0/README.md",
+        "hash": "6e6a37b6a6246bc75a487120a29639320735f8f90798dd3e428efdbb45aeb254"
+      },
+      {
+        "url": "https://pypi.org/pypi/s-tui/1.5.1/json",
+        "hash": "2bdf93da644a302f04ea300e121b4b53bb55244a3d744d07d6dea5e491ca2f1a"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "tmux-python/tmuxp",
+    "sha": "e2502186f7ca5dd343c917d57300d1a95dd8f129",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/tmuxp/1.84.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/tmuxp/1.84.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/tmux-python/tmuxp/blob/e2502186f7ca5dd343c917d57300d1a95dd8f129/README.md",
+        "line": 117
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/tmux-python/tmuxp/blob/e2502186f7ca5dd343c917d57300d1a95dd8f129/README.md",
+        "hash": "86e133832959a8c7081ac33b172818ef216079709596259f3aa66f7c5e4127bb"
+      },
+      {
+        "url": "https://pypi.org/pypi/tmuxp/1.84.0/json",
+        "hash": "333b5359b0860864050c164ccb524e6c1a24aca6ecee9173bd17840aae53d7bf"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "build123d/build123d",
+    "sha": "a57e0e9de57b6760ffa71b47b57fbf4bb48a6002",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/build123d/0.15.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/build123d/0.15.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/build123d/build123d/blob/a57e0e9de57b6760ffa71b47b57fbf4bb48a6002/README.md",
+        "line": 52
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/build123d/build123d/blob/a57e0e9de57b6760ffa71b47b57fbf4bb48a6002/README.md",
+        "hash": "abc0334310dc356b5167be47752e39ed5fa09ab90e8e14cf15bd3ff28f1e5b83"
+      },
+      {
+        "url": "https://pypi.org/pypi/build123d/0.15.0/json",
+        "hash": "1660a83ecf61dc78e4d382dc3ef92fb7a9f23e6bf45eeb9fcc7d12aad1ffccc3"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "schemathesis/schemathesis",
+    "sha": "f4fa60971962d6e25fb2e7d90812718e2cd1e582",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/schemathesis/4.36.5/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/schemathesis/4.36.5/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/schemathesis/schemathesis/blob/f4fa60971962d6e25fb2e7d90812718e2cd1e582/README.md",
+        "line": 100
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/schemathesis/schemathesis/blob/f4fa60971962d6e25fb2e7d90812718e2cd1e582/README.md",
+        "hash": "5fdfe07db6ff6224cb3fa90270b54b8f00d1a0c533a9222efd52a556e90a26aa"
+      },
+      {
+        "url": "https://pypi.org/pypi/schemathesis/4.36.5/json",
+        "hash": "981ec774a79903bdd42fee424c445b9a6ae9f18c426807d51e487632a29fda05"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "lightly-ai/lightly",
+    "sha": "81a722ab883b37f30df4bcff88a8aebea9bef2ab",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/lightly/1.6.1/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/lightly/1.6.1/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/lightly-ai/lightly/blob/81a722ab883b37f30df4bcff88a8aebea9bef2ab/README.md",
+        "line": 164
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/lightly-ai/lightly/blob/81a722ab883b37f30df4bcff88a8aebea9bef2ab/README.md",
+        "hash": "ea88cc9df413127c3d84fcf566e9ac4d4e47142ee592f0b7ca79a0d32e9d1c43"
+      },
+      {
+        "url": "https://pypi.org/pypi/lightly/1.6.1/json",
+        "hash": "22f2e71de1d80a07d0a1c59d16551c1b5ba5c35dfbc81f426410239693084909"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "petercorke/robotics-toolbox-python",
+    "sha": "60bbba29476f659c5fc7a6dc73feed9800e6dcd8",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/roboticstoolbox-python/1.6.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/roboticstoolbox-python/1.6.0/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/petercorke/robotics-toolbox-python/blob/60bbba29476f659c5fc7a6dc73feed9800e6dcd8/README.md",
+        "line": 222
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/petercorke/robotics-toolbox-python/blob/60bbba29476f659c5fc7a6dc73feed9800e6dcd8/README.md",
+        "hash": "0c1840a57d0486fbc8aad26ac68400d597c837ee39623e504f9b2923d9b971dc"
+      },
+      {
+        "url": "https://pypi.org/pypi/roboticstoolbox-python/1.6.0/json",
+        "hash": "3d2bb5a7bfa1e52690f0a18a28f47894eb7ed6f2bbe035d2dcd762b6ee22459c"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "jarun/ddgr",
+    "sha": "dd78453b54134feafa9b58eadb3a7f569930ee37",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/ddgr/2.2/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/ddgr/2.2/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/jarun/ddgr/blob/dd78453b54134feafa9b58eadb3a7f569930ee37/README.md",
+        "line": 208
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/jarun/ddgr/blob/dd78453b54134feafa9b58eadb3a7f569930ee37/README.md",
+        "hash": "f437e73dd3adfaacbfb2aee83d7f880b1d3e9259547bc7ce785d0b037ab26bc1"
+      },
+      {
+        "url": "https://pypi.org/pypi/ddgr/2.2/json",
+        "hash": "0bcfa08ac36740e46500842cbc124d9291920f2cad3792bb0e23857ff5816544"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "sloria/doitlive",
+    "sha": "a06d8a2738aed5a131c6f36f723495ee501e4abf",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/doitlive/5.2.1/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/doitlive/5.2.1/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/sloria/doitlive/blob/a06d8a2738aed5a131c6f36f723495ee501e4abf/README.rst",
+        "line": 47
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/sloria/doitlive/blob/a06d8a2738aed5a131c6f36f723495ee501e4abf/README.rst",
+        "hash": "e58bfc698a41f06f149c169e6a73cfb8db394328457f133fcad35b68b1944239"
+      },
+      {
+        "url": "https://pypi.org/pypi/doitlive/5.2.1/json",
+        "hash": "fbe5f485811378bd3d23d9937d1920216cdcea25752eecead0a554de0000c401"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "kislyuk/yq",
+    "sha": "a98d746b96d3e6e60d3cc6e9e38a57e5005482c6",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/yq/4.4.5/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/yq/4.4.5/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/kislyuk/yq/blob/a98d746b96d3e6e60d3cc6e9e38a57e5005482c6/README.rst",
+        "line": 24
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/kislyuk/yq/blob/a98d746b96d3e6e60d3cc6e9e38a57e5005482c6/README.rst",
+        "hash": "7138a7e4163f6c93fd5b3bb9596250f935ca989ea8a0d9462a610d560edebeaf"
+      },
+      {
+        "url": "https://pypi.org/pypi/yq/4.4.5/json",
+        "hash": "87d0320d0747c98be6583fa3f4760a709a2a3c2d715fa095e4098e4171315abe"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "EnhancedJax/Bagels",
+    "sha": "557a648f69fde06f779734a5057df91e822416aa",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/Bagels/0.3.12/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/Bagels/0.3.12/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/EnhancedJax/Bagels/blob/557a648f69fde06f779734a5057df91e822416aa/README.md",
+        "line": 104
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/EnhancedJax/Bagels/blob/557a648f69fde06f779734a5057df91e822416aa/README.md",
+        "hash": "59d193e2b7230ca1947af9c714e717e01fa4e5cfc4323face4d3a62fc4c05a0b"
+      },
+      {
+        "url": "https://pypi.org/pypi/Bagels/0.3.12/json",
+        "hash": "cd2b6885d1275d0adcb3d8ddc92ab67c1ae3d0a4ca87f2e8dc7b2ee5f364126d"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "sergree/matchering",
+    "sha": "e30c4bb55d4d3e04c81dc1884919c2bca5fc1fdd",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/matchering/2.0.6/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/matchering/2.0.6/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/sergree/matchering/blob/e30c4bb55d4d3e04c81dc1884919c2bca5fc1fdd/README.md",
+        "line": 102
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/sergree/matchering/blob/e30c4bb55d4d3e04c81dc1884919c2bca5fc1fdd/README.md",
+        "hash": "3878ef51d203c79788f5aa07f97b513e8b4f1062542eab9ad7903834235c2c91"
+      },
+      {
+        "url": "https://pypi.org/pypi/matchering/2.0.6/json",
+        "hash": "6e59dcce3bbe2ef41c985698a7d0dfc57c753d20a1ce8415ea96ea6e491c53ac"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "pndurette/gTTS",
+    "sha": "5007fa454d296ab77249ab706af4bc299e500401",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/gTTS/2.5.4/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/gTTS/2.5.4/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/pndurette/gTTS/blob/5007fa454d296ab77249ab706af4bc299e500401/README.md",
+        "line": 28
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/pndurette/gTTS/blob/5007fa454d296ab77249ab706af4bc299e500401/README.md",
+        "hash": "9211f4f5cdac6a19cf3e689c7669aa0e0b9e98e597150fcb843d957ffb53c2ff"
+      },
+      {
+        "url": "https://pypi.org/pypi/gTTS/2.5.4/json",
+        "hash": "6360ecf0f2a254c55a36c554090ec0321877906ce6fab31e55ba02c37e6cb3a9"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "jmaupetit/Watson",
+    "sha": "0868149806633862dda6e5fafe90a342e5d71101",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/td-watson/3.0.2/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/td-watson/3.0.2/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/jmaupetit/Watson/blob/0868149806633862dda6e5fafe90a342e5d71101/README.md",
+        "line": 48
+      },
+      {
+        "step": 4,
+        "kind": "project-example",
+        "source": "https://github.com/jmaupetit/Watson/blob/0868149806633862dda6e5fafe90a342e5d71101/README.md",
+        "line": 57
+      },
+      {
+        "step": 5,
+        "kind": "project-example",
+        "source": "https://github.com/jmaupetit/Watson/blob/0868149806633862dda6e5fafe90a342e5d71101/README.md",
+        "line": 65
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/jmaupetit/Watson/blob/0868149806633862dda6e5fafe90a342e5d71101/README.md",
+        "hash": "e73659e31448e1aae071dff58d86d65a7e8920ed7605af669aa803f63aef5f7b"
+      },
+      {
+        "url": "https://pypi.org/pypi/td-watson/3.0.2/json",
+        "hash": "d92160be1af1e23b311f7f3935958944f506ae62198cebd1677eb432c11a1cdd"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "dosisod/refurb",
+    "sha": "0dbb127465ca9398b6c89c32a7fd86d78ca755c4",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/refurb/2.3.1/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/refurb/2.3.1/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/dosisod/refurb/blob/0dbb127465ca9398b6c89c32a7fd86d78ca755c4/README.md",
+        "line": 29
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/dosisod/refurb/blob/0dbb127465ca9398b6c89c32a7fd86d78ca755c4/README.md",
+        "hash": "e08b6ba44f4ffa355f0906208e7e5ea450032ecfb7996d62de8dcb3c2fb92c60"
+      },
+      {
+        "url": "https://pypi.org/pypi/refurb/2.3.1/json",
+        "hash": "378472c28ec0379e16cb104b3962ccbc1f94c190d87d69e732c38346ca5c8f80"
+      }
+    ],
+    "tested": false
+  },
+  {
+    "name": "deepcharles/ruptures",
+    "sha": "a3f8c437edf7d54c1a8f90aaa72638363a011765",
+    "version": 2,
+    "steps": [
+      {
+        "step": 1,
+        "source": "https://pypi.org/pypi/ruptures/1.1.10/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_install/"
+      },
+      {
+        "step": 2,
+        "source": "https://pypi.org/pypi/ruptures/1.1.10/json",
+        "kind": "publisher-metadata",
+        "syntax": "https://pip.pypa.io/en/stable/cli/pip_show/"
+      },
+      {
+        "step": 3,
+        "kind": "project-example",
+        "source": "https://github.com/deepcharles/ruptures/blob/a3f8c437edf7d54c1a8f90aaa72638363a011765/README.md",
+        "line": 54
+      }
+    ],
+    "documents": [
+      {
+        "url": "https://github.com/deepcharles/ruptures/blob/a3f8c437edf7d54c1a8f90aaa72638363a011765/README.md",
+        "hash": "642a6766a8eca52347103efdadfa5b79183f723a3b16f9f559fe7640c23f0556"
+      },
+      {
+        "url": "https://pypi.org/pypi/ruptures/1.1.10/json",
+        "hash": "7dd5977857ecb57da3027f808e441b4e917539e5a4890eb66766c0b223e2eb32"
+      }
+    ],
+    "tested": false
+  }
+]

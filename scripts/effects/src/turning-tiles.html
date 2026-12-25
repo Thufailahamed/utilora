@@ -1,0 +1,51 @@
+<!--
+name: Turning tiles
+summary: Tiles flip over as the pointer brushes them and slowly turn back afterwards.
+triggers: pointer
+subject: images
+tags: tiles, flip, grid, 3d, reveal
+auto: pointer
+-->
+<style>
+  main {
+    height: 100vh;
+    display: grid;
+    grid-template: repeat(7, 1fr) / repeat(12, 1fr);
+    perspective: 1400px;
+    overflow: hidden;
+  }
+  .tile {
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 1.1s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .tile i {
+    position: absolute;
+    inset: -0.5px;
+    backface-visibility: hidden;
+    pointer-events: none;
+  }
+  .tile i:last-child {
+    transform: rotateY(180deg);
+  }
+</style>
+<main></main>
+<script>
+  const faces = {{list:2:10}};
+  const cols = 12;
+  const rows = 7;
+  for (let i = 0; i < cols * rows; i++) {
+    const x = i % cols;
+    const y = Math.floor(i / cols);
+    const tile = document.createElement("div");
+    tile.className = "tile";
+    tile.innerHTML = faces.map((src) => `<i style='background:url("${src}") ${(x / (cols - 1)) * 100}% ${(y / (rows - 1)) * 100}% / ${cols * 100}% ${rows * 100}%'></i>`).join("");
+    let back;
+    tile.addEventListener("pointerenter", () => {
+      clearTimeout(back);
+      tile.style.transform = "rotateY(180deg)";
+      back = setTimeout(() => (tile.style.transform = ""), 1500);
+    });
+    one("main").append(tile);
+  }
+</script>

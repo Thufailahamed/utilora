@@ -1,0 +1,243 @@
+<!--
+name: Travelling menu
+summary: One panel serves the whole navigation bar. It slides and changes size as you move between items.
+triggers: pointer, click
+subject: components
+tags: navigation menu, mega menu, dropdown, header, flyout
+auto: click
+-->
+<style>
+  html {
+    background: #ff6937;
+    color: #121212;
+  }
+  main {
+    height: 100vh;
+    display: grid;
+    justify-content: center;
+    align-content: start;
+    padding-top: 13vh;
+    font-size: max(min(2vw, 3vh, 24px), min(3.6vw, 1.9vh), 10px);
+  }
+  nav {
+    position: relative;
+    width: min(30em, 94vw);
+    font-size: 1.1em;
+  }
+  .bar {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.4em;
+    border-radius: 99px;
+    background: #121212;
+    color: #fff;
+  }
+  .bar button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6em;
+    flex: 1;
+    height: 2.9em;
+    padding: 0;
+    border: 0;
+    border-radius: 99px;
+    background: none;
+    transition: background 0.25s;
+  }
+  .bar button::after {
+    content: "";
+    width: 0.4em;
+    height: 0.4em;
+    border: solid;
+    border-width: 0 2px 2px 0;
+    rotate: 45deg;
+    translate: 0 -0.1em;
+    transition:
+      rotate 0.4s cubic-bezier(0.3, 1.5, 0.5, 1),
+      translate 0.3s;
+  }
+  .bar button[aria-expanded="true"] {
+    background: #333336;
+  }
+  .bar button[aria-expanded="true"]::after {
+    rotate: 225deg;
+    translate: 0 0.12em;
+  }
+  .panel {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: var(--w);
+    height: var(--h);
+    overflow: hidden;
+    margin-top: 0.6em;
+    border-radius: 1.6em;
+    background: #fff;
+    visibility: hidden;
+    opacity: 0;
+    transform: translateX(var(--x)) scale(0.9);
+    transform-origin: 50% 0;
+    transition:
+      transform 0.5s cubic-bezier(0.3, 1.2, 0.4, 1),
+      width 0.5s cubic-bezier(0.3, 1.2, 0.4, 1),
+      height 0.5s cubic-bezier(0.3, 1.2, 0.4, 1),
+      opacity 0.2s,
+      visibility 0.2s;
+  }
+  .panel.on {
+    visibility: visible;
+    opacity: 1;
+    transform: translateX(var(--x));
+  }
+  ul {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: max-content;
+    min-width: 12em;
+    padding: 0.6em;
+    list-style: none;
+    visibility: hidden;
+    opacity: 0;
+    transform: translateX(calc(var(--side, 0) * 4em));
+    filter: blur(6px);
+    transition:
+      opacity 0.3s,
+      transform 0.5s cubic-bezier(0.3, 1.2, 0.4, 1),
+      filter 0.3s,
+      visibility 0.3s;
+  }
+  ul.wide {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-width: 21em;
+  }
+  .on ul.on {
+    visibility: visible;
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+  a {
+    display: block;
+    padding: 0.8em 1em;
+    border-radius: 1em;
+    color: inherit;
+    letter-spacing: -0.02em;
+    text-decoration: none;
+  }
+  a:hover {
+    background: #f1f1ef;
+  }
+  :focus-visible {
+    outline: 3px solid #425bff;
+    outline-offset: -3px;
+  }
+  .bar :focus-visible {
+    outline-color: #fff;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      transition-duration: 0.01s !important;
+      animation: none !important;
+    }
+  }
+</style>
+<main>
+  <nav aria-label="Main">
+    <div class="bar">
+      <button data-tap aria-expanded="false" aria-controls="m0">Visit</button
+      ><button data-tap aria-expanded="false" aria-controls="m1">
+        Collection</button
+      ><button data-tap aria-expanded="false" aria-controls="m2">Learn</button>
+    </div>
+    <div class="panel">
+      <ul id="m0">
+        <li><a href="#opening-hours">Opening hours</a></li>
+        <li><a href="#tickets">Tickets</a></li>
+        <li><a href="#getting-here">Getting here</a></li>
+      </ul>
+      <ul id="m1" class="wide">
+        <li><a href="#paintings">Paintings</a></li>
+        <li><a href="#prints">Prints</a></li>
+        <li><a href="#sculpture">Sculpture</a></li>
+        <li><a href="#recent-finds">Recent finds</a></li>
+        <li><a href="#loans">Loans</a></li>
+      </ul>
+      <ul id="m2">
+        <li><a href="#workshops">Workshops</a></li>
+        <li><a href="#for-schools">For schools</a></li>
+      </ul>
+    </div>
+  </nav>
+</main>
+<script>
+  const nav = one("nav");
+  const panel = one(".panel");
+  const buttons = all(".bar button");
+  const lists = all(".panel ul");
+  let now = -1;
+  let timer;
+  const open = (next) => {
+    clearTimeout(timer);
+    if (next === now) return;
+    const first = now < 0;
+    now = next;
+    buttons.forEach((el, i) => el.setAttribute("aria-expanded", i === now));
+    lists.forEach((el, i) => {
+      el.classList.toggle("on", i === now);
+      el.style.setProperty("--side", Math.sign(i - now));
+    });
+    panel.classList.toggle("on", now >= 0);
+    if (now < 0) return;
+    const list = lists[now];
+    const tab = buttons[now];
+    const x = tab.offsetLeft + tab.offsetWidth / 2 - list.offsetWidth / 2;
+    // The first panel opens in place. Later ones travel there.
+    if (first) panel.style.transition = "opacity 0.2s";
+    panel.style.setProperty(
+      "--x",
+      `${clamp(x, 0, nav.offsetWidth - list.offsetWidth)}px`,
+    );
+    panel.style.setProperty("--w", `${list.offsetWidth}px`);
+    panel.style.setProperty("--h", `${list.offsetHeight}px`);
+    if (first) {
+      void panel.offsetWidth;
+      panel.style.transition = "";
+    }
+  };
+  buttons.forEach((el, i) => {
+    el.addEventListener(
+      "pointerenter",
+      (e) => e.pointerType === "mouse" && open(i),
+    );
+    el.addEventListener("click", (e) => {
+      // With a mouse the panel is already open. Other input can close it again.
+      const close = i === now && e.isTrusted && e.pointerType !== "mouse";
+      open(close ? -1 : i);
+    });
+  });
+  // A short delay forgives a pointer that leaves for a moment.
+  nav.addEventListener(
+    "pointerleave",
+    () => (timer = setTimeout(() => open(-1), 250)),
+  );
+  nav.addEventListener("pointerenter", () => clearTimeout(timer));
+  nav.addEventListener(
+    "focusout",
+    (e) => e.relatedTarget && !nav.contains(e.relatedTarget) && open(-1),
+  );
+  addEventListener("pointerdown", (e) => nav.contains(e.target) || open(-1));
+  addEventListener("keydown", (e) => {
+    if (e.key !== "Escape" || now < 0) return;
+    buttons[now].focus();
+    open(-1);
+  });
+  all("a").forEach((a) =>
+    a.addEventListener("click", (e) => e.preventDefault()),
+  ); // remove for real links
+  document.body.dataset.pace = 1.5;
+</script>

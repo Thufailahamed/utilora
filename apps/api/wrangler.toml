@@ -1,0 +1,96 @@
+name = "utilora-api"
+main = "index.ts"
+compatibility_date = "2025-12-01"
+compatibility_flags = ["nodejs_compat"]
+[vars]
+WEB_ORIGIN = "http://localhost:3000"
+[[d1_databases]]
+binding = "DB"
+database_name = "utilora"
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migrations"
+
+# Template acquisition storage and queue bindings. Create the R2 bucket and
+# queue before deploying; local development uses Wrangler's local emulation.
+[[r2_buckets]]
+binding = "TEMPLATE_FILES"
+bucket_name = "utilora-template-files"
+
+[[queues.producers]]
+binding = "TEMPLATE_IMPORT_QUEUE"
+queue = "utilora-template-import"
+
+[[queues.consumers]]
+queue = "utilora-template-import"
+max_batch_size = 5
+max_batch_timeout = 30
+max_retries = 3
+[triggers]
+crons = ["*/15 * * * *"]
+
+[env.staging]
+name = "utilora-api-staging"
+[env.staging.vars]
+WEB_ORIGIN = "https://staging.utilora.com"
+[[env.staging.d1_databases]]
+binding = "DB"
+database_name = "utilora-staging"
+database_id = "00000000-0000-0000-0000-000000000001"
+migrations_dir = "migrations"
+[env.staging.triggers]
+crons = ["*/15 * * * *"]
+
+[env.production]
+name = "utilora-api-production"
+[env.production.vars]
+WEB_ORIGIN = "https://utilora-web-production.thufailahamed627.workers.dev"
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "utilora-production"
+database_id = "645e29a8-a28e-4087-9f59-5c286ce5d41b"
+migrations_dir = "migrations"
+[env.production.triggers]
+crons = ["*/15 * * * *"]
+
+
+[[ratelimits]]
+name = "PUBLIC_RATE_LIMIT"
+namespace_id = "31001"
+[ratelimits.simple]
+limit = 120
+period = 60
+
+[[ratelimits]]
+name = "FEEDBACK_RATE_LIMIT"
+namespace_id = "31002"
+[ratelimits.simple]
+limit = 5
+period = 60
+
+[[env.staging.ratelimits]]
+name = "PUBLIC_RATE_LIMIT"
+namespace_id = "31011"
+[env.staging.ratelimits.simple]
+limit = 120
+period = 60
+
+[[env.staging.ratelimits]]
+name = "FEEDBACK_RATE_LIMIT"
+namespace_id = "31012"
+[env.staging.ratelimits.simple]
+limit = 5
+period = 60
+
+[[env.production.ratelimits]]
+name = "PUBLIC_RATE_LIMIT"
+namespace_id = "31021"
+[env.production.ratelimits.simple]
+limit = 120
+period = 60
+
+[[env.production.ratelimits]]
+name = "FEEDBACK_RATE_LIMIT"
+namespace_id = "31022"
+[env.production.ratelimits.simple]
+limit = 5
+period = 60

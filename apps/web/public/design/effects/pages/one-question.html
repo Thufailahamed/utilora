@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>One question</title>
+<!-- One question by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+html {
+  background: #0b7d5e;
+  color: #121212;
+}
+main {
+  height: 100vh;
+  display: grid;
+  place-content: center;
+  font-size: max(min(2vw, 3vh, 24px), min(3.6vw, 1.9vh), 10px);
+}
+section {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  width: min(27em, 92vw);
+  height: min(28em, 94vh);
+  padding: 1.5em;
+  border-radius: 2em;
+  background: #fff;
+}
+progress {
+  appearance: none;
+  display: block;
+  flex: none;
+  width: 100%;
+  height: 0.45em;
+  border: 0;
+  border-radius: 9px;
+  background: #e5e5e5;
+  overflow: hidden;
+}
+progress::-webkit-progress-bar {
+  background: #e5e5e5;
+}
+progress::-webkit-progress-value {
+  border-radius: 9px;
+  background: #0b7d5e;
+  transition: inline-size 0.5s;
+}
+progress::-moz-progress-bar {
+  border-radius: 9px;
+  background: #0b7d5e;
+}
+.step {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-top: 1.6em;
+}
+h1 {
+  font-size: 2em;
+  outline: 0;
+}
+.step > div {
+  display: grid;
+  gap: 0.5em;
+  margin-top: auto;
+}
+.step button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.95em 1.2em;
+  border: 0;
+  border-radius: 1.1em;
+  background: #f1f1ef;
+  text-align: left;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+.step button:hover {
+  background: #e2e2de;
+}
+.step button.picked {
+  background: #121212;
+  color: #fff;
+}
+.step button.picked::after {
+  content: "\2713";
+}
+button:focus-visible {
+  outline: 3px solid #425bff;
+  outline-offset: 2px;
+}
+dl {
+  margin-top: 1.4em;
+  line-height: 1.4;
+}
+dt {
+  color: #626260;
+}
+dd {
+  margin: 0 0 0.6em;
+  font-size: 1.15em;
+  letter-spacing: -0.02em;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01s !important;
+    animation: none !important;
+  }
+}
+</style>
+</head>
+<body>
+<main>
+  <section aria-label="Short survey">
+    <progress aria-label="Progress" value="0" max="3"></progress>
+    <div class="step"></div>
+  </section>
+</main>
+<script>
+const one = (s, root = document) => root.querySelector(s);
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+const questions = [
+  [
+    "How do you like your mornings?",
+    ["Slow and quiet", "Out for a run", "Still asleep"],
+  ],
+  ["What do you drink first?", ["Coffee", "Tea", "Just water"]],
+  ["Where would you rather be?", ["By the sea", "In the hills", "At home"]],
+];
+const step = one(".step");
+const answers = [];
+const make = (tag, text) =>
+  Object.assign(document.createElement(tag), { textContent: text });
+const slide = async (render, byHand) => {
+  const move = (from, to, easing) =>
+    still
+      ? null
+      : step.animate(
+          [from, to].map((x) => ({
+            transform: `translateX(${x}%)`,
+            opacity: x ? 0 : 1,
+          })),
+          { duration: 300, easing, fill: "both" },
+        ).finished;
+  await move(0, -30, "ease-in");
+  step.replaceChildren(...render());
+  // Move the reading position, but only when a person answered.
+  if (byHand) one("h1", step).focus({ preventScroll: true });
+  await move(40, 0, "cubic-bezier(0.2, 1, 0.3, 1)");
+};
+const heading = (text) => Object.assign(make("h1", text), { tabIndex: -1 });
+const button = (text, act) => {
+  const el = make("button", text);
+  el.dataset.tap = "";
+  el.addEventListener("click", act);
+  return el;
+};
+const ask = () => {
+  const [text, options] = questions[answers.length];
+  const group = document.createElement("div");
+  let sent = false;
+  options.forEach((option) =>
+    group.append(
+      button(option, (e) => {
+        if (sent) return;
+        sent = true;
+        e.currentTarget.classList.add("picked");
+        answers.push(option);
+        one("progress").value = answers.length;
+        const next = answers.length < questions.length ? ask : finish;
+        setTimeout(() => slide(next, e.isTrusted), still ? 0 : 420);
+      }),
+    ),
+  );
+  return [heading(text), group];
+};
+const finish = () => {
+  const facts = document.createElement("dl");
+  questions.forEach(([text], i) =>
+    facts.append(make("dt", text), make("dd", answers[i])),
+  );
+  const group = document.createElement("div");
+  group.append(
+    button("Start again", (e) => {
+      answers.length = 0;
+      one("progress").value = 0;
+      slide(ask, e.isTrusted);
+    }),
+  );
+  return [heading("Thank you"), facts, group];
+};
+step.append(...ask());
+document.body.dataset.pace = 1.9;
+</script>
+</body>
+</html>

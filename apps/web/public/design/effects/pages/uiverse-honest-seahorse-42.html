@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Dots with shadows</title>
+<!--
+Dots with shadows by Df12345677, from Uiverse
+https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/Df12345677_honest-seahorse-42.html
+Demo pictures were replaced with public domain ones.
+
+MIT License
+
+Copyright (c) 2023 Uiverse.io
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+html { background: #e8e8e8; color: #111; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; overflow-x: hidden; }
+@media (min-width: 600px) { body { zoom: 3.00; min-height: 33.33vh; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+.loader {
+  display: flex;
+  gap: 10px;
+}
+
+.loader span {
+  height: 20px;
+  width: 20px;
+  background-image: linear-gradient(
+    to right,
+    #333,
+    #233,
+    #222,
+    #122,
+    #112,
+    #111,
+    #011,
+    #001,
+    #000
+  );
+  border-radius: 50%;
+  animation-name: animar;
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+  box-shadow:
+    20px 20px 18px #666666,
+    -20px -20px 18px #ffffff;
+}
+
+#one {
+  animation-delay: 1s;
+}
+
+#two {
+  animation-delay: 2s;
+}
+
+#three {
+  animation-delay: 3s;
+}
+
+@keyframes animar {
+  0% {
+    transform: scale(1);
+  }
+
+  33% {
+    transform: scale(0.3);
+  }
+
+  66% {
+    transform: scale(1);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+</style>
+</head>
+<body>
+<div class="loader">
+  <span id="one"></span>
+  <span id="two"></span>
+  <span id="three"></span>
+</div>
+</body>
+</html>

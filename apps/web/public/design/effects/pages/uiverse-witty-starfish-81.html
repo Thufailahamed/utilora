@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sine wave bars</title>
+<!--
+Sine wave bars by Satwinder04, from Uiverse
+https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/Satwinder04_witty-starfish-81.html
+Demo pictures were replaced with public domain ones.
+
+MIT License
+
+Copyright (c) 2023 Uiverse.io
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+html { background: #e8e8e8; color: #111; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; overflow-x: hidden; }
+@media (min-width: 600px) { body { zoom: 2.12; min-height: 47.22vh; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+.loader {
+  position: relative;
+  width: 164px;
+  height: 100px;
+  margin: 50px auto;
+}
+
+.loader div {
+  position: absolute;
+  width: 10px;
+  height: 30px;
+  background-color: #ff6a00;
+  border-radius: 5px;
+  animation: loader_51899 1.5s ease-in-out infinite;
+}
+
+.loader .bar1 {
+  left: 0px;
+  animation-delay: 0s;
+}
+
+.loader .bar2 {
+  left: 20px;
+  animation-delay: 0.15s;
+}
+
+.loader .bar3 {
+  left: 40px;
+  animation-delay: 0.3s;
+}
+
+.loader .bar4 {
+  left: 60px;
+  animation-delay: 0.45s;
+}
+
+.loader .bar5 {
+  left: 80px;
+  animation-delay: 0.6s;
+}
+
+.loader .bar6 {
+  left: 100px;
+  animation-delay: 0.75s;
+}
+
+.loader .bar7 {
+  left: 120px;
+  animation-delay: 0.9s;
+}
+
+.loader .bar8 {
+  left: 140px;
+  animation-delay: 1.05s;
+}
+
+.loader .bar9 {
+  left: 160px;
+  animation-delay: 1.2s;
+}
+
+@keyframes loader_51899 {
+  0% {
+    height: 30px;
+    transform: translate(0, 0);
+  }
+
+  50% {
+    height: 70px;
+    transform: translate(0, 35px);
+  }
+
+  100% {
+    height: 30px;
+    transform: translate(0, 0);
+  }
+}
+</style>
+</head>
+<body>
+<div class="loader">
+  <div class="bar1"></div>
+  <div class="bar2"></div>
+  <div class="bar3"></div>
+  <div class="bar4"></div>
+  <div class="bar5"></div>
+  <div class="bar6"></div>
+  <div class="bar7"></div>
+  <div class="bar8"></div>
+  <div class="bar9"></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Slanted purple button</title>
+<!--
+Slanted purple button by Kilian-DM, from Uiverse
+https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Kilian-DM_slimy-baboon-11.html
+Demo pictures were replaced with public domain ones.
+
+MIT License
+
+Copyright (c) 2023 Uiverse.io
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+html { background: #212121; color: #111; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; overflow-x: hidden; }
+@media (min-width: 600px) { body { zoom: 3.00; min-height: 33.33vh; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+.button-3d {
+  display: inline-block;
+  padding: 0.5em 1em;
+  font-size: 1.06em;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #fff;
+  background-color: #8e44ad;
+  border: none;
+  border-radius: 0.25em;
+  box-shadow: 0 0.15em 0.3em rgba(0, 0, 0, 0.3);
+  transform: perspective(1em) rotateX(-1deg) rotateY(1deg);
+  transition: all 0.2s ease-in-out;
+}
+
+.button-3d:hover {
+  transform: perspective(1em) rotateX(-3deg) rotateY(3deg) translateY(-0.05em);
+  background-color: #9b59b6;
+  box-shadow: 0 0.3em 0.6em rgba(0, 0, 0, 0.3);
+}
+
+.button-3d:focus,
+.button-3d:active {
+  transform: perspective(1em) rotateX(-3deg) rotateY(3deg) translateY(-0.05em);
+  background-color: #e74c3c;
+  box-shadow: 0 0.3em 0.6em rgba(0, 0, 0, 0.3);
+  outline: none;
+}
+</style>
+</head>
+<body>
+<button class="button-3d">button</button>
+</body>
+</html>

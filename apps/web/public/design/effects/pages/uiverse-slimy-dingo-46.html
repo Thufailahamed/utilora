@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Alien scanner button</title>
+<!--
+Alien scanner button by hnguyentrung20, from Uiverse
+https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/hnguyentrung20_slimy-dingo-46.html
+Demo pictures were replaced with public domain ones.
+
+MIT License
+
+Copyright (c) 2023 Uiverse.io
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+html { background: #212121; color: #111; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; overflow-x: hidden; }
+@media (min-width: 600px) { body { zoom: 1.95; min-height: 51.39vh; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+@keyframes MoveBackground {
+  0% {
+    background-position-x: 0;
+  }
+
+  100% {
+    background-position-x: -165px;
+  }
+}
+
+@keyframes Scaning {
+  0% {
+    width: 0%;
+  }
+
+  30% {
+    width: 10%;
+  }
+
+  70% {
+    width: 40%;
+  }
+
+  100% {
+    width: 100%;
+  }
+}
+
+button {
+  background: none;
+  font-size: 20px;
+  font-weight: 700;
+  color: black;
+  text-transform: uppercase;
+  padding: 10px 30px;
+  position: relative;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  transition-duration: 300ms;
+  border: none;
+  max-width: 1370px;
+  width: fit-content;
+}
+
+button:hover {
+  color: white;
+  border: 4px black solid;
+  max-width: 170px;
+  padding: 5px 30px;
+}
+
+button:active {
+  background: none;
+  color: white;
+  border: 4px #1f8a70 solid;
+  background-color: #1f8a70;
+  max-width: 170px;
+}
+
+button .progress {
+  display: none;
+}
+
+button:active .progress .progress-bar {
+  display: none;
+}
+
+button:hover .progress {
+  /* background-image: repeating-linear-gradient(-28deg, transparent, transparent 31px, #DC0000 19px, #DC000010 70px); */
+  display: block;
+  user-select: none;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  transition-duration: 600ms;
+  overflow: hidden;
+  animation: Scaning 3s linear;
+}
+
+.progress .progress-bar {
+  width: 165px;
+  height: 100%;
+  background-image: repeating-linear-gradient(
+    -25deg,
+    transparent,
+    transparent 31px,
+    #000000 19px,
+    #000000ee 70px
+  );
+  animation: MoveBackground 2s linear infinite reverse;
+}
+
+button::before {
+  /* content: "<d"; */
+  background-color: white;
+  height: 100%;
+  width: 100%;
+}
+
+button:hover .before-scan,
+.complete,
+.scaning {
+  display: none;
+}
+
+button:hover .scaning {
+  display: block;
+  mix-blend-mode: difference;
+  padding: 0px 0px;
+}
+
+button:active .scaning {
+  display: none;
+}
+
+button:active .complete {
+  display: block;
+}
+</style>
+</head>
+<body>
+<button>
+  <div class="progress">
+    <div class="progress-bar"></div>
+  </div>
+
+  <p class="before-scan">Find aliens</p>
+  <p class="scaning">Scanning</p>
+  <p class="complete">No aliens found</p>
+</button>
+</body>
+</html>

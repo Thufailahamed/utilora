@@ -1,0 +1,722 @@
+[
+  {
+    "name": "modern-cv",
+    "version": "0.11.0",
+    "file": "template/resume.typ",
+    "title": "Modern CV",
+    "category": "Career",
+    "subcategory": "Resume",
+    "style": "Modern",
+    "description": "A modern resume template based on the Awesome-CV structure.",
+    "license": "MIT",
+    "authors": ["Paul Tsouchlos <https://github.com/ptsouchlos>"],
+    "keywords": [
+      "CV",
+      "Curriculum Vitae",
+      "Resume",
+      "Minimalistic",
+      "Professional",
+      "Modern"
+    ],
+    "entrypoint": "src/lib.typ",
+    "files": [
+      {
+        "path": "template/resume.typ",
+        "size": 1459
+      },
+      {
+        "path": "typst.toml",
+        "size": 631
+      },
+      {
+        "path": "LICENSE",
+        "size": 8581
+      },
+      {
+        "path": "README.md",
+        "size": 11980
+      },
+      {
+        "path": "src/colors.typ",
+        "size": 166
+      },
+      {
+        "path": "src/coverletter.typ",
+        "size": 14464
+      },
+      {
+        "path": "src/helpers.typ",
+        "size": 6928
+      },
+      {
+        "path": "src/icons.typ",
+        "size": 1164
+      },
+      {
+        "path": "src/lang.toml",
+        "size": 2637
+      },
+      {
+        "path": "src/lib.typ",
+        "size": 877
+      },
+      {
+        "path": "src/resume.typ",
+        "size": 15132
+      }
+    ]
+  },
+  {
+    "name": "acadennial-cv",
+    "version": "0.1.1",
+    "file": "template/cv.typ",
+    "title": "Acadennial CV",
+    "category": "Career",
+    "subcategory": "Resume",
+    "style": "Academic",
+    "description": "A professional, lifelong academic CV template.",
+    "license": "MIT",
+    "authors": ["Wenhao Liao <https://whliao.me>"],
+    "keywords": ["cv", "academic", "resume"],
+    "entrypoint": "src/lib.typ",
+    "files": [
+      {
+        "path": "template/cv.typ",
+        "size": 11058
+      },
+      {
+        "path": "typst.toml",
+        "size": 517
+      },
+      {
+        "path": "LICENSE",
+        "size": 1088
+      },
+      {
+        "path": "README.md",
+        "size": 14548
+      },
+      {
+        "path": "src/icons.typ",
+        "size": 2929
+      },
+      {
+        "path": "src/lib.typ",
+        "size": 10385
+      }
+    ]
+  },
+  {
+    "name": "minimal-cv",
+    "version": "0.2.0",
+    "file": "template/main.typ",
+    "title": "Minimal CV",
+    "category": "Career",
+    "subcategory": "Resume",
+    "style": "Minimalist",
+    "description": "A clean and customizable CV template.",
+    "license": "MIT-0",
+    "authors": ["lelimacon <https://github.com/lelimacon>"],
+    "keywords": ["CV", "Curriculum Vitae", "Resume", "Minimal", "Professional"],
+    "entrypoint": "package.typ",
+    "files": [
+      {
+        "path": "template/main.typ",
+        "size": 5103
+      },
+      {
+        "path": "typst.toml",
+        "size": 459
+      },
+      {
+        "path": "LICENSE",
+        "size": 877
+      },
+      {
+        "path": "README.md",
+        "size": 2565
+      },
+      {
+        "path": "package.typ",
+        "size": 12571
+      }
+    ]
+  },
+  {
+    "name": "ats-friendly-resume",
+    "version": "0.1.1",
+    "file": "template/main.typ",
+    "title": "ATS-friendly Resume",
+    "category": "Career",
+    "subcategory": "Resume",
+    "style": "Minimalist",
+    "description": "A simple ATS-friendly resume built for developers.",
+    "license": "Unlicense",
+    "authors": ["Ban Gueco"],
+    "keywords": ["cv", "resume", "developers", "ATS"],
+    "entrypoint": "src/lib.typ",
+    "files": [
+      {
+        "path": "template/main.typ",
+        "size": 3982
+      },
+      {
+        "path": "typst.toml",
+        "size": 538
+      },
+      {
+        "path": "LICENSE",
+        "size": 1211
+      },
+      {
+        "path": "README.md",
+        "size": 4343
+      },
+      {
+        "path": "src/lib.typ",
+        "size": 26
+      },
+      {
+        "path": "src/resume.typ",
+        "size": 4034
+      }
+    ]
+  },
+  {
+    "name": "milanovic-resume",
+    "version": "1.0.0",
+    "file": "template/main.typ",
+    "title": "Milanovic Resume",
+    "category": "Career",
+    "subcategory": "Resume",
+    "style": "Minimalist",
+    "description": "A one-page, single-column resume that parsers read in order.",
+    "license": "MIT AND MIT-0",
+    "authors": ["Milan Milanović <@milanm>"],
+    "keywords": [
+      "resume",
+      "cv",
+      "ats",
+      "one-page",
+      "cover letter",
+      "job application",
+      "software engineer"
+    ],
+    "entrypoint": "lib.typ",
+    "files": [
+      {
+        "path": "template/main.typ",
+        "size": 2756
+      },
+      {
+        "path": "typst.toml",
+        "size": 571
+      },
+      {
+        "path": "LICENSE",
+        "size": 2092
+      },
+      {
+        "path": "README.md",
+        "size": 3586
+      },
+      {
+        "path": "lib.typ",
+        "size": 4787
+      }
+    ]
+  },
+  {
+    "name": "exp-cover-letter",
+    "version": "0.1.0",
+    "file": "template/main.typ",
+    "title": "Exp Cover Letter",
+    "category": "Career",
+    "subcategory": "Cover letter",
+    "style": "Minimalist",
+    "description": "A cover letter that matches the Exp Resume header.",
+    "license": "Unlicense",
+    "authors": ["tahzeer <https://github.com/tahzeer>"],
+    "keywords": ["cover-letter", "cv", "letter"],
+    "entrypoint": "src/lib.typ",
+    "files": [
+      {
+        "path": "template/main.typ",
+        "size": 1426
+      },
+      {
+        "path": "typst.toml",
+        "size": 724
+      },
+      {
+        "path": "LICENSE",
+        "size": 1211
+      },
+      {
+        "path": "README.md",
+        "size": 2536
+      },
+      {
+        "path": "src/helpers.typ",
+        "size": 259
+      },
+      {
+        "path": "src/letter.typ",
+        "size": 3026
+      },
+      {
+        "path": "src/lib.typ",
+        "size": 182
+      }
+    ]
+  },
+  {
+    "name": "exp-resume",
+    "version": "0.3.0",
+    "file": "template/main.typ",
+    "title": "Exp Resume",
+    "category": "Career",
+    "subcategory": "Resume",
+    "style": "Minimalist",
+    "description": "An ATS-friendly resume with configurable sections and contact links.",
+    "license": "Unlicense",
+    "authors": ["tahzeer <https://github.com/tahzeer>"],
+    "keywords": ["cv", "resume", "ATS"],
+    "entrypoint": "src/lib.typ",
+    "files": [
+      {
+        "path": "template/main.typ",
+        "size": 4369
+      },
+      {
+        "path": "typst.toml",
+        "size": 732
+      },
+      {
+        "path": "LICENSE",
+        "size": 1211
+      },
+      {
+        "path": "README.md",
+        "size": 4480
+      },
+      {
+        "path": "src/components.typ",
+        "size": 2219
+      },
+      {
+        "path": "src/config.typ",
+        "size": 680
+      },
+      {
+        "path": "src/helpers.typ",
+        "size": 1070
+      },
+      {
+        "path": "src/lib.typ",
+        "size": 300
+      },
+      {
+        "path": "src/resume.typ",
+        "size": 2295
+      }
+    ]
+  },
+  {
+    "name": "cobalt-cv",
+    "version": "0.1.0",
+    "file": "template/main.typ",
+    "title": "Cobalt CV",
+    "category": "Career",
+    "subcategory": "Resume",
+    "style": "Modern",
+    "description": "A clean two-column resume template with shaded sidebar and accent colour.",
+    "license": "MIT",
+    "authors": ["Vikram Saraph <vikram.saraph.22@gmail.com>"],
+    "keywords": ["resume", "cv", "two-column"],
+    "entrypoint": "template/main.typ",
+    "files": [
+      {
+        "path": "template/main.typ",
+        "size": 9273
+      },
+      {
+        "path": "typst.toml",
+        "size": 424
+      },
+      {
+        "path": "LICENSE",
+        "size": 1070
+      },
+      {
+        "path": "README.md",
+        "size": 3746
+      }
+    ]
+  },
+  {
+    "name": "classy-german-invoice",
+    "version": "0.3.2",
+    "file": "template/main.typ",
+    "title": "Classy German Invoice",
+    "category": "Finance",
+    "subcategory": "Invoice",
+    "style": "Minimalist",
+    "description": "A minimalistic invoice for German-based freelancers.",
+    "license": "MIT-0",
+    "authors": ["Kerstin Humm <@erictapen>"],
+    "keywords": ["invoice", "german", "banking"],
+    "entrypoint": "lib.typ",
+    "files": [
+      {
+        "path": "template/main.typ",
+        "size": 1192
+      },
+      {
+        "path": "typst.toml",
+        "size": 462
+      },
+      {
+        "path": "LICENSE",
+        "size": 906
+      },
+      {
+        "path": "README.md",
+        "size": 2309
+      },
+      {
+        "path": "lib.typ",
+        "size": 4889
+      }
+    ]
+  },
+  {
+    "name": "german-fx-invoice",
+    "version": "0.2.0",
+    "file": "template/main.typ",
+    "title": "German FX Invoice",
+    "category": "Finance",
+    "subcategory": "Invoice",
+    "style": "Minimalist",
+    "description": "A minimalistic German invoice with foreign-currency support.",
+    "license": "MIT-0",
+    "authors": ["Daniel Norman <@2color>"],
+    "keywords": ["invoice", "german", "banking", "accounting", "FX"],
+    "entrypoint": "lib.typ",
+    "files": [
+      {
+        "path": "template/main.typ",
+        "size": 1752
+      },
+      {
+        "path": "typst.toml",
+        "size": 540
+      },
+      {
+        "path": "LICENSE",
+        "size": 1073
+      },
+      {
+        "path": "README.md",
+        "size": 3703
+      },
+      {
+        "path": "lib.typ",
+        "size": 6645
+      }
+    ]
+  },
+  {
+    "name": "invoice-pro",
+    "version": "0.6.0",
+    "file": "template/invoice.typ",
+    "title": "Invoice Pro",
+    "category": "Finance",
+    "subcategory": "Invoice",
+    "style": "Corporate",
+    "description": "A professional invoicing layout with e-invoicing-ready structure.",
+    "license": "MIT",
+    "authors": ["Leonie Ziechmann"],
+    "keywords": [
+      "invoice",
+      "e-invoice",
+      "zugferd",
+      "factur-x",
+      "xrechnung",
+      "en16931",
+      "rechnung",
+      "facture",
+      "fattura",
+      "factura",
+      "billing",
+      "accounting",
+      "freelance",
+      "sepa",
+      "epc-qr",
+      "girocode",
+      "din-5008"
+    ],
+    "entrypoint": "src/lib.typ",
+    "files": [
+      {
+        "path": "template/invoice.typ",
+        "size": 3559
+      },
+      {
+        "path": "typst.toml",
+        "size": 798
+      },
+      {
+        "path": "LICENSE",
+        "size": 1073
+      },
+      {
+        "path": "README.md",
+        "size": 6395
+      },
+      {
+        "path": "src/invoice.typ",
+        "size": 23990
+      },
+      {
+        "path": "src/lib.typ",
+        "size": 908
+      },
+      {
+        "path": "src/loom-wrapper.typ",
+        "size": 844
+      }
+    ]
+  },
+  {
+    "name": "basic-report",
+    "version": "0.5.0",
+    "file": "template/main.typ",
+    "title": "Basic Report",
+    "category": "Business",
+    "subcategory": "Report",
+    "style": "Minimalist",
+    "description": "A clean report template with cover and structured sections.",
+    "license": "MIT",
+    "authors": ["Roland Schätzle <@roland-KA>"],
+    "keywords": ["report", "non-fiction", "basic"],
+    "entrypoint": "lib.typ",
+    "files": [
+      {
+        "path": "template/main.typ",
+        "size": 751
+      },
+      {
+        "path": "typst.toml",
+        "size": 472
+      },
+      {
+        "path": "LICENSE",
+        "size": 1073
+      },
+      {
+        "path": "README.md",
+        "size": 5994
+      },
+      {
+        "path": "lib.typ",
+        "size": 6564
+      },
+      {
+        "path": "titlepage.typ",
+        "size": 2733
+      }
+    ]
+  },
+  {
+    "name": "biz-report",
+    "version": "0.3.1",
+    "file": "template/example.typ",
+    "title": "Biz Report",
+    "category": "Business",
+    "subcategory": "Report",
+    "style": "Corporate",
+    "description": "A multi-chapter business report with tables, callouts and cover art.",
+    "license": "Apache-2.0",
+    "authors": ["Gareth Webber <https://www.garethwebber.com>"],
+    "keywords": ["business", "report", "colorful"],
+    "entrypoint": "lib.typ",
+    "files": [
+      {
+        "path": "template/example.typ",
+        "size": 2261
+      },
+      {
+        "path": "typst.toml",
+        "size": 496
+      },
+      {
+        "path": "LICENSE",
+        "size": 11343
+      },
+      {
+        "path": "README.md",
+        "size": 1695
+      },
+      {
+        "path": "lib.typ",
+        "size": 8017
+      }
+    ]
+  },
+  {
+    "name": "modern-project-report",
+    "version": "0.1.0",
+    "file": "template/main.typ",
+    "title": "Modern Project Report",
+    "category": "Business",
+    "subcategory": "Report",
+    "style": "Academic",
+    "description": "A clean modern project report with cover page and structured outline.",
+    "license": "MIT",
+    "authors": ["Aurghyadip Kundu"],
+    "keywords": [
+      "report",
+      "project",
+      "university",
+      "college",
+      "academic",
+      "template"
+    ],
+    "entrypoint": "lib.typ",
+    "files": [
+      {
+        "path": "template/main.typ",
+        "size": 1574
+      },
+      {
+        "path": "typst.toml",
+        "size": 575
+      },
+      {
+        "path": "LICENSE",
+        "size": 1073
+      },
+      {
+        "path": "README.md",
+        "size": 3838
+      },
+      {
+        "path": "lib.typ",
+        "size": 67
+      },
+      {
+        "path": "template.typ",
+        "size": 7007
+      }
+    ]
+  },
+  {
+    "name": "minimal-presentation",
+    "version": "0.7.0",
+    "file": "template/main.typ",
+    "title": "Minimal Presentation",
+    "category": "Presentations",
+    "subcategory": "Presentation",
+    "style": "Minimalist",
+    "description": "A modern minimalistic 16:9 presentation template.",
+    "license": "MIT-0",
+    "authors": ["Flavio Barisi"],
+    "keywords": ["presentation"],
+    "entrypoint": "lib.typ",
+    "files": [
+      {
+        "path": "template/main.typ",
+        "size": 1832
+      },
+      {
+        "path": "typst.toml",
+        "size": 442
+      },
+      {
+        "path": "LICENSE",
+        "size": 878
+      },
+      {
+        "path": "README.md",
+        "size": 3554
+      },
+      {
+        "path": "lib.typ",
+        "size": 6850
+      }
+    ]
+  },
+  {
+    "name": "dudi-colorful-slides",
+    "version": "0.1.0",
+    "file": "template/main.typ",
+    "title": "Dudi Colorful Slides",
+    "category": "Presentations",
+    "subcategory": "Presentation",
+    "style": "Creative",
+    "description": "A 16:9 presentation with colourful geometric triangle patterns.",
+    "license": "MIT-0",
+    "authors": ["Dmitry Egorychev"],
+    "keywords": ["geometric patterns", "colorful template"],
+    "entrypoint": "lib.typ",
+    "files": [
+      {
+        "path": "template/main.typ",
+        "size": 2301
+      },
+      {
+        "path": "typst.toml",
+        "size": 483
+      },
+      {
+        "path": "LICENSE.md",
+        "size": 877
+      },
+      {
+        "path": "README.md",
+        "size": 3333
+      },
+      {
+        "path": "lib.typ",
+        "size": 2849
+      }
+    ]
+  },
+  {
+    "name": "calendaring",
+    "version": "0.1.0",
+    "file": "examples/basic.typ",
+    "title": "Calendaring Month Grid",
+    "category": "Planners",
+    "subcategory": "Calendar",
+    "style": "Minimalist",
+    "description": "A month calendar grid layout from the Calendaring library.",
+    "license": "MIT",
+    "authors": ["Thomas Dickson <@TAJD>"],
+    "keywords": ["calendar", "month", "grid", "planner", "log"],
+    "entrypoint": "lib.typ",
+    "files": [
+      {
+        "path": "examples/basic.typ",
+        "size": 620
+      },
+      {
+        "path": "typst.toml",
+        "size": 361
+      },
+      {
+        "path": "LICENSE",
+        "size": 1073
+      },
+      {
+        "path": "README.md",
+        "size": 5893
+      },
+      {
+        "path": "lib.typ",
+        "size": 5207
+      }
+    ]
+  }
+]

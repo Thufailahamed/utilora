@@ -1,0 +1,66 @@
+<!--
+name: Rush hour
+summary: Rows of type run in opposite directions and speed up with your scroll.
+triggers: scroll, loop
+subject: text
+tags: marquee, velocity, ticker, rows
+auto: scroll
+-->
+<style>
+  html {
+    background: #d3fa72;
+    color: #121212;
+  }
+  .track {
+    height: 400vh;
+  }
+  .pin {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1vh;
+  }
+  .line {
+    white-space: nowrap;
+    font-size: 17vw;
+    font-weight: 600;
+    letter-spacing: -0.06em;
+    line-height: 1;
+    will-change: transform;
+  }
+  .line:nth-child(2) {
+    color: #1217;
+  }
+</style>
+<section class="track">
+  <div class="pin">
+    <div class="line">Uptown local —</div>
+    <div class="line">Downtown express —</div>
+    <div class="line">Mind the gap —</div>
+  </div>
+</section>
+<script>
+  const lines = all(".line").map((el) => {
+    const text = el.textContent;
+    el.setAttribute("aria-label", text);
+    el.innerHTML = `<span aria-hidden="true">${`${text}&nbsp;`.repeat(8)}</span>`;
+    return el;
+  });
+  let x = 0;
+  let was = scrollY;
+  let speed = 0;
+  frame((_, dt) => {
+    speed = lerp(speed, (scrollY - was) * 0.9, 0.1);
+    was = scrollY;
+    x += (still ? 0 : 60 * dt) + speed;
+    lines.forEach((el, i) => {
+      const part = el.firstChild.offsetWidth / 8;
+      const at = (((x * (1 + i * 0.25)) % part) + part) % part;
+      el.style.transform = `translateX(${i % 2 ? at - part : -at}px) skewX(${clamp(-speed * 0.4, -16, 16)}deg)`;
+    });
+  });
+</script>

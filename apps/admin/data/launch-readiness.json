@@ -1,0 +1,1749 @@
+{
+  "generatedAt": "2026-12-24T07:52:49.267Z",
+  "summary": {
+    "plannedCoreCapabilities": 1285,
+    "catalogCapabilityEntries": 1287,
+    "publishedTools": 920,
+    "uniqueFunctionalTools": 920,
+    "unfinishedTools": 0,
+    "liveCategories": 12,
+    "plannedCategories": 8,
+    "apiCapableTools": 832,
+    "localOnlyTools": 88,
+    "localMcpEntries": 927,
+    "remoteMcpEntries": 839,
+    "discoveryHelpers": 7,
+    "priorityMarketingTools": 182
+  },
+  "capabilityStatus": {
+    "functional": 1233,
+    "unsupported": 36,
+    "partially functional": 18
+  },
+  "toolsByCategory": {
+    "pdf": 47,
+    "image": 80,
+    "video": 19,
+    "audio": 25,
+    "text": 71,
+    "files": 40,
+    "calculators": 399,
+    "converters": 17,
+    "developer": 13,
+    "generators": 10,
+    "finance": 100,
+    "daily": 99
+  },
+  "divisions": [
+    {
+      "division": "pdf",
+      "plannedCapabilities": 50,
+      "catalogEntries": 51,
+      "publishedTools": 47,
+      "passingTools": 47,
+      "failingTools": 0,
+      "functional": 47,
+      "partiallyFunctional": 0,
+      "unsupported": 4,
+      "broken": 0,
+      "missing": 0,
+      "unverified": 0
+    },
+    {
+      "division": "image",
+      "plannedCapabilities": 80,
+      "catalogEntries": 80,
+      "publishedTools": 80,
+      "passingTools": 80,
+      "failingTools": 0,
+      "functional": 80,
+      "partiallyFunctional": 0,
+      "unsupported": 0,
+      "broken": 0,
+      "missing": 0,
+      "unverified": 0
+    },
+    {
+      "division": "text",
+      "plannedCapabilities": 70,
+      "catalogEntries": 71,
+      "publishedTools": 71,
+      "passingTools": 71,
+      "failingTools": 0,
+      "functional": 71,
+      "partiallyFunctional": 0,
+      "unsupported": 0,
+      "broken": 0,
+      "missing": 0,
+      "unverified": 0
+    },
+    {
+      "division": "files",
+      "plannedCapabilities": 40,
+      "catalogEntries": 40,
+      "publishedTools": 40,
+      "passingTools": 40,
+      "failingTools": 0,
+      "functional": 40,
+      "partiallyFunctional": 0,
+      "unsupported": 0,
+      "broken": 0,
+      "missing": 0,
+      "unverified": 0
+    },
+    {
+      "division": "calculators",
+      "plannedCapabilities": 400,
+      "catalogEntries": 400,
+      "publishedTools": 399,
+      "passingTools": 399,
+      "failingTools": 0,
+      "functional": 400,
+      "partiallyFunctional": 0,
+      "unsupported": 0,
+      "broken": 0,
+      "missing": 0,
+      "unverified": 0
+    },
+    {
+      "division": "converters",
+      "plannedCapabilities": 150,
+      "catalogEntries": 150,
+      "publishedTools": 17,
+      "passingTools": 17,
+      "failingTools": 0,
+      "functional": 150,
+      "partiallyFunctional": 0,
+      "unsupported": 0,
+      "broken": 0,
+      "missing": 0,
+      "unverified": 0
+    },
+    {
+      "division": "developer",
+      "plannedCapabilities": 120,
+      "catalogEntries": 120,
+      "publishedTools": 13,
+      "passingTools": 13,
+      "failingTools": 0,
+      "functional": 120,
+      "partiallyFunctional": 0,
+      "unsupported": 0,
+      "broken": 0,
+      "missing": 0,
+      "unverified": 0
+    },
+    {
+      "division": "generators",
+      "plannedCapabilities": 100,
+      "catalogEntries": 100,
+      "publishedTools": 10,
+      "passingTools": 10,
+      "failingTools": 0,
+      "functional": 100,
+      "partiallyFunctional": 0,
+      "unsupported": 0,
+      "broken": 0,
+      "missing": 0,
+      "unverified": 0
+    },
+    {
+      "division": "finance",
+      "plannedCapabilities": 100,
+      "catalogEntries": 100,
+      "publishedTools": 100,
+      "passingTools": 100,
+      "failingTools": 0,
+      "functional": 100,
+      "partiallyFunctional": 0,
+      "unsupported": 0,
+      "broken": 0,
+      "missing": 0,
+      "unverified": 0
+    },
+    {
+      "division": "daily",
+      "plannedCapabilities": 100,
+      "catalogEntries": 100,
+      "publishedTools": 99,
+      "passingTools": 99,
+      "failingTools": 0,
+      "functional": 100,
+      "partiallyFunctional": 0,
+      "unsupported": 0,
+      "broken": 0,
+      "missing": 0,
+      "unverified": 0
+    },
+    {
+      "division": "video",
+      "plannedCapabilities": 40,
+      "catalogEntries": 40,
+      "publishedTools": 19,
+      "passingTools": 19,
+      "failingTools": 0,
+      "functional": 1,
+      "partiallyFunctional": 17,
+      "unsupported": 22,
+      "broken": 0,
+      "missing": 0,
+      "unverified": 0
+    },
+    {
+      "division": "audio",
+      "plannedCapabilities": 35,
+      "catalogEntries": 35,
+      "publishedTools": 25,
+      "passingTools": 25,
+      "failingTools": 0,
+      "functional": 24,
+      "partiallyFunctional": 1,
+      "unsupported": 10,
+      "broken": 0,
+      "missing": 0,
+      "unverified": 0
+    }
+  ],
+  "tests": {
+    "matrix": {
+      "generatedAt": "2026-12-24T07:34:25.136Z",
+      "tested": 920,
+      "passed": 920,
+      "failed": 0,
+      "durationMs": 11090,
+      "testTotals": {
+        "validExample": {
+          "pass": 920,
+          "fail": 0
+        },
+        "emptyInput": {
+          "pass": 920,
+          "fail": 0
+        },
+        "invalidInput": {
+          "pass": 920,
+          "fail": 0
+        },
+        "nullInput": {
+          "pass": 920,
+          "fail": 0
+        },
+        "cancellation": {
+          "pass": 920,
+          "fail": 0
+        },
+        "deterministicRepeat": {
+          "pass": 615,
+          "fail": 0
+        },
+        "metadata": {
+          "pass": 920,
+          "fail": 0
+        }
+      },
+      "failedTools": []
+    },
+    "independentInspection": {
+      "generatedAt": "2026-12-24T07:34:26.111Z",
+      "artifactsChecked": 6,
+      "checksTotal": 14,
+      "checksPassed": 14,
+      "results": [
+        {
+          "toolId": "pdf_text_to_pdf",
+          "artifact": "generated.pdf",
+          "bytes": 1260,
+          "checks": [
+            {
+              "inspector": "magic-header",
+              "passed": true,
+              "detail": "%PDF-"
+            },
+            {
+              "inspector": "Poppler pdfinfo",
+              "passed": true,
+              "detail": "Title:           Independent inspection\nCreator:         Utilora PDF Engine\nProducer:        Utilora PDF Engine\nCreationDate:    Thu Dec 24 13:04:25 2026 +0530\nModDate:         Thu Dec 24 13:04:25 2026 +0530\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       1260 bytes\nOptimized:       no\nPDF version:     1.7"
+            },
+            {
+              "inspector": "Poppler pdftotext",
+              "passed": true,
+              "detail": "Utilora independent inspection\nThis PDF was generated locally by the Utilora PDF engine.\nSecond paragraph with numbers 123 and symbols & < >."
+            }
+          ]
+        },
+        {
+          "toolId": "pdf_to_word",
+          "artifact": "generated.docx",
+          "bytes": 9671,
+          "checks": [
+            {
+              "inspector": "magic-header",
+              "passed": true,
+              "detail": "ZIP/OOXML signature"
+            },
+            {
+              "inspector": "Python zipfile",
+              "passed": true,
+              "detail": "valid_zip True has_document True has_text True entries 17"
+            }
+          ]
+        },
+        {
+          "toolId": "image_compressor",
+          "artifact": "generated.jpg",
+          "bytes": 798,
+          "checks": [
+            {
+              "inspector": "magic-header",
+              "passed": true,
+              "detail": "FF D8 FF JPEG SOI"
+            },
+            {
+              "inspector": "file",
+              "passed": true,
+              "detail": "/var/folders/w0/dpn97bs93sg2h0dlntmc64l00000gn/T/utilora-p14-inspect-gf5HCB/generated.jpg: JPEG image data, JFIF standard 1.01, aspect ratio, density 1x1, segment length 16, baseline, precision 8, 2x2, components 3"
+            },
+            {
+              "inspector": "ffprobe",
+              "passed": true,
+              "detail": "{\n    \"programs\": [\n\n    ],\n    \"stream_groups\": [\n\n    ],\n    \"streams\": [\n        {\n            \"codec_name\": \"mjpeg\",\n            \"width\": 2,\n            \"height\": 2\n        }\n    ]\n}"
+            }
+          ]
+        },
+        {
+          "toolId": "audio_tone_generator",
+          "artifact": "generated.wav",
+          "bytes": 88244,
+          "checks": [
+            {
+              "inspector": "magic-header",
+              "passed": true,
+              "detail": "RIFF/WAVE"
+            },
+            {
+              "inspector": "ffprobe",
+              "passed": true,
+              "detail": "{\n    \"programs\": [\n\n    ],\n    \"stream_groups\": [\n\n    ],\n    \"streams\": [\n        {\n            \"codec_name\": \"pcm_s16le\",\n            \"sample_rate\": \"44100\",\n            \"channels\": 1\n        }\n    ],\n    \"format\": {\n        \"format_name\": \"wav\",\n        \"duration\": \"1.000000\"\n    }\n}"
+            }
+          ]
+        },
+        {
+          "toolId": "pdf_to_excel",
+          "artifact": "generated.xlsx",
+          "bytes": 3846,
+          "checks": [
+            {
+              "inspector": "magic-header",
+              "passed": true,
+              "detail": "ZIP/OOXML signature"
+            },
+            {
+              "inspector": "Python zipfile",
+              "passed": true,
+              "detail": "valid_zip True has_entry True entries 7 bytes 3028"
+            }
+          ]
+        },
+        {
+          "toolId": "pdf_to_powerpoint",
+          "artifact": "generated.pptx",
+          "bytes": 50368,
+          "checks": [
+            {
+              "inspector": "magic-header",
+              "passed": true,
+              "detail": "ZIP/OOXML signature"
+            },
+            {
+              "inspector": "Python zipfile",
+              "passed": true,
+              "detail": "valid_zip True has_entry True entries 43 bytes 45182"
+            }
+          ]
+        }
+      ]
+    },
+    "finalVerification": null
+  },
+  "seo": {
+    "generatedAt": "2026-12-24T07:32:08.604Z",
+    "baseUrl": "http://127.0.0.1:5490",
+    "pagesCrawled": 3477,
+    "statusCounts": {
+      "200": 3477
+    },
+    "issues": [],
+    "issueCounts": {},
+    "sitemapFiles": 17,
+    "sitemapUrls": 3477,
+    "duplicateTitles": [],
+    "duplicateDescriptions": [],
+    "missingTitles": [],
+    "missingDescriptions": [],
+    "brokenLinks": [],
+    "canonicalIssues": [],
+    "integrations": {
+      "googleSiteVerification": "not configured (NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION unset)",
+      "bingSiteVerification": "not configured (NEXT_PUBLIC_BING_SITE_VERIFICATION unset)",
+      "googleAnalytics": "not configured (no Google Analytics ID)",
+      "cloudflareWebAnalytics": "not configured (no Cloudflare Web Analytics token)",
+      "indexNow": "not configured (INDEXNOW_KEY unset; submission script remains dry-run)",
+      "searchConsole": "external account data not connected"
+    }
+  },
+  "performance": {
+    "generatedAt": "2026-12-24T07:33:00.001Z",
+    "baseUrl": "http://127.0.0.1:5490",
+    "environment": {
+      "browser": "Google Chrome (Playwright Chromium channel)",
+      "viewport": "1440x900 desktop, overflow sweep 320-1920",
+      "note": "Local production build with ads disabled by default. Lab measurements only; INP is not a field measurement and Core Web Vitals field data requires real users."
+    },
+    "summary": {
+      "pagesTested": 32,
+      "pagesOk": 32,
+      "averageLcpMs": 86,
+      "maxLcpMs": 716,
+      "lcpWithinTarget": 32,
+      "maxCls": 0.0036,
+      "clsWithinTarget": 32,
+      "totalLongTasks": 4,
+      "maxLongTaskMs": 79,
+      "overflowChecks": 112,
+      "overflowFailures": 0,
+      "axeScans": 18,
+      "axeViolations": 0,
+      "axeViolationNodes": 0,
+      "interaction": {
+        "page": "/calculators/percentage",
+        "action": "calculate 20% of 150",
+        "clickToResultMs": 848.9,
+        "resultText": "30"
+      }
+    },
+    "pages": [
+      {
+        "name": "home",
+        "path": "/",
+        "status": 200,
+        "durationMs": 1047,
+        "lcpMs": 88,
+        "cls": 0,
+        "longTasks": 0,
+        "longTaskMs": 0,
+        "transferBytes": 974841,
+        "jsBytes": 299928,
+        "domNodes": 1451,
+        "lcpTargetMet": true,
+        "clsTargetMet": true
+      },
+      {
+        "name": "tools",
+        "path": "/tools",
+        "status": 200,
+        "durationMs": 977,
+        "lcpMs": 112,
+        "cls": 0,
+        "longTasks": 0,
+        "longTaskMs": 0,
+        "transferBytes": 696834,
+        "jsBytes": 509016,
+        "domNodes": 894,
+        "lcpTargetMet": true,
+        "clsTargetMet": true
+      },
+      {
+        "name": "category-pdf",
+        "path": "/pdf",
+        "status": 200,
+        "durationMs": 963,
+        "lcpMs": 48,
+        "cls": 0,
+        "longTasks": 0,
+        "longTaskMs": 0,
+        "transferBytes": 612502,
+        "jsBytes": 342952,
+        "domNodes": 1344,
+        "lcpTargetMet": true,
+        "clsTargetMet": true
+      },
+      {
+        "name": "category-image",
+        "path": "/image",
+        "status": 200,
+        "durationMs": 959,
+        "lcpMs": 76,
+        "cls": 0,
+        "longTasks": 0,
+        "longTaskMs": 0,
+        "transferBytes": 656388,
+        "jsBytes": 351951,
+        "domNodes": 2178,
+        "lcpTargetMet": true,
+        "clsTargetMet": true
+      },
+      {
+        "name": "category-calculators",
+        "path": "/calculators",
+        "status": 200,
+        "durationMs": 1014,
+        "lcpMs": 124,
+        "cls": 0,
+        "longTasks": 0,
+        "longTaskMs": 0,
+        "transferBytes": 544506,
+        "jsBytes": 326554,
+        "domNodes": 1054,
+        "lcpTargetMet": true,
+        "clsTargetMet": true
+      },
+      {
+        "name": "category-converters",
+        "path": "/converters",
+        "status": 200,
+        "durationMs": 952,
+        "lcpMs": 48,
+        "cls": 0,
+        "longTasks": 1,
+        "longTaskMs": 79,
+        "transferBytes": 1474118,
+        "jsBytes": 1279128,
+        "domNodes": 1274,
+        "lcpTargetMet": true,
+        "clsTargetMet": true
+      },
+      {
+        "name": "category-text",
+        "path": "/text",
+        "status": 200,
+        "durationMs": 991,
+        "lcpMs": 96,
+        "cls": 0,
+        "longTasks": 0,
+        "longTaskMs": 0,
+        "transferBytes": 461600,
+        "jsBytes": 327944,
+        "domNodes": 1443,
+        "lcpTargetMet": true,
+        "clsTargetMet": true
+      },
+      {
+        "name": "category-developer",
+        "path": "/developer",
+        "status": 200,
+        "durationMs": 961,
+        "lcpMs": 56,
+        "cls": 0,
+        "longTasks": 0,
+        "longTaskMs": 0,
+        "transferBytes": 703954,
+        "jsBytes": 555765,
+        "domNodes": 1354,
+        "lcpTargetMet": true,
+        "clsTargetMet": true
+      },
+      {
+        "name": "category-generators",
+        "path": "/generators",
+        "status": 200,
+        "durationMs": 1006,
+        "lcpMs": 192,
+        "cls": 0,
+        "longTasks": 0,
+        "longTaskMs": 0,
+        "transferBytes": 760350,
+        "jsBytes": 585781,
+        "domNodes": 1265,
+        "lcpTargetMet": true,
+        "clsTargetMet": true
+      },
+      {
+        "name": "category-finance",
+        "path": "/finance",
+        "status": 200,
+        "durationMs": 935,
+        "lcpMs": 68,
+        "cls": 0,
+        "longTasks": 0,
+        "longTaskMs": 0,
+        "transferBytes": 763410,
+        "jsBytes": 519957,
+        "domNodes": 2756,
+        "lcpTargetMet": true,
+        "clsTargetMet": true
+      },
+      {
+        "name": "category-daily",
+        "path": "/daily",
+        "status": 200,
+        "durationMs": 965,
+        "lcpMs": 64,
+        "cls": 0.0002,
+        "longTasks": 0,
+        "longTaskMs": 0,
+        "transferBytes": 799268,
+        "jsBytes": 531152,
+        "domNodes": 1406,
+        "lcpTargetMet": true,
+        "clsTargetMet": true
+      },
+      {
+        "name": "category-video",
+        "path": "/video",
+        "status": 200,
+        "durationMs": 963,
+        "lcpMs": 76,
+        "cls": 0,
+        "longTasks": 0,
+        "longTaskMs": 0,
+        "transferBytes": 2755579,
+        "jsBytes": 324489,
+        "domNodes": 927,
+        "lcpTargetMet": true,
+        "clsTargetMet": true
+      },
+      {
+        "name": "category-audio",
+        "path": "/audio",
+        "status": 200,
+        "durationMs": 966,
+        "lcpMs": 72,
+        "cls": 0,
+        "longTasks": 0,
+        "longTaskMs": 0,
+        "transferBytes": 459004,
+        "jsBytes": 327154,
+        "domNodes": 1105,
+        "lcpTargetMet": true,
+        "clsTargetMet": true
+      },
+      {
+        "name": "tool-percentage",
+        "path": "/calculators/percentage",
+        "status": 200,
+        "durationMs": 948,
+        "lcpMs": 72,
+        "cls": 0,
+        "longTasks": 0,
+        "longTaskMs": 0,
+        "transferBytes": 1444010,
+        "jsBytes": 1306403,
+        "domNodes": 749,
+        "lcpTargetMet": true,
+        "clsTargetMet": true
+      },
+      {
+        "name": "tool-pdf-compress",
+        "path": "/pdf/compress-to-size",
+        "status": 200,
+        "durationMs": 929,
+        "lcpMs": 24,
+        "cls": 0,
+        "longTasks": 0,
+        "longTaskMs": 0,
+        "transferBytes": 1402374,
+        "jsBytes": 1258475,
+        "domNodes": 602,
+        "lcpTargetMet": true,
+        "clsTargetMet": true
+      },
+      {
+        "name": "tool-image-compress",
+        "path": "/image/compress",
+        "status": 200,
+        "durationMs": 944,
+        "lcpMs": 44,
+        "cls": 0.0029,
+        "longTasks": 0,
+        "longTaskMs": 0,
+        "transferBytes": 1467454,
+        "jsBytes": 1304983,
+        "domNodes": 988,
+        "lcpTargetMet": true,
+        "clsTargetMet": true
+      },
+      {
+        "name": "tool-jpg-to-png",
+        "path": "/image/jpg-to-png",
+        "status": 200,
+        "durationMs": 952,
+        "lcpMs": 56,
+        "cls": 0.0036,
+        "longTasks": 0,
+        "longTaskMs": 0,
+        "transferBytes": 1469326,
+        "jsBytes": 1304983,
+        "domNodes": 879,
+        "lcpTargetMet": true,
+        "clsTargetMet": true
+      },
+      {
+        "name": "tool-word-count",
+        "path": "/text/word-counter",
+        "status": 200,
+        "durationMs": 958,
+        "lcpMs": 64,
+        "cls": 0,
+        "longTasks": 0,
+        "longTaskMs": 0,
+        "transferBytes": 1449223,
+        "jsBytes": 1301626,
+        "domNodes": 736,
+        "lcpTargetMet": true,
+        "clsTargetMet": true
+      },
+      {
+        "name": "tool-heic",
+        "path": "/image/heic-to-jpg",
+        "status": 200,
+        "durationMs": 960,
+        "lcpMs": 56,
+        "cls": 0,
+        "longTasks": 0,
+        "longTaskMs": 0,
+        "transferBytes": 1476022,
+        "jsBytes": 1304983,
+        "domNodes": 917,
+        "lcpTargetMet": true,
+        "clsTargetMet": true
+      },
+      {
+        "name": "pair-inches-cm",
+        "path": "/converters/pairs/inches-to-centimeters",
+        "status": 200,
+        "durationMs": 945,
+        "lcpMs": 48,
+        "cls": 0,
+        "longTasks": 1,
+        "longTaskMs": 55,
+        "transferBytes": 1319181,
+        "jsBytes": 1166599,
+        "domNodes": 483,
+        "lcpTargetMet": true,
+        "clsTargetMet": true
+      },
+      {
+        "name": "landing-compress-pdf-100",
+        "path": "/compress-pdf-to-100kb",
+        "status": 200,
+        "durationMs": 936,
+        "lcpMs": 92,
+        "cls": 0,
+        "longTasks": 0,
+        "longTaskMs": 0,
+        "transferBytes": 1368656,
+        "jsBytes": 1236725,
+        "domNodes": 646,
+        "lcpTargetMet": true,
+        "clsTargetMet": true
+      },
+      {
+        "name": "landing-compress-pdf-200",
+        "path": "/compress-pdf-to-200kb",
+        "status": 200,
+        "durationMs": 962,
+        "lcpMs": 48,
+        "cls": 0,
+        "longTasks": 0,
+        "longTaskMs": 0,
+        "transferBytes": 1368645,
+        "jsBytes": 1236725,
+        "domNodes": 646,
+        "lcpTargetMet": true,
+        "clsTargetMet": true
+      },
+      {
+        "name": "landing-compress-image-100",
+        "path": "/compress-image-to-100kb",
+        "status": 200,
+        "durationMs": 945,
+        "lcpMs": 40,
+        "cls": 0.0029,
+        "longTasks": 0,
+        "longTaskMs": 0,
+        "transferBytes": 1393724,
+        "jsBytes": 1245424,
+        "domNodes": 706,
+        "lcpTargetMet": true,
+        "clsTargetMet": true
+      },
+      {
+        "name": "landing-jpg-to-png",
+        "path": "/jpg-to-png",
+        "status": 200,
+        "durationMs": 954,
+        "lcpMs": 60,
+        "cls": 0.0036,
+        "longTasks": 0,
+        "longTaskMs": 0,
+        "transferBytes": 1392421,
+        "jsBytes": 1245424,
+        "domNodes": 696,
+        "lcpTargetMet": true,
+        "clsTargetMet": true
+      },
+      {
+        "name": "landing-heic-to-jpg",
+        "path": "/heic-to-jpg",
+        "status": 200,
+        "durationMs": 949,
+        "lcpMs": 56,
+        "cls": 0,
+        "longTasks": 0,
+        "longTaskMs": 0,
+        "transferBytes": 1394211,
+        "jsBytes": 1245424,
+        "domNodes": 709,
+        "lcpTargetMet": true,
+        "clsTargetMet": true
+      },
+      {
+        "name": "landing-remove-background",
+        "path": "/remove-image-background",
+        "status": 200,
+        "durationMs": 943,
+        "lcpMs": 40,
+        "cls": 0.0029,
+        "longTasks": 0,
+        "longTaskMs": 0,
+        "transferBytes": 1392611,
+        "jsBytes": 1245424,
+        "domNodes": 660,
+        "lcpTargetMet": true,
+        "clsTargetMet": true
+      },
+      {
+        "name": "landing-wifi-qr",
+        "path": "/wifi-qr-code-generator",
+        "status": 200,
+        "durationMs": 945,
+        "lcpMs": 716,
+        "cls": 0,
+        "longTasks": 1,
+        "longTaskMs": 69,
+        "transferBytes": 1359092,
+        "jsBytes": 1212983,
+        "domNodes": 689,
+        "lcpTargetMet": true,
+        "clsTargetMet": true
+      },
+      {
+        "name": "landing-monthly-loan",
+        "path": "/monthly-loan-payment-calculator",
+        "status": 200,
+        "durationMs": 936,
+        "lcpMs": 40,
+        "cls": 0,
+        "longTasks": 0,
+        "longTaskMs": 0,
+        "transferBytes": 1374591,
+        "jsBytes": 1249029,
+        "domNodes": 593,
+        "lcpTargetMet": true,
+        "clsTargetMet": true
+      },
+      {
+        "name": "landing-mortgage",
+        "path": "/mortgage-payment-calculator",
+        "status": 200,
+        "durationMs": 959,
+        "lcpMs": 52,
+        "cls": 0,
+        "longTasks": 0,
+        "longTaskMs": 0,
+        "transferBytes": 1374762,
+        "jsBytes": 1249029,
+        "domNodes": 604,
+        "lcpTargetMet": true,
+        "clsTargetMet": true
+      },
+      {
+        "name": "blog-index",
+        "path": "/blog",
+        "status": 200,
+        "durationMs": 946,
+        "lcpMs": 40,
+        "cls": 0,
+        "longTasks": 0,
+        "longTaskMs": 0,
+        "transferBytes": 1261068,
+        "jsBytes": 1141998,
+        "domNodes": 358,
+        "lcpTargetMet": true,
+        "clsTargetMet": true
+      },
+      {
+        "name": "developers",
+        "path": "/developers",
+        "status": 200,
+        "durationMs": 1022,
+        "lcpMs": 44,
+        "cls": 0,
+        "longTasks": 1,
+        "longTaskMs": 52,
+        "transferBytes": 3439947,
+        "jsBytes": 1147218,
+        "domNodes": 725,
+        "lcpTargetMet": true,
+        "clsTargetMet": true
+      },
+      {
+        "name": "agents",
+        "path": "/agents",
+        "status": 200,
+        "durationMs": 929,
+        "lcpMs": 24,
+        "cls": 0,
+        "longTasks": 0,
+        "longTaskMs": 0,
+        "transferBytes": 1276175,
+        "jsBytes": 1149298,
+        "domNodes": 547,
+        "lcpTargetMet": true,
+        "clsTargetMet": true
+      }
+    ],
+    "overflow": [
+      {
+        "path": "/",
+        "widths": {
+          "320": 0,
+          "360": 0,
+          "390": 0,
+          "768": 0,
+          "1024": 0,
+          "1280": 0,
+          "1440": 0,
+          "1920": 0
+        },
+        "failures": []
+      },
+      {
+        "path": "/tools",
+        "widths": {
+          "320": 0,
+          "360": 0,
+          "390": 0,
+          "768": 0,
+          "1024": 0,
+          "1280": 0,
+          "1440": 0,
+          "1920": 0
+        },
+        "failures": []
+      },
+      {
+        "path": "/pdf",
+        "widths": {
+          "320": 0,
+          "360": 0,
+          "390": 0,
+          "768": 0,
+          "1024": 0,
+          "1280": 0,
+          "1440": 0,
+          "1920": 0
+        },
+        "failures": []
+      },
+      {
+        "path": "/calculators/percentage",
+        "widths": {
+          "320": 0,
+          "360": 0,
+          "390": 0,
+          "768": 0,
+          "1024": 0,
+          "1280": 0,
+          "1440": 0,
+          "1920": 0
+        },
+        "failures": []
+      },
+      {
+        "path": "/pdf/compress-to-size",
+        "widths": {
+          "320": 0,
+          "360": 0,
+          "390": 0,
+          "768": 0,
+          "1024": 0,
+          "1280": 0,
+          "1440": 0,
+          "1920": 0
+        },
+        "failures": []
+      },
+      {
+        "path": "/image/compress",
+        "widths": {
+          "320": 0,
+          "360": 0,
+          "390": 0,
+          "768": 0,
+          "1024": 0,
+          "1280": 0,
+          "1440": 0,
+          "1920": 0
+        },
+        "failures": []
+      },
+      {
+        "path": "/compress-pdf-to-100kb",
+        "widths": {
+          "320": 0,
+          "360": 0,
+          "390": 0,
+          "768": 0,
+          "1024": 0,
+          "1280": 0,
+          "1440": 0,
+          "1920": 0
+        },
+        "failures": []
+      },
+      {
+        "path": "/compress-pdf-to-200kb",
+        "widths": {
+          "320": 0,
+          "360": 0,
+          "390": 0,
+          "768": 0,
+          "1024": 0,
+          "1280": 0,
+          "1440": 0,
+          "1920": 0
+        },
+        "failures": []
+      },
+      {
+        "path": "/jpg-to-png",
+        "widths": {
+          "320": 0,
+          "360": 0,
+          "390": 0,
+          "768": 0,
+          "1024": 0,
+          "1280": 0,
+          "1440": 0,
+          "1920": 0
+        },
+        "failures": []
+      },
+      {
+        "path": "/heic-to-jpg",
+        "widths": {
+          "320": 0,
+          "360": 0,
+          "390": 0,
+          "768": 0,
+          "1024": 0,
+          "1280": 0,
+          "1440": 0,
+          "1920": 0
+        },
+        "failures": []
+      },
+      {
+        "path": "/wifi-qr-code-generator",
+        "widths": {
+          "320": 0,
+          "360": 0,
+          "390": 0,
+          "768": 0,
+          "1024": 0,
+          "1280": 0,
+          "1440": 0,
+          "1920": 0
+        },
+        "failures": []
+      },
+      {
+        "path": "/monthly-loan-payment-calculator",
+        "widths": {
+          "320": 0,
+          "360": 0,
+          "390": 0,
+          "768": 0,
+          "1024": 0,
+          "1280": 0,
+          "1440": 0,
+          "1920": 0
+        },
+        "failures": []
+      },
+      {
+        "path": "/mortgage-payment-calculator",
+        "widths": {
+          "320": 0,
+          "360": 0,
+          "390": 0,
+          "768": 0,
+          "1024": 0,
+          "1280": 0,
+          "1440": 0,
+          "1920": 0
+        },
+        "failures": []
+      },
+      {
+        "path": "/converters/pairs/inches-to-centimeters",
+        "widths": {
+          "320": 0,
+          "360": 0,
+          "390": 0,
+          "768": 0,
+          "1024": 0,
+          "1280": 0,
+          "1440": 0,
+          "1920": 0
+        },
+        "failures": []
+      }
+    ],
+    "accessibility": [
+      {
+        "name": "home",
+        "path": "/",
+        "theme": "light",
+        "violations": [],
+        "passes": 31,
+        "incomplete": 2
+      },
+      {
+        "name": "tools",
+        "path": "/tools",
+        "theme": "light",
+        "violations": [],
+        "passes": 28,
+        "incomplete": 2
+      },
+      {
+        "name": "tool-percentage",
+        "path": "/calculators/percentage",
+        "theme": "light",
+        "violations": [],
+        "passes": 31,
+        "incomplete": 2
+      },
+      {
+        "name": "tool-pdf-compress",
+        "path": "/pdf/compress-to-size",
+        "theme": "light",
+        "violations": [],
+        "passes": 26,
+        "incomplete": 1
+      },
+      {
+        "name": "landing-compress-pdf-200",
+        "path": "/compress-pdf-to-200kb",
+        "theme": "light",
+        "violations": [],
+        "passes": 30,
+        "incomplete": 1
+      },
+      {
+        "name": "landing-wifi-qr",
+        "path": "/wifi-qr-code-generator",
+        "theme": "light",
+        "violations": [],
+        "passes": 31,
+        "incomplete": 1
+      },
+      {
+        "name": "landing-monthly-loan",
+        "path": "/monthly-loan-payment-calculator",
+        "theme": "light",
+        "violations": [],
+        "passes": 31,
+        "incomplete": 1
+      },
+      {
+        "name": "category-image",
+        "path": "/image",
+        "theme": "light",
+        "violations": [],
+        "passes": 33,
+        "incomplete": 1
+      },
+      {
+        "name": "search",
+        "path": "/search",
+        "theme": "light",
+        "violations": [],
+        "passes": 27,
+        "incomplete": 1
+      },
+      {
+        "name": "home",
+        "path": "/",
+        "theme": "dark",
+        "violations": [],
+        "passes": 31,
+        "incomplete": 2
+      },
+      {
+        "name": "tools",
+        "path": "/tools",
+        "theme": "dark",
+        "violations": [],
+        "passes": 28,
+        "incomplete": 2
+      },
+      {
+        "name": "tool-percentage",
+        "path": "/calculators/percentage",
+        "theme": "dark",
+        "violations": [],
+        "passes": 31,
+        "incomplete": 2
+      },
+      {
+        "name": "tool-pdf-compress",
+        "path": "/pdf/compress-to-size",
+        "theme": "dark",
+        "violations": [],
+        "passes": 26,
+        "incomplete": 1
+      },
+      {
+        "name": "landing-compress-pdf-200",
+        "path": "/compress-pdf-to-200kb",
+        "theme": "dark",
+        "violations": [],
+        "passes": 30,
+        "incomplete": 1
+      },
+      {
+        "name": "landing-wifi-qr",
+        "path": "/wifi-qr-code-generator",
+        "theme": "dark",
+        "violations": [],
+        "passes": 31,
+        "incomplete": 1
+      },
+      {
+        "name": "landing-monthly-loan",
+        "path": "/monthly-loan-payment-calculator",
+        "theme": "dark",
+        "violations": [],
+        "passes": 31,
+        "incomplete": 1
+      },
+      {
+        "name": "category-image",
+        "path": "/image",
+        "theme": "dark",
+        "violations": [],
+        "passes": 33,
+        "incomplete": 1
+      },
+      {
+        "name": "search",
+        "path": "/search",
+        "theme": "dark",
+        "violations": [],
+        "passes": 27,
+        "incomplete": 1
+      }
+    ]
+  },
+  "browserCompatibility": {
+    "available": false,
+    "note": "Run the Playwright compatibility subset to populate browser results."
+  },
+  "security": {
+    "findings": [
+      {
+        "id": "SEC-01",
+        "area": "Security",
+        "severity": "high",
+        "title": "ReDoS/CPU exhaustion via developer_debugging regex_test",
+        "status": "fixed",
+        "action": "Regex test now uses the shared safe-regex validator (rejects nested quantifiers, repeated alternations, lookarounds, backreferences and large counts), caps pattern/input/match/output sizes and is regression-tested.",
+        "evidence": "packages/text-engine/developer/debugging.ts; tests/phase14-security.test.ts"
+      },
+      {
+        "id": "SEC-02",
+        "area": "Security",
+        "severity": "high",
+        "title": "pdf_compress advertised on remote API but rasterize mode fails in Worker",
+        "status": "fixed",
+        "action": "pdf_compress is now local-only (web, local-mcp, cli, sdk / browser, node), matching its processing metadata; SDK manifests regenerated and API/MCP counts updated.",
+        "evidence": "packages/tool-registry/pdf-tools.ts; tests/phase14-security.test.ts; apps/api/api.test.ts"
+      },
+      {
+        "id": "SEC-03",
+        "area": "Security",
+        "severity": "high",
+        "title": "Production dependency advisories (xlsx 0.18.5, image-size 1.2.1)",
+        "status": "fixed",
+        "action": "Replaced xlsx with an internal stored-ZIP OOXML writer validated by tests and Python zipfile, removed the xlsx dependency, and overrode pptxgenjs>image-size to 2.4.0. corepack pnpm audit --prod reports 0 vulnerabilities.",
+        "evidence": "packages/pdf-engine/office.ts; package.json overrides; pnpm-lock.yaml; scripts/phase14-independent-checks.mjs"
+      },
+      {
+        "id": "SEC-04",
+        "area": "Security",
+        "severity": "medium",
+        "title": "SSRF private-destination filter bypass (IPv4-mapped IPv6, WebSocket host checks)",
+        "status": "fixed",
+        "action": "Unified HTTP/WebSocket URL validation blocks private/loopback/link-local/ULA/multicast/mapped IPv6, private IPv4 ranges, numeric IP forms and single-label hostnames; regression tests added.",
+        "evidence": "packages/text-engine/developer/api.ts; tests/phase14-security.test.ts"
+      },
+      {
+        "id": "SEC-05",
+        "area": "Security",
+        "severity": "medium",
+        "title": "Remote jobs bypass admin feature-flag kill switch",
+        "status": "fixed",
+        "action": "POST /api/v1/jobs and processJob now enforce the per-tool feature flag before execution; invalid input is rejected before reserving credit. Covered by API regression test.",
+        "evidence": "apps/api/index.ts; apps/api/api.test.ts"
+      },
+      {
+        "id": "SEC-06",
+        "area": "Security",
+        "severity": "medium",
+        "title": "GZIP limit discards chunks while inflation continues",
+        "status": "fixed",
+        "action": "gunzipBytes aborts inflation immediately when the output cap is exceeded; forged-ISIZE regression test verifies bounded time.",
+        "evidence": "packages/archive-engine/index.ts; tests/phase14-security.test.ts"
+      },
+      {
+        "id": "SEC-07",
+        "area": "Developer ecosystem",
+        "severity": "medium",
+        "title": "SDK, developer portal and agent pages over-advertised remote capability",
+        "status": "fixed",
+        "action": "Regenerated TypeScript/Python PDF manifests from the live registry, filtered developer API reference and playground to the 832 API-capable tools, and marked local-only tools honestly on contract, agent and tool pages.",
+        "evidence": "packages/sdk-typescript/pdf-tools.generated.ts; sdks/python/utilora/pdf_tools_generated.py; apps/web/components/developer/*; tests/phase14-security.test.ts"
+      },
+      {
+        "id": "SEC-08",
+        "area": "Security",
+        "severity": "low",
+        "title": "Failed remote jobs kept reserved execution credit",
+        "status": "fixed",
+        "action": "Job reservations are marked succeeded only for completed jobs and failed otherwise so the D1 trigger refunds the credit. Regression test covers failed job then successful sync call.",
+        "evidence": "apps/api/index.ts; apps/api/api.test.ts"
+      },
+      {
+        "id": "SEC-09",
+        "area": "Security",
+        "severity": "medium",
+        "title": "Admin app hardening (headers/CSP, login rate limit, pre-auth probes)",
+        "status": "partially fixed",
+        "action": "Added strict admin headers/CSP, best-effort per-IP login rate limit and gated /health probes behind authorization. Remaining: replace shared static operator token cookie with revocable per-operator sessions, RBAC/MFA and edge rate limiting.",
+        "evidence": "apps/admin/next.config.ts; apps/admin/app/actions.ts; apps/admin/app/health/page.tsx"
+      },
+      {
+        "id": "SEC-10",
+        "area": "Security",
+        "severity": "low",
+        "title": "Web CSP inline allowances and extra security headers",
+        "status": "mitigated",
+        "action": "Added HSTS (production), COOP, CORP and X-DNS-Prefetch-Control headers. 'unsafe-inline' remains required by the current Next.js inline bootstrap; nonce/hash CSP migration remains a future hardening item.",
+        "evidence": "apps/web/next.config.ts"
+      },
+      {
+        "id": "SEC-11",
+        "area": "Documentation",
+        "severity": "low",
+        "title": "Security/developer documentation drift",
+        "status": "fixed",
+        "action": "Updated SECURITY.md, PROCESSING_SECURITY.md, DEVELOPER_API.md and developer portal scope tables to match implemented scopes, file upload format, jobs and cancellation.",
+        "evidence": "docs/SECURITY_AUDIT.md; docs/DEVELOPER_API.md; docs/SECURITY.md"
+      },
+      {
+        "id": "LAUNCH-01",
+        "area": "Advertising",
+        "severity": "high",
+        "title": "Live AdSense approval, publisher ID, unit IDs and certified CMP not configured",
+        "status": "blocked",
+        "action": "Operator must obtain AdSense approval, configure publisher/units via approved secrets and a Google-certified CMP for EEA/UK/CH before enabling the master switch. Keep ads inert until then.",
+        "evidence": "docs/ADSENSE_APPROVAL_CHECKLIST.md; docs/PHASE_13_HANDOFF.md"
+      },
+      {
+        "id": "LAUNCH-02",
+        "area": "Legal",
+        "severity": "high",
+        "title": "Legal pages (privacy, terms, cookies, accessibility, security) remain drafts needing review",
+        "status": "manual",
+        "action": "Complete legal/business review with verified entity, contact and jurisdiction details before publishing a production launch.",
+        "evidence": "apps/web/lib/site-content.ts; docs/SECURITY_AUDIT.md"
+      },
+      {
+        "id": "LAUNCH-03",
+        "area": "Infrastructure",
+        "severity": "high",
+        "title": "Production deployment, staging resources, R2/KV/Queues and secrets not provisioned or authorized",
+        "status": "blocked",
+        "action": "Provision staging resources, apply pending migration 0006, configure secrets and deploy web/API/MCP/admin with explicit authorization. R2-backed uploads/jobs return honest STORAGE_NOT_CONFIGURED until configured.",
+        "evidence": "docs/PRODUCTION_DEPLOYMENT.md; docs/ROLLBACK_AND_RECOVERY.md; docs/INFRASTRUCTURE_COST_REPORT.md"
+      },
+      {
+        "id": "LAUNCH-04",
+        "area": "Search integrations",
+        "severity": "medium",
+        "title": "Search Console, Bing Webmaster, analytics and IndexNow credentials not connected",
+        "status": "manual",
+        "action": "Verify domain ownership, provide verification tokens/IndexNow key via environment secrets, submit sitemap index and monitor coverage. Metrics stay unavailable until authorized integrations exist.",
+        "evidence": "docs/SEO_STRATEGY.md; docs/SEO_AUDIT.md"
+      },
+      {
+        "id": "LAUNCH-05",
+        "area": "Accessibility",
+        "severity": "medium",
+        "title": "Manual screen-reader, zoom and physical-device checks not performed",
+        "status": "manual",
+        "action": "Run manual screen-reader, 200%/400% zoom and physical iOS/Android/Safari/Edge checks before declaring WCAG 2.2 AA conformance; automated axe and browser checks are recorded in the accessibility report.",
+        "evidence": "docs/ACCESSIBILITY_REPORT.md; docs/BROWSER_COMPATIBILITY.md"
+      },
+      {
+        "id": "LAUNCH-06",
+        "area": "Performance",
+        "severity": "medium",
+        "title": "Production field Core Web Vitals and live-ad performance not measured",
+        "status": "manual",
+        "action": "Measure real-user LCP/INP/CLS on the deployed staging/production origin (including when ads are enabled) with an authorized analytics/RUM setup; local lab measurements are in the performance report.",
+        "evidence": "docs/PERFORMANCE_REPORT.md"
+      },
+      {
+        "id": "LAUNCH-07",
+        "area": "Infrastructure",
+        "severity": "medium",
+        "title": "No production monitoring, alerting, automated backups or load test",
+        "status": "manual",
+        "action": "Configure Cloudflare observability/alerting and scheduled D1 exports using scripts/backup-d1.mjs; execute authorized staging load tests before launch.",
+        "evidence": "docs/PRODUCTION_DEPLOYMENT.md; docs/ROLLBACK_AND_RECOVERY.md"
+      }
+    ],
+    "counts": {
+      "byStatus": {
+        "fixed": 9,
+        "partially fixed": 1,
+        "mitigated": 1,
+        "blocked": 2,
+        "manual": 5
+      },
+      "byArea": {
+        "Security": 9,
+        "Developer ecosystem": 1,
+        "Documentation": 1,
+        "Advertising": 1,
+        "Legal": 1,
+        "Infrastructure": 2,
+        "Search integrations": 1,
+        "Accessibility": 1,
+        "Performance": 1
+      },
+      "bySeverity": {
+        "high": 6,
+        "medium": 9,
+        "low": 3
+      }
+    },
+    "dependencyAudit": {
+      "command": "corepack pnpm audit --prod --json",
+      "status": "verified zero known vulnerabilities after overrides and xlsx removal (re-run at final verification)"
+    }
+  },
+  "infrastructure": {
+    "deployment": "not deployed by Phase 14 (no authorization)",
+    "configuredInRepository": {
+      "workers": [
+        "web (OpenNext)",
+        "api",
+        "mcp-server",
+        "admin (OpenNext config)"
+      ],
+      "d1Migrations": 6,
+      "healthEndpoints": [
+        "/health on API",
+        "/api/v1/status on API",
+        "/health on admin",
+        "/status on web"
+      ],
+      "cron": "15-minute API scheduled cleanup handler"
+    },
+    "notProvisioned": [
+      "R2 FILES bucket (uploads/jobs return STORAGE_NOT_CONFIGURED)",
+      "KV / Queues / Durable Objects / Workflows",
+      "staging environment resources",
+      "custom domains + DNS/TLS cutover",
+      "monitoring/alerting/error tracking",
+      "automated D1/R2 backups"
+    ],
+    "docs": [
+      "docs/PRODUCTION_DEPLOYMENT.md",
+      "docs/ROLLBACK_AND_RECOVERY.md",
+      "docs/INFRASTRUCTURE_COST_REPORT.md"
+    ]
+  },
+  "advertising": {
+    "liveAds": false,
+    "defaultState": "Inert: no publisher ID or unit IDs configured; /ads.txt 404; no ad requests, impressions or revenue.",
+    "consent": "Built-in consent banner and Consent Mode v2 mapping supported; certified CMP required for EEA/UK/CH before ads can serve there.",
+    "readinessDocs": [
+      "docs/ADSENSE_APPROVAL_CHECKLIST.md",
+      "docs/MONETIZATION_TEST_REPORT.md",
+      "docs/PHASE_13_REPORT.md"
+    ]
+  },
+  "marketing": {
+    "priorityTools": 182,
+    "daysPlanned": 90,
+    "datasetFiles": [
+      "marketing/one-tool-a-day/priority-tools.json",
+      "marketing/one-tool-a-day/priority-tools.csv",
+      "docs/90_DAY_MARKETING_PLAN.md"
+    ],
+    "externalPosting": "Not performed; no accounts created or content auto-published."
+  },
+  "findings": [
+    {
+      "id": "SEC-01",
+      "area": "Security",
+      "severity": "high",
+      "title": "ReDoS/CPU exhaustion via developer_debugging regex_test",
+      "status": "fixed",
+      "action": "Regex test now uses the shared safe-regex validator (rejects nested quantifiers, repeated alternations, lookarounds, backreferences and large counts), caps pattern/input/match/output sizes and is regression-tested.",
+      "evidence": "packages/text-engine/developer/debugging.ts; tests/phase14-security.test.ts"
+    },
+    {
+      "id": "SEC-02",
+      "area": "Security",
+      "severity": "high",
+      "title": "pdf_compress advertised on remote API but rasterize mode fails in Worker",
+      "status": "fixed",
+      "action": "pdf_compress is now local-only (web, local-mcp, cli, sdk / browser, node), matching its processing metadata; SDK manifests regenerated and API/MCP counts updated.",
+      "evidence": "packages/tool-registry/pdf-tools.ts; tests/phase14-security.test.ts; apps/api/api.test.ts"
+    },
+    {
+      "id": "SEC-03",
+      "area": "Security",
+      "severity": "high",
+      "title": "Production dependency advisories (xlsx 0.18.5, image-size 1.2.1)",
+      "status": "fixed",
+      "action": "Replaced xlsx with an internal stored-ZIP OOXML writer validated by tests and Python zipfile, removed the xlsx dependency, and overrode pptxgenjs>image-size to 2.4.0. corepack pnpm audit --prod reports 0 vulnerabilities.",
+      "evidence": "packages/pdf-engine/office.ts; package.json overrides; pnpm-lock.yaml; scripts/phase14-independent-checks.mjs"
+    },
+    {
+      "id": "SEC-04",
+      "area": "Security",
+      "severity": "medium",
+      "title": "SSRF private-destination filter bypass (IPv4-mapped IPv6, WebSocket host checks)",
+      "status": "fixed",
+      "action": "Unified HTTP/WebSocket URL validation blocks private/loopback/link-local/ULA/multicast/mapped IPv6, private IPv4 ranges, numeric IP forms and single-label hostnames; regression tests added.",
+      "evidence": "packages/text-engine/developer/api.ts; tests/phase14-security.test.ts"
+    },
+    {
+      "id": "SEC-05",
+      "area": "Security",
+      "severity": "medium",
+      "title": "Remote jobs bypass admin feature-flag kill switch",
+      "status": "fixed",
+      "action": "POST /api/v1/jobs and processJob now enforce the per-tool feature flag before execution; invalid input is rejected before reserving credit. Covered by API regression test.",
+      "evidence": "apps/api/index.ts; apps/api/api.test.ts"
+    },
+    {
+      "id": "SEC-06",
+      "area": "Security",
+      "severity": "medium",
+      "title": "GZIP limit discards chunks while inflation continues",
+      "status": "fixed",
+      "action": "gunzipBytes aborts inflation immediately when the output cap is exceeded; forged-ISIZE regression test verifies bounded time.",
+      "evidence": "packages/archive-engine/index.ts; tests/phase14-security.test.ts"
+    },
+    {
+      "id": "SEC-07",
+      "area": "Developer ecosystem",
+      "severity": "medium",
+      "title": "SDK, developer portal and agent pages over-advertised remote capability",
+      "status": "fixed",
+      "action": "Regenerated TypeScript/Python PDF manifests from the live registry, filtered developer API reference and playground to the 832 API-capable tools, and marked local-only tools honestly on contract, agent and tool pages.",
+      "evidence": "packages/sdk-typescript/pdf-tools.generated.ts; sdks/python/utilora/pdf_tools_generated.py; apps/web/components/developer/*; tests/phase14-security.test.ts"
+    },
+    {
+      "id": "SEC-08",
+      "area": "Security",
+      "severity": "low",
+      "title": "Failed remote jobs kept reserved execution credit",
+      "status": "fixed",
+      "action": "Job reservations are marked succeeded only for completed jobs and failed otherwise so the D1 trigger refunds the credit. Regression test covers failed job then successful sync call.",
+      "evidence": "apps/api/index.ts; apps/api/api.test.ts"
+    },
+    {
+      "id": "SEC-09",
+      "area": "Security",
+      "severity": "medium",
+      "title": "Admin app hardening (headers/CSP, login rate limit, pre-auth probes)",
+      "status": "partially fixed",
+      "action": "Added strict admin headers/CSP, best-effort per-IP login rate limit and gated /health probes behind authorization. Remaining: replace shared static operator token cookie with revocable per-operator sessions, RBAC/MFA and edge rate limiting.",
+      "evidence": "apps/admin/next.config.ts; apps/admin/app/actions.ts; apps/admin/app/health/page.tsx"
+    },
+    {
+      "id": "SEC-10",
+      "area": "Security",
+      "severity": "low",
+      "title": "Web CSP inline allowances and extra security headers",
+      "status": "mitigated",
+      "action": "Added HSTS (production), COOP, CORP and X-DNS-Prefetch-Control headers. 'unsafe-inline' remains required by the current Next.js inline bootstrap; nonce/hash CSP migration remains a future hardening item.",
+      "evidence": "apps/web/next.config.ts"
+    },
+    {
+      "id": "SEC-11",
+      "area": "Documentation",
+      "severity": "low",
+      "title": "Security/developer documentation drift",
+      "status": "fixed",
+      "action": "Updated SECURITY.md, PROCESSING_SECURITY.md, DEVELOPER_API.md and developer portal scope tables to match implemented scopes, file upload format, jobs and cancellation.",
+      "evidence": "docs/SECURITY_AUDIT.md; docs/DEVELOPER_API.md; docs/SECURITY.md"
+    },
+    {
+      "id": "LAUNCH-01",
+      "area": "Advertising",
+      "severity": "high",
+      "title": "Live AdSense approval, publisher ID, unit IDs and certified CMP not configured",
+      "status": "blocked",
+      "action": "Operator must obtain AdSense approval, configure publisher/units via approved secrets and a Google-certified CMP for EEA/UK/CH before enabling the master switch. Keep ads inert until then.",
+      "evidence": "docs/ADSENSE_APPROVAL_CHECKLIST.md; docs/PHASE_13_HANDOFF.md"
+    },
+    {
+      "id": "LAUNCH-02",
+      "area": "Legal",
+      "severity": "high",
+      "title": "Legal pages (privacy, terms, cookies, accessibility, security) remain drafts needing review",
+      "status": "manual",
+      "action": "Complete legal/business review with verified entity, contact and jurisdiction details before publishing a production launch.",
+      "evidence": "apps/web/lib/site-content.ts; docs/SECURITY_AUDIT.md"
+    },
+    {
+      "id": "LAUNCH-03",
+      "area": "Infrastructure",
+      "severity": "high",
+      "title": "Production deployment, staging resources, R2/KV/Queues and secrets not provisioned or authorized",
+      "status": "blocked",
+      "action": "Provision staging resources, apply pending migration 0006, configure secrets and deploy web/API/MCP/admin with explicit authorization. R2-backed uploads/jobs return honest STORAGE_NOT_CONFIGURED until configured.",
+      "evidence": "docs/PRODUCTION_DEPLOYMENT.md; docs/ROLLBACK_AND_RECOVERY.md; docs/INFRASTRUCTURE_COST_REPORT.md"
+    },
+    {
+      "id": "LAUNCH-04",
+      "area": "Search integrations",
+      "severity": "medium",
+      "title": "Search Console, Bing Webmaster, analytics and IndexNow credentials not connected",
+      "status": "manual",
+      "action": "Verify domain ownership, provide verification tokens/IndexNow key via environment secrets, submit sitemap index and monitor coverage. Metrics stay unavailable until authorized integrations exist.",
+      "evidence": "docs/SEO_STRATEGY.md; docs/SEO_AUDIT.md"
+    },
+    {
+      "id": "LAUNCH-05",
+      "area": "Accessibility",
+      "severity": "medium",
+      "title": "Manual screen-reader, zoom and physical-device checks not performed",
+      "status": "manual",
+      "action": "Run manual screen-reader, 200%/400% zoom and physical iOS/Android/Safari/Edge checks before declaring WCAG 2.2 AA conformance; automated axe and browser checks are recorded in the accessibility report.",
+      "evidence": "docs/ACCESSIBILITY_REPORT.md; docs/BROWSER_COMPATIBILITY.md"
+    },
+    {
+      "id": "LAUNCH-06",
+      "area": "Performance",
+      "severity": "medium",
+      "title": "Production field Core Web Vitals and live-ad performance not measured",
+      "status": "manual",
+      "action": "Measure real-user LCP/INP/CLS on the deployed staging/production origin (including when ads are enabled) with an authorized analytics/RUM setup; local lab measurements are in the performance report.",
+      "evidence": "docs/PERFORMANCE_REPORT.md"
+    },
+    {
+      "id": "LAUNCH-07",
+      "area": "Infrastructure",
+      "severity": "medium",
+      "title": "No production monitoring, alerting, automated backups or load test",
+      "status": "manual",
+      "action": "Configure Cloudflare observability/alerting and scheduled D1 exports using scripts/backup-d1.mjs; execute authorized staging load tests before launch.",
+      "evidence": "docs/PRODUCTION_DEPLOYMENT.md; docs/ROLLBACK_AND_RECOVERY.md"
+    }
+  ],
+  "manualBlockers": [
+    {
+      "id": "SEC-09",
+      "area": "Security",
+      "severity": "medium",
+      "title": "Admin app hardening (headers/CSP, login rate limit, pre-auth probes)",
+      "status": "partially fixed",
+      "action": "Added strict admin headers/CSP, best-effort per-IP login rate limit and gated /health probes behind authorization. Remaining: replace shared static operator token cookie with revocable per-operator sessions, RBAC/MFA and edge rate limiting.",
+      "evidence": "apps/admin/next.config.ts; apps/admin/app/actions.ts; apps/admin/app/health/page.tsx"
+    },
+    {
+      "id": "SEC-10",
+      "area": "Security",
+      "severity": "low",
+      "title": "Web CSP inline allowances and extra security headers",
+      "status": "mitigated",
+      "action": "Added HSTS (production), COOP, CORP and X-DNS-Prefetch-Control headers. 'unsafe-inline' remains required by the current Next.js inline bootstrap; nonce/hash CSP migration remains a future hardening item.",
+      "evidence": "apps/web/next.config.ts"
+    },
+    {
+      "id": "LAUNCH-01",
+      "area": "Advertising",
+      "severity": "high",
+      "title": "Live AdSense approval, publisher ID, unit IDs and certified CMP not configured",
+      "status": "blocked",
+      "action": "Operator must obtain AdSense approval, configure publisher/units via approved secrets and a Google-certified CMP for EEA/UK/CH before enabling the master switch. Keep ads inert until then.",
+      "evidence": "docs/ADSENSE_APPROVAL_CHECKLIST.md; docs/PHASE_13_HANDOFF.md"
+    },
+    {
+      "id": "LAUNCH-02",
+      "area": "Legal",
+      "severity": "high",
+      "title": "Legal pages (privacy, terms, cookies, accessibility, security) remain drafts needing review",
+      "status": "manual",
+      "action": "Complete legal/business review with verified entity, contact and jurisdiction details before publishing a production launch.",
+      "evidence": "apps/web/lib/site-content.ts; docs/SECURITY_AUDIT.md"
+    },
+    {
+      "id": "LAUNCH-03",
+      "area": "Infrastructure",
+      "severity": "high",
+      "title": "Production deployment, staging resources, R2/KV/Queues and secrets not provisioned or authorized",
+      "status": "blocked",
+      "action": "Provision staging resources, apply pending migration 0006, configure secrets and deploy web/API/MCP/admin with explicit authorization. R2-backed uploads/jobs return honest STORAGE_NOT_CONFIGURED until configured.",
+      "evidence": "docs/PRODUCTION_DEPLOYMENT.md; docs/ROLLBACK_AND_RECOVERY.md; docs/INFRASTRUCTURE_COST_REPORT.md"
+    },
+    {
+      "id": "LAUNCH-04",
+      "area": "Search integrations",
+      "severity": "medium",
+      "title": "Search Console, Bing Webmaster, analytics and IndexNow credentials not connected",
+      "status": "manual",
+      "action": "Verify domain ownership, provide verification tokens/IndexNow key via environment secrets, submit sitemap index and monitor coverage. Metrics stay unavailable until authorized integrations exist.",
+      "evidence": "docs/SEO_STRATEGY.md; docs/SEO_AUDIT.md"
+    },
+    {
+      "id": "LAUNCH-05",
+      "area": "Accessibility",
+      "severity": "medium",
+      "title": "Manual screen-reader, zoom and physical-device checks not performed",
+      "status": "manual",
+      "action": "Run manual screen-reader, 200%/400% zoom and physical iOS/Android/Safari/Edge checks before declaring WCAG 2.2 AA conformance; automated axe and browser checks are recorded in the accessibility report.",
+      "evidence": "docs/ACCESSIBILITY_REPORT.md; docs/BROWSER_COMPATIBILITY.md"
+    },
+    {
+      "id": "LAUNCH-06",
+      "area": "Performance",
+      "severity": "medium",
+      "title": "Production field Core Web Vitals and live-ad performance not measured",
+      "status": "manual",
+      "action": "Measure real-user LCP/INP/CLS on the deployed staging/production origin (including when ads are enabled) with an authorized analytics/RUM setup; local lab measurements are in the performance report.",
+      "evidence": "docs/PERFORMANCE_REPORT.md"
+    },
+    {
+      "id": "LAUNCH-07",
+      "area": "Infrastructure",
+      "severity": "medium",
+      "title": "No production monitoring, alerting, automated backups or load test",
+      "status": "manual",
+      "action": "Configure Cloudflare observability/alerting and scheduled D1 exports using scripts/backup-d1.mjs; execute authorized staging load tests before launch.",
+      "evidence": "docs/PRODUCTION_DEPLOYMENT.md; docs/ROLLBACK_AND_RECOVERY.md"
+    }
+  ]
+}

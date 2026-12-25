@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Do not click button</title>
+<!--
+Do not click button by Bastimans, from Uiverse
+https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Bastimans_itchy-dragon-81.html
+Demo pictures were replaced with public domain ones.
+
+MIT License
+
+Copyright (c) 2023 Uiverse.io
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+html { background: #212121; color: #111; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; overflow-x: hidden; }
+@media (min-width: 600px) { body { zoom: 2.55; min-height: 39.17vh; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+button {
+  background-color: #ffc600;
+  /* sets the background color of the button to yellow */
+  color: #000000;
+  /* sets the text color of the button to black */
+  padding: 12px 24px;
+  /* adds some padding to the button */
+  border: none;
+  /* remove the default border */
+  border-radius: 30px;
+  /* rounds the corners of the button */
+  font-size: 18px;
+  /* sets the font size of the button text */
+  font-weight: bold;
+  /* sets the font weight of the button text to bold */
+  cursor: pointer;
+  /* changes the cursor to a pointer when hovering over the button */
+  text-shadow: 2px 2px 3px #ffc600;
+  /* adds a subtle shadow to the button text */
+  box-shadow: 2px 2px 3px #ffc600;
+  /* adds a subtle shadow to the button */
+  transition: all 0.2s ease-in-out;
+  /* adds transition effect when hovering over the button */
+}
+
+button:hover {
+  background-color: #000000;
+  /* changes the background color of the button to black when hovered */
+  color: #ffc600;
+  /* changes the text color of the button to yellow when hovered */
+  transform: scale(1.1);
+  /* increases the size of the button slightly when hovered */
+}
+
+button:active {
+  transform: scale(0.97);
+}
+</style>
+</head>
+<body>
+<button>Don't Click</button>
+</body>
+</html>

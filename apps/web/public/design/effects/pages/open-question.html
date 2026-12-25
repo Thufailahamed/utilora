@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Open question</title>
+<!-- Open question by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+html {
+  background: #eaeaea;
+  color: #121212;
+}
+main {
+  min-height: 100vh;
+  display: grid;
+  place-content: center;
+  padding: 1.5em 0;
+  font-size: max(min(2vw, 3vh, 24px), min(3.6vw, 1.9vh), 10px);
+}
+section {
+  width: min(27em, 92vw);
+}
+article {
+  overflow: hidden;
+  background: #fff;
+  border-radius: 0.3em;
+  margin-top: 2px;
+  transition:
+    margin 0.45s cubic-bezier(0.3, 1.4, 0.5, 1),
+    border-radius 0.45s;
+}
+article:first-child {
+  border-top-left-radius: 1.4em;
+  border-top-right-radius: 1.4em;
+}
+article:last-child {
+  border-bottom-left-radius: 1.4em;
+  border-bottom-right-radius: 1.4em;
+}
+article.open {
+  margin-block: 0.7em;
+  border-radius: 1.4em;
+}
+article.open + article {
+  border-top-left-radius: 1.4em;
+  border-top-right-radius: 1.4em;
+}
+article:has(+ .open) {
+  border-bottom-left-radius: 1.4em;
+  border-bottom-right-radius: 1.4em;
+}
+h2 {
+  font-size: inherit;
+  letter-spacing: -0.02em;
+}
+button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1em;
+  width: 100%;
+  padding: 1.1em 1.3em;
+  border: 0;
+  background: none;
+  text-align: left;
+}
+button:focus-visible {
+  outline: 3px solid #425bff;
+  outline-offset: -4px;
+  border-radius: 1.3em;
+}
+i {
+  position: relative;
+  flex: none;
+  width: 1.7em;
+  height: 1.7em;
+  border-radius: 50%;
+  background: #eaeaea;
+  transition:
+    background 0.3s,
+    rotate 0.45s cubic-bezier(0.3, 1.4, 0.5, 1);
+}
+i::before,
+i::after {
+  content: "";
+  position: absolute;
+  inset: calc(50% - 1px) 28%;
+  background: currentColor;
+  transition: rotate 0.45s;
+}
+i::after {
+  rotate: 90deg;
+}
+.open i {
+  rotate: 180deg;
+  background: #d3fa72;
+}
+.open i::after {
+  rotate: 0deg;
+}
+.answer {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.45s cubic-bezier(0.3, 1, 0.4, 1);
+}
+.open .answer {
+  grid-template-rows: 1fr;
+}
+.answer p {
+  overflow: hidden;
+  padding: 0 4em 0 1.3em;
+  color: #55554f;
+  line-height: 1.45;
+  opacity: 0;
+  filter: blur(6px);
+  transition:
+    opacity 0.35s,
+    filter 0.35s;
+}
+.open .answer p {
+  opacity: 1;
+  filter: none;
+}
+.answer p::after {
+  content: "";
+  display: block;
+  height: 1.2em;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01s !important;
+    animation: none !important;
+  }
+}
+</style>
+</head>
+<body>
+<main>
+  <section aria-label="Questions">
+    <article>
+      <h2>
+        <button data-tap aria-expanded="false" aria-controls="a1">
+          Does it need a library?<i></i>
+        </button>
+      </h2>
+      <div class="answer" id="a1" inert>
+        <p>
+          No. The markup, the style and a few lines of script are all there is.
+        </p>
+      </div>
+    </article>
+    <article>
+      <h2>
+        <button data-tap aria-expanded="false" aria-controls="a2">
+          Can the keyboard open it?<i></i>
+        </button>
+      </h2>
+      <div class="answer" id="a2" inert>
+        <p>
+          Yes. Every question is a real button, and closed answers are skipped
+          by the Tab key.
+        </p>
+      </div>
+    </article>
+    <article>
+      <h2>
+        <button data-tap aria-expanded="false" aria-controls="a3">
+          How does the height animate?<i></i>
+        </button>
+      </h2>
+      <div class="answer" id="a3" inert>
+        <p>
+          A grid row grows from 0fr to 1fr, so the answer can be any length.
+        </p>
+      </div>
+    </article>
+    <article>
+      <h2>
+        <button data-tap aria-expanded="false" aria-controls="a4">
+          What if I prefer less motion?<i></i>
+        </button>
+      </h2>
+      <div class="answer" id="a4" inert>
+        <p>The rows then open at once. The system setting is respected.</p>
+      </div>
+    </article>
+  </section>
+</main>
+<script>
+const one = (s, root = document) => root.querySelector(s);
+
+const all = (s, root = document) => [...root.querySelectorAll(s)];
+
+const rows = all("article");
+const show = (row, open) => {
+  row.classList.toggle("open", open);
+  one("button", row).setAttribute("aria-expanded", open);
+  one(".answer", row).inert = !open;
+};
+rows.forEach((row) =>
+  one("button", row).addEventListener("click", () => {
+    const open = !row.classList.contains("open");
+    rows.forEach((other) => show(other, other === row && open));
+  }),
+);
+show(rows[1], true);
+</script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!--
+name: Index peek
+summary: A plain list of names. Each one brings up its picture, which trails the pointer.
+triggers: pointer
+subject: layout
+tags: list, menu, hover, preview, cursor
+auto: pointer
+-->
+<style>
+  html {
+    background: #efeee9;
+    color: #121212;
+  }
+  main {
+    height: 100vh;
+    display: grid;
+    align-content: center;
+    padding: 0 6vw;
+  }
+  a {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 1.7vh 0;
+    border-top: 1px solid #12121226;
+    color: inherit;
+    text-decoration: none;
+    font-size: clamp(28px, 6.4vw, 100px);
+    letter-spacing: -0.05em;
+    line-height: 1.05;
+    transition:
+      padding 0.5s cubic-bezier(0.2, 0.9, 0.2, 1),
+      opacity 0.4s;
+  }
+  a small {
+    font-size: clamp(13px, 1.4vw, 20px);
+    letter-spacing: 0;
+  }
+  a.on {
+    padding-left: 3vw;
+  }
+  main:has(.on) a:not(.on) {
+    opacity: 0.24;
+  }
+  #peek {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 24vw;
+    height: 30vw;
+    margin: -15vw 0 0 -12vw;
+    overflow: hidden;
+    border-radius: 6px;
+    pointer-events: none;
+  }
+  #peek img {
+    position: absolute;
+    inset: 0;
+    clip-path: inset(100% 0 0);
+    transition: clip-path 0.7s cubic-bezier(0.2, 0.9, 0.2, 1);
+  }
+  #peek img.on {
+    clip-path: inset(0);
+  }
+</style>
+<main>
+  <a href="#1">Aurora<small>2019</small></a
+  ><a href="#2">Savanna<small>2020</small></a
+  ><a href="#3">Headland<small>2022</small></a
+  ><a href="#4">Terminus<small>2023</small></a
+  ><a href="#5">Petal<small>2024</small></a>
+</main>
+<div id="peek">{{imgs:5}}</div>
+<script>
+  const peek = one("#peek");
+  const pictures = all("img", peek);
+  let level = 1;
+  all("a").forEach((link, i) =>
+    hover(link, (on) => {
+      pictures[i].classList.toggle("on", on);
+      if (on) pictures[i].style.zIndex = ++level;
+    }),
+  );
+  addEventListener("click", (e) => e.preventDefault());
+  const m = pointer(0.1);
+  frame(
+    () =>
+      (peek.style.transform = `translate(${m.x}px, ${m.y}px) rotate(${clamp(m.vx * 0.5, -12, 12)}deg)`),
+  );
+</script>

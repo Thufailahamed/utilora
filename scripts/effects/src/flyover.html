@@ -1,0 +1,52 @@
+<!--
+name: Flyover
+summary: A wall of pictures tips back and slides away underneath you, like a landing strip.
+triggers: scroll
+subject: images
+tags: 3d, perspective, grid, plane
+auto: scroll
+-->
+<style>
+  .track {
+    height: 420vh;
+  }
+  .pin {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: hidden;
+    perspective: 900px;
+  }
+  .pin::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(#0b0b0c, transparent 45%);
+  }
+  .plane {
+    position: absolute;
+    left: -10vw;
+    width: 120vw;
+    top: 0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.6vw;
+    transform-origin: 50% 0;
+    will-change: transform;
+  }
+  .plane img {
+    height: auto;
+    aspect-ratio: 4/3;
+    border-radius: 5px;
+  }
+</style>
+<section class="track">
+  <div class="pin"><div class="plane">{{imgs:32}}</div></div>
+</section>
+<script>
+  const plane = one(".plane");
+  scrub(one(".track"), (p) => {
+    const tilt = 28 + 34 * smooth(span(p, 0, 0.35));
+    plane.style.transform = `translateY(6vh) rotateX(${tilt}deg) rotateZ(${(p - 0.5) * 10}deg) translateY(${(-0.72 + p * 0.68) * plane.offsetHeight}px)`;
+  });
+</script>

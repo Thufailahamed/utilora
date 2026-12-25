@@ -1,0 +1,169 @@
+{
+  "generatedAt": "2026-12-24T07:32:08.604Z",
+  "baseUrl": "http://127.0.0.1:5490",
+  "durationMs": 5168,
+  "maxPagesLimit": null,
+  "pagesCrawled": 3477,
+  "sitemapFiles": 17,
+  "sitemapUrls": 3477,
+  "sitemapFileDetails": [
+    {
+      "file": "/sitemaps/core.xml",
+      "status": 200,
+      "type": "urlset",
+      "urlCount": 230
+    },
+    {
+      "file": "/sitemaps/gradients.xml",
+      "status": 200,
+      "type": "urlset",
+      "urlCount": 450
+    },
+    {
+      "file": "/sitemaps/tools-pdf.xml",
+      "status": 200,
+      "type": "urlset",
+      "urlCount": 47
+    },
+    {
+      "file": "/sitemaps/tools-image.xml",
+      "status": 200,
+      "type": "urlset",
+      "urlCount": 80
+    },
+    {
+      "file": "/sitemaps/tools-video.xml",
+      "status": 200,
+      "type": "urlset",
+      "urlCount": 19
+    },
+    {
+      "file": "/sitemaps/tools-audio.xml",
+      "status": 200,
+      "type": "urlset",
+      "urlCount": 25
+    },
+    {
+      "file": "/sitemaps/tools-text.xml",
+      "status": 200,
+      "type": "urlset",
+      "urlCount": 71
+    },
+    {
+      "file": "/sitemaps/tools-files.xml",
+      "status": 200,
+      "type": "urlset",
+      "urlCount": 40
+    },
+    {
+      "file": "/sitemaps/tools-calculators.xml",
+      "status": 200,
+      "type": "urlset",
+      "urlCount": 399
+    },
+    {
+      "file": "/sitemaps/tools-converters.xml",
+      "status": 200,
+      "type": "urlset",
+      "urlCount": 17
+    },
+    {
+      "file": "/sitemaps/tools-developer.xml",
+      "status": 200,
+      "type": "urlset",
+      "urlCount": 13
+    },
+    {
+      "file": "/sitemaps/tools-generators.xml",
+      "status": 200,
+      "type": "urlset",
+      "urlCount": 10
+    },
+    {
+      "file": "/sitemaps/tools-finance.xml",
+      "status": 200,
+      "type": "urlset",
+      "urlCount": 100
+    },
+    {
+      "file": "/sitemaps/tools-daily.xml",
+      "status": 200,
+      "type": "urlset",
+      "urlCount": 99
+    },
+    {
+      "file": "/sitemaps/blog.xml",
+      "status": 200,
+      "type": "urlset",
+      "urlCount": 11
+    },
+    {
+      "file": "/sitemaps/agents.xml",
+      "status": 200,
+      "type": "urlset",
+      "urlCount": 928
+    },
+    {
+      "file": "/sitemaps/developers.xml",
+      "status": 200,
+      "type": "urlset",
+      "urlCount": 938
+    }
+  ],
+  "duplicateSitemapUrls": [],
+  "statusCounts": {
+    "200": 3477
+  },
+  "issueCounts": {},
+  "issues": [],
+  "duplicateTitles": [],
+  "duplicateDescriptions": [],
+  "missingTitles": [],
+  "missingDescriptions": [],
+  "brokenLinks": [],
+  "canonicalIssues": [],
+  "boundaryChecks": [
+    {
+      "path": "/search",
+      "expectation": "noindex",
+      "status": 200,
+      "noindex": true,
+      "pass": true
+    },
+    {
+      "path": "/studio",
+      "expectation": "noindex",
+      "status": 200,
+      "noindex": true,
+      "pass": true
+    },
+    {
+      "path": "/workspace",
+      "expectation": "noindex-or-auth",
+      "status": 200,
+      "noindex": true,
+      "pass": true
+    },
+    {
+      "path": "/nonexistent-phase14-check",
+      "expectation": "404",
+      "status": 404,
+      "noindex": true,
+      "pass": true
+    }
+  ],
+  "unpublishedSitemapPaths": [],
+  "integrations": {
+    "googleSiteVerification": "not configured (NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION unset)",
+    "bingSiteVerification": "not configured (NEXT_PUBLIC_BING_SITE_VERIFICATION unset)",
+    "googleAnalytics": "not configured (no Google Analytics ID)",
+    "cloudflareWebAnalytics": "not configured (no Cloudflare Web Analytics token)",
+    "indexNow": "not configured (INDEXNOW_KEY unset; submission script remains dry-run)",
+    "searchConsole": "external account data not connected"
+  },
+  "notes": [
+    "Only local crawl + repository metadata are verified. Search Console impressions, clicks, queries and indexation are unavailable without authorized integrations.",
+    "External links are not crawled; only internal links discovered on crawled pages are checked.",
+    "Run against a production build served with the intended NEXT_PUBLIC_SITE_URL for final canonical verification; this script compares canonical pathnames."
+  ]
+}

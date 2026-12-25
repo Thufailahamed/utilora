@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ice and fire switch</title>
+<!--
+Ice and fire switch by JkHuger, from Uiverse
+https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Toggle-switches/JkHuger_selfish-mule-85.html
+Demo pictures were replaced with public domain ones.
+
+MIT License
+
+Copyright (c) 2023 Uiverse.io
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+html { background: #e8e8e8; color: #111; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; overflow-x: hidden; }
+@media (min-width: 600px) { body { zoom: 3.00; min-height: 33.33vh; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+.ch,
+.ch:before,
+.ch:after {
+  transition: all 0.3s ease-in-out;
+}
+
+.ch {
+  background-color: rgb(27, 123, 145);
+  border-radius: 0.2em;
+  box-shadow: 0 0.05em 0 0.05em rgba(0, 0, 0, 0.3) inset;
+  font-size: 20px;
+  overflow: hidden;
+  position: relative;
+  width: 3em;
+  height: 1.5em;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  z-index: 0;
+}
+
+.ch:before,
+.ch:after {
+  content: "";
+  display: block;
+  position: absolute;
+}
+
+.ch:before {
+  background-color: currentColor;
+  border-radius: 0.125em;
+  box-shadow:
+    0 0 0 0.05em inset,
+    -0.12em -0.12em 0 rgb(109, 148, 184) inset,
+    -0.4em -0.3em 0 0.05em inset,
+    0.12em 0.12em 0 rgb(255, 255, 255) inset;
+  color: rgb(149, 188, 224);
+  opacity: 0.9;
+  bottom: 0;
+  left: 0.125em;
+  width: 1.25em;
+  height: 1.25em;
+  z-index: 2;
+}
+
+.ch:after {
+  background-image: /* white */
+    radial-gradient(
+      0.2em 0.5em at 38% 95%,
+      rgb(255, 255, 255) 49%,
+      rgba(255, 255, 255, 0) 50%
+    ),
+    radial-gradient(
+      0.3em 0.8em at 52% 95%,
+      rgb(255, 255, 255) 49%,
+      rgba(255, 255, 255, 0) 50%
+    ),
+    radial-gradient(
+      0.25em 0.4em at 67% 95%,
+      rgb(255, 255, 255) 49%,
+      rgba(255, 255, 255, 0) 50%
+    ),
+    /* yellow */
+    radial-gradient(
+        0.25em 0.7em at 36% 95%,
+        rgb(255, 224, 0) 49%,
+        rgba(255, 224, 0, 0) 50%
+      ),
+    radial-gradient(
+      0.4em 1.2em at 52% 95%,
+      rgb(255, 224, 0) 49%,
+      rgba(255, 224, 0, 0) 50%
+    ),
+    radial-gradient(
+      0.25em 0.6em at 70% 93%,
+      rgb(255, 224, 0) 49%,
+      rgba(255, 224, 0, 0) 50%
+    ),
+    /* orange */
+    radial-gradient(
+        0.3em 0.8em at 32% 81%,
+        rgb(255, 144, 0) 49%,
+        rgba(255, 144, 0, 0) 50%
+      ),
+    radial-gradient(
+      0.5em 1.6em at 52% 95%,
+      rgb(255, 144, 0) 49%,
+      rgba(255, 144, 0, 0) 50%
+    ),
+    radial-gradient(
+      0.3em 0.9em at 74% 86%,
+      rgb(255, 144, 0) 49%,
+      rgba(255, 144, 0, 0) 50%
+    ),
+    /* red-orange */
+    radial-gradient(
+        0.4em 1em at 25% 70%,
+        rgb(255, 76, 0) 49%,
+        rgba(255, 76, 0, 0) 50%
+      ),
+    radial-gradient(
+      0.7em 2.75em at 52% 100%,
+      rgb(255, 76, 0) 49%,
+      rgba(255, 76, 0, 0) 50%
+    ),
+    radial-gradient(
+      0.4em 1.2em at 79% 75%,
+      rgb(255, 76, 0) 49%,
+      rgba(255, 76, 0, 0) 50%
+    );
+  background-position: 100% 1.5em;
+  background-size: 1.5em 1.5em;
+  background-repeat: no-repeat;
+  border-radius: 0 0 0 0.1em / 0 0 0 0;
+  box-shadow: 0 0 0 0 rgb(169, 208, 244) inset;
+  bottom: 0;
+  left: 0;
+  width: 1.5em;
+  height: 1.5em;
+  z-index: 1;
+}
+/* Checked */
+.ch:checked {
+  background-color: rgb(92, 8, 8);
+}
+
+.ch:checked:before {
+  border-radius: 50%;
+  transform: translate(1.5em, 1.5em) rotate(45deg) scale(0.5);
+}
+
+.ch:checked:after {
+  background-position: 100% 0;
+  box-shadow: 0 -0.15em 0 0 rgb(169, 208, 244) inset;
+  width: 3em;
+}
+
+/* Other States */
+.ch:focus {
+  /* Usually an anti-A11Y practice but set to remove an annoyance just for this demo */
+  outline: 0;
+}
+</style>
+</head>
+<body>
+<input value="is_hot" name="temperature" type="checkbox" class="ch" />
+</body>
+</html>

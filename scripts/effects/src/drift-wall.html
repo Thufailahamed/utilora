@@ -1,0 +1,63 @@
+<!--
+name: Drift wall
+summary: Pictures of different sizes float past at their own depth and speed.
+triggers: scroll
+subject: images
+tags: parallax, depth, collage, float
+auto: scroll
+-->
+<style>
+  html {
+    background: #efeee9;
+    color: #121212;
+  }
+  .track {
+    height: 520vh;
+  }
+  .pin {
+    background: #efeee9;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: hidden;
+    display: grid;
+    place-items: center;
+  }
+  .pin img {
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: auto;
+    border-radius: 4px;
+    will-change: transform;
+  }
+  h1 {
+    z-index: 5;
+    font-size: clamp(44px, 11vw, 180px);
+    mix-blend-mode: difference;
+    color: #efeee9;
+  }
+</style>
+<section class="track">
+  <div class="pin">
+    <h1>Loose ends</h1>
+    {{imgs:15}}
+  </div>
+</section>
+<script>
+  const cards = all(".pin img").map((el, i) => {
+    const depth = 0.45 + ((i * 7) % 10) / 9; // Larger is closer.
+    el.style.width = `${10 + depth * 13}vw`;
+    el.style.aspectRatio = i % 3 ? "4/5" : "3/2";
+    el.style.zIndex = Math.round(depth * 6);
+    return { el, depth, left: ((i * 37) % 86) - 4, start: 70 + i * 24 };
+  });
+  scrub(
+    one(".track"),
+    (p) => {
+      for (const c of cards)
+        c.el.style.transform = `translate(${c.left}vw, ${c.start - p * 470 * (0.55 + c.depth * 0.5)}vh)`;
+    },
+    0.09,
+  );
+</script>

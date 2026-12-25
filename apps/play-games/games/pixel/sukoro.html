@@ -1,0 +1,28 @@
+<!doctype html>
+<html id="utilora" data-play="mat" style="--tone:#8656f5" lang="en" data-game="sukoro" data-theme="minimal" data-mode="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sukoro</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="themes.css">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="games.css">
+<link rel="stylesheet" href="skin.css">
+<link rel="stylesheet" href="worlds.css">
+<script defer src="../_sdk/utilora-sdk.js"></script>
+<script defer src="registry.js"></script>
+<script defer src="storage.js"></script>
+<script defer src="audio.js"></script>
+<script defer src="host.js"></script>
+<script defer src="games/sukoro.js"></script>
+</head>
+<body>
+<main class="host">
+<div class="host-bar"><button class="btn" id="do-new">New game</button><span id="variants"></span><button class="btn" id="do-hint">Hint</button><button class="btn" id="do-solve">Solve</button><button class="btn" id="do-help">How to play</button></div>
+<div id="game-stage"></div>
+</main>
+<div id="toast-area" aria-live="polite"></div>
+<div id="modal" hidden><div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title"><h2 id="modal-title"></h2><div id="modal-body"></div><div id="modal-actions"></div></div></div>
+</body>
+</html>

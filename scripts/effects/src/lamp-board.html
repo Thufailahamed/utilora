@@ -1,0 +1,85 @@
+<!--
+name: Lamp board
+summary: Words run across a panel of round lamps that glow, fade and brighten under the pointer.
+triggers: loop, pointer
+subject: components
+tags: dot matrix, led, display, matrix, marquee, ticker, pixels
+auto: pointer
+tech: JavaScript, Canvas
+-->
+<style>
+  main {
+    height: 100vh;
+    display: grid;
+    place-items: center;
+  }
+  canvas {
+    display: block;
+    width: 100vw;
+    height: 100vh;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      transition-duration: 0.01s !important;
+      animation: none !important;
+    }
+  }
+</style>
+<main>
+  <canvas role="img" aria-label="Good morning. Doors open at nine."></canvas>
+</main>
+<script>
+  const text = "GOOD MORNING  *  DOORS OPEN AT NINE  *  ";
+  const c = canvas2d(one("canvas"));
+  const m = pointer(0.15);
+  const ROWS = 26;
+  // The words are drawn very small once. Every pixel becomes one lamp.
+  const small = document
+    .createElement("canvas")
+    .getContext("2d", { willReadFrequently: true });
+  const font = "800 17px Arial, sans-serif";
+  small.font = font;
+  const length = Math.ceil(small.measureText(text).width);
+  small.canvas.width = length;
+  small.canvas.height = ROWS;
+  small.font = font;
+  small.textBaseline = "middle";
+  small.fillText(text, 0, ROWS / 2 + 1);
+  const pixels = small.getImageData(0, 0, length, ROWS).data;
+  const lit = (x, y) =>
+    pixels[(y * length + (((x % length) + length) % length)) * 4 + 3] / 255;
+  let glow = [];
+  frame((time) => {
+    const step = c.h / ROWS;
+    const cols = Math.ceil(c.w / step) + 1;
+    if (glow.length !== cols * ROWS) glow = new Array(cols * ROWS).fill(0);
+    const shift = Math.floor(time * 13);
+    c.fillStyle = "#101011";
+    c.fillRect(0, 0, c.w, c.h);
+    for (let y = 0; y < ROWS; y++)
+      for (let x = 0; x < cols; x++) {
+        const i = y * cols + x;
+        const on = lit(x + shift, y) > 0.45 ? 1 : 0;
+        const px = (x + 0.5) * step;
+        const py = (y + 0.5) * step;
+        const near = m.moved
+          ? Math.max(0, 1 - Math.hypot(px - m.x, py - m.y) / (step * 5))
+          : 0;
+        const goal = Math.max(on, near * 0.55);
+        // Lamps light up at once and cool down slowly.
+        glow[i] = still
+          ? goal
+          : lerp(glow[i], goal, goal > glow[i] ? 0.55 : 0.09);
+        const g = glow[i];
+        c.fillStyle =
+          g < 0.02
+            ? "#1f1f21"
+            : `rgb(${lerp(31, 211, g)}, ${lerp(31, 250, g)}, ${lerp(33, 114, g)})`;
+        c.beginPath();
+        c.arc(px, py, step * (0.26 + 0.17 * g), 0, 7);
+        c.fill();
+      }
+  });
+</script>

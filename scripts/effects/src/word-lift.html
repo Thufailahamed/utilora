@@ -1,0 +1,69 @@
+<!--
+name: Word lift
+summary: One word in a sentence keeps changing by rolling up like a lift indicator.
+triggers: loop
+subject: text
+tech: CSS, JavaScript
+tags: rotate, words, headline, rolling
+auto: none
+-->
+<style>
+  html {
+    background: #efeee9;
+    color: #121212;
+  }
+  main {
+    height: 100vh;
+    display: grid;
+    align-content: center;
+    padding: 0 6vw;
+  }
+  h1 {
+    font-size: clamp(40px, 10.4vw, 176px);
+  }
+  .slot {
+    display: inline-block;
+    position: relative;
+    vertical-align: bottom;
+    height: 1.12em;
+    overflow: hidden;
+    transition: width 0.7s cubic-bezier(0.7, 0, 0.15, 1);
+    background: #121212;
+    color: #d3fa72;
+    border-radius: 0.14em;
+  }
+  .slot b {
+    position: absolute;
+    left: 0.14em;
+    top: 0.05em;
+    font-weight: inherit;
+    white-space: nowrap;
+    transition: transform 0.7s cubic-bezier(0.7, 0, 0.15, 1);
+  }
+</style>
+<main>
+  <h1>
+    We make things
+    <span class="slot"
+      ><b>quiet</b><b>sturdy</b><b>by hand</b><b>to last</b></span
+    >
+  </h1>
+</main>
+<script>
+  const slot = one(".slot");
+  const words = all("b", slot);
+  let n = 0;
+  const show = () => {
+    slot.style.width = `${words[n].offsetWidth + words[n].offsetLeft * 2}px`;
+    words.forEach((w, i) => {
+      const place = (i - n + words.length) % words.length;
+      // Only the word that leaves and the word that arrives may be seen moving.
+      w.style.visibility =
+        place === 0 || place === words.length - 1 ? "visible" : "hidden";
+      w.style.transform = `translateY(${place === 0 ? 0 : place === words.length - 1 ? -115 : 115}%)`;
+    });
+  };
+  show();
+  addEventListener("resize", show);
+  if (!still) setInterval(() => ((n = (n + 1) % words.length), show()), 1700);
+</script>

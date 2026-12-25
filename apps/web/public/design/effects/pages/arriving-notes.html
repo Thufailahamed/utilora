@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Arriving notes</title>
+<!-- Arriving notes by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+html {
+  background: #ff6937;
+  color: #121212;
+}
+main {
+  height: 100vh;
+  display: grid;
+  place-content: center;
+  font-size: max(min(2vw, 3vh, 24px), min(3.6vw, 1.9vh), 10px);
+}
+ul {
+  width: min(26em, 92vw);
+  height: 27em;
+  max-height: 100vh;
+  overflow: hidden;
+  padding: 0;
+  list-style: none;
+  mask: linear-gradient(#000 62%, transparent);
+}
+li {
+  display: grid;
+  grid-template-rows: 1fr;
+}
+li > div {
+  min-height: 0;
+}
+li.new {
+  animation: open 0.6s cubic-bezier(0.3, 1.2, 0.4, 1) backwards;
+}
+li.new article {
+  animation: land 0.6s cubic-bezier(0.3, 1.4, 0.5, 1) backwards;
+}
+article {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  margin-bottom: 0.7em;
+  padding: 1em;
+  border-radius: 1.5em;
+  background: #fff;
+  transform-origin: 50% 0;
+}
+article > i {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 3em;
+  height: 3em;
+  border-radius: 1em;
+  background: var(--c);
+  color: #fff;
+}
+svg {
+  display: block;
+  width: 1.5em;
+  height: 1.5em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+strong {
+  display: block;
+  font-weight: 620;
+  letter-spacing: -0.02em;
+}
+p {
+  margin-top: 0.25em;
+  color: #626260;
+}
+@keyframes open {
+  from {
+    grid-template-rows: 0fr;
+  }
+}
+@keyframes land {
+  from {
+    opacity: 0;
+    transform: translateY(-2em) scale(0.8);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01s !important;
+    animation: none !important;
+  }
+}
+</style>
+</head>
+<body>
+<main>
+  <ul aria-label="Notices">
+    <li>
+      <div>
+        <article style="--c: #0b7d5e">
+          <i
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12.5l4.5 4.5L19 7" /></svg
+          ></i>
+          <div>
+            <strong>Backup finished</strong>
+            <p>All 48 files are safe</p>
+          </div>
+        </article>
+      </div>
+    </li>
+    <li>
+      <div>
+        <article style="--c: #425bff">
+          <i
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 6h16v14H4z" />
+              <path d="M4 10h16" />
+              <path d="M8 3v4" />
+              <path d="M16 3v4" /></svg
+          ></i>
+          <div>
+            <strong>Lunch in ten minutes</strong>
+            <p>Table by the window</p>
+          </div>
+        </article>
+      </div>
+    </li>
+    <li>
+      <div>
+        <article style="--c: #121212">
+          <i
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 6h18v12H3z" />
+              <path d="M3 7l9 7 9-7" /></svg
+          ></i>
+          <div>
+            <strong>New letter</strong>
+            <p>The museum wrote back</p>
+          </div>
+        </article>
+      </div>
+    </li>
+    <li>
+      <div>
+        <article style="--c: #8656f5">
+          <i
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 6h6l2 3h10v10H3z" /></svg
+          ></i>
+          <div>
+            <strong>Folder shared</strong>
+            <p>Holiday pictures</p>
+          </div>
+        </article>
+      </div>
+    </li>
+    <li>
+      <div>
+        <article style="--c: #c2347d">
+          <i
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z" />
+              <path d="M10 21h4" /></svg
+          ></i>
+          <div>
+            <strong>Kettle is ready</strong>
+            <p>It switched itself off</p>
+          </div>
+        </article>
+      </div>
+    </li>
+    <li>
+      <div>
+        <article style="--c: #b8431a">
+          <i
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 20l-8-8a5 5 0 0 1 8-6 5 5 0 0 1 8 6z" /></svg
+          ></i>
+          <div>
+            <strong>Saved to favourites</strong>
+            <p>A quiet place to read</p>
+          </div>
+        </article>
+      </div>
+    </li>
+  </ul>
+</main>
+<script>
+const one = (s, root = document) => root.querySelector(s);
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Calls fn(seconds, delta) on every frame. Time stands still for people who
+// prefer reduced motion; input still works.
+const frame = (fn) => {
+  let last = performance.now();
+  let time = 0;
+  const step = (now) => {
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    if (!still) time += dt;
+    fn(time, dt);
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+};
+
+const list = one("ul");
+let next = 1.4;
+frame((time) => {
+  if (time < next) return;
+  next = time + 1.9;
+  // The oldest notice is far below the edge. It returns at the top.
+  const note = list.lastElementChild;
+  note.classList.remove("new");
+  list.prepend(note);
+  void note.offsetWidth; // starts the animation again
+  note.classList.add("new");
+});
+</script>
+</body>
+</html>

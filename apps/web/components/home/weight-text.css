@@ -1,0 +1,11 @@
+.wt {
+  display: inline-block;
+}
+.wt-word {
+  display: inline-block;
+  white-space: nowrap;
+}
+.wt [data-letter] {
+  display: inline-block;
+  font-weight: var(--rest);
+}

@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Unfolding player notice</title>
+<!--
+Unfolding player notice by alexruix, from Uiverse
+https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Notifications/alexruix_gentle-octopus-87.html
+Demo pictures were replaced with public domain ones.
+
+MIT License
+
+Copyright (c) 2023 Uiverse.io
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+html { background: #e8e8e8; color: #111; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; overflow-x: hidden; }
+@media (min-width: 600px) { body { zoom: 1.43; min-height: 69.72vh; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+.notification {
+  display: flex;
+  width: 0;
+  background: #ddd;
+  border-radius: 10px;
+  animation: slideIn 1s ease-in-out 1.25s forwards;
+}
+
+.notification-info {
+  display: inline-flex;
+  overflow: hidden;
+  background-color: #181818;
+  color: #fff;
+  width: 100%;
+  border-radius: 12px 8px 8px 12px;
+  padding-left: 16px;
+  align-items: center;
+}
+
+.notification-text {
+  opacity: 0;
+  padding: 10px 8px;
+  white-space: nowrap;
+  animation: textInfo 1s ease-in-out 1.5s forwards;
+}
+
+.highlight {
+  color: #ffc300;
+}
+
+.box-avatar {
+  background-color: #181818;
+  padding: 6px;
+  width: 4.5em;
+  height: 4.5em;
+  border-radius: 50%;
+  margin-right: -20px;
+  box-shadow:
+    6.2px 3.1px 38.2px -6px rgba(0, 0, 0, 0.2),
+    63px 32px 176px -6px rgba(0, 0, 0, 0.1);
+  z-index: 1;
+}
+
+.avatar {
+  background-color: #fda203;
+  padding: 0.6em;
+  border-radius: 50%;
+}
+
+.avatar-icon {
+  width: 100%;
+  height: 100%;
+  fill: white;
+  animation: grow 2s ease-in-out 3;
+}
+
+/*Animations*/
+@keyframes slideIn {
+  0% {
+    width: 0;
+    padding: 2px;
+  }
+
+  100% {
+    width: 250px;
+    padding: 2px;
+  }
+}
+
+@keyframes textInfo {
+  0% {
+    opacity: 0%;
+    margin-left: -20em;
+  }
+
+  100% {
+    opacity: 100%;
+    margin-left: 0;
+  }
+}
+
+@keyframes grow {
+  0% {
+    transform: scale(100%) translateY(0%);
+  }
+
+  50% {
+    transform: scale(100%) translateY(-10%);
+  }
+
+  100% {
+    transform: scale(100%) translateY(0%);
+  }
+}
+</style>
+</head>
+<body>
+<div class="box-avatar">
+  <div class="avatar">
+    <svg class="avatar-icon" viewBox="0 0 17 15">
+      <path
+        d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1H3Zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"
+      ></path>
+    </svg>
+  </div>
+</div>
+<div class="notification">
+  <div class="notification-info">
+    <p class="notification-text">
+      <span class="highlight">Player</span> reached <b>level 15!</b>
+    </p>
+  </div>
+</div>
+</body>
+</html>

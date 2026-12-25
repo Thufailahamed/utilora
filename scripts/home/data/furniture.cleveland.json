@@ -1,0 +1,4123 @@
+{
+  "source": {
+    "id": "cleveland",
+    "name": "The Cleveland Museum of Art",
+    "category": "furniture",
+    "url": "https://www.clevelandart.org/open-access",
+    "method": "Open Access API",
+    "license": "CC0",
+    "evidence": "share_license_status = CC0 on each record",
+    "found": 352,
+    "published": 89,
+    "duplicates": 1,
+    "rejected": { "Fragment, study or not furniture": 262 },
+    "importedAt": "2026-12-24T09:27:50.143Z"
+  },
+  "items": [
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Tea Table",
+      "author": "Carlo Bugatti (Italian, 1856–1940)",
+      "sourceUrl": "https://clevelandart.org/art/1991.45",
+      "license": "CC0-1.0",
+      "kind": "Table",
+      "styles": ["Historic"],
+      "tags": ["inlaid wood (mahogany?)", "inlays of ivory or bone", "metal"],
+      "description": "Luxurious materials might catch the eye first, but a closer look reveals the imaginary creatures that adorn the surface of this table. Featuring elaborate arches, a favorite motif that appeared throughout Bugatti's furniture, this fantastical imagery is a window into the designer's expressive imagination.",
+      "size": [0.67, 0.41, 0.72],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.67 × 0.41 × 0.72 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1907",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "inlaid wood (mahogany?), cast and gilded bronze mounts, inlays of ivory or bone, metal, and mother-of-pearl (marine mussels or pearl oysters)",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France, Paris",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1991.45/1991.45_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "tea-table-cma156112",
+      "source": "cleveland",
+      "colors": ["#aeaeae", "#707070", "#8f8f8f", "#6d4f30", "#8e734a"],
+      "width": 723,
+      "height": 900
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Sideboard",
+      "author": "Joseph Alexis Bailly (American, 1825–1883)",
+      "sourceUrl": "https://clevelandart.org/art/1985.72",
+      "license": "CC0-1.0",
+      "kind": "Cabinet",
+      "styles": ["Historic"],
+      "tags": ["walnut"],
+      "description": "Newly acquired wealth from railroad production, manufacturing, and an expanded economy produced a new elite class of Americans who looked abroad for sources of decoration to adorn their lives. Grand, baronial furniture, reminiscent of German hunting lodges or French castles, became popular during the mid 1800s among America’s wealthy. Elaborate displays of abundance were reflected in the carvings ",
+      "size": [2.11, 0.69, 2.9],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "2.11 × 0.69 × 2.9 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1855",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "walnut",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "America, Pennsylvania, Philadelphia?, 19th century",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1985.72/1985.72_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "sideboard-cma152834",
+      "source": "cleveland",
+      "colors": ["#8d8d8d", "#4f342c", "#6f544a", "#120e15", "#a77a68"],
+      "width": 687,
+      "height": 900
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Tall Clock",
+      "author": "Tiffany & Co. (America, New York, est. 1837)",
+      "sourceUrl": "https://clevelandart.org/art/1992.70",
+      "license": "CC0-1.0",
+      "kind": "Clock",
+      "styles": ["Historic"],
+      "tags": ["mahogany", "glass"],
+      "description": "In 1879, Louis Comfort Tiffany joined several other artisans to create an interior decoration firm called Associated Artists. The firm was very influential in advocating a rejection of historical styles in favor of the new fashion from more eclectic sources of inspiration, including the Islamic world and Japan. One of Tiffany's partners, Lockwood De Forest, traveled extensively in India to find ca",
+      "size": [0.66, 0.37, 2.47],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.66 × 0.37 × 2.47 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1880",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "mahogany, teak with dial faces of gilded and patinated metal, glass",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "America, New York",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1992.70/1992.70_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "tall-clock-cma156855",
+      "source": "cleveland",
+      "colors": ["#72716e", "#53504d", "#8f8e8b", "#532914", "#8b5032"],
+      "width": 474,
+      "height": 893
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Desk and Bookcase",
+      "author": "John Townsend (American, 1732–1809)",
+      "sourceUrl": "https://clevelandart.org/art/2012.43",
+      "license": "CC0-1.0",
+      "kind": "Desk",
+      "styles": ["Historic"],
+      "tags": [
+        "\"plum pudding\" mahogany",
+        "red cedar",
+        "chestnut",
+        "white pine",
+        "brass"
+      ],
+      "description": "In the 1700s, Newport, Rhode Island, was the fifth largest city in North America and one of the most important centers of shipping and trade along the Eastern Seaboard. Orders for furniture from its celebrated cabinetmakers came in from far and wide. This desk and bookcase was likely made for Oliver Wolcott Sr., a signer of the Declaration of Independence and later governor of the State of Connect",
+      "size": [1.08, 0.65, 2.4],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "1.08 × 0.65 × 2.4 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1780–95",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "\"Plum pudding\" mahogany, red cedar, chestnut, white pine, brass",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "America, Rhode Island, Newport, 18th century",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/2012.43/2012.43_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "desk-and-bookcase-cma170257",
+      "source": "cleveland",
+      "colors": ["#6e2e13", "#b1b1b1", "#6e6d6d", "#909090", "#8c4c31"],
+      "width": 654,
+      "height": 900
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Prestige stool (Kuo fo)",
+      "author": "Unknown maker, Africa, Central Africa, Cameroon, Bandjoun Kingdom, Bamileke makers",
+      "sourceUrl": "https://clevelandart.org/art/2006.138",
+      "license": "CC0-1.0",
+      "kind": "Stool",
+      "styles": ["Historic"],
+      "tags": ["wood", "cotton", "plant fiber", "glass beads", "and indigo"],
+      "description": "Bead-covered wooden stools and thrones are one of the most prevalent art forms among the various kingdoms and chiefdoms in the Cameroon Grassfields region. This example, once part of the royal treasury, belongs in the category of \"travel stools,\" usually used in conjunction with more private, minor ceremonies and rituals at the palace. The leopard imagery confirms the object’s royal status. It all",
+      "size": [0.38, 0.43, 0.51],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.38 × 0.43 × 0.51 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "possibly 1800s",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "Wood, cotton, plant fiber, glass beads, and indigo",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "Africa, Central Africa, Cameroon, Bandjoun Kingdom, Bamileke makers",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "prestige-stool-kuo-fo-cma164629",
+      "source": "cleveland",
+      "colors": ["#919090", "#4c4b4c", "#b2b1b1", "#727171", "#6e332c"],
+      "width": 768,
+      "height": 900
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Peony Floor Lamp with a Bamboo Base",
+      "author": "Clara Wolcott Driscoll (American, 1861–1944)",
+      "sourceUrl": "https://clevelandart.org/art/2018.267",
+      "license": "CC0-1.0",
+      "kind": "Lamp",
+      "styles": ["Historic"],
+      "tags": ["leaded glass", "bronze"],
+      "description": "Tiffany and his designers brought the garden inside with their floral lamp designs. They also re-created the ever-changing qualities of natural light using the light and dark tonal effects of the glass when illuminated with electric lamps. This night and day version of the Peony shade could be rotated during the day to increase or decrease the amount of light it cast—intense reds for a darker glow",
+      "facts": [
+        {
+          "label": "Made",
+          "value": "c. 1905–10",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "Leaded glass, bronze",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "America",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/2018.267/2018.267_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "peony-floor-lamp-with-a-bamboo-base-cma296869",
+      "source": "cleveland",
+      "colors": ["#090909", "#2f2f2e", "#4c4d4b", "#cf0e6d", "#ee6aaf"],
+      "width": 687,
+      "height": 900
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Cabinet",
+      "author": "André-Charles Boulle (French, 1642–1732)",
+      "sourceUrl": "https://clevelandart.org/art/1949.539",
+      "license": "CC0-1.0",
+      "kind": "Cabinet",
+      "styles": ["Historic"],
+      "tags": ["ebony"],
+      "description": "Appointed cabinetmaker to King Louis XIV in 1672, André-Charles Boulle became a master of furniture making in France during the late 1600s until his death in 1732. Known primarily for his use of marquetry, in which metal patterns are inlaid into tortoiseshell then applied within the veneered surface of the furniture, Boulle established a level of quality and craftsmanship few others could achieve.",
+      "size": [1.18, 0.5, 1.01],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "1.18 × 0.5 × 1.01 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1690",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "ebony, marquetry in metal and tortoise shell",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France, late 17th Century",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1949.539/1949.539_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "cabinet-cma127221",
+      "source": "cleveland",
+      "colors": ["#b0b0b0", "#6d6c6c", "#919191", "#15100b", "#6d5333"],
+      "width": 900,
+      "height": 714
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Cabinet",
+      "author": "André-Charles Boulle (French, 1642–1732)",
+      "sourceUrl": "https://clevelandart.org/art/1949.539.a",
+      "license": "CC0-1.0",
+      "kind": "Cabinet",
+      "styles": ["Historic"],
+      "tags": ["ebony"],
+      "description": "Appointed cabinetmaker to King Louis XIV in 1672, André-Charles Boulle became a master of furniture making in France during the late 1600s until his death in 1732. Known primarily for his use of marquetry, in which metal patterns are inlaid into tortoiseshell then applied within the veneered surface of the furniture, Boulle established a level of quality and craftsmanship few others could achieve.",
+      "size": [1.18, 0.5, 1.01],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "1.18 × 0.5 × 1.01 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1690",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "ebony, marquetry in metal and tortoiseshell",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France, late 17th Century",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1949.539.a/1949.539.a_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "cabinet-cma679331",
+      "source": "cleveland",
+      "colors": ["#b2b2b2", "#363534", "#0b0705", "#8f8f8f", "#707070"],
+      "width": 900,
+      "height": 728
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Marble Top for Cabinet",
+      "author": "André-Charles Boulle (French, 1642–1732)",
+      "sourceUrl": "https://clevelandart.org/art/1949.539.b",
+      "license": "CC0-1.0",
+      "kind": "Cabinet",
+      "styles": ["Historic"],
+      "tags": ["ebony"],
+      "description": "Appointed cabinetmaker to King Louis XIV in 1672, André-Charles Boulle became a master of furniture making in France during the late 1600s until his death in 1732. Known primarily for his use of marquetry, in which metal patterns are inlaid into tortoiseshell then applied within the veneered surface of the furniture, Boulle established a level of quality and craftsmanship few others could achieve.",
+      "facts": [
+        {
+          "label": "Made",
+          "value": "c. 1690",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "ebony, marquetry in metal and tortoiseshell",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France, late 17th Century",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1949.539.b/1949.539.b_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "marble-top-for-cabinet-cma679327",
+      "source": "cleveland",
+      "colors": ["#979693", "#4d4c48", "#75736b", "#2b120b", "#c2bdb4"],
+      "width": 900,
+      "height": 475
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Cabinet",
+      "author": "Carlo Bugatti (Italian, 1856–1940)",
+      "sourceUrl": "https://clevelandart.org/art/1984.177",
+      "license": "CC0-1.0",
+      "kind": "Cabinet",
+      "styles": ["Historic"],
+      "tags": ["glass doors and mirror"],
+      "description": "In both form and decoration this cabinet typifies the work of Carlo Bugatti. Asymmetrical, with a tower-like element at one side, there are Islamic-inspired ornaments throughout its design, notably the onion-shaped arches in the upper half of the cabinet. Japanese influence is also evident in the white metal inlays and in the sepia-painted parchment panels. The cabinet displays an extensive vocabu",
+      "size": [1.41, 0.55, 2.25],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "1.41 × 0.55 × 2.25 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1895",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "wood with metal inlays and painted parchment, glass doors and mirror",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France, late 19th Century",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1984.177/1984.177_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "cabinet-cma151884",
+      "source": "cleveland",
+      "colors": ["#504d4c", "#141510", "#716d6d", "#b8a88c", "#99886b"],
+      "width": 676,
+      "height": 893
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Wardrobe (Kast)",
+      "author": "Unknown maker, Netherlands, Holland",
+      "sourceUrl": "https://clevelandart.org/art/1982.57",
+      "license": "CC0-1.0",
+      "kind": "Cabinet",
+      "styles": ["Historic"],
+      "tags": [],
+      "description": "After the founding of the Dutch East India Company in 1602, the use of exotic, imported wood veneers in furniture became more prevalent. So too did the use of perspective and mathematical systems in laying out the veneers. The combination produced a style of decoration that spread across Europe and even to the young colonies in America.",
+      "size": [2.24, 0.85, 2.44],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "2.24 × 0.85 × 2.44 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1625–50",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "oak with ebony and rosewood veneers",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "Netherlands, Holland",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1982.57/1982.57_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "wardrobe-kast-cma151012",
+      "source": "cleveland",
+      "colors": ["#575453", "#8f8c8d", "#322f2b", "#92532a", "#6d3716"],
+      "width": 715,
+      "height": 893
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Clock",
+      "author": "André-Charles Boulle (French, 1642–1732)",
+      "sourceUrl": "https://clevelandart.org/art/1967.153",
+      "license": "CC0-1.0",
+      "kind": "Clock",
+      "styles": ["Historic"],
+      "tags": ["gilt bronze"],
+      "description": "Appointed cabinetmaker to King Louis XIV in 1672, André-Charles Boulle became a master of furniture making in France during the late 1600s until his death in 1732. Known primarily for his use of marquetry, in which metal patterns are inlaid into tortoiseshell then applied within the veneered surface of the furniture, Boulle established a level of quality and craftsmanship few others could achieve.",
+      "facts": [
+        {
+          "label": "Made",
+          "value": "c. 1695",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "tortoise shell and brass inlay, gilt bronze",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France, late 17th Century",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1967.153/1967.153_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "clock-cma143175",
+      "source": "cleveland",
+      "colors": ["#a9aaaf", "#302c29", "#756854", "#cdcbd1", "#96876e"],
+      "width": 555,
+      "height": 893
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Armchair",
+      "author": "Louis Comfort Tiffany (American, 1848–1933)",
+      "sourceUrl": "https://clevelandart.org/art/1990.91",
+      "license": "CC0-1.0",
+      "kind": "Chair",
+      "styles": ["Historic"],
+      "tags": [],
+      "description": "Louis Comfort Tiffany began his artistic career as a painter, having studied with George Innes and Samuel Colman in America as well as with various artists in Paris. While he achieved some early success with his orientalist works, his interests were soon drawn to interior furnishings and design. He collaborated with other artisans to form Associated Artists in 1879 and began work on major commissi",
+      "size": [0.63, 0.64, 0.83],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.63 × 0.64 × 0.83 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1891–93",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "Primavera with inlays of brass and various woods",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "America, New York",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1990.91/1990.91_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "armchair-cma155652",
+      "source": "cleveland",
+      "colors": ["#909090", "#161615", "#717171", "#505050", "#acacac"],
+      "width": 705,
+      "height": 893
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Screen with European Figures (obverse) and Landscape (reverse) with Stand",
+      "author": "Unknown maker, China, Beijing palace workshops, Qing Dynasty (1644-1911), Qianlong reign (1736-1795)",
+      "sourceUrl": "https://clevelandart.org/art/1964.243",
+      "license": "CC0-1.0",
+      "kind": "Table",
+      "styles": ["Historic"],
+      "tags": ["painted enamel", "glass painting", "and cast-iron stand"],
+      "description": "On the obverse side of this two-sided table screen is an enamel-painted copper plaque with European figures. The image is probably derived from prints. European enamelware was introduced to China through missionary-artists at the Beijing court and foreign trade in Guangzhou. On the reverse side is a glass painting of architectural landscape in the Chinese style. At the Qing court, imperial command",
+      "facts": [
+        {
+          "label": "Made",
+          "value": "1736–95",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "painted enamel, glass painting, and cast-iron stand",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "China, Beijing palace workshops, Qing Dynasty (1644-1911), Qianlong reign (1736-1795)",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1964.243/1964.243_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "screen-with-european-figures-obverse-and-landscape-rever-cma140268",
+      "source": "cleveland",
+      "colors": ["#b2b2b1", "#6c6c6c", "#909190", "#15110b", "#343029"],
+      "width": 797,
+      "height": 900
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Sofa",
+      "author": "Unknown maker, America, New York, Empire style, 19th century",
+      "sourceUrl": "https://clevelandart.org/art/1971.29",
+      "license": "CC0-1.0",
+      "kind": "Sofa",
+      "styles": ["Historic"],
+      "tags": [],
+      "description": "The classically inspired elements of design such as the scrolled arms and the well executed gilt decoration identifies this sofa as an example of American Empire style furniture almost certainly made in New York City.",
+      "size": [1.96, 0.64, 0.85],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "1.96 × 0.64 × 0.85 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1820",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "wood with painted and gilded decoration",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "America, New York, Empire style, 19th century",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1971.29/1971.29_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "sofa-cma146102",
+      "source": "cleveland",
+      "colors": ["#53504e", "#343230", "#6f6e6f", "#8e8c8e", "#926d32"],
+      "width": 1263,
+      "height": 703
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Cabinet",
+      "author": "Louis Majorelle (French, 1859–1926)",
+      "sourceUrl": "https://clevelandart.org/art/1976.53",
+      "license": "CC0-1.0",
+      "kind": "Cabinet",
+      "styles": ["Historic"],
+      "tags": [],
+      "description": "The Majorelle family operated a large furniture making business at Nancy in eastern France. There they produced distinguished furniture in the Art Nouveau style. That style is well illustrated in the curvilinear, abstract wood marquetry (an inlaid, veneered pattern) on the doors of this cabinet.",
+      "size": [1.63, 0.58, 1.31],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "1.63 × 0.58 × 1.31 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1910",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "wood marquetry with metal mounts",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France, early 20th Century",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1976.53/1976.53_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "cabinet-cma148803",
+      "source": "cleveland",
+      "colors": ["#514f51", "#706d70", "#313030", "#904a17", "#8b898c"],
+      "width": 900,
+      "height": 689
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Overmantel Mirror",
+      "author": "James Pascall (British, c. 1697–1746)",
+      "sourceUrl": "https://clevelandart.org/art/2006.3",
+      "license": "CC0-1.0",
+      "kind": "Mirror",
+      "styles": ["Historic"],
+      "tags": [],
+      "description": "The carved ostrich feathers along the top of this mirror are a likely reference to the emblem of Frederick, Prince of Wales (1707–1751), the eldest son of George II (reigned 1727–1760), who pitted himself against his father and even set up a rival court of advisors in London. He saw himself as much more sophisticated and worldly, and in the world of design, harbored a love of all things French and",
+      "facts": [
+        {
+          "label": "Made",
+          "value": "c. 1740",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "carved giltwood and glass",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "England, 18th century",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/2006.3/2006.3_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "overmantel-mirror-cma164927",
+      "source": "cleveland",
+      "colors": ["#6f726e", "#3d4346", "#8d908e", "#0d0d0b", "#cfae8c"],
+      "width": 1263,
+      "height": 625
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Candle Stand (torchère) (1 of 2)",
+      "author": "Thomas Chippendale (British, 1718–1779)",
+      "sourceUrl": "https://clevelandart.org/art/2018.203.1",
+      "license": "CC0-1.0",
+      "kind": "Table",
+      "styles": ["Historic"],
+      "tags": ["gilt-wood", "gesso"],
+      "description": "This gilded candle stand was made by Thomas Chippendale, the most renowned cabinetmaker in eighteenth-century London, for the grand drawing room of Brocket Hall, a large country house in Hertfordshire, England. With finely carved acanthus leaves, swags, fluting, and oval masks depicting the Roman goddess Diana, this candle stand exhibits Chippendale’s masterful understanding of neoclassical propor",
+      "size": [0.56, 0.51, 1.24],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.56 × 0.51 × 1.24 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1773",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "Gilt-wood, gesso",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "England, 18th century",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/2018.203.1/2018.203.1_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "candle-stand-torche-re-1-of-2-cma317973",
+      "source": "cleveland",
+      "colors": ["#ceccd3", "#b0aeb4", "#908e93", "#333234", "#6f6d72"],
+      "width": 565,
+      "height": 900
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Side Table with Everted Ends",
+      "author": "Unknown maker, China, Ming dynasty (1368–1644)",
+      "sourceUrl": "https://clevelandart.org/art/1955.42",
+      "license": "CC0-1.0",
+      "kind": "Table",
+      "styles": ["Historic"],
+      "tags": [],
+      "description": "Classic Chinese furniture is an art of carpentry and joinery, which makes use of a mortise-and-tenon framework. Design and craftsmanship, coupled with the organic material of the hardwood, create endless aesthetic possibilities. This side table is beautifully carved with cloud-collar spandrels on the aprons as well as openwork panels with cloud-collar patterns inset between the legs and the feet. ",
+      "facts": [
+        {
+          "label": "Made",
+          "value": "late 1500s–1600s",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "redwood veneer and camphor wood",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "China, Ming dynasty (1368–1644)",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1955.42/1955.42_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "side-table-with-everted-ends-cma132990",
+      "source": "cleveland",
+      "colors": ["#ccccd4", "#adaeb5", "#321a17", "#929094", "#767274"],
+      "width": 900,
+      "height": 487
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Stool",
+      "author": "Unknown maker, Africa, Central Africa, Democratic Republic of the Congo, Mangbetu-style maker",
+      "sourceUrl": "https://clevelandart.org/art/1929.320",
+      "license": "CC0-1.0",
+      "kind": "Stool",
+      "styles": ["Historic"],
+      "tags": ["wood"],
+      "description": "Such stools were highly prized by their female owners. Sculpted by master artists with widespread reputations, they were often \"signed\" with a deeply cut mark on the base. This groove was then filled with red camwood as an expression of blessings and good wishes for the stool's owner.",
+      "facts": [
+        {
+          "label": "Made",
+          "value": "by 1928",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "wood",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "Africa, Central Africa, Democratic Republic of the Congo, Mangbetu-style maker",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1929.320/1929.320_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "stool-cma110790",
+      "source": "cleveland",
+      "colors": ["#ababaa", "#12100c", "#545350", "#342f27", "#8e8475"],
+      "width": 1105,
+      "height": 893
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Pair of Bookcases (Bibliothèques)",
+      "author": "Charles Cressent (French, 1685–1768)",
+      "sourceUrl": "https://clevelandart.org/art/1958.129",
+      "license": "CC0-1.0",
+      "kind": "Shelving",
+      "styles": ["Historic"],
+      "tags": ["gilt metal mounts"],
+      "description": "One of the obligations of a wealthy existence in the early 1700s was an interest in reading, or at least the impression of developing such an interest. Large bookcases such as these helped in that pursuit as they kept elaborately leather-bound books neatly behind a screen. The broad panels of marquetry and gilt-bronze mounts below suggest that the overall decorative scheme of figures symbolizing G",
+      "size": [1.32, 0.57, 2.48],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "1.32 × 0.57 × 2.48 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1720",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "kingwood and rosewood veneers, gilt metal mounts",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1958.129/1958.129_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "pair-of-bookcases-bibliothe-ques-cma135086",
+      "source": "cleveland",
+      "colors": ["#342d2a", "#524f4f", "#706c6c", "#8e502a", "#b46715"],
+      "width": 900,
+      "height": 681
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Ceremonial Chair or Throne (citwamo ca mangu)",
+      "author": "Unknown maker, Africa, Central Africa, Angola, Chokwe-style carver",
+      "sourceUrl": "https://clevelandart.org/art/2024.140",
+      "license": "CC0-1.0",
+      "kind": "Chair",
+      "styles": ["Historic"],
+      "tags": ["wood", "upholstery studs", "leather"],
+      "description": "This citwamo ca mangu chair bears over 40 sculpted figures arranged in complex compositions across the chair’s top rail (back), stretchers (rungs), and legs; all symbolize the power of Chokwe supreme chiefs. Such chairs typically bear a dozen or fewer figures. Scenes of royal life and power wrap around the seat, reinforcing how the chief and his family are at the center of their polity and its bus",
+      "size": [0.55, 0.55, 1.07],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.55 × 0.55 × 1.07 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "1800s",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "Wood, upholstery studs, leather",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "Africa, Central Africa, Angola, Chokwe-style carver",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/2024.140/2024.140_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "ceremonial-chair-or-throne-citwamo-ca-mangu-cma678264",
+      "source": "cleveland",
+      "colors": ["#afafaf", "#6e6e6e", "#cccccc", "#919191", "#352d29"],
+      "width": 695,
+      "height": 900
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Pair of Roundback Armchairs: Lohan Type",
+      "author": "Unknown maker, China, Ming dynasty (1368–1644) to Qing dynasty (1644–1911)",
+      "sourceUrl": "https://clevelandart.org/art/1955.40",
+      "license": "CC0-1.0",
+      "kind": "Chair",
+      "styles": ["Historic"],
+      "tags": ["rosewood (huanghuali)"],
+      "description": "In history, China moved from an original floor culture to high chairs and tables, developing a unique tradition of craftsmanship. Although still relatively unexplored, the manufacturing and styles of furniture differ by region. These horseshoe-back armchairs were made in Jiangsu province. Their simplicity and minimalist elegance are characteristic of Suzhou-style furniture and aesthetics. The back",
+      "facts": [
+        {
+          "label": "Made",
+          "value": "1600–1700s",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "Rosewood (huanghuali)",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "China, Ming dynasty (1368–1644) to Qing dynasty (1644–1911)",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1955.40/1955.40_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "pair-of-roundback-armchairs-lohan-type-cma132964",
+      "source": "cleveland",
+      "colors": ["#928c91", "#b2acb2", "#cfc9ce", "#777173", "#8a4e2c"],
+      "width": 900,
+      "height": 627
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Roundback Armchair: Lohan Type",
+      "author": "Unknown maker, China, Ming dynasty (1368–1644) to Qing dynasty (1644–1911)",
+      "sourceUrl": "https://clevelandart.org/art/1955.40.1",
+      "license": "CC0-1.0",
+      "kind": "Chair",
+      "styles": ["Historic"],
+      "tags": ["rosewood (huanghuali)"],
+      "description": "In history, China moved from an original floor culture to high chairs and tables, developing a unique tradition of craftsmanship. Although still relatively unexplored, the manufacturing and styles of furniture differ by region. This horseshoe-back armchair was made in Jiangsu province. Its simplicity and minimalist elegance is characteristic of Suzhou-style furniture and aesthetics. The back of th",
+      "facts": [
+        {
+          "label": "Made",
+          "value": "1600s–1700s",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "Rosewood (huanghuali)",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "China, Ming dynasty (1368–1644) to Qing dynasty (1644–1911)",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1955.40.1/1955.40.1_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "roundback-armchair-lohan-type-cma132965",
+      "source": "cleveland",
+      "colors": ["#b3aeb5", "#958e93", "#8a502e", "#513124", "#966d53"],
+      "width": 753,
+      "height": 900
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Candelabrum",
+      "author": "Jean Joseph de Saint-Germain (French, 1720–1791)",
+      "sourceUrl": "https://clevelandart.org/art/1946.81",
+      "license": "CC0-1.0",
+      "kind": "Lamp",
+      "styles": ["Historic"],
+      "tags": ["gilt bronze"],
+      "description": "The quality of the chasing, or finishing details, on this candelabrum is outstanding, evoking various surfaces such as tree bark, birds’ feathers, and the skin of cherubs. Jean Joseph de Saint-Germain was a renowned bronze caster, whose signed works bear stylistic resemblance to this artwork. The lack of logical connections between motifs, such as the miniaturization of the cherubs and architectur",
+      "size": [0.49, 0.4, 0.72],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.49 × 0.4 × 0.72 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1750",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "gilt bronze",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1946.81/1946.81_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "candelabrum-cma125102",
+      "source": "cleveland",
+      "colors": ["#b2b2b2", "#6f6f6f", "#8f8f8f", "#b0904f", "#906d31"],
+      "width": 675,
+      "height": 900
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Dressing Table Mirror",
+      "author": "Tiffany Glass & Decorating Company (America, New York, 1892–1902)",
+      "sourceUrl": "https://clevelandart.org/art/1977.168",
+      "license": "CC0-1.0",
+      "kind": "Mirror",
+      "styles": ["Historic"],
+      "tags": [],
+      "description": "By 1900 Louis Comfort Tiffany had expanded his empire by increasing the firm’s production of “fancy goods,” including inkstands, candlesticks, clocks, small boxes, desk sets, tea screens, and other functional objects, such as this dressing table mirror. These smaller, more affordable luxury items were designed with as much thought to artistry as the great stained glass windows and lamps through wh",
+      "size": [0.33, 0.19, 0.32],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.33 × 0.19 × 0.32 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1900–1902",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "bronze and Favrile glass mosaic",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "America, New York",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1977.168/1977.168_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "dressing-table-mirror-cma149015",
+      "source": "cleveland",
+      "colors": ["#8f9091", "#31302f", "#50504c", "#707071", "#cac9c7"],
+      "width": 750,
+      "height": 653
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Sideboard",
+      "author": "Duncan Phyfe and Son (American, 1768–1854)",
+      "sourceUrl": "https://clevelandart.org/art/2000.72.1",
+      "license": "CC0-1.0",
+      "kind": "Cabinet",
+      "styles": ["Historic"],
+      "tags": [],
+      "description": "Easily the most famous American furniture maker, Duncan Phyfe (born Scotland, 1768-1854) gave his name to New York furniture that is similar to English Sheraton pieces of the early 19th century-characterized by simple designs, straight lines, thin legs, and classical ornamentation. Despite the fashionable success enjoyed by his work, Phyfe responded to stylistic changes, and by the 1830s had evolv",
+      "size": [1.69, 0.6, 0.99],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "1.69 × 0.6 × 0.99 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1840",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "chiefly rosewood veneer with pine and poplar secondary woods",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "America, New York",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/2000.72.1/2000.72.1_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "sideboard-cma161710",
+      "source": "cleveland",
+      "colors": ["#302b2b", "#948e91", "#746e6f", "#524b4c", "#6b3517"],
+      "width": 1263,
+      "height": 808
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Roundback Armchair: Lohan Type",
+      "author": "Unknown maker, China, Jiangsu province, Ming dynasty (1368–1644) or Qing dynasty (1644–1911)",
+      "sourceUrl": "https://clevelandart.org/art/1955.40.2",
+      "license": "CC0-1.0",
+      "kind": "Chair",
+      "styles": ["Historic"],
+      "tags": ["rosewood (huanghuali)"],
+      "description": "In history, China moved from an original floor culture to high chairs and tables, developing a unique tradition of craftsmanship. Although still relatively unexplored, the manufacturing and styles of furniture differ by region. This horseshoe-back armchair was made in Jiangsu province. Its simplicity and minimalist elegance is characteristic of Suzhou-style furniture and aesthetics. The back of th",
+      "facts": [
+        {
+          "label": "Made",
+          "value": "1600s–1700s",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "Rosewood (huanghuali)",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "China, Jiangsu province, Ming dynasty (1368–1644) or Qing dynasty (1644–1911)",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1955.40.2/1955.40.2_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "roundback-armchair-lohan-type-cma132966",
+      "source": "cleveland",
+      "colors": ["#aea9b0", "#71472f", "#756f71", "#4b2b1c", "#a67b67"],
+      "width": 807,
+      "height": 900
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Child's Throne",
+      "author": "Pierre-Marie Balny le Jeune (French, 1832)",
+      "sourceUrl": "https://clevelandart.org/art/1988.58",
+      "license": "CC0-1.0",
+      "kind": "Chair",
+      "styles": ["Historic"],
+      "tags": ["carved and gilded wood", "leather upholstery"],
+      "description": "This chair was made for the young, presumed successor to the French throne who ruled briefly as Henri V in 1830, the last of the direct Bourbon line. He is depicted at the center of the top rail protected by female figures representing France and Minerva, the Roman goddess of wisdom. Fleurs-de-lis and the Gallic rooster, symbols of French royalty and the French people, decorate the upholstery.",
+      "size": [0.45, 0.42, 0.84],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.45 × 0.42 × 0.84 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "1822",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "carved and gilded wood, leather upholstery",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France, Paris",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1988.58/1988.58_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "child-s-throne-cma154245",
+      "source": "cleveland",
+      "colors": ["#4f4c4d", "#161515", "#747072", "#b19069", "#8e6939"],
+      "width": 656,
+      "height": 893
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Prestige Chair",
+      "author": "Unknown maker, Africa, Central Africa, Cameroon, Babanki-style maker",
+      "sourceUrl": "https://clevelandart.org/art/1983.33",
+      "license": "CC0-1.0",
+      "kind": "Chair",
+      "styles": ["Historic"],
+      "tags": ["wood and paint"],
+      "description": "This stately chair attributed to the Babanki peoples of the Cameroon Grassfields features an unusual configuration of male and female figures. They are mounted on stylized leopards, animals revered as embodiments of power and royalty, which stand atop a base of three undulating rings bearing 24 heads. Chairs like this one serve as visual records that help mark kingships through the ages, conveying",
+      "size": [0.53, 0.45, 0.81],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.53 × 0.45 × 0.81 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "1800s",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "Wood and paint",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "Africa, Central Africa, Cameroon, Babanki-style maker",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1983.33/1983.33_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "prestige-chair-cma151452",
+      "source": "cleveland",
+      "colors": ["#181715", "#aeaead", "#d1d1d1", "#53504b", "#73726e"],
+      "width": 686,
+      "height": 893
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Small Chest with Inner Drawers",
+      "author": "Unknown maker, China, Qing dynasty (1644-1911)",
+      "sourceUrl": "https://clevelandart.org/art/1982.117",
+      "license": "CC0-1.0",
+      "kind": "Dresser",
+      "styles": ["Historic"],
+      "tags": [],
+      "description": "This small chest fitted with drawers and a tray was used to store seals, cosmetic utensils, or other necessities of daily life. Chests were portable and placed on tables or shelves and were secured with a metal pin inserted through the metal loops on the front panels. The rare tropical hardwood ( huanghuali ) would have been only affordable to individuals of a higher social status.",
+      "size": [0.41, 0.36, 0.41],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.41 × 0.36 × 0.41 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "1700s",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "Rosewood (huanghuali) and metal",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "China, Qing dynasty (1644-1911)",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1982.117/1982.117_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "small-chest-with-inner-drawers-cma150685",
+      "source": "cleveland",
+      "colors": ["#cccfd0", "#8d4727", "#54352b", "#746853", "#b1a597"],
+      "width": 900,
+      "height": 757
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Chest-on-Chest",
+      "author": "Unknown maker, America, Rhode Island, Providence, early 19th Century",
+      "sourceUrl": "https://clevelandart.org/art/1976.170",
+      "license": "CC0-1.0",
+      "kind": "Dresser",
+      "styles": ["Historic"],
+      "tags": ["mahogany"],
+      "description": "Block-fronted case furniture-that is, pieces with façades that vary in the plane of their relief by extending forward at the sides and receding in the center-decorated with carved shell ornaments, has long been among the most admired of 18th-century American furniture. The sophisticated examples of such pieces were presumed to have been made in Newport, Rhode Island, particularly by members of the",
+      "size": [1.09, 0.62, 2.35],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "1.09 × 0.62 × 2.35 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1800",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "mahogany",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "America, Rhode Island, Providence, early 19th Century",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1976.170/1976.170_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "chest-on-chest-cma148728",
+      "source": "cleveland",
+      "colors": ["#313131", "#504f4f", "#6e6d6d", "#673018", "#a7908b"],
+      "width": 596,
+      "height": 893
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Low Table (kang zhuo) with Dragons in Clouds",
+      "author": "Unknown maker, China, Ming dynasty (1368-1644) or Qing dynasty (1644-1911)",
+      "sourceUrl": "https://clevelandart.org/art/1964.228",
+      "license": "CC0-1.0",
+      "kind": "Table",
+      "styles": ["Historic"],
+      "tags": [],
+      "description": "Originally, low tables were placed on a kang, a raised platform made of brick and heated by a fire underneath, which served as a bed and living space on cold winter days in northern China. During the daytime, these platforms could accommodate two sitters with a kang table placed between them. In the warmer south, kang tables were used on daybeds made of wood. By the Ming and Qing dynasties, furnit",
+      "size": [0.97, 0.69, 0.29],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.97 × 0.69 × 0.29 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "1600s–1700s",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "Rosewood (huanghuali) and metal",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "China, Ming dynasty (1368-1644) or Qing dynasty (1644-1911)",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1964.228/1964.228_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "low-table-kang-zhuo-with-dragons-in-clouds-cma140246",
+      "source": "cleveland",
+      "colors": ["#b0afaf", "#949291", "#50332c", "#73706e", "#2b1b17"],
+      "width": 900,
+      "height": 400
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Console Table Depicting Chronos, or Father Time",
+      "author": "Unknown maker, Italy, probably Rome, late 17th-early 18th Century",
+      "sourceUrl": "https://clevelandart.org/art/1968.31",
+      "license": "CC0-1.0",
+      "kind": "Table",
+      "styles": ["Historic"],
+      "tags": ["painted and gilded wood", "marble top"],
+      "description": "The marble tabletop is supported by a gilded wooden figure of Father Time (or “Chronos”) adorned with his typical attributes of wings, a scythe, and an hourglass. The metaphorical weight of his eternal role is emphasized as he bears the heavy stone slab on his shoulders while reaching up to ensure its balance.",
+      "size": [1.07, 0.63, 0.95],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "1.07 × 0.63 × 0.95 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1700",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "painted and gilded wood, marble top",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "Italy, probably Rome, late 17th-early 18th Century",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1968.31/1968.31_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "console-table-depicting-chronos-or-father-time-cma143929",
+      "source": "cleveland",
+      "colors": ["#352d2c", "#140c08", "#704916", "#92672f", "#69574d"],
+      "width": 900,
+      "height": 892
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Flower Stand (Jardinière)",
+      "author": "Pierre Philippe Thomire (French, 1751–1843)",
+      "sourceUrl": "https://clevelandart.org/art/1960.94",
+      "license": "CC0-1.0",
+      "kind": "Table",
+      "styles": ["Historic"],
+      "tags": [],
+      "description": "Thomire was the most productive and famous bronze caster in Paris around 1800. The border of this flower stand was cast from the same molds used for a centerpiece signed by Thomire; therefore, the stand can safely be presumed to have been produced by Thomire as well.",
+      "facts": [
+        {
+          "label": "Made",
+          "value": "c. 1800",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "wood with gilt bronze mounts",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1960.94/1960.94_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "flower-stand-jardinie-re-cma136523",
+      "source": "cleveland",
+      "colors": ["#8f8f8f", "#aeaead", "#2e2e2e", "#727272", "#4f4f4f"],
+      "width": 698,
+      "height": 893
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Side Table",
+      "author": "Unknown maker, China, Ming dynasty (1368-1644) or Qing dynasty (1644-1911)",
+      "sourceUrl": "https://clevelandart.org/art/1964.229",
+      "license": "CC0-1.0",
+      "kind": "Table",
+      "styles": ["Historic"],
+      "tags": ["rosewood (huanghuali)"],
+      "description": "Long, rectangular tables were often placed against a wall to hold candlestands, flower vases, or incense burners. It was customary to hang ancestor portraits, images of religious figures, or seasonal paintings above the table that would convey auspicious wishes and blessings to the family. The high legs show stylized cloud-shaped spandrels. At each end of the table, between the recessed legs, are ",
+      "size": [1.99, 0.42, 0.86],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "1.99 × 0.42 × 0.86 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "1600s",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "Rosewood (huanghuali)",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "China, Ming dynasty (1368-1644) or Qing dynasty (1644-1911)",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1964.229/1964.229_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "side-table-cma140247",
+      "source": "cleveland",
+      "colors": ["#afaeac", "#d2d0ce", "#74726f", "#512f29", "#2b1716"],
+      "width": 900,
+      "height": 469
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Side Chair",
+      "author": "Unknown maker, France, Paris",
+      "sourceUrl": "https://clevelandart.org/art/1982.4",
+      "license": "CC0-1.0",
+      "kind": "Chair",
+      "styles": ["Historic"],
+      "tags": ["mahogany"],
+      "description": "During the 1890s a new style emerged that reflected naturalistic and symbolic motifs found in Japanese and other Asian design. This movement rejected the historicism that had dominated architecture and design during the previous decades and took hold across Europe and America too. In France the style was known as \"Art Nouveau,\" after the name of the gallery belonging to its chief proponent Siegfri",
+      "size": [0.46, 0.5, 0.97],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.46 × 0.5 × 0.97 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1900",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "mahogany",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France, Paris",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1982.4/1982.4_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "side-chair-cma150985",
+      "source": "cleveland",
+      "colors": ["#b0aeb5", "#989196", "#71482e", "#897571", "#986435"],
+      "width": 555,
+      "height": 900
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Pair of Stools",
+      "author": "Jean-Baptiste-Claude Sené (French, 1748–1803)",
+      "sourceUrl": "https://clevelandart.org/art/1954.385",
+      "license": "CC0-1.0",
+      "kind": "Stool",
+      "styles": ["Historic"],
+      "tags": ["carved and gilded wood"],
+      "description": "These stools were made for the gaming room of Marie-Antoinette at the Chateau de Compiègne and later placed in the Chateau de Fontainebleau.",
+      "size": [0.72, 0.52, 0.45],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.72 × 0.52 × 0.45 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "1786–87",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "carved and gilded wood",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1954.385/1954.385_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "pair-of-stools-cma131811",
+      "source": "cleveland",
+      "colors": ["#938d8d", "#cead93", "#8f6f54", "#38312c", "#eed0af"],
+      "width": 900,
+      "height": 334
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Stool",
+      "author": "Jean-Baptiste-Claude Sené (French, 1748–1803)",
+      "sourceUrl": "https://clevelandart.org/art/1954.385.1",
+      "license": "CC0-1.0",
+      "kind": "Stool",
+      "styles": ["Historic"],
+      "tags": ["carved and gilded wood"],
+      "description": "These stools were made for the gaming room of Marie-Antoinette at the Chateau de Compiègne and later placed in the Chateau de Fontainbleau.",
+      "size": [0.72, 0.52, 0.45],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.72 × 0.52 × 0.45 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "1786–87",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "carved and gilded wood",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1954.385.1/1954.385.1_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "stool-cma131812",
+      "source": "cleveland",
+      "colors": ["#938e8e", "#cfae94", "#906e52", "#36302d", "#eecfb0"],
+      "width": 900,
+      "height": 643
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Stool",
+      "author": "Jean-Baptiste-Claude Sené (French, 1748–1803)",
+      "sourceUrl": "https://clevelandart.org/art/1954.385.2",
+      "license": "CC0-1.0",
+      "kind": "Stool",
+      "styles": ["Historic"],
+      "tags": ["carved and gilded wood"],
+      "description": "This stool was made in 1786-1787 for the Queen's gaming room at the palace of Compiègne.",
+      "size": [0.72, 0.52, 0.45],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.72 × 0.52 × 0.45 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "1786–87",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "carved and gilded wood",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1954.385.2/1954.385.2_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "stool-cma131813",
+      "source": "cleveland",
+      "colors": ["#938e8d", "#cdad93", "#39322e", "#8f6f53", "#eed1af"],
+      "width": 900,
+      "height": 684
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Set of Four Armchairs and Settee",
+      "author": "Royal Savonnerie Manufactory, Chaillot Workshops (French, est. 1627)",
+      "sourceUrl": "https://clevelandart.org/art/1947.183",
+      "license": "CC0-1.0",
+      "kind": "Sofa",
+      "styles": ["Historic"],
+      "tags": ["carved wood", "wool", "hemp"],
+      "description": "These chairs belong to a suite that includes a settee (also in the CMA’s collection) and a tapestry made for a count and countess to mark their wedding in 1717. Furniture of this scale was usually placed against the wall in grand reception halls, more as a display of wealth than for use. Upholstered in Savonnerie tapestries, this suite was among the most treasured and expensive example anyone coul",
+      "size": [2.01, 0.56, 1.2],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "2.01 × 0.56 × 1.2 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1715",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "carved wood, Savonnerie knotted-pile (symmetrical rug knot) upholstery; wool, hemp",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1947.183/1947.183_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "set-of-four-armchairs-and-settee-cma125218",
+      "source": "cleveland",
+      "colors": ["#746c6f", "#ceb18e", "#514c4c", "#b09071", "#34302c"],
+      "width": 900,
+      "height": 539
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Marriage Chest",
+      "author": "Unknown maker, Spain, Catalonia, Barcelona(?), early 16th century",
+      "sourceUrl": "https://clevelandart.org/art/1915.535",
+      "license": "CC0-1.0",
+      "kind": "Dresser",
+      "styles": ["Historic"],
+      "tags": [],
+      "description": "Elaborately carved chests were given by husbands to their wives on the occasion of the wedding. Inside the home, such chests were used for the storage of clothing and were elaborately painted and gilded. This chest is an example of a type produced in Barcelona from the late 1400s onward.",
+      "size": [1.27, 0.56, 0.72],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "1.27 × 0.56 × 0.72 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1500",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "wood with painting and gilding",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "Spain, Catalonia, Barcelona(?), early 16th century",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1915.535/1915.535_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "marriage-chest-cma94980",
+      "source": "cleveland",
+      "colors": ["#524e4d", "#6f6b68", "#8d8885", "#916736", "#393028"],
+      "width": 1193,
+      "height": 893
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Desk and Bookcase",
+      "author": "Unknown maker, America, Massachusetts, Boston or vicinity",
+      "sourceUrl": "https://clevelandart.org/art/1990.96",
+      "license": "CC0-1.0",
+      "kind": "Desk",
+      "styles": ["Historic"],
+      "tags": ["mahogany and pine", "brass hardware", "gilding"],
+      "description": "During the 1700s, a desk and bookcase, sometimes called a bureau in early inventories, was among the largest and most expensive pieces of furniture in a household. Their owners were chiefly businessmen and community leaders, and because of their function as repositories for personal letters and documents, they were usually placed downstairs in a back parlor or hall. A desk and bookcase consisted o",
+      "size": [1.06, 0.56, 2.42],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "1.06 × 0.56 × 2.42 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1780",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "mahogany and pine, brass hardware, gilding",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "America, Massachusetts, Boston or vicinity",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1990.96/1990.96_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "desk-and-bookcase-cma155659",
+      "source": "cleveland",
+      "colors": ["#f3f2f2", "#d3cfce", "#ac4c2b", "#703625", "#b3968f"],
+      "width": 668,
+      "height": 900
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Console Table",
+      "author": "Jules-Michel Hardouin (1635–1737)",
+      "sourceUrl": "https://clevelandart.org/art/2008.6",
+      "license": "CC0-1.0",
+      "kind": "Table",
+      "styles": ["Historic"],
+      "tags": ["carved gilt wood"],
+      "description": "Console Table, c. 1725. carved gilt wood, marble top (griotte de campan). France. Held by The Cleveland Museum of Art.",
+      "size": [2.02, 0.7, 0.92],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "2.02 × 0.7 × 0.92 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1725",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "carved gilt wood, marble top (griotte de campan)",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/2008.6/2008.6_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "console-table-cma166768",
+      "source": "cleveland",
+      "colors": ["#b2b2b2", "#6d6d6e", "#949494", "#b48c51", "#956b31"],
+      "width": 900,
+      "height": 542
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Side Chair",
+      "author": "Unknown maker, America, New York",
+      "sourceUrl": "https://clevelandart.org/art/1988.32",
+      "license": "CC0-1.0",
+      "kind": "Chair",
+      "styles": ["Historic"],
+      "tags": ["mahogany"],
+      "description": "Chairs with their splats pierced with a decorative monogram are rare in eighteenth-century English furniture, and this chair is part of a unique American set. The initials \"R.M.L.\" are those of Robert (1718–1775) and Margaret Beekman (1724–1800) Livingston of Clemont, a house on the Hudson River north of New York City.",
+      "size": [0.57, 0.54, 1.05],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.57 × 0.54 × 1.05 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1760",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "mahogany",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "America, New York",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1988.32/1988.32_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "side-chair-cma154214",
+      "source": "cleveland",
+      "colors": ["#afaeaf", "#502e28", "#d66f75", "#757371", "#f38d95"],
+      "width": 727,
+      "height": 893
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Chest",
+      "author": "Unknown maker, America, Massachusetts, Connecticut River Valley (Hampshire county), late 17th - early 18th century",
+      "sourceUrl": "https://clevelandart.org/art/1915.569",
+      "license": "CC0-1.0",
+      "kind": "Dresser",
+      "styles": ["Historic"],
+      "tags": ["oak"],
+      "description": "Lift-top storage chests with drawers are one of the most typical furniture forms of the 1700s. Although this chest was clearly made by someone far removed from more sophisticated English examples, its maker produced a distinctly energetic form. The carved decoration includes an intricate tulip-and-leaf pattern. The letters \"AA\" in the center of the blocks on either side of the central motif indica",
+      "size": [1.23, 0.47, 0.97],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "1.23 × 0.47 × 0.97 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "1690–1720",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "oak",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "America, Massachusetts, Connecticut River Valley (Hampshire county), late 17th - early 18th century",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1915.569/1915.569_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "chest-cma95022",
+      "source": "cleveland",
+      "colors": ["#4e3927", "#525152", "#6e6d6f", "#161413", "#8d8b8c"],
+      "width": 1099,
+      "height": 893
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Chest",
+      "author": "Unknown maker, America, Massachusetts, perhaps Salem, 18th century",
+      "sourceUrl": "https://clevelandart.org/art/1984.161",
+      "license": "CC0-1.0",
+      "kind": "Dresser",
+      "styles": ["Historic"],
+      "tags": ["oak and pine"],
+      "description": "This lift-top chest, with its decorative panels defined by moldings, may be associated with furniture made by John Symonds and his sons of Salem, Massachusetts. The thin, \"split spindle\" decorations are made by gluing two separate pieces of wood together and then splitting them after turning (shaping on a lathe).",
+      "size": [1.15, 0.54, 0.78],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "1.15 × 0.54 × 0.78 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1700",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "oak and pine",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "America, Massachusetts, perhaps Salem, 18th century",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1984.161/1984.161_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "chest-cma151835",
+      "source": "cleveland",
+      "colors": ["#8f8f90", "#6f6e6e", "#2e1814", "#545252", "#ccc8cd"],
+      "width": 1128,
+      "height": 893
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Side Chair",
+      "author": "Unknown maker, America, Pennsylvania, Philadelphia",
+      "sourceUrl": "https://clevelandart.org/art/1985.58",
+      "license": "CC0-1.0",
+      "kind": "Chair",
+      "styles": ["Historic"],
+      "tags": ["mahogany"],
+      "description": "The middle section, or splat, of this chair back, with its Gothic pointed arches, may be related to the style invented by the English cabinetmaker Thomas Chippendale. English chairs of this pattern are known, so the design probably originated there and was transmitted to this side of the Atlantic, perhaps by means of an imported example. This chair comes from a set made for Thomas and Elizabeth Ed",
+      "size": [0.6, 0.57, 0.97],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.6 × 0.57 × 0.97 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1770",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "mahogany",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "America, Pennsylvania, Philadelphia",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1985.58/1985.58_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "side-chair-cma152787",
+      "source": "cleveland",
+      "colors": ["#b0adb0", "#522e28", "#777575", "#f48894", "#6d4f4b"],
+      "width": 738,
+      "height": 893
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Tambour Desk",
+      "author": "John Seymour (American, 1738–1818)",
+      "sourceUrl": "https://clevelandart.org/art/1987.11",
+      "license": "CC0-1.0",
+      "kind": "Desk",
+      "styles": ["Historic"],
+      "tags": ["mahogany", "brass and enamel pulls"],
+      "description": "The severely rectilinear form, delicate inlay, sliding tambour doors, and blue-painted interior of this small desk relate it to the work of the English-born cabinetmaker John Seymour and his son, Thomas, who were in partnership in Boston during the years around 1800. The Seymours made some of the most sophisticated American furniture in the Hepplewhite style, so-called from the Englishman whose pu",
+      "size": [0.96, 0.5, 1.05],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.96 × 0.5 × 1.05 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1800",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "mahogany, brass and enamel pulls",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "America, Boston, early 19th Century",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1987.11/1987.11_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "tambour-desk-cma153529",
+      "source": "cleveland",
+      "colors": ["#d1cfd4", "#35170d", "#4e4e4e", "#909090", "#afaeb1"],
+      "width": 872,
+      "height": 893
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Chest of Drawers (Commode)",
+      "author": "Adrien Faizelot Delorme (French)",
+      "sourceUrl": "https://clevelandart.org/art/1989.159",
+      "license": "CC0-1.0",
+      "kind": "Dresser",
+      "styles": ["Historic"],
+      "tags": ["oak", "gilt metal mounts", "marble top"],
+      "description": "Chest of Drawers (Commode), c. 1750–65. oak, black lacquer with raised chinoiserie decoration, gilt metal mounts, marble top. France. Held by The Cleveland Museum of Art.",
+      "size": [1.28, 0.82, 0.9],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "1.28 × 0.82 × 0.9 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1750–65",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "oak, black lacquer with raised chinoiserie decoration, gilt metal mounts, marble top",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1989.159/1989.159_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "chest-of-drawers-commode-cma154519",
+      "source": "cleveland",
+      "colors": ["#edebe9", "#b1b1af", "#959490", "#363430", "#ae8b51"],
+      "width": 900,
+      "height": 761
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Ladies Writing Desk",
+      "author": "Unknown maker, Possibly Northern Italy, near France",
+      "sourceUrl": "https://clevelandart.org/art/1942.40",
+      "license": "CC0-1.0",
+      "kind": "Desk",
+      "styles": ["Historic"],
+      "tags": [],
+      "description": "As early as the beginning of the 17th century, straw marquetry was being produced throughout Europe. Along with cabinetmakers and specialized artisans, creators of straw marquetry included home artisans, nuns, monks, and noble dilettantes. Thus the quality and design of objects using straw marquetry is quite diverse. While some pieces appear nearly naive, others are made very masterfully, such as ",
+      "size": [0.76, 0.45, 0.97],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.76 × 0.45 × 0.97 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1750–75",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "Oak with straw marquetry",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "Possibly Northern Italy, near France",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1942.40/1942.40_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "ladies-writing-desk-cma122107",
+      "source": "cleveland",
+      "colors": ["#d1d0cd", "#b3b3b0", "#744831", "#502c1b", "#ab6f4b"],
+      "width": 735,
+      "height": 893
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Folding Table (Che-Sang) for Memorial Service",
+      "author": "Unknown maker, Korea, Joseon dynasty (1392–1910)",
+      "sourceUrl": "https://clevelandart.org/art/1999.120.2",
+      "license": "CC0-1.0",
+      "kind": "Table",
+      "styles": ["Historic"],
+      "tags": ["pine nut wood"],
+      "description": "Many homes in premodern Korean society had a memorial shrine for preparing and holding ancestral rites. Placed on the top of a tall chair, this miniature edifice (called the spirit house) served as a temporary residence for visiting ancestral spirits. On the table, a variety of delicacies such as fruits, rice, meat, and wine would be placed to treat those spiritual guests.",
+      "size": [1.16, 0.83, 0.98],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "1.16 × 0.83 × 0.98 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "1900s",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "pine nut wood",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "Korea, Joseon dynasty (1392–1910)",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1999.120.2/1999.120.2_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "folding-table-che-sang-for-memorial-service-cma160807",
+      "source": "cleveland",
+      "colors": ["#b0afb0", "#cecece", "#908f8f", "#776f6e", "#171010"],
+      "width": 965,
+      "height": 893
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Armchair (1 of 4)",
+      "author": "Royal Savonnerie Manufactory, Chaillot Workshops (French, est. 1627)",
+      "sourceUrl": "https://clevelandart.org/art/1947.183.2",
+      "license": "CC0-1.0",
+      "kind": "Chair",
+      "styles": ["Historic"],
+      "tags": ["carved wood", "wool", "hemp"],
+      "description": "These chairs belong to a suite that includes a settee (also in the CMA’s collection) and a tapestry made for a count and countess to mark their wedding in 1717. Furniture of this scale was usually placed against the wall in grand reception halls, more as a display of wealth than for use. Upholstered in Savonnerie tapestries, this suite was among the most treasured and expensive example anyone coul",
+      "size": [0.71, 0.55, 1.22],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.71 × 0.55 × 1.22 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "before 1717",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "carved wood, Savonnerie knotted-pile (symmetrical rug knot) upholstery; wool, hemp",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1947.183.2/1947.183.2_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "armchair-1-of-4-cma125220",
+      "source": "cleveland",
+      "colors": ["#716f70", "#908e90", "#d0b490", "#ababae", "#cbcacd"],
+      "width": 646,
+      "height": 893
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Armchair (2 of 4)",
+      "author": "Royal Savonnerie Manufactory, Chaillot Workshops (French, est. 1627)",
+      "sourceUrl": "https://clevelandart.org/art/1947.183.3",
+      "license": "CC0-1.0",
+      "kind": "Chair",
+      "styles": ["Historic"],
+      "tags": ["carved wood", "wool", "hemp"],
+      "description": "These chairs belong to a suite that includes a settee (also in the CMA’s collection) and a tapestry made for a count and countess to mark their wedding in 1717. Furniture of this scale was usually placed against the wall in grand reception halls, more as a display of wealth than for use. Upholstered in Savonnerie tapestries, this suite was among the most treasured and expensive example anyone coul",
+      "size": [0.71, 0.55, 1.22],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.71 × 0.55 × 1.22 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "before 1717",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "carved wood, Savonnerie knotted-pile (symmertrical rug knot) upholstery; wool, hemp",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1947.183.3/1947.183.3_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "armchair-2-of-4-cma125221",
+      "source": "cleveland",
+      "colors": ["#716f70", "#d1b48f", "#929092", "#cac9cc", "#48382f"],
+      "width": 619,
+      "height": 893
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Armchair (3 of 4)",
+      "author": "Royal Savonnerie Manufactory, Chaillot Workshops (French, est. 1627)",
+      "sourceUrl": "https://clevelandart.org/art/1947.183.4",
+      "license": "CC0-1.0",
+      "kind": "Chair",
+      "styles": ["Historic"],
+      "tags": ["carved wood", "wool", "hemp"],
+      "description": "These chairs belong to a suite that includes a settee (also in the CMA’s collection) and a tapestry made for a count and countess to mark their wedding in 1717. Furniture of this scale was usually placed against the wall in grand reception halls, more as a display of wealth than for use. Upholstered in Savonnerie tapestries, this suite was among the most treasured and expensive example anyone coul",
+      "size": [0.71, 0.55, 1.22],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.71 × 0.55 × 1.22 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "before 1717",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "carved wood, Savonnerie knotted-pile (symmetrical rug knot) upholstery; wool, hemp",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1947.183.4/1947.183.4_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "armchair-3-of-4-cma125222",
+      "source": "cleveland",
+      "colors": ["#716f70", "#908e90", "#d0b490", "#cccbce", "#4a3931"],
+      "width": 650,
+      "height": 893
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Armchair (4 of 4)",
+      "author": "Royal Savonnerie Manufactory, Chaillot Workshops (French, est. 1627)",
+      "sourceUrl": "https://clevelandart.org/art/1947.183.5",
+      "license": "CC0-1.0",
+      "kind": "Chair",
+      "styles": ["Historic"],
+      "tags": ["carved wood", "wool", "hemp"],
+      "description": "These chairs belong to a suite that includes a settee (also in the CMA’s collection) and a tapestry made for a count and countess to mark their wedding in 1717. Furniture of this scale was usually placed against the wall in grand reception halls, more as a display of wealth than for use. Upholstered in Savonnerie tapestries, this suite was among the most treasured and expensive example anyone coul",
+      "size": [0.71, 0.55, 1.22],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.71 × 0.55 × 1.22 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "before 1717",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "carved wood, Savonnerie knotted-pile (symmertrical rug knot) upholstery; wool, hemp",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1947.183.5/1947.183.5_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "armchair-4-of-4-cma125223",
+      "source": "cleveland",
+      "colors": ["#706e6f", "#ceb491", "#918f91", "#c9c8cb", "#352f29"],
+      "width": 623,
+      "height": 893
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Desk Section of a Desk and Bookcase",
+      "author": "Unknown maker, America, Massachusetts, Boston or vicinity",
+      "sourceUrl": "https://clevelandart.org/art/1990.96.a",
+      "license": "CC0-1.0",
+      "kind": "Desk",
+      "styles": ["Historic"],
+      "tags": ["mahogany and pine", "brass hardware", "gilding"],
+      "description": "During the 1700s, a desk and bookcase, sometimes called a bureau in early inventories, was among the largest and most expensive pieces of furniture in a household. Their owners were chiefly businessmen and community leaders, and because of their function as repositories for personal letters and documents, they were usually placed downstairs in a back parlor or hall. A desk and bookcase consisted o",
+      "size": [1.06, 0.56, 2.42],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "1.06 × 0.56 × 2.42 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1780",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "mahogany and pine, brass hardware, gilding",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "America, Massachusetts, Boston or vicinity",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1990.96.a/1990.96.a_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "desk-section-of-a-desk-and-bookcase-cma155660",
+      "source": "cleveland",
+      "colors": ["#faf6f8", "#ab4d2f", "#d5d1d0", "#713627", "#b5adb2"],
+      "width": 900,
+      "height": 794
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Bookcase Section of a Desk and Bookcase",
+      "author": "Unknown maker, America, Massachusetts, Boston or vicinity",
+      "sourceUrl": "https://clevelandart.org/art/1990.96.b",
+      "license": "CC0-1.0",
+      "kind": "Desk",
+      "styles": ["Historic"],
+      "tags": ["mahogany and pine", "brass hardware", "gilding"],
+      "description": "During the 1700s, a desk and bookcase, sometimes called a bureau in early inventories, was among the largest and most expensive pieces of furniture in a household. Their owners were chiefly businessmen and community leaders, and because of their function as repositories for personal letters and documents, they were usually placed downstairs in a back parlor or hall. A desk and bookcase consisted o",
+      "size": [1.06, 0.56, 2.42],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "1.06 × 0.56 × 2.42 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1780",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "mahogany and pine, brass hardware, gilding",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "America, Massachusetts, Boston or vicinity",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1990.96.b/1990.96.b_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "bookcase-section-of-a-desk-and-bookcase-cma155661",
+      "source": "cleveland",
+      "colors": ["#f6f2f2", "#ad4a29", "#713325", "#b1918e", "#c9b1ae"],
+      "width": 779,
+      "height": 900
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Sideboard and Cellarette",
+      "author": "Duncan Phyfe and Son (American, 1768–1854)",
+      "sourceUrl": "https://clevelandart.org/art/2000.72",
+      "license": "CC0-1.0",
+      "kind": "Cabinet",
+      "styles": ["Historic"],
+      "tags": [],
+      "description": "This sideboard and cellarette would have graced a 19th-century room. Notice the keyholes on the drawers of both pieces. Expensive silver utensils were stored in the sideboard and wine was kept under lock and key in the cellarette.",
+      "facts": [
+        {
+          "label": "Made",
+          "value": "c. 1840",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "chiefly rosewood veneer with pine and poplar secondary woods",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "America, New York",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/2000.72/2000.72_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "sideboard-and-cellarette-cma161709",
+      "source": "cleveland",
+      "colors": ["#312c2c", "#948c8e", "#746c6f", "#524b4d", "#afaba9"],
+      "width": 900,
+      "height": 603
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Part of a chair",
+      "author": "Unknown maker, Africa, Central Africa, Democratic Republic of Congo, Mangbetu style, unknown carver",
+      "sourceUrl": "https://clevelandart.org/art/1929.323",
+      "license": "CC0-1.0",
+      "kind": "Chair",
+      "styles": ["Historic"],
+      "tags": ["wood"],
+      "description": "This wooden piece is part of a folding chair. Along with a similarly shaped and ornamented piece, it was part of the frame for the plaited reed seat. The holes were functional and allowed the frame of the chair to open or close. The most elaborate decoration was reserved for the upper back of the chair. The simple carving at the top of this fragment depicts a Mangbetu woman with an elongated head.",
+      "size": [0.03, 0.05, 0.5],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.03 × 0.05 × 0.5 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "1900s",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "Wood",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "Africa, Central Africa, Democratic Republic of Congo, Mangbetu style, unknown carver",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1929.323/1929.323_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "part-of-a-chair-cma110793",
+      "source": "cleveland",
+      "colors": ["#ebeced", "#2d2d2c", "#cfcfcf", "#b0b0b0", "#4f4f4f"],
+      "width": 750,
+      "height": 657
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Stool",
+      "author": "Unknown maker, Central Africa, Democratic Republic of the Congo, Nyanga, early 20th Century",
+      "sourceUrl": "https://clevelandart.org/art/1929.345",
+      "license": "CC0-1.0",
+      "kind": "Stool",
+      "styles": ["Historic"],
+      "tags": ["wood"],
+      "description": "Carved from a single piece of wood, Nyanga stools like this were multipurpose and took on different meanings depending on their use. Shaped like a curved hourglass, the shiny, patinated surface is textured with incised geometric designs. One use was for young male initiates to sit on as they received gifts from relatives following circumcision rites. The stools were oiled for the occasion, which r",
+      "facts": [
+        {
+          "label": "Made",
+          "value": "before 1929",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "wood",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "Central Africa, Democratic Republic of the Congo, Nyanga, early 20th Century",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1929.345/1929.345_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "stool-cma110820",
+      "source": "cleveland",
+      "colors": ["#afafaf", "#949493", "#cecece", "#51504e", "#343431"],
+      "width": 750,
+      "height": 724
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Snuff Tablet",
+      "author": "Unknown maker, Peru, North Highlands, Recuay style",
+      "sourceUrl": "https://clevelandart.org/art/1996.303",
+      "license": "CC0-1.0",
+      "kind": "Table",
+      "styles": ["Historic"],
+      "tags": ["wood with gold foil"],
+      "description": "Both of these objects feature a creature known as the \"Recuay feline,\" although it could also refer to a fox, dog, or viscacha (a rodent). Whatever its identity, the prominent crest on its head ties it to the supernatural realm, a connection underlined by the deity head that also appears on the dipper and by the ritual function of snuff tablets, which were used to inhale hallucinogenic snuffs duri",
+      "size": [0.03, 0.01, 0.12],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.03 × 0.01 × 0.12 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "1–650 CE",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "wood with gold foil",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "Peru, North Highlands, Recuay style",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1996.303/1996.303_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "snuff-tablet-cma159554",
+      "source": "cleveland",
+      "colors": ["#041b24", "#8c96a9", "#2d4657", "#546678", "#918576"],
+      "width": 733,
+      "height": 900
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Armchair (Fauteuil) (1 of 2)",
+      "author": "Jean-Baptiste II Tilliard (French, 1797)",
+      "sourceUrl": "https://clevelandart.org/art/1927.423.1",
+      "license": "CC0-1.0",
+      "kind": "Chair",
+      "styles": ["Historic"],
+      "tags": ["carved and gilded wood"],
+      "description": "Armchair (Fauteuil) (1 of 2), c. 1765. carved and gilded wood. France. Held by The Cleveland Museum of Art.",
+      "size": [0.74, 0.64, 1.02],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.74 × 0.64 × 1.02 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1765",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "carved and gilded wood",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1927.423.1/1927.423.1_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "armchair-fauteuil-1-of-2-cma109278",
+      "source": "cleveland",
+      "colors": ["#8c8d8d", "#aaaaab", "#d5c7b5", "#8e6f54", "#694e39"],
+      "width": 733,
+      "height": 893
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Chair",
+      "author": "Samuel McIntire (American, 1757–1811)",
+      "sourceUrl": "https://clevelandart.org/art/1962.125",
+      "license": "CC0-1.0",
+      "kind": "Chair",
+      "styles": ["Historic"],
+      "tags": ["mahogany"],
+      "description": "This chair exemplifies the neoclassic style in America. Design books published by British cabinetmakers transmitted the style to the New World. Indeed, Samuel McIntire found inspiration for this chair in Plate 2 from the 1794 edition of George Hepplewhite's Cabinetmaker and Upholsterer's Guide . The McIntire chair's shield-shaped back, however, is pointed rather than rounded, and the front legs, e",
+      "size": [0.57, 0.46, 0.97],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.57 × 0.46 × 0.97 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1800",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "mahogany",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "America, Salem, early 19th Century",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1962.125/1962.125_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "chair-cma137166",
+      "source": "cleveland",
+      "colors": ["#aeabaa", "#4f312a", "#756f6d", "#ac9175", "#eac6a9"],
+      "width": 729,
+      "height": 900
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Worktable (Bureau de Toilette)",
+      "author": "Martin Carlin (French, 1730–1785)",
+      "sourceUrl": "https://clevelandart.org/art/1942.594",
+      "license": "CC0-1.0",
+      "kind": "Desk",
+      "styles": ["Historic"],
+      "tags": ["sèvres porcelain top"],
+      "description": "Worktable (Bureau de Toilette), c. 1755–1785. wood marquetry with gilt bronze mounts, Sèvres porcelain top. France, Paris. Held by The Cleveland Museum of Art.",
+      "facts": [
+        {
+          "label": "Made",
+          "value": "c. 1755–1785",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "wood marquetry with gilt bronze mounts, Sèvres porcelain top",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France, Paris",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1942.594/1942.594_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "worktable-bureau-de-toilette-cma122289",
+      "source": "cleveland",
+      "colors": ["#aeaeae", "#2d2d2d", "#929291", "#4f4f4f", "#6f6f6f"],
+      "width": 668,
+      "height": 893
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Table",
+      "author": "Adam Weisweiler (French, c. 1750–1810)",
+      "sourceUrl": "https://clevelandart.org/art/1922.73",
+      "license": "CC0-1.0",
+      "kind": "Table",
+      "styles": ["Historic"],
+      "tags": ["mahogany", "gilt bronze", "marble top"],
+      "description": "Table, c. 1780–90. mahogany, gilt bronze, marble top. France. Held by The Cleveland Museum of Art.",
+      "size": [1.49, 0.5, 0.92],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "1.49 × 0.5 × 0.92 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1780–90",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "mahogany, gilt bronze, marble top",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1922.73/1922.73_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "table-cma104591",
+      "source": "cleveland",
+      "colors": ["#717173", "#aeadaa", "#555455", "#4b372c", "#d4d2c7"],
+      "width": 900,
+      "height": 667
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Pair of Armchairs (Fauteuils)",
+      "author": "Jean-Baptiste II Tilliard (French, 1797)",
+      "sourceUrl": "https://clevelandart.org/art/1927.423",
+      "license": "CC0-1.0",
+      "kind": "Chair",
+      "styles": ["Historic"],
+      "tags": ["carved and gilded wood"],
+      "description": "Pair of Armchairs (Fauteuils), c. 1765. carved and gilded wood. France. Held by The Cleveland Museum of Art.",
+      "size": [0.74, 0.64, 1.02],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.74 × 0.64 × 1.02 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1765",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "carved and gilded wood",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1927.423/1927.423_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "pair-of-armchairs-fauteuils-cma109277",
+      "source": "cleveland",
+      "colors": ["#8d8c8d", "#aaaaab", "#d5c7b5", "#8f6f54", "#684e3a"],
+      "width": 900,
+      "height": 541
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Tall- case Clock (Regulateur)",
+      "author": "Jean-Pierre Latz (French, 1691–1754)",
+      "sourceUrl": "https://clevelandart.org/art/1949.200",
+      "license": "CC0-1.0",
+      "kind": "Clock",
+      "styles": ["Historic"],
+      "tags": [],
+      "description": "Tall- case Clock (Regulateur), 1744. boulle marquetry with gilt bronze mounts. France, Paris. Held by The Cleveland Museum of Art.",
+      "size": [0.7, 0.42, 2.62],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.7 × 0.42 × 2.62 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "1744",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "boulle marquetry with gilt bronze mounts",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France, Paris",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1949.200/1949.200_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "tall-case-clock-regulateur-cma126806",
+      "source": "cleveland",
+      "colors": ["#94acb2", "#798f94", "#90702f", "#29180a", "#b2944c"],
+      "width": 340,
+      "height": 900
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Center Table",
+      "author": "Herter Brothers (American)",
+      "sourceUrl": "https://clevelandart.org/art/1987.53",
+      "license": "CC0-1.0",
+      "kind": "Table",
+      "styles": ["Historic"],
+      "tags": [],
+      "description": "The general form of this table is based on 19th-century English pieces that are variously described as modern Gothic or Eastlakian. They tend to be rectilinear with incised ornament, and are often, as here, gilded. Combined with this form are decorative elements of Japanese derivation—the carved panel of the stretcher and the inlaid medallions on the frieze beneath the top. The elaborate marquetry",
+      "size": [1.22, 0.76, 0.77],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "1.22 × 0.76 × 0.77 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1875",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "rosewood inlaid with other woods and bone",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "America, New York",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1987.53/1987.53_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "center-table-cma153752",
+      "source": "cleveland",
+      "colors": ["#586968", "#77878d", "#b4b9c3", "#322616", "#504530"],
+      "width": 1120,
+      "height": 893
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Chest",
+      "author": "Unknown maker, France, Normandy",
+      "sourceUrl": "https://clevelandart.org/art/1942.604",
+      "license": "CC0-1.0",
+      "kind": "Dresser",
+      "styles": ["Historic"],
+      "tags": ["oak"],
+      "description": "Chest, 1550–99. oak. France, Normandy. Held by The Cleveland Museum of Art.",
+      "size": [1.65, 0.72, 0.97],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "1.65 × 0.72 × 0.97 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "1550–99",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "oak",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France, Normandy",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1942.604/1942.604_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "chest-cma122297",
+      "source": "cleveland",
+      "colors": ["#505150", "#120b09", "#37312d", "#6d6f6e", "#8a8f90"],
+      "width": 900,
+      "height": 613
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Chest of Drawers (Commode)",
+      "author": "René Dubois (French, 1737–1798)",
+      "sourceUrl": "https://clevelandart.org/art/1944.113",
+      "license": "CC0-1.0",
+      "kind": "Dresser",
+      "styles": ["Historic"],
+      "tags": ["gilt bronze mounts", "and marble top"],
+      "description": "Chest of Drawers (Commode), c. 1765– 1770. ebony veneer with Japanese lacquer panels, gilt bronze mounts, and marble top. France, Paris. Held by The Cleveland Museum of Art.",
+      "size": [1.52, 0.6, 0.87],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "1.52 × 0.6 × 0.87 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1765– 1770",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "ebony veneer with Japanese lacquer panels, gilt bronze mounts, and marble top",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France, Paris",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1944.113/1944.113_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "chest-of-drawers-commode-cma123518",
+      "source": "cleveland",
+      "colors": ["#898d8e", "#131514", "#b3b4b1", "#4a4e4e", "#8a7650"],
+      "width": 900,
+      "height": 739
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Chest of Drawers (Commode)",
+      "author": "Jean-Pierre Latz (French, 1691–1754)",
+      "sourceUrl": "https://clevelandart.org/art/1942.497",
+      "license": "CC0-1.0",
+      "kind": "Dresser",
+      "styles": ["Historic"],
+      "tags": ["oak", "tulipwood marquetry", "gilt metal mounts", "marble"],
+      "description": "Chest of Drawers (Commode), c. 1750. oak, tulipwood marquetry, gilt metal mounts, marble. France, Paris. Held by The Cleveland Museum of Art.",
+      "size": [1.57, 0.7, 0.88],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "1.57 × 0.7 × 0.88 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1750",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "oak, tulipwood marquetry, gilt metal mounts, marble",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France, Paris",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1942.497/1942.497_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "chest-of-drawers-commode-cma122178",
+      "source": "cleveland",
+      "colors": ["#555552", "#6f2c18", "#907050", "#393936", "#d1ab73"],
+      "width": 900,
+      "height": 627
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Marriage Chest (Cassone)",
+      "author": "Unknown maker, Italy, Venice",
+      "sourceUrl": "https://clevelandart.org/art/1942.607",
+      "license": "CC0-1.0",
+      "kind": "Dresser",
+      "styles": ["Historic"],
+      "tags": ["walnut"],
+      "description": "Marriage Chest (Cassone), mid 1500s. walnut. Italy, Venice. Held by The Cleveland Museum of Art.",
+      "size": [1.69, 0.57, 0.69],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "1.69 × 0.57 × 0.69 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "mid 1500s",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "walnut",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "Italy, Venice",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1942.607/1942.607_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "marriage-chest-cassone-cma122300",
+      "source": "cleveland",
+      "colors": ["#879497", "#31302b", "#ced3d6", "#535149", "#6e7775"],
+      "width": 1263,
+      "height": 773
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Table Desk (Bureau Plat)",
+      "author": "Bernard II van Riesen Burgh (Dutch, 1766)",
+      "sourceUrl": "https://clevelandart.org/art/1944.123",
+      "license": "CC0-1.0",
+      "kind": "Desk",
+      "styles": ["Historic"],
+      "tags": ["leather top"],
+      "description": "Table Desk (Bureau Plat), c. 1750–60. wood marquetry with gilt bronze mounts, leather top. France. Held by The Cleveland Museum of Art.",
+      "size": [1.52, 0.77, 0.75],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "1.52 × 0.77 × 0.75 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1750–60",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "wood marquetry with gilt bronze mounts, leather top",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1944.123/1944.123_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "table-desk-bureau-plat-cma123526",
+      "source": "cleveland",
+      "colors": ["#777472", "#4a4843", "#8d4d29", "#19100d", "#a19c99"],
+      "width": 1263,
+      "height": 890
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Work Table",
+      "author": "Bernard Peridiez (French, d. 1757)",
+      "sourceUrl": "https://clevelandart.org/art/1942.597",
+      "license": "CC0-1.0",
+      "kind": "Table",
+      "styles": ["Historic"],
+      "tags": [],
+      "description": "Work Table, 1700–1799. wood marquetry with gilt bronze mounts. France, Paris. Held by The Cleveland Museum of Art.",
+      "size": [0.43, 0.28, 0.78],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.43 × 0.28 × 0.78 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "1700–1799",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "wood marquetry with gilt bronze mounts",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France, Paris",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1942.597/1942.597_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "work-table-cma122292",
+      "source": "cleveland",
+      "colors": ["#b0b0b0", "#515050", "#939292", "#6e2d0a", "#32170c"],
+      "width": 754,
+      "height": 893
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Clock",
+      "author": "Unknown maker, France",
+      "sourceUrl": "https://clevelandart.org/art/1951.550",
+      "license": "CC0-1.0",
+      "kind": "Clock",
+      "styles": ["Historic"],
+      "tags": ["gilt bronze"],
+      "description": "Clock, c. 1750. gilt bronze. France. Held by The Cleveland Museum of Art.",
+      "size": [0.5, 0.36, 0.93],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.5 × 0.36 × 0.93 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1750",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "gilt bronze",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1951.550/1951.550_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "clock-cma128963",
+      "source": "cleveland",
+      "colors": ["#2f2e2c", "#90908d", "#74736f", "#504f4c", "#adafaa"],
+      "width": 653,
+      "height": 893
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Console Table",
+      "author": "Ferdinand Tietz (Austrian, 1708–1777)",
+      "sourceUrl": "https://clevelandart.org/art/1962.63",
+      "license": "CC0-1.0",
+      "kind": "Table",
+      "styles": ["Historic"],
+      "tags": ["carved and gilded wood"],
+      "description": "Console Table, c. 1765. carved and gilded wood. Germany, 18th century. Held by The Cleveland Museum of Art.",
+      "size": [1.32, 0.83, 0.86],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "1.32 × 0.83 × 0.86 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1765",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "carved and gilded wood",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "Germany, 18th century",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1962.63/1962.63_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "console-table-cma138642",
+      "source": "cleveland",
+      "colors": ["#312f31", "#4f4e50", "#6f6c6f", "#d2ced2", "#908d91"],
+      "width": 900,
+      "height": 693
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Curule (Folding) Chair",
+      "author": "Unknown maker, Italy, Florence?, 15th century",
+      "sourceUrl": "https://clevelandart.org/art/1949.201",
+      "license": "CC0-1.0",
+      "kind": "Chair",
+      "styles": ["Historic"],
+      "tags": ["forged iron"],
+      "description": "This is a rare example of a Renaissance folding chair. It was intended to be lightweight and easily portable so that it could be folded and transported from room to room or even house to house. They were likely used in Italian homes, though they may have also been favored by scholars and clerics for use in their studies. Their portability also made them useful for extended travel. The fabric is a ",
+      "size": [0.64, 0.55, 1.07],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.64 × 0.55 × 1.07 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1450–1500",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "forged iron",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "Italy, Florence?, 15th century",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1949.201/1949.201_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "curule-folding-chair-cma126807",
+      "source": "cleveland",
+      "colors": ["#929292", "#747474", "#cdcdcd", "#534e4d", "#32080f"],
+      "width": 668,
+      "height": 893
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Pier Table",
+      "author": "Joseph Meeks and Sons (American)",
+      "sourceUrl": "https://clevelandart.org/art/1981.65",
+      "license": "CC0-1.0",
+      "kind": "Table",
+      "styles": ["Historic"],
+      "tags": ["mahogany", "marble"],
+      "description": "Ornamental tables such as this marble-topped example were most often used in rooms on a narrow wall between two windows or just across from them on an opposite wall. Usually a gilded mirror hung above the table to create a single pier of glass, top to bottom, which reflected light around the room. This table’s bold use of carved and stenciled decoration, as well as expensive white marble, indicate",
+      "size": [1.05, 0.57, 0.92],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "1.05 × 0.57 × 0.92 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1829–35",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "mahogany; marble",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "America, New York",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1981.65/1981.65_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "pier-table-cma150509",
+      "source": "cleveland",
+      "colors": ["#8d9092", "#c8c7cb", "#6d6c6e", "#50362d", "#2c1a17"],
+      "width": 900,
+      "height": 727
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Fall-front Secretary",
+      "author": "Leonard Boudin (French, 1735–1804)",
+      "sourceUrl": "https://clevelandart.org/art/1942.593",
+      "license": "CC0-1.0",
+      "kind": "Desk",
+      "styles": ["Historic"],
+      "tags": ["wood marquetry", "gilt bronze mounts", "marble"],
+      "description": "Fall-front Secretary, c. 1765–75. wood marquetry, gilt bronze mounts, marble. France. Held by The Cleveland Museum of Art.",
+      "size": [0.61, 0.38, 1.06],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.61 × 0.38 × 1.06 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1765–75",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "wood marquetry, gilt bronze mounts, marble",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1942.593/1942.593_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "fall-front-secretary-cma122286",
+      "source": "cleveland",
+      "colors": ["#121113", "#6d6d70", "#6d3106", "#8d8e92", "#515154"],
+      "width": 651,
+      "height": 900
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Clock",
+      "author": "Baumgartinger (German)",
+      "sourceUrl": "https://clevelandart.org/art/1966.362",
+      "license": "CC0-1.0",
+      "kind": "Clock",
+      "styles": ["Historic"],
+      "tags": ["carved and gilded wood", "faience"],
+      "description": "Clock, c. 1750. carved and gilded wood, faience. Germany, 18th century. Held by The Cleveland Museum of Art.",
+      "size": [0.6, 0.37, 0.98],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.6 × 0.37 × 0.98 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1750",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "carved and gilded wood, faience",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "Germany, 18th century",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1966.362/1966.362_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "clock-cma142637",
+      "source": "cleveland",
+      "colors": ["#b1b0a8", "#946b2f", "#734913", "#b38d4b", "#edca6f"],
+      "width": 674,
+      "height": 900
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Marriage Chest (Cassone)",
+      "author": "Unknown maker, Italy, early 16th century",
+      "sourceUrl": "https://clevelandart.org/art/1942.609",
+      "license": "CC0-1.0",
+      "kind": "Dresser",
+      "styles": ["Historic"],
+      "tags": [],
+      "description": "Large storage chests resembling ancient Roman burial vaults-a popular collectible among wealthy families during the Renaissance-were often associated with an important marriage and contained the wife’s dowry of clothes and precious objects. This particular example displays the arms of the Spada Family of Rome amidst a richly carved façade on a gilded ground. Sometimes cassoni were carried in the m",
+      "size": [1.72, 0.56, 0.62],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "1.72 × 0.56 × 0.62 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "early 1500s",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "walnut with traces of gilding",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "Italy, early 16th century",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1942.609/1942.609_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "marriage-chest-cassone-cma122302",
+      "source": "cleveland",
+      "colors": ["#716d6d", "#908e8c", "#322c27", "#6a492f", "#966830"],
+      "width": 1263,
+      "height": 646
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Bench",
+      "author": "Louis Majorelle (French, 1859–1926)",
+      "sourceUrl": "https://clevelandart.org/art/1971.28",
+      "license": "CC0-1.0",
+      "kind": "Stool",
+      "styles": ["Historic"],
+      "tags": ["gilt wood"],
+      "description": "In the 20th century, designers of French furniture in the Art Nouveau style began to take inspiration from Rococo pieces of around 1750. With its gently curving forms, this bench exhibits the Majorelle firm's version of this refined taste. It is presently covered with a Japanese brocade of about 1900.",
+      "size": [1.18, 0.41, 0.75],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "1.18 × 0.41 × 0.75 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1900",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "gilt wood",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France, Nancy",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1971.28/1971.28_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "bench-cma146091",
+      "source": "cleveland",
+      "colors": ["#adabab", "#947254", "#ce714a", "#d6a870", "#725034"],
+      "width": 900,
+      "height": 685
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Center Table with Micromosaic Top, \"Love Triumphant\"",
+      "author": "Agostino Francesangeli (Italian)",
+      "sourceUrl": "https://clevelandart.org/art/1998.19",
+      "license": "CC0-1.0",
+      "kind": "Table",
+      "styles": ["Historic"],
+      "tags": ["inlaid ornament", "and mosaic top"],
+      "description": "This table once graced the home of William J. Gordon (1818-1892), probably best known for the bequest of the site of his residence to the city of Cleveland, to create Gordon Park. He is known to have visited Europe in 1865 and it is reported that the top of this table was purchased in Rome from Agostino Francesangeli. Its pictorial design, executed in micromosaic (a mosaic made from tiny glass tes",
+      "facts": [
+        {
+          "label": "Made",
+          "value": "table c. 1865; top c.1830–50",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "walnut with gilding and gilt-metal mounts, inlaid ornament, and mosaic top",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "Italy, Rome",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1998.19/1998.19_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "center-table-with-micromosaic-top-love-triumphant-cma160332",
+      "source": "cleveland",
+      "colors": ["#131816", "#577292", "#35516f", "#483317", "#0d2e92"],
+      "width": 707,
+      "height": 893
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Work Table",
+      "author": "Unknown maker, America, Massachusetts, Boston, 19th century",
+      "sourceUrl": "https://clevelandart.org/art/1981.75",
+      "license": "CC0-1.0",
+      "kind": "Table",
+      "styles": ["Historic"],
+      "tags": ["maple", "brass hardware"],
+      "description": "Needlework typically occupied several hours of a well-to-do woman's day. Worktables are compact, lightweight, and therefore portable. Casters permitted one to move the table around a room and to reposition it easily for sewing or writing. The top drawer of this example was designed to hold writing equipment and contains a writing tablet that could be placed at a convenient slant. The second drawer",
+      "size": [0.52, 0.4, 0.7],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.52 × 0.4 × 0.7 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "1800–1825",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "maple, brass hardware",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "America, Massachusetts, Boston, 19th century",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1981.75/1981.75_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "work-table-cma150521",
+      "source": "cleveland",
+      "colors": ["#b2b0b2", "#6b3517", "#867168", "#8a562e", "#d0aa87"],
+      "width": 758,
+      "height": 900
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Chair",
+      "author": "Herter Brothers (American)",
+      "sourceUrl": "https://clevelandart.org/art/1982.5",
+      "license": "CC0-1.0",
+      "kind": "Chair",
+      "styles": ["Historic"],
+      "tags": [],
+      "description": "In the 1870s, the furniture made by the Herter firm was influenced by Japanese style, as seen in the marquetry at the top of this chair. It closely resembles one that was supplied for use in the Red Room of the White House in the redecoration of 1882–83.",
+      "size": [0.41, 0.46, 0.85],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "0.41 × 0.46 × 0.85 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1880",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "ebonized cherry and other woods",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "America, New York",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1982.5/1982.5_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "chair-cma151001",
+      "source": "cleveland",
+      "colors": ["#8a9098", "#a6adb7", "#2e2b2a", "#b34845", "#6b6e75"],
+      "width": 663,
+      "height": 900
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Center Table",
+      "author": "Gustave Herter Firm (American)",
+      "sourceUrl": "https://clevelandart.org/art/1984.39",
+      "license": "CC0-1.0",
+      "kind": "Table",
+      "styles": ["Historic"],
+      "tags": ["brass inlay", "and gilding"],
+      "description": "Gustave Herter was born in Germany and came to America about 1848. This table can be identified as his work because of its close resemblance to a table supplied by Herter about 1860 to the Victoria Mansion in Portland, Maine. The pictorial marquetry of the top may have been imported from France and incorporated into this table, probably made in New York.",
+      "size": [1.43, 0.91, 0.75],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "1.43 × 0.91 × 0.75 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c.1860",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "rosewood with marquetry of various woods, brass inlay, and gilding",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "America, New York",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1984.39/1984.39_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "center-table-cma151966",
+      "source": "cleveland",
+      "colors": ["#302e2d", "#b1b0b1", "#908f91", "#706e70", "#504e4f"],
+      "width": 1263,
+      "height": 828
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Chest of Drawers (Commode)",
+      "author": "Claude-Charles Saunier (French, 1735–1807)",
+      "sourceUrl": "https://clevelandart.org/art/1942.599",
+      "license": "CC0-1.0",
+      "kind": "Dresser",
+      "styles": ["Historic"],
+      "tags": [
+        "oak",
+        "coralwood",
+        "mahogany veneer",
+        "marble top",
+        "gilt bronze mounts"
+      ],
+      "description": "Chest of Drawers (Commode), c. 1775–1792. oak, coralwood, mahogany veneer, marble top, gilt bronze mounts. France, style of Louis XVI, 18th Century. Held by The Cleveland Museum of Art.",
+      "size": [1.32, 0.6, 0.91],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "1.32 × 0.6 × 0.91 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1775–1792",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "oak, coralwood, mahogany veneer, marble top, gilt bronze mounts",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France, style of Louis XVI, 18th Century",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1942.599/1942.599_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "chest-of-drawers-commode-cma122293",
+      "source": "cleveland",
+      "colors": ["#353131", "#75471b", "#706b70", "#d8d5c8", "#aca898"],
+      "width": 1147,
+      "height": 893
+    },
+    {
+      "category": "furniture",
+      "type": "hosted",
+      "name": "Secretary (Secrétaire)",
+      "author": "Bernard Molitor (French, 1755–1833)",
+      "sourceUrl": "https://clevelandart.org/art/1979.36",
+      "license": "CC0-1.0",
+      "kind": "Desk",
+      "styles": ["Historic"],
+      "tags": ["mahogany on oak carcass", "ormolu mounts", "marble top"],
+      "description": "Secretary (Secrétaire), c. 1800. mahogany on oak carcass, ormolu mounts, marble top. France. Held by The Cleveland Museum of Art.",
+      "size": [1.03, 0.46, 1.45],
+      "facts": [
+        {
+          "label": "Width, depth, height",
+          "value": "1.03 × 0.46 × 1.45 m",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Made",
+          "value": "c. 1800",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Material",
+          "value": "mahogany on oak carcass, ormolu mounts, marble top",
+          "basis": "The Cleveland Museum of Art object record"
+        },
+        {
+          "label": "Origin",
+          "value": "France",
+          "basis": "The Cleveland Museum of Art object record"
+        }
+      ],
+      "files": [
+        {
+          "label": "Museum photograph",
+          "url": "https://openaccess-cdn.clevelandart.org/1979.36/1979.36_print.jpg",
+          "format": "JPEG"
+        }
+      ],
+      "id": "secretary-secre-taire-cma149638",
+      "source": "cleveland",
+      "colors": ["#552512", "#504f51", "#6f6d70", "#2e2e2f", "#908e93"],
+      "width": 753,
+      "height": 900
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "generatedAt": "2026-12-24T07:34:26.111Z",
+  "environment": {
+    "pdfinfo": true,
+    "pdftotext": true,
+    "ffprobe": true,
+    "file": true,
+    "python3": true
+  },
+  "artifactsChecked": 6,
+  "checksTotal": 14,
+  "checksPassed": 14,
+  "results": [
+    {
+      "toolId": "pdf_text_to_pdf",
+      "artifact": "generated.pdf",
+      "bytes": 1260,
+      "checks": [
+        {
+          "inspector": "magic-header",
+          "passed": true,
+          "detail": "%PDF-"
+        },
+        {
+          "inspector": "Poppler pdfinfo",
+          "passed": true,
+          "detail": "Title:           Independent inspection\nCreator:         Utilora PDF Engine\nProducer:        Utilora PDF Engine\nCreationDate:    Thu Dec 24 13:04:25 2026 +0530\nModDate:         Thu Dec 24 13:04:25 2026 +0530\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           1\nEncrypted:       no\nPage size:       595.28 x 841.89 pts (A4)\nPage rot:        0\nFile size:       1260 bytes\nOptimized:       no\nPDF version:     1.7"
+        },
+        {
+          "inspector": "Poppler pdftotext",
+          "passed": true,
+          "detail": "Utilora independent inspection\nThis PDF was generated locally by the Utilora PDF engine.\nSecond paragraph with numbers 123 and symbols & < >."
+        }
+      ]
+    },
+    {
+      "toolId": "pdf_to_word",
+      "artifact": "generated.docx",
+      "bytes": 9671,
+      "checks": [
+        {
+          "inspector": "magic-header",
+          "passed": true,
+          "detail": "ZIP/OOXML signature"
+        },
+        {
+          "inspector": "Python zipfile",
+          "passed": true,
+          "detail": "valid_zip True has_document True has_text True entries 17"
+        }
+      ]
+    },
+    {
+      "toolId": "image_compressor",
+      "artifact": "generated.jpg",
+      "bytes": 798,
+      "checks": [
+        {
+          "inspector": "magic-header",
+          "passed": true,
+          "detail": "FF D8 FF JPEG SOI"
+        },
+        {
+          "inspector": "file",
+          "passed": true,
+          "detail": "/var/folders/w0/dpn97bs93sg2h0dlntmc64l00000gn/T/utilora-p14-inspect-gf5HCB/generated.jpg: JPEG image data, JFIF standard 1.01, aspect ratio, density 1x1, segment length 16, baseline, precision 8, 2x2, components 3"
+        },
+        {
+          "inspector": "ffprobe",
+          "passed": true,
+          "detail": "{\n    \"programs\": [\n\n    ],\n    \"stream_groups\": [\n\n    ],\n    \"streams\": [\n        {\n            \"codec_name\": \"mjpeg\",\n            \"width\": 2,\n            \"height\": 2\n        }\n    ]\n}"
+        }
+      ]
+    },
+    {
+      "toolId": "audio_tone_generator",
+      "artifact": "generated.wav",
+      "bytes": 88244,
+      "checks": [
+        {
+          "inspector": "magic-header",
+          "passed": true,
+          "detail": "RIFF/WAVE"
+        },
+        {
+          "inspector": "ffprobe",
+          "passed": true,
+          "detail": "{\n    \"programs\": [\n\n    ],\n    \"stream_groups\": [\n\n    ],\n    \"streams\": [\n        {\n            \"codec_name\": \"pcm_s16le\",\n            \"sample_rate\": \"44100\",\n            \"channels\": 1\n        }\n    ],\n    \"format\": {\n        \"format_name\": \"wav\",\n        \"duration\": \"1.000000\"\n    }\n}"
+        }
+      ]
+    },
+    {
+      "toolId": "pdf_to_excel",
+      "artifact": "generated.xlsx",
+      "bytes": 3846,
+      "checks": [
+        {
+          "inspector": "magic-header",
+          "passed": true,
+          "detail": "ZIP/OOXML signature"
+        },
+        {
+          "inspector": "Python zipfile",
+          "passed": true,
+          "detail": "valid_zip True has_entry True entries 7 bytes 3028"
+        }
+      ]
+    },
+    {
+      "toolId": "pdf_to_powerpoint",
+      "artifact": "generated.pptx",
+      "bytes": 50368,
+      "checks": [
+        {
+          "inspector": "magic-header",
+          "passed": true,
+          "detail": "ZIP/OOXML signature"
+        },
+        {
+          "inspector": "Python zipfile",
+          "passed": true,
+          "detail": "valid_zip True has_entry True entries 43 bytes 45182"
+        }
+      ]
+    }
+  ]
+}

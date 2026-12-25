@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Slit open</title>
+<!-- Slit open by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+html {
+  background: #efeee9;
+  color: #121212;
+}
+.track {
+  height: 320vh;
+}
+.pin {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow: hidden;
+}
+.pin img {
+  position: absolute;
+  inset: 0;
+  will-change: clip-path;
+}
+h1 {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2.4vw;
+  font-size: clamp(44px, 11vw, 180px);
+  white-space: nowrap;
+}
+</style>
+</head>
+<body>
+<section class="track">
+  <div class="pin">
+    <h1><span>Wide</span><span>open</span></h1>
+    <img src="/design/effects/img/train.webp" alt="" />
+  </div>
+</section>
+<script>
+const lerp = (a, b, t) => a + (b - a) * t;
+
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+
+// Part of a 0-1 progress, stretched back to 0-1.
+const span = (p, a, b) => clamp((p - a) / (b - a));
+
+const smooth = (t) => t * t * (3 - 2 * t);
+
+const one = (s, root = document) => root.querySelector(s);
+
+const all = (s, root = document) => [...root.querySelectorAll(s)];
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Calls fn(seconds, delta) on every frame. Time stands still for people who
+// prefer reduced motion; input still works.
+const frame = (fn) => {
+  let last = performance.now();
+  let time = 0;
+  const step = (now) => {
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    if (!still) time += dt;
+    fn(time, dt);
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+};
+
+// Eased scroll progress (0-1) through a section taller than the screen.
+const scrub = (section, fn, soft = 0.12) => {
+  let p = 0;
+  frame(() => {
+    const box = section.getBoundingClientRect();
+    const goal = clamp(-box.top / (box.height - innerHeight));
+    const was = p;
+    p = still ? goal : lerp(p, goal, soft);
+    fn(p, p - was);
+  });
+};
+
+const picture = one(".pin img");
+const [left, right] = all("h1 span");
+scrub(one(".track"), (p) => {
+  const k = smooth(span(p, 0.05, 0.85));
+  const x = 49.4 * (1 - k);
+  const y = 26 * (1 - k);
+  picture.style.clipPath = `inset(${y}% ${x}% round ${12 * (1 - k)}px)`;
+  picture.style.transform = `scale(${1.3 - 0.3 * k})`;
+  left.style.transform = `translateX(${-k * 60}vw)`;
+  right.style.transform = `translateX(${k * 60}vw)`;
+});
+</script>
+</body>
+</html>

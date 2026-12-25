@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Floating cloud card</title>
+<!--
+Floating cloud card by shadowfax29, from Uiverse
+https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/shadowfax29_wicked-baboon-62.html
+Demo pictures were replaced with public domain ones.
+
+MIT License
+
+Copyright (c) 2023 Uiverse.io
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+html { background: #212121; color: #111; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; overflow-x: hidden; }
+@media (min-width: 600px) { body { zoom: 1.00; min-height: 100.00vh; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+.card {
+  width: 190px;
+  height: 254px;
+  background-color: #66d0ff;
+  padding: 20px;
+  border-radius: 8px;
+  transition: all 0.3s;
+  border: 3px solid #66d0ff;
+  box-shadow: 0 0 10px white;
+}
+
+.cloud {
+  width: 150px;
+  height: 70px;
+  background: #eceff1;
+  box-shadow: 10px 10px rgba(0, 0, 0, 0.2);
+  border-radius: 70px;
+}
+
+.cloud::after,
+.cloud::before {
+  content: "";
+  position: relative;
+  display: inline-block;
+  background: inherit;
+  border-radius: inherit;
+}
+
+.cloud::after {
+  width: 50px;
+  height: 50px;
+  top: -30px;
+  left: -55px;
+}
+
+.cloud::before {
+  width: 70px;
+  height: 70px;
+  top: -20px;
+  left: 60px;
+}
+
+.cloud {
+  animation: float 1.8s infinite alternate;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(15px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+.shadow {
+  width: 150px;
+  height: 24px;
+  background-color: rgba(0, 0, 0, 0.2);
+  margin-top: 100px;
+  border-radius: 50%;
+  filter: blur(7px);
+  animation: sha 1.8s infinite alternate;
+}
+
+@keyframes sha {
+  0% {
+    transform: scale(1, 1);
+  }
+
+  100% {
+    transform: scale(0.85, 0.85);
+  }
+}
+
+.card:hover {
+  width: 200px;
+  height: 264px;
+  transform: scale(0.9);
+  padding: 20px;
+  border: 5px solid black;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="cloud"></div>
+  <div class="shadow"></div>
+</div>
+</body>
+</html>

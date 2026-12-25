@@ -1,0 +1,95 @@
+<!--
+name: Before and after
+summary: Slide a divider between two versions of the same picture. It springs a little.
+triggers: drag
+subject: images
+tags: comparison, slider, split, divider
+auto: drag
+-->
+<style>
+  main {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+    touch-action: none;
+    cursor: ew-resize;
+    user-select: none;
+  }
+  main img {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+  main img:first-child {
+    filter: grayscale(1) contrast(1.15) brightness(0.75);
+  }
+  .bar {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 2px;
+    margin-left: -1px;
+    background: #fff;
+  }
+  .bar button {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 68px;
+    height: 68px;
+    margin: -34px;
+    border: 0;
+    border-radius: 50%;
+    background: #fff;
+    color: #121212;
+    font-size: 22px;
+  }
+  .bar button:focus-visible {
+    outline: 4px solid #d3fa72;
+  }
+</style>
+<main>
+  {{img:2}}{{img:2}}
+  <div class="bar">
+    <button
+      role="slider"
+      aria-label="Divider"
+      aria-valuemin="0"
+      aria-valuemax="100"
+      aria-valuenow="50"
+    >
+      ‹ ›
+    </button>
+  </div>
+</main>
+<script>
+  const main = one("main");
+  const knob = one("button");
+  const after = all("img")[1];
+  let goal = 0.5;
+  let x = 0.5;
+  let v = 0;
+  let down = false;
+  const set = (value) => {
+    goal = clamp(value, 0.02, 0.98);
+    knob.setAttribute("aria-valuenow", Math.round(goal * 100));
+  };
+  main.addEventListener("pointerdown", (e) => {
+    down = true;
+    set(e.clientX / innerWidth);
+  });
+  addEventListener("pointermove", (e) => down && set(e.clientX / innerWidth));
+  addEventListener("pointerup", () => (down = false));
+  knob.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowLeft") set(goal - 0.05);
+    if (e.key === "ArrowRight") set(goal + 0.05);
+  });
+  frame(() => {
+    v = (v + (goal - x) * 0.1) * 0.74;
+    x += v;
+    after.style.clipPath = `inset(0 0 0 ${x * 100}%)`;
+    one(".bar").style.left = `${x * 100}%`;
+    knob.style.transform = `scaleX(${1 + Math.abs(v) * 9})`;
+  });
+</script>

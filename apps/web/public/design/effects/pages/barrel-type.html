@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Barrel type</title>
+<!-- Barrel type by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+.track {
+  height: 480vh;
+}
+.pin {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow: hidden;
+  perspective: 900px;
+  display: grid;
+  place-items: center;
+}
+ul {
+  position: relative;
+  list-style: none;
+  padding: 0;
+  transform-style: preserve-3d;
+  width: 100%;
+  height: 1em;
+  font-size: clamp(44px, 11vw, 180px);
+  font-weight: 540;
+  letter-spacing: -0.055em;
+  line-height: 1;
+}
+li {
+  position: absolute;
+  inset: 0;
+  text-align: center;
+  backface-visibility: hidden;
+}
+</style>
+</head>
+<body>
+<section class="track">
+  <div class="pin">
+    <ul>
+      <li>Basalt</li>
+      <li>Granite</li>
+      <li>Limestone</li>
+      <li>Marble</li>
+      <li>Obsidian</li>
+      <li>Quartzite</li>
+      <li>Sandstone</li>
+      <li>Slate</li>
+      <li>Travertine</li>
+    </ul>
+  </div>
+</section>
+<script>
+const lerp = (a, b, t) => a + (b - a) * t;
+
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+
+const one = (s, root = document) => root.querySelector(s);
+
+const all = (s, root = document) => [...root.querySelectorAll(s)];
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Calls fn(seconds, delta) on every frame. Time stands still for people who
+// prefer reduced motion; input still works.
+const frame = (fn) => {
+  let last = performance.now();
+  let time = 0;
+  const step = (now) => {
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    if (!still) time += dt;
+    fn(time, dt);
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+};
+
+// Eased scroll progress (0-1) through a section taller than the screen.
+const scrub = (section, fn, soft = 0.12) => {
+  let p = 0;
+  frame(() => {
+    const box = section.getBoundingClientRect();
+    const goal = clamp(-box.top / (box.height - innerHeight));
+    const was = p;
+    p = still ? goal : lerp(p, goal, soft);
+    fn(p, p - was);
+  });
+};
+
+const list = one("ul");
+const items = all("li");
+const step = 24;
+scrub(one(".track"), (p) => {
+  const radius = list.offsetHeight * 2.5;
+  const turn = p * (items.length - 1) * step;
+  items.forEach((item, i) => {
+    const angle = turn - i * step;
+    item.style.transform = `translateZ(${-radius}px) rotateX(${angle}deg) translateZ(${radius}px)`;
+    const off = Math.abs(angle) / 90;
+    item.style.opacity = clamp(1 - off * 1.05);
+    item.style.color = off < 0.13 ? "#d3fa72" : "";
+  });
+});
+</script>
+</body>
+</html>

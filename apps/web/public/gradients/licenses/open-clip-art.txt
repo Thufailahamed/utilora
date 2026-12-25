@@ -1,0 +1,24 @@
+SVG Gradient Collection by Alan Horkan
+Licence: Public domain
+Published in the cpt-city archive with the author's permission.
+https://gitlab.com/jjg/cpt-city/-/tree/320373d09bb302446faf424889fa35c3a6f9bbdb/src/0/ocal
+The colours are unchanged. Utilora converted the files to CSS.
+
+Licence record in the archive:
+
+copying:
+  author:
+    - name: Alan Horkan
+  licence:
+    informal: Public domain
+    year:
+      - 2004
+  src:
+    format: SVG
+    link:
+      - href: https://openclipart.org/
+        content: Open clipart library
+    remark:
+      - See SVG file for licence metadata
+
+A mixed collection of gradients from the Open Clip Art Library

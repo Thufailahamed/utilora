@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Moonrise button</title>
+<!--
+Moonrise button by guilhermeyohan, from Uiverse
+https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/guilhermeyohan_pretty-liger-37.html
+Demo pictures were replaced with public domain ones.
+
+MIT License
+
+Copyright (c) 2023 Uiverse.io
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+html { background: #212121; color: #111; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; overflow-x: hidden; }
+@media (min-width: 600px) { body { zoom: 2.12; min-height: 47.22vh; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+.moon-container {
+  width: 170px;
+  height: 50px;
+  background: linear-gradient(0, #120c56, #000000);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 7px;
+  border-radius: 20px;
+  border-color: transparent;
+}
+
+.moon-container:hover {
+  transform: scale(1.2);
+  border-radius: 62px;
+  box-shadow: 1px 0px 100px #ece1bd60;
+  transition: all 1.4s;
+}
+
+.moon-text {
+  position: relative;
+  font-size: 15px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.moon {
+  position: relative;
+  border-color: transparent;
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  background-color: #f0ead6;
+  box-shadow: 0px 0px 10px #f0ead6;
+}
+
+.moon::before {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 22%;
+  left: 45%;
+  transform: translateX(-50%);
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #333;
+  opacity: 0.4;
+}
+
+.moon::after {
+  content: "";
+  position: absolute;
+  top: 67%;
+  left: 30%;
+  transform: translateX(-50%);
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #333;
+  opacity: 0.3;
+}
+
+.mancha2 {
+  content: "";
+  width: 10px;
+  height: 10px;
+  background-color: rgba(51, 51, 51, 0.583);
+  border-radius: 50%;
+  position: absolute;
+  top: 47%;
+  left: 75%;
+  transform: translate(-50%, -50%);
+}
+
+.moon:hover {
+  box-shadow: 0px 0px 100px #f0ead6;
+  transition: all 1.4s;
+}
+
+.moon:active {
+  transform: scale(1.5);
+  transition: all 1.4s;
+}
+</style>
+</head>
+<body>
+<button class="container moon-container">
+  <div class="moon">
+    <div class="mancha2"></div>
+  </div>
+  <div class="moon-text">To the Moon</div>
+</button>
+</body>
+</html>

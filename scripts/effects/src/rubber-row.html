@@ -1,0 +1,49 @@
+<!--
+name: Rubber row
+summary: A row of pictures squashes and leans while you pull it, then snaps back in shape.
+triggers: drag, loop
+subject: images
+tags: slider, elastic, skew, carousel
+auto: drag
+-->
+<style>
+  html {
+    background: #efeee9;
+  }
+  main {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+  }
+  main img {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 25vw;
+    height: 62vh;
+    margin-top: -31vh;
+    border-radius: 6px;
+    pointer-events: none;
+    will-change: transform;
+  }
+</style>
+<main tabindex="0" aria-label="Drag the row">{{imgs:8}}</main>
+<script>
+  const main = one("main");
+  const cards = all("img", main);
+  const d = drag(main, 0.95);
+  let x = 0;
+  let pull = 0;
+  frame(() => {
+    if (!d.down && !still) d.x -= 0.5;
+    const was = x;
+    x = lerp(x, d.x, 0.13);
+    pull = lerp(pull, clamp((x - was) / 34, -1, 1), 0.16);
+    const w = innerWidth * 0.27;
+    const all_ = w * cards.length;
+    cards.forEach((card, i) => {
+      const at = ((((i * w + x) % all_) + all_) % all_) - w;
+      card.style.transform = `translateX(${at}px) skewX(${-pull * 17}deg) scale(${1 - Math.abs(pull) * 0.1}, ${1 - Math.abs(pull) * 0.2})`;
+    });
+  });
+</script>

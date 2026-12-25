@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Plucked strings</title>
+<!-- Plucked strings by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+html {
+  background: #d3fa72;
+}
+canvas {
+  display: block;
+  width: 100%;
+  height: 100vh;
+}
+</style>
+</head>
+<body>
+<canvas></canvas>
+<script>
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+
+const one = (s, root = document) => root.querySelector(s);
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Calls fn(seconds, delta) on every frame. Time stands still for people who
+// prefer reduced motion; input still works.
+const frame = (fn) => {
+  let last = performance.now();
+  let time = 0;
+  const step = (now) => {
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    if (!still) time += dt;
+    fn(time, dt);
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+};
+
+// Full-size canvas that follows its element and the screen density.
+const canvas2d = (el) => {
+  const c = el.getContext("2d");
+  const fit = () => {
+    const ratio = Math.min(2, devicePixelRatio);
+    c.w = el.clientWidth;
+    c.h = el.clientHeight;
+    el.width = c.w * ratio;
+    el.height = c.h * ratio;
+    c.setTransform(ratio, 0, 0, ratio, 0, 0);
+  };
+  fit();
+  addEventListener("resize", fit);
+  return c;
+};
+
+const c = canvas2d(one("canvas"));
+const strings = Array.from({ length: 13 }, () => ({
+  bend: 0,
+  v: 0,
+  x: 0.5,
+  held: false,
+}));
+let last = null;
+addEventListener("pointermove", (e) => {
+  strings.forEach((s, i) => {
+    const y = ((i + 1) / (strings.length + 1)) * c.h;
+    if (last && (last.y - y) * (e.clientY - y) < 0)
+      s.held = Math.sign(e.clientY - last.y);
+    if (!s.held) return;
+    s.bend = e.clientY - y;
+    s.x = clamp(e.clientX / c.w, 0.08, 0.92);
+    s.v = 0;
+    // Let go once it is pulled too far.
+    if (Math.abs(s.bend) > (c.h / strings.length) * 1.15) s.held = false;
+  });
+  last = { y: e.clientY };
+});
+frame(() => {
+  c.clearRect(0, 0, c.w, c.h);
+  c.strokeStyle = "#121212";
+  c.lineCap = "round";
+  strings.forEach((s, i) => {
+    if (!s.held) {
+      s.v = (s.v - s.bend * 0.34) * 0.955;
+      s.bend += s.v;
+    }
+    const y = ((i + 1) / (strings.length + 1)) * c.h;
+    c.lineWidth = 1.5 + i * 0.75;
+    c.beginPath();
+    c.moveTo(0, y);
+    c.quadraticCurveTo(s.x * c.w, y + s.bend * 2, c.w, y);
+    c.stroke();
+  });
+});
+</script>
+</body>
+</html>

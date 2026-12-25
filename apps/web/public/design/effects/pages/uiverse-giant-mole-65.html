@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Shifting colour dots</title>
+<!--
+Shifting colour dots by Praashoo7, from Uiverse
+https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/Praashoo7_giant-mole-65.html
+Demo pictures were replaced with public domain ones.
+
+MIT License
+
+Copyright (c) 2023 Uiverse.io
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+html { background: #212121; color: #111; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; overflow-x: hidden; }
+@media (min-width: 600px) { body { zoom: 2.84; min-height: 35.20vh; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+.loading {
+  transform: translate(0%, -50%);
+}
+
+.l {
+  color: black;
+  opacity: 0;
+  animation: op 2s ease-in-out infinite;
+  animation-delay: 0.2s;
+}
+
+.o {
+  color: black;
+  opacity: 0;
+  animation: op 2s ease-in-out infinite;
+  animation-delay: 0.4s;
+}
+
+.a {
+  color: black;
+  opacity: 0;
+  animation: op 2s ease-in-out infinite;
+  animation-delay: 0.6s;
+}
+
+.d {
+  color: black;
+  opacity: 0;
+  animation: op 2s ease-in-out infinite;
+  animation-delay: 0.8s;
+}
+
+.i {
+  color: black;
+  opacity: 0;
+  animation: op 2s ease-in-out infinite;
+  animation-delay: 1s;
+}
+
+.n {
+  color: black;
+  opacity: 0;
+  animation: op 2s ease-in-out infinite;
+  animation-delay: 1.2s;
+}
+
+.g {
+  color: black;
+  opacity: 0;
+  animation: op 2s ease-in-out infinite;
+  animation-delay: 1.4s;
+}
+
+.d1 {
+  color: black;
+  opacity: 0;
+  animation: op1 2s ease-in-out infinite;
+  animation-delay: 1.6s;
+}
+
+.d2 {
+  color: black;
+  opacity: 0;
+  animation: op1 2s ease-in-out infinite;
+  animation-delay: 2s;
+}
+
+.load {
+  position: relative;
+  width: 1.2em;
+  height: 1.2em;
+  border-radius: 50%;
+}
+
+.progress {
+  top: 50%;
+  left: -80%;
+  position: absolute;
+  margin-top: 2.2em;
+  transform: translate(10%, -50%);
+  content: "";
+  width: 3.1em;
+  height: 3.1em;
+  background: transparent;
+  border-radius: 50%;
+  animation: load_37100 2s ease-in-out infinite;
+  animation-delay: 1s;
+}
+
+@keyframes load_37100 {
+  0% {
+    background-color: #db4437;
+  }
+
+  25% {
+    background-color: #f4b400;
+  }
+
+  75% {
+    background-color: #0f9d58;
+  }
+
+  100% {
+    background-color: #4285f4;
+  }
+}
+
+.progress:nth-child(2) {
+  left: 50%;
+  animation-delay: 1.3s;
+}
+
+.progress:nth-child(3) {
+  left: 180%;
+  animation-delay: 1.7s;
+}
+
+.progress:nth-child(4) {
+  left: 300%;
+  animation-delay: 2s;
+}
+
+@keyframes op {
+  0% {
+    color: black;
+    opacity: 1;
+  }
+
+  50% {
+    color: green;
+    opacity: 1;
+  }
+
+  100% {
+    color: black;
+    opacity: 1;
+  }
+}
+
+@keyframes op1 {
+  0% {
+    color: black;
+    opacity: 1;
+  }
+
+  50% {
+    color: green;
+    opacity: 0;
+  }
+
+  100% {
+    color: black;
+    opacity: 1;
+  }
+}
+</style>
+</head>
+<body>
+<div class="loading">
+  <span class="l">L</span>
+  <span class="o">o</span>
+  <span class="a">a</span>
+  <span class="d">d</span>
+  <span class="i">i</span>
+  <span class="n">n</span>
+  <span class="g">g</span>
+  <span class="d1">.</span>
+  <span class="d2">.</span>
+  <div class="load">
+    <div class="progress"></div>
+    <div class="progress"></div>
+    <div class="progress"></div>
+    <div class="progress"></div>
+  </div>
+</div>
+</body>
+</html>

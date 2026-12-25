@@ -1,0 +1,51 @@
+<!--
+name: Counter columns
+summary: Three columns of pictures run against each other, so the wall never moves as one block.
+triggers: scroll
+subject: images
+tags: columns, parallax, masonry, wall
+auto: scroll
+-->
+<style>
+  .track {
+    height: 380vh;
+  }
+  .pin {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.6vw;
+    padding: 0 1.6vw;
+  }
+  .col {
+    display: grid;
+    gap: 1.6vw;
+    align-content: start;
+    will-change: transform;
+  }
+  .col img {
+    height: auto;
+    aspect-ratio: 4/5;
+    border-radius: 6px;
+  }
+</style>
+<section class="track">
+  <div class="pin">
+    <div class="col">{{imgs:5}}</div>
+    <div class="col">{{imgs:5:5}}</div>
+    <div class="col">{{imgs:5:10}}</div>
+  </div>
+</section>
+<script>
+  const columns = all(".col");
+  scrub(one(".track"), (p, speed) => {
+    columns.forEach((col, i) => {
+      const room = col.offsetHeight - innerHeight;
+      const k = i === 1 ? 1 - p : p;
+      col.style.transform = `translateY(${-k * room}px) skewY(${clamp(speed * (i === 1 ? -500 : 500), -5, 5)}deg)`;
+    });
+  });
+</script>

@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Chat composer</title>
+<!-- Chat composer by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+html {
+  background: #eaeaea;
+  color: #121212;
+}
+main {
+  height: 100vh;
+  display: grid;
+  place-content: center;
+  font-size: max(min(2vw, 3vh, 24px), min(3.6vw, 1.9vh), 10px);
+}
+section {
+  display: flex;
+  flex-direction: column;
+  width: min(28em, 94vw);
+  height: min(30em, 94vh);
+  padding: 0.8em;
+  border-radius: 2.2em;
+  background: #fff;
+}
+.chat {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6em;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 0.6em 0.4em;
+  scrollbar-width: none;
+}
+.chat::before {
+  content: "";
+  margin-top: auto;
+}
+.chat p {
+  flex: none;
+  max-width: 82%;
+  padding: 0.75em 1.1em;
+  border-radius: 1.4em;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.me {
+  align-self: flex-end;
+  border-bottom-right-radius: 0.4em !important;
+  background: #425bff;
+  color: #fff;
+}
+.them {
+  align-self: flex-start;
+  border-bottom-left-radius: 0.4em !important;
+  background: #f1f1ef;
+}
+.them b {
+  display: inline-block;
+  font-weight: inherit;
+  white-space: pre;
+  animation: word 0.4s ease-out;
+}
+.dots i {
+  display: inline-block;
+  width: 0.45em;
+  height: 0.45em;
+  margin-right: 0.25em;
+  border-radius: 50%;
+  background: #626260;
+  animation: hop 0.9s infinite;
+}
+.dots i:nth-child(2) {
+  animation-delay: 0.12s;
+}
+.dots i:nth-child(3) {
+  animation-delay: 0.24s;
+}
+.ideas {
+  display: flex;
+  gap: 0.4em;
+  overflow-x: auto;
+  padding: 0.4em;
+  scrollbar-width: none;
+}
+.ideas button {
+  flex: none;
+  padding: 0.65em 1em;
+  border: 1px solid #cfcfcb;
+  border-radius: 99px;
+  background: none;
+}
+.ideas button:hover {
+  background: #f1f1ef;
+}
+form {
+  display: flex;
+  padding: 0.4em;
+  border-radius: 1.7em;
+  background: #f1f1ef;
+}
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 0 1em;
+  border: 0;
+  outline: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+}
+form:focus-within {
+  box-shadow: 0 0 0 3px #425bff;
+}
+form button {
+  display: grid;
+  place-items: center;
+  width: 2.8em;
+  height: 2.8em;
+  border: 0;
+  border-radius: 50%;
+  background: #121212;
+  color: #fff;
+}
+button:focus-visible {
+  outline: 3px solid #425bff;
+  outline-offset: 2px;
+}
+svg {
+  display: block;
+  width: 1.5em;
+  height: 1.5em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+@keyframes word {
+  from {
+    opacity: 0;
+    filter: blur(6px);
+  }
+}
+@keyframes hop {
+  30% {
+    transform: translateY(-0.35em);
+  }
+  60% {
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01s !important;
+    animation: none !important;
+  }
+}
+</style>
+</head>
+<body>
+<main>
+  <section aria-label="Chat">
+    <div class="chat" role="log" tabindex="0" aria-label="Messages">
+      <p class="them">Hello. This demo has three prepared answers.</p>
+    </div>
+    <div class="ideas">
+      <button data-tap>Pack for rain</button
+      ><button data-tap>Pick a film</button
+      ><button data-tap>Fix my sleep</button>
+    </div>
+    <form>
+      <input
+        aria-label="Message"
+        placeholder="Write a message"
+        autocomplete="off"
+        maxlength="300"
+      /><button aria-label="Send">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 19V5" />
+          <path d="M6 11l6-6 6 6" />
+        </svg>
+      </button>
+    </form>
+  </section>
+</main>
+<script>
+const one = (s, root = document) => root.querySelector(s);
+
+const all = (s, root = document) => [...root.querySelectorAll(s)];
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Prepared answers for the demo. Call your own service here instead.
+const answer = async (question) =>
+  ({
+    "Pack for rain":
+      "A light jacket, spare socks and a dry bag for your phone. Leave the umbrella if it is windy.",
+    "Pick a film":
+      "Something short and funny. Choose the first one you both have not seen.",
+    "Fix my sleep":
+      "Get up at the same time every day this week. Bedtime tends to follow.",
+  })[question] ?? "This is only a demo, so I have no answer to that one yet.";
+const chat = one(".chat");
+const input = one("input");
+const wait = (ms) => new Promise((done) => setTimeout(done, still ? 0 : ms));
+const bubble = (kind) => {
+  const el = document.createElement("p");
+  el.className = kind;
+  chat.append(el);
+  return el;
+};
+const down = () => (chat.scrollTop = chat.scrollHeight);
+let busy = false;
+const ask = async (question, from) => {
+  if (busy || !question) return;
+  busy = true;
+  const start = from.getBoundingClientRect();
+  const mine = bubble("me");
+  mine.textContent = question;
+  down();
+  const end = mine.getBoundingClientRect();
+  if (!still)
+    mine.animate(
+      [
+        {
+          transform: `translate(${start.left - end.left}px, ${start.top - end.top}px)`,
+          opacity: 0.4,
+        },
+        { transform: "none", opacity: 1 },
+      ],
+      { duration: 520, easing: "cubic-bezier(0.3, 1.25, 0.4, 1)" },
+    );
+  await wait(450);
+  const reply = bubble("them");
+  reply.classList.add("dots");
+  reply.innerHTML = "<i></i><i></i><i></i>";
+  down();
+  const [text] = await Promise.all([answer(question), wait(700)]);
+  reply.classList.remove("dots");
+  reply.textContent = "";
+  for (const word of text.split(" ")) {
+    const el = document.createElement("b");
+    el.textContent = `${word} `;
+    reply.append(el);
+    down();
+    await wait(45);
+  }
+  // A long demo keeps only its last messages.
+  while (chat.children.length > 20) chat.firstChild.remove();
+  busy = false;
+};
+one("form").addEventListener("submit", (e) => {
+  e.preventDefault();
+  if (busy) return;
+  ask(input.value.trim(), input);
+  input.value = "";
+});
+all(".ideas button").forEach((el) =>
+  el.addEventListener("click", () => ask(el.textContent, el)),
+);
+document.body.dataset.pace = 4;
+</script>
+</body>
+</html>

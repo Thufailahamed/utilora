@@ -1,0 +1,279 @@
+{
+  "environment": {
+    "measuredAt": "2026-12-21T17:38:26.632Z",
+    "node": "v24.16.0",
+    "platform": "darwin 25.5.0",
+    "arch": "arm64",
+    "cpu": "Apple M5",
+    "cpuCores": 10,
+    "totalMemoryBytes": 17179869184,
+    "repeats": 5,
+    "note": "Node.js engine benchmarks exclude browser DOM/Canvas/Web Worker overhead and network transfer."
+  },
+  "measurements": [
+    {
+      "name": "Runtime: word counter 200 KB text",
+      "category": "execution-runtime",
+      "inputDescription": "200,000-character repeated UTF-8 text",
+      "resultDescription": "state=completed, duration=6ms",
+      "iterations": 5,
+      "medianMs": 6.85,
+      "minMs": 5.76,
+      "maxMs": 15.86,
+      "meanMs": 8.45
+    },
+    {
+      "name": "Runtime: batch format JSON (10 items)",
+      "category": "execution-runtime",
+      "inputDescription": "10 JSON documents formatted via execute()",
+      "resultDescription": "10 executions completed",
+      "iterations": 5,
+      "medianMs": 0.3,
+      "minMs": 0.29,
+      "maxMs": 0.49,
+      "meanMs": 0.34
+    },
+    {
+      "name": "PDF: inspect 10-page document",
+      "category": "pdf-engine",
+      "inputDescription": "10-page generated PDF, 595×842 pt",
+      "resultDescription": "10 pages, 4718 bytes",
+      "iterations": 5,
+      "medianMs": 2.75,
+      "minMs": 1.69,
+      "maxMs": 6.12,
+      "meanMs": 3.21
+    },
+    {
+      "name": "PDF: extract pages 1-5",
+      "category": "pdf-engine",
+      "inputDescription": "10-page generated PDF",
+      "resultDescription": "5 pages, 2746 bytes",
+      "iterations": 5,
+      "medianMs": 6.2,
+      "minMs": 1.94,
+      "maxMs": 10.57,
+      "meanMs": 6.14
+    },
+    {
+      "name": "PDF: rotate all pages 90°",
+      "category": "pdf-engine",
+      "inputDescription": "10-page generated PDF",
+      "resultDescription": "10 pages rotated, 4838 bytes",
+      "iterations": 5,
+      "medianMs": 3.31,
+      "minMs": 2.18,
+      "maxMs": 17.6,
+      "meanMs": 6.13
+    },
+    {
+      "name": "Image: decode 1024×768 PNG",
+      "category": "image-engine",
+      "inputDescription": "1024×768 gradient PNG (1046631 bytes)",
+      "resultDescription": "1024×768 RGBA decoded",
+      "iterations": 5,
+      "medianMs": 82.51,
+      "minMs": 74.9,
+      "maxMs": 119.99,
+      "meanMs": 89.88
+    },
+    {
+      "name": "Image: resize 1024×768 → 512×384",
+      "category": "image-engine",
+      "inputDescription": "1024×768 RGBA gradient in memory",
+      "resultDescription": "512×384 RGBA result",
+      "iterations": 5,
+      "medianMs": 7.33,
+      "minMs": 6.82,
+      "maxMs": 8.04,
+      "meanMs": 7.37
+    },
+    {
+      "name": "Image: encode 1024×768 PNG",
+      "category": "image-engine",
+      "inputDescription": "1024×768 RGBA gradient",
+      "resultDescription": "1046631 bytes PNG",
+      "iterations": 5,
+      "medianMs": 124.45,
+      "minMs": 114.61,
+      "maxMs": 135.02,
+      "meanMs": 124.07
+    },
+    {
+      "name": "Image: encode 1024×768 JPEG quality 80",
+      "category": "image-engine",
+      "inputDescription": "1024×768 RGBA gradient",
+      "resultDescription": "74063 bytes JPEG",
+      "iterations": 5,
+      "medianMs": 78.54,
+      "minMs": 43.99,
+      "maxMs": 158.5,
+      "meanMs": 97.2
+    },
+    {
+      "name": "Image: inspect JPEG headers",
+      "category": "image-engine",
+      "inputDescription": "25557-byte JPEG",
+      "resultDescription": "jpeg 512×384",
+      "iterations": 5,
+      "medianMs": 0.02,
+      "minMs": 0.01,
+      "maxMs": 0.03,
+      "meanMs": 0.02
+    },
+    {
+      "name": "Archive: create ZIP with 20 text files",
+      "category": "archive-engine",
+      "inputDescription": "20 files × ~6.5 KB text (~130 KB total)",
+      "resultDescription": "20 entries, 4042 bytes",
+      "iterations": 5,
+      "medianMs": 4.77,
+      "minMs": 3.72,
+      "maxMs": 5.47,
+      "meanMs": 4.75
+    },
+    {
+      "name": "Archive: inspect ZIP central directory",
+      "category": "archive-engine",
+      "inputDescription": "4042-byte ZIP with 20 entries",
+      "resultDescription": "20 entries, valid=true",
+      "iterations": 5,
+      "medianMs": 0.16,
+      "minMs": 0.1,
+      "maxMs": 0.19,
+      "meanMs": 0.15
+    },
+    {
+      "name": "Archive: extract ZIP with 20 text files",
+      "category": "archive-engine",
+      "inputDescription": "4042-byte ZIP with 20 entries",
+      "resultDescription": "20 files, 140231 bytes",
+      "iterations": 5,
+      "medianMs": 5.99,
+      "minMs": 5.17,
+      "maxMs": 21.34,
+      "meanMs": 8.94
+    },
+    {
+      "name": "Archive: GZIP compress 1 MB deterministic bytes",
+      "category": "archive-engine",
+      "inputDescription": "1,048,576 random bytes (seeded)",
+      "resultDescription": "1048809 bytes GZIP",
+      "iterations": 5,
+      "medianMs": 51.71,
+      "minMs": 43.46,
+      "maxMs": 64.61,
+      "meanMs": 53.8
+    },
+    {
+      "name": "Archive: GZIP decompress 1 MB compressed result",
+      "category": "archive-engine",
+      "inputDescription": "1048809-byte GZIP",
+      "resultDescription": "1048576 bytes restored",
+      "iterations": 5,
+      "medianMs": 1.5,
+      "minMs": 0.64,
+      "maxMs": 3.42,
+      "meanMs": 1.78
+    },
+    {
+      "name": "Data: parse 5,000-row CSV to JSON records",
+      "category": "data-engine",
+      "inputDescription": "79188-byte CSV with 3 columns, 5,000 rows",
+      "resultDescription": "5000 rows, 3 columns",
+      "iterations": 5,
+      "medianMs": 12.21,
+      "minMs": 4.67,
+      "maxMs": 34.68,
+      "meanMs": 15.04
+    },
+    {
+      "name": "Data: sort, summarize 5,000 rows",
+      "category": "data-engine",
+      "inputDescription": "5,000 parsed row objects",
+      "resultDescription": "5000 rows, max=999",
+      "iterations": 5,
+      "medianMs": 12.3,
+      "minMs": 9.25,
+      "maxMs": 15.07,
+      "meanMs": 12.14
+    },
+    {
+      "name": "Text: count 200 KB Unicode text",
+      "category": "text-engine",
+      "inputDescription": "264000-byte UTF-8 text with emoji/CJK",
+      "resultDescription": "40000 words, 200000 code points",
+      "iterations": 5,
+      "medianMs": 65.17,
+      "minMs": 60.59,
+      "maxMs": 74.76,
+      "meanMs": 65.63
+    },
+    {
+      "name": "Text: convert UTF-8 → UTF-16LE",
+      "category": "text-engine",
+      "inputDescription": "264000-byte UTF-8 text",
+      "resultDescription": "416002 bytes UTF-16LE",
+      "iterations": 5,
+      "medianMs": 3.41,
+      "minMs": 1.73,
+      "maxMs": 5.46,
+      "meanMs": 3.39
+    },
+    {
+      "name": "Calculator: 1,000 restricted expression evaluations",
+      "category": "calculator-engine",
+      "inputDescription": "(sqrt(16) + abs(-3) * 2 - 4 / 2) repeated 1,000 times",
+      "resultDescription": "sum=8000",
+      "iterations": 5,
+      "medianMs": 4.73,
+      "minMs": 3.49,
+      "maxMs": 12.87,
+      "meanMs": 6.58
+    },
+    {
+      "name": "Calculator: statistics over 10,000 values",
+      "category": "calculator-engine",
+      "inputDescription": "10,000 deterministic float values",
+      "resultDescription": "mean=499.50, median=499.5",
+      "iterations": 5,
+      "medianMs": 6.01,
+      "minMs": 5.21,
+      "maxMs": 8.4,
+      "meanMs": 6.51
+    },
+    {
+      "name": "Media: inspect 10-second 8 kHz WAV",
+      "category": "media-engine",
+      "inputDescription": "160044-byte PCM WAV (80,000 samples)",
+      "resultDescription": "8000 Hz, 10.00 s",
+      "iterations": 5,
+      "medianMs": 0.02,
+      "minMs": 0.01,
+      "maxMs": 0.15,
+      "meanMs": 0.04
+    },
+    {
+      "name": "Media: trim WAV to 2 seconds",
+      "category": "media-engine",
+      "inputDescription": "160044-byte PCM WAV",
+      "resultDescription": "32044 bytes, 2.00 s",
+      "iterations": 5,
+      "medianMs": 0.16,
+      "minMs": 0.02,
+      "maxMs": 0.22,
+      "meanMs": 0.14
+    },
+    {
+      "name": "Batch: 12 image resizes (concurrency 2)",
+      "category": "batch-engine",
+      "inputDescription": "12 × 512×384 gradient images rendered to 256×192",
+      "resultDescription": "12 completed in 160 ms",
+      "iterations": 5,
+      "medianMs": 120.08,
+      "minMs": 108.64,
+      "maxMs": 160.44,
+      "meanMs": 126.61
+    }
+  ]
+}

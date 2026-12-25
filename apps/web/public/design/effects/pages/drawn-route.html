@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Drawn route</title>
+<!-- Drawn route by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+html {
+  background: #efeee9;
+  color: #121212;
+}
+main {
+  position: relative;
+  height: 420vh;
+}
+svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+path {
+  fill: none;
+  stroke-width: 10;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+}
+.stop {
+  position: absolute;
+  width: 32vw;
+}
+.stop img {
+  height: auto;
+  aspect-ratio: 4/3;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+.stop h2 {
+  font-size: clamp(22px, 3.4vw, 52px);
+}
+#dot {
+  position: absolute;
+  width: 34px;
+  height: 34px;
+  margin: -17px;
+  border-radius: 50%;
+  background: #121212;
+  box-shadow: 0 0 0 8px #d3fa72;
+}
+</style>
+</head>
+<body>
+<main>
+  <svg viewBox="0 0 100 420" preserveAspectRatio="none" aria-hidden="true">
+    <path
+      stroke="#d9d7cf"
+      d="M50 4C50 50 78 50 78 90S20 140 20 190s62 40 62 100S50 340 50 416"
+    />
+    <path
+      id="line"
+      stroke="#121212"
+      d="M50 4C50 50 78 50 78 90S20 140 20 190s62 40 62 100S50 340 50 416"
+    />
+  </svg>
+  <div class="stop" style="left: 12vw; top: 62vh">
+    <img src="/design/effects/img/bubble.webp" alt="" />
+    <h2>Leave before the light</h2>
+  </div>
+  <div class="stop" style="left: 46vw; top: 160vh">
+    <img src="/design/effects/img/dusk.webp" alt="" />
+    <h2>Stop where the road does</h2>
+  </div>
+  <div class="stop" style="left: 14vw; top: 262vh">
+    <img src="/design/effects/img/bridge.webp" alt="" />
+    <h2>Sleep at the crossing</h2>
+  </div>
+  <div id="dot"></div>
+</main>
+<script>
+const lerp = (a, b, t) => a + (b - a) * t;
+
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+
+const one = (s, root = document) => root.querySelector(s);
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Calls fn(seconds, delta) on every frame. Time stands still for people who
+// prefer reduced motion; input still works.
+const frame = (fn) => {
+  let last = performance.now();
+  let time = 0;
+  const step = (now) => {
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    if (!still) time += dt;
+    fn(time, dt);
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+};
+
+const line = one("#line");
+const main = one("main");
+const dot = one("#dot");
+const length = line.getTotalLength();
+// pathLength keeps the dashes right although the drawing is stretched.
+line.setAttribute("pathLength", 1);
+line.style.strokeDasharray = "1 1";
+let p = 0;
+frame(() => {
+  const box = main.getBoundingClientRect();
+  p = lerp(p, clamp((innerHeight * 0.55 - box.top) / box.height), 0.14);
+  // Find the point of the line at this height.
+  let low = 0;
+  let high = 1;
+  for (let i = 0; i < 14; i++) {
+    const mid = (low + high) / 2;
+    if (line.getPointAtLength(mid * length).y < p * 420) low = mid;
+    else high = mid;
+  }
+  const at = line.getPointAtLength(low * length);
+  line.style.strokeDashoffset = 1 - low;
+  dot.style.transform = `translate(${(at.x / 100) * box.width}px, ${(at.y / 420) * box.height}px)`;
+});
+</script>
+</body>
+</html>

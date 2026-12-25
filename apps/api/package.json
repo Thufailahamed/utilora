@@ -1,0 +1,26 @@
+{
+  "name": "@utilora/api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "typecheck": "tsc --noEmit",
+    "build": "wrangler deploy --dry-run --outdir dist",
+    "migrate": "wrangler d1 migrations apply utilora --local"
+  },
+  "dependencies": {
+    "hono": "^4.11.0",
+    "drizzle-orm": "^0.45.0",
+    "@utilora/tool-registry": "workspace:*",
+    "@utilora/tool-runtime": "workspace:*",
+    "zod": "catalog:",
+    "@utilora/file-core": "workspace:*",
+    "@utilora/product-infrastructure": "workspace:*",
+    "@utilora/template-acquisition": "workspace:*",
+    "@utilora/deals-engine": "workspace:*"
+  },
+  "devDependencies": {
+    "wrangler": "catalog:",
+    "@cloudflare/workers-types": "^4.20251201.0"
+  }
+}

@@ -1,0 +1,78 @@
+<!--
+name: Through the letter
+summary: A word is cut out of a dark sheet. Scrolling flies through a stroke of the letter O into the picture.
+triggers: scroll
+subject: text
+tags: mask, zoom, reveal, intro
+auto: scroll
+-->
+<style>
+  .track {
+    height: 360vh;
+  }
+  .pin {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: hidden;
+  }
+  .pin img {
+    position: absolute;
+    inset: 0;
+  }
+  .sheet {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    background: #0b0b0c;
+    color: #fff;
+    mix-blend-mode: multiply;
+    will-change: transform;
+  }
+  .sheet b {
+    font-size: 27vw;
+    font-weight: 700;
+    letter-spacing: -0.06em;
+    line-height: 1;
+  }
+  .end {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    font-size: clamp(28px, 5vw, 72px);
+    letter-spacing: -0.04em;
+    opacity: 0;
+    text-shadow: 0 0 60px #000;
+  }
+</style>
+<section class="track">
+  <div class="pin">
+    {{img:14}}
+    <div class="sheet">
+      <b>LO<i style="font-style: normal">O</i>K</b>
+    </div>
+    <p class="end">Now you are inside.</p>
+  </div>
+</section>
+<script>
+  const sheet = one(".sheet");
+  const letter = one("i");
+  const picture = one(".pin img");
+  // Zoom towards the left stroke of the second O.
+  const aim = () => {
+    sheet.style.transform = "none";
+    const b = letter.getBoundingClientRect();
+    sheet.style.transformOrigin = `${b.left + b.width * 0.13}px ${b.top - one(".pin").getBoundingClientRect().top + b.height * 0.5}px`;
+  };
+  aim();
+  addEventListener("resize", aim);
+  scrub(one(".track"), (p) => {
+    const zoom = span(p, 0, 0.8);
+    sheet.style.transform = `scale(${1 + zoom ** 4 * 46})`;
+    sheet.style.opacity = 1 - span(p, 0.7, 0.8);
+    picture.style.transform = `scale(${1.35 - 0.35 * zoom})`;
+    one(".end").style.opacity = span(p, 0.84, 0.95);
+  });
+</script>

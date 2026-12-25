@@ -1,0 +1,25 @@
+CET colour maps by Peter Kovesi
+Licence: CC BY 4.0
+Published in the cpt-city archive with the author's permission.
+https://gitlab.com/jjg/cpt-city/-/tree/320373d09bb302446faf424889fa35c3a6f9bbdb/src/0/pk
+The colours are unchanged. Utilora converted the files to CSS.
+
+Licence record in the archive:
+
+copying:
+  author:
+    - name: Peter Kovesi
+      href: https://peterkovesi.com/projects/
+  licence:
+    informal: CC BY 4.0
+    year:
+      - 2024
+    text:
+      href: https://creativecommons.org/licenses/by/4.0/
+  src:
+    format: GMT color-palette (cpt)
+    link:
+      - href: https://colorcet.com/
+        content: ColorCET page
+
+

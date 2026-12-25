@@ -1,0 +1,51 @@
+<!--
+name: Wet paint
+summary: Hovering a picture pulls it apart like thick paint until the next one has replaced it.
+triggers: pointer
+subject: images
+tech: WebGL
+tags: liquid, displacement, hover, shader
+auto: pointer
+-->
+<style>
+  main {
+    height: 100vh;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.6vw;
+    padding: 5vw;
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+  }
+</style>
+<main><canvas></canvas><canvas></canvas><canvas></canvas></main>
+<script>
+  const paint = `
+  uniform float k;
+  float n2(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);
+    vec4 h=fract(sin(vec4(0.,1.,57.,58.)+dot(i,vec2(1.,57.)))*43758.5);
+    return mix(mix(h.x,h.y,f.x),mix(h.z,h.w,f.x),f.y);}
+  float cloud(vec2 p){return n2(p)*.6+n2(p*2.3)*.28+n2(p*5.1)*.12;}
+  void main(){
+    float d=cloud(uv*vec2(ratio,1.)*3.4);
+    vec2 push=vec2(d-.5,cloud(uv*4.+9.)-.5);
+    vec4 a=cover(tex0,ratio0,uv+push*k*1.1);
+    vec4 b=cover(tex1,ratio1,uv-push*(1.-k)*1.1);
+    gl_FragColor=mix(a,b,smoothstep(d-.18,d+.18,k*1.36-.18));
+  }`;
+  const pictures = {{list:6:1}};
+  all("canvas").forEach((el, i) => {
+    const draw = shader(el, paint, [pictures[i], pictures[i + 3]]);
+    let on = 0;
+    let k = 0;
+    hover(el, (is) => (on = is ? 1 : 0));
+    frame(() => {
+      k = lerp(k, on, 0.055);
+      draw({ k });
+    });
+  });
+</script>

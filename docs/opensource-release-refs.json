@@ -1,0 +1,560 @@
+{
+  "yt-dlp/yt-dlp": {
+    "sha": "86991dfea6bcfd83eb25c29579026f60460aed13",
+    "ref": "refs/tags/2026.12.12",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "huggingface/transformers": {
+    "sha": "7c10499824af65dad91c0f7e0122ab6282d5994c",
+    "ref": "refs/tags/v5.27.1^{}",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "browser-use/browser-use": {
+    "sha": "6cc0b70b6d20d43d41d20fd9c30e4e4888c78feb",
+    "ref": "refs/tags/1.0.12",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "D4Vinci/Scrapling": {
+    "sha": "47eb841fe5c8873d629f9dc5b5a09dddedc0f259",
+    "ref": "refs/tags/v0.5.4",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "django/django": {
+    "sha": "839abf0081a919cce3b73c11830df1a3482f2443",
+    "ref": "refs/tags/6.1.4^{}",
+    "readme": "README.rst",
+    "observed": "2026-12-24"
+  },
+  "unclecode/crawl4ai": {
+    "sha": "7fc14a5a715636cebb0cb1620be55b292f3db910",
+    "ref": "refs/tags/v0.9.6^{}",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "hiyouga/LlamaFactory": {
+    "sha": "7af909522a951e3ad9f022ea6f88b6755257eaa5",
+    "ref": "refs/tags/v0.9.5",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "scikit-learn/scikit-learn": {
+    "sha": "6bc0bbcca5e0d30fec68ec4be8363e5a1a787516",
+    "ref": "refs/tags/1.10.0^{}",
+    "readme": "README.rst",
+    "observed": "2026-12-24"
+  },
+  "scrapy/scrapy": {
+    "sha": "4a421e451845ac0b3047402e43dc285a37ca7664",
+    "ref": "refs/tags/2.20.0^{}",
+    "readme": "README.rst",
+    "observed": "2026-12-24"
+  },
+  "ultralytics/ultralytics": {
+    "sha": "3633e0106344e57d294c49d76a50f2506bb137d0",
+    "ref": "refs/tags/v8.4.254^{}",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "keras-team/keras": {
+    "sha": "fc7249af7e57c4046aae39f0ac2edd3983ebe441",
+    "ref": "refs/tags/v3.16.0",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "Textualize/rich": {
+    "sha": "6ac483cbea39cab124dfd3483bba70ffafb71050",
+    "ref": "refs/tags/v15.0.0",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "roboflow/supervision": {
+    "sha": "85ce398650fbe437d837d0fd7ac5a171d627077a",
+    "ref": "refs/tags/0.34.2",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "pandas-dev/pandas": {
+    "sha": "c00460c6f8607524c07f0b506fb232256e1dded2",
+    "ref": "refs/tags/v3.1.2^{}",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "streamlit/streamlit": {
+    "sha": "4cb44c5edf18b3e64a3c20e1fe621522ff203c26",
+    "ref": "refs/tags/1.69.0^{}",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "coqui-ai/TTS": {
+    "sha": "fa28f99f1508b5b5366539b2149963edcb80ba62",
+    "ref": "refs/tags/v0.22.0",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "gradio-app/gradio": {
+    "sha": "9482133f6e64dfa87af9af30e16c01a877c60395",
+    "ref": "HEAD",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "deepspeedai/DeepSpeed": {
+    "sha": "9c9d227f7e301cfc26c3dfd12979e2f1f8116fc0",
+    "ref": "refs/tags/v0.20.4",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "psf/black": {
+    "sha": "d90b523343f036139c25bec90a5f3cc13945b33f",
+    "ref": "refs/tags/26.12.0",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "datalab-to/marker": {
+    "sha": "32c374bfa01fb74e7ded42fa09f80f1a3e7f8a29",
+    "ref": "refs/tags/v2.2.1",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "google/langextract": {
+    "sha": "004ce2197b72d068fda8eafe94da3b10a32181fd",
+    "ref": "refs/tags/v1.7.3",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "Textualize/textual": {
+    "sha": "1d99508b928a771b51e1a527319c6b87dcff9e05",
+    "ref": "refs/tags/v8.2.8",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "agentscope-ai/agentscope": {
+    "sha": "2a736ad65c8be91f59717bb6093af0d8f7633a98",
+    "ref": "refs/tags/v2.0.13",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "explosion/spaCy": {
+    "sha": "cb8edd4394654eaa430ad217d5a6beed189e34cd",
+    "ref": "HEAD",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "JaidedAI/EasyOCR": {
+    "sha": "c4f3cd7225efd4f85451bd8b4a7646ae9a092420",
+    "ref": "refs/tags/v1.7.2",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "mlflow/mlflow": {
+    "sha": "07ebabf4878426771cb360ca7febdf2b6ad497a3",
+    "ref": "refs/tags/v3.19.0",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "lucidrains/vit-pytorch": {
+    "sha": "27d491b722c2189dd96a60ddb34280425fbfd975",
+    "ref": "HEAD",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "modelcontextprotocol/python-sdk": {
+    "sha": "8472c8a24364fe3015cae5948de5f58904edd708",
+    "ref": "refs/tags/v2.4.1",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "marimo-team/marimo": {
+    "sha": "9fcf34d611ce4dcd3bac728fdef514499f0e1fe0",
+    "ref": "refs/tags/0.26.1^{}",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "huggingface/datasets": {
+    "sha": "e45c5b38100d0a39f7d29e31431075051b97485b",
+    "ref": "refs/tags/5.2.0",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "onnx/onnx": {
+    "sha": "1cdc48478a72bc507b0a1efce4188383ce28b22e",
+    "ref": "refs/tags/v1.24.0",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "fastapi/typer": {
+    "sha": "301cc98fec57a3a35b22eab93ae15d52b976791b",
+    "ref": "refs/tags/0.29.5",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "camel-ai/camel": {
+    "sha": "deb286f36702ab15a2cb890c6e223a79e4ce4284",
+    "ref": "refs/tags/v0.2.90^{}",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "kivy/kivy": {
+    "sha": "ec09ee880c666e70de42501f36dbc43e349e3712",
+    "ref": "refs/tags/2.3.2^{}",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "flet-dev/flet": {
+    "sha": "3bd87665dfe103ebcaceb88fa8b6d460e516a492",
+    "ref": "refs/tags/v1.1.4^{}",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "lukas-blecher/LaTeX-OCR": {
+    "sha": "5c1ac929bd19a7ecf86d5fb8d94771c8969fcb80",
+    "ref": "HEAD",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "zauberzeug/nicegui": {
+    "sha": "68f79ee3fcd5f357e55501d97b589bc6f2d73c4f",
+    "ref": "refs/tags/v4.2.0^{}",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "scipy/scipy": {
+    "sha": "e4e854eaa8f18d807cd3496028e257e36caa93cc",
+    "ref": "refs/tags/v1.18.1^{}",
+    "readme": "README.rst",
+    "observed": "2026-12-24"
+  },
+  "optuna/optuna": {
+    "sha": "b4450efc8239f1d180c023c9cee92cf675932bee",
+    "ref": "refs/remotes/origin/HEAD",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "nltk/nltk": {
+    "sha": "5c41fc04a45e95577a83f3914acda211a994be00",
+    "ref": "refs/tags/v3.10.4^{}",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "aleju/imgaug": {
+    "sha": "14b85e2209de0107c250e4d9dd6507dec1eae826",
+    "ref": "refs/tags/0.4.0^{}",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "gunthercox/ChatterBot": {
+    "sha": "d79d9ebb155e9827fbf974e1204c3fbef886b55f",
+    "ref": "refs/tags/1.2.19",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "DLR-RM/stable-baselines3": {
+    "sha": "0cdcd200deef06b9ad0af72f6ddfb07c06c6df39",
+    "ref": "refs/tags/v2.9.2",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "Lightning-AI/litgpt": {
+    "sha": "26857050fe3ff627cd714fe92f5838f51a3d5efa",
+    "ref": "refs/tags/v0.5.13",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "dbcli/pgcli": {
+    "sha": "101e523eb2987ada87231c4533f0ab701c4c3124",
+    "ref": "refs/tags/v4.7.1",
+    "readme": "README.rst",
+    "observed": "2026-12-24"
+  },
+  "jacobgil/pytorch-grad-cam": {
+    "sha": "1be7f1c9622aae430c970921377eea569b159100",
+    "ref": "HEAD",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "kornia/kornia": {
+    "sha": "0de67ad8f09aa3146ff2fcae57c5ff2970f774bd",
+    "ref": "refs/tags/v0.9.2",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "nerfstudio-project/nerfstudio": {
+    "sha": "6b60855003011b2ca23c2fe3f8e2ca6314c69924",
+    "ref": "refs/tags/v1.1.5",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "streamlink/streamlink": {
+    "sha": "a685512a746a99a429b2678e2718c1ee85ba9f6c",
+    "ref": "refs/tags/8.6.3",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "tadata-org/fastapi_mcp": {
+    "sha": "4cd0c0a884bcefa80ccb173e19345c3f545805bf",
+    "ref": "refs/tags/v0.4.0",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "dbcli/mycli": {
+    "sha": "ef98fe4d8b1567c9a0b6aea56cd5affd949b5b8e",
+    "ref": "refs/tags/v2.34.0",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "cleanlab/cleanlab": {
+    "sha": "750625747de1b26d8530954f51f0530bd0b51d3c",
+    "ref": "refs/tags/v2.9.0",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "ludwig-ai/ludwig": {
+    "sha": "2967960883f948dad96dc249f1e952c0ea36c42b",
+    "ref": "refs/tags/v0.18.3^{}",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "wandb/wandb": {
+    "sha": "b00f70ceaab6921b021c309c229053e09a244e8d",
+    "ref": "refs/tags/v0.32.0",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "lucidrains/DALLE2-pytorch": {
+    "sha": "dab2f7465092fa8d9aad171ded29182943e6c1ca",
+    "ref": "refs/tags/1.15.6",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "autogluon/autogluon": {
+    "sha": "b4476e368aa6ee5165bbb4cc653ed748a3d11d42",
+    "ref": "refs/tags/v1.6.4",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "lucidrains/denoising-diffusion-pytorch": {
+    "sha": "c8155b1dc622e3f1ef0d53dc6e5a570ca105bcec",
+    "ref": "HEAD",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "Netflix/metaflow": {
+    "sha": "76ad41d72a28b2caa4ed2fed80f5a8f9c1503bb7",
+    "ref": "refs/tags/2.19.41",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "drivendataorg/cookiecutter-data-science": {
+    "sha": "0f6b163cdbe3918a2c65ab57ad9fefda93976d9e",
+    "ref": "refs/tags/v2.3.0",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "sktime/sktime": {
+    "sha": "e5409fed396fffeb4f046817c298d4740548c210",
+    "ref": "refs/tags/v1.3.0",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "yzhao062/pyod": {
+    "sha": "5bccebf5083ec3ffdbd10cffbd726037316d1066",
+    "ref": "refs/tags/v3.6.10",
+    "readme": "README.rst",
+    "observed": "2026-12-24"
+  },
+  "unit8co/darts": {
+    "sha": "dcdde2414f07f13b3bbb095428d9c6cc41492588",
+    "ref": "refs/tags/0.48.1^{}",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "saulpw/visidata": {
+    "sha": "1ae5da7a4d395f53e7502a06709785e82c107178",
+    "ref": "refs/tags/v3.5.1",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "keras-team/autokeras": {
+    "sha": "205af5baea0519e6709a6e1c3aca9a1f9ff1874d",
+    "ref": "refs/tags/3.0.0",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "modelscope/modelscope": {
+    "sha": "53525f503f795e6d7d941b42c075b48824b497d9",
+    "ref": "refs/tags/v1.40.3",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "jdepoix/youtube-transcript-api": {
+    "sha": "4658ea5d76baad8f302d7c4d03ea0b235852886e",
+    "ref": "refs/tags/v1.2.6",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "kellyjonbrazil/jc": {
+    "sha": "c1c44c421938631c8f1de172a9b6afe6f670c314",
+    "ref": "refs/tags/v1.27.0",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "lucidrains/imagen-pytorch": {
+    "sha": "192f8b924ba8ebd7b5d2b02422d6b2755e123b1d",
+    "ref": "refs/tags/2.1.0",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "alirezamika/autoscraper": {
+    "sha": "26bc6bf78a14753f5dca6856999d96d5374dc64d",
+    "ref": "refs/tags/v1.1.14",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "jrnl-org/jrnl": {
+    "sha": "1179c703e31c6c04d7219e7da845dc59e3923414",
+    "ref": "refs/tags/v4.6^{}",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "jarun/buku": {
+    "sha": "9f7064d042e736da5fc517468674256e706eae36",
+    "ref": "refs/tags/v5.1^{}",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "amoffat/sh": {
+    "sha": "21217a039115c86c527290d0e6e7b790fd7216ad",
+    "ref": "refs/tags/2.4.0",
+    "readme": "README.rst",
+    "observed": "2026-12-24"
+  },
+  "clearml/clearml": {
+    "sha": "08621b9953545d5bdc3eeac713068dd9db6510ec",
+    "ref": "refs/tags/v2.4.2",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "PyCQA/isort": {
+    "sha": "9f905615631c545f5aea2516508109350d1d2f7d",
+    "ref": "refs/tags/9.0.2",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "tconbeer/harlequin": {
+    "sha": "96c2b011247b1a9a011b21c3cb7afe9e358353e5",
+    "ref": "refs/tags/v2.18.0",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "rsalmei/alive-progress": {
+    "sha": "71bfcb230bc3765aeca3719cf486ac9aca1b2f97",
+    "ref": "refs/tags/v3.3.0^{}",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "JerBouma/FinanceToolkit": {
+    "sha": "b84000ceccbd6f10ead132c9b28a75cf9f41ecb8",
+    "ref": "refs/tags/v2.4.5",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "mangiucugna/json_repair": {
+    "sha": "27a20f73a6c05d4910f9f4e412aad3235bc465f6",
+    "ref": "refs/tags/v0.64.10",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "amanusk/s-tui": {
+    "sha": "a10e661e05f8c0855507d191203ad664683ae9f0",
+    "ref": "refs/tags/v1.5.1^{}",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "tmux-python/tmuxp": {
+    "sha": "e2502186f7ca5dd343c917d57300d1a95dd8f129",
+    "ref": "refs/tags/v1.84.0^{}",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "build123d/build123d": {
+    "sha": "a57e0e9de57b6760ffa71b47b57fbf4bb48a6002",
+    "ref": "refs/tags/v0.15.0",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "schemathesis/schemathesis": {
+    "sha": "f4fa60971962d6e25fb2e7d90812718e2cd1e582",
+    "ref": "refs/tags/v4.36.5^{}",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "lightly-ai/lightly": {
+    "sha": "81a722ab883b37f30df4bcff88a8aebea9bef2ab",
+    "ref": "refs/tags/v1.6.1",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "petercorke/robotics-toolbox-python": {
+    "sha": "60bbba29476f659c5fc7a6dc73feed9800e6dcd8",
+    "ref": "refs/tags/v1.6.0",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "jarun/ddgr": {
+    "sha": "dd78453b54134feafa9b58eadb3a7f569930ee37",
+    "ref": "refs/tags/v2.2^{}",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "sloria/doitlive": {
+    "sha": "a06d8a2738aed5a131c6f36f723495ee501e4abf",
+    "ref": "refs/tags/5.2.1",
+    "readme": "README.rst",
+    "observed": "2026-12-24"
+  },
+  "kislyuk/yq": {
+    "sha": "a98d746b96d3e6e60d3cc6e9e38a57e5005482c6",
+    "ref": "refs/tags/v4.4.5^{}",
+    "readme": "README.rst",
+    "observed": "2026-12-24"
+  },
+  "EnhancedJax/Bagels": {
+    "sha": "557a648f69fde06f779734a5057df91e822416aa",
+    "ref": "refs/tags/0.3.12",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "sergree/matchering": {
+    "sha": "e30c4bb55d4d3e04c81dc1884919c2bca5fc1fdd",
+    "ref": "refs/tags/2.0.6",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "pndurette/gTTS": {
+    "sha": "5007fa454d296ab77249ab706af4bc299e500401",
+    "ref": "refs/tags/v2.5.4",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "jmaupetit/Watson": {
+    "sha": "0868149806633862dda6e5fafe90a342e5d71101",
+    "ref": "refs/tags/v3.0.2",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "dosisod/refurb": {
+    "sha": "0dbb127465ca9398b6c89c32a7fd86d78ca755c4",
+    "ref": "refs/tags/v2.3.1",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  },
+  "deepcharles/ruptures": {
+    "sha": "a3f8c437edf7d54c1a8f90aaa72638363a011765",
+    "ref": "refs/tags/v1.1.10",
+    "readme": "README.md",
+    "observed": "2026-12-24"
+  }
+}

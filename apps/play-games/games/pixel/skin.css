@@ -1,0 +1,466 @@
+/* Utilora look over the Pixel Arcade game styles: the board on its category
+   tone, scores and controls in an ink panel. --tone is set on <html> by
+   scripts/skin.mjs. */
+@font-face {
+  font-family: "UtiloraGeist";
+  src: url("geist.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+html:root[data-theme][data-mode] {
+  --ground: color-mix(in srgb, var(--tone, #565866) var(--depth, 60%), #0c0c0c);
+  --bg: #1b1b1b;
+  --bg-elev: #262626;
+  --bg-elev-2: #2f2f2f;
+  --bg-soft: #303030;
+  --text: #f4f4f0;
+  --text-muted: #b5b5b0;
+  --border: #3a3a39;
+  --border-strong: #565653;
+  --accent: #d3fa72;
+  --accent-soft: rgb(211 250 114 / 0.16);
+  --accent-contrast: #1c2408;
+  --info: #f4f4f0;
+  --font-heading: "UtiloraGeist", system-ui, sans-serif;
+  --font-body: "UtiloraGeist", system-ui, sans-serif;
+  color-scheme: dark;
+}
+html,
+body {
+  margin: 0;
+  background: var(--ground);
+  color: #f4f4f0;
+  font-family: var(--font-body);
+}
+body {
+  min-height: 100dvh;
+  padding: 0;
+}
+.host {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: center;
+  justify-content: safe center;
+  gap: 12px;
+  max-width: 660px;
+  margin: 0 auto;
+  padding: 12px;
+}
+.host-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.host-bar:not(:has(#do-solve)) {
+  flex-wrap: nowrap;
+}
+#variants:empty {
+  display: none;
+}
+
+/* ---------- Buttons ---------- */
+.host .btn,
+.host select,
+.host input:not([type="range"], [type="checkbox"]),
+#modal .btn {
+  min-height: 44px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 560;
+}
+.host .btn,
+#modal .btn {
+  justify-content: center;
+  padding-inline: 18px;
+  text-align: center;
+  background: #343434;
+  border: 0;
+  color: #f4f4f0;
+  box-shadow: none;
+}
+.host .btn:hover:not(:disabled) {
+  background: #444;
+}
+.host-bar .btn,
+.host-bar select {
+  flex: 1 1 auto;
+  background-color: #1b1b1b;
+  border: 0;
+  padding-inline: 16px;
+}
+.host .btn.primary,
+.host button.primary,
+#modal .btn.primary {
+  background: var(--accent);
+  color: #1c2408;
+}
+.host .btn.primary:hover:not(:disabled) {
+  background: #e0ff8e;
+}
+:is(.host, #modal) :focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+.diff-btn.active,
+.menu-chip.active {
+  background: var(--accent);
+  color: #1c2408;
+}
+.host .difficulty {
+  justify-content: center;
+  margin: 0;
+  padding: 4px;
+  background: #101010;
+  border: 0;
+}
+.host .diff-btn {
+  min-height: 36px;
+}
+
+/* ---------- Stage ---------- */
+#game-stage {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+#game-stage > [hidden] {
+  display: none;
+}
+.stage-side,
+.stage-main {
+  padding: 16px;
+  border-radius: 26px;
+  background: #1b1b1b;
+}
+.stage-side {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+/* Wide boards scroll inside the panel on small phones. */
+.stage-main {
+  max-width: 100%;
+  overflow-x: auto;
+}
+/* Centred, but never cut off on the left when it has to scroll. */
+.stage-main > .center {
+  justify-content: safe center;
+}
+.stage-main > * + * {
+  margin-top: 10px;
+}
+.stage-main canvas {
+  border-radius: 16px;
+  max-width: none;
+}
+.host .scoreboard {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  background: none;
+  border: 0;
+}
+.host .score-cell {
+  flex: 1;
+  padding: 0;
+  text-align: left;
+}
+.host .score-cell .label {
+  font-size: 13px;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.host .score-cell .val {
+  font-size: 26px;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  line-height: 1.1;
+}
+.host .status {
+  display: block;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  background: none;
+  border: 0;
+  color: #f4f4f0;
+  font-size: 16px;
+  font-weight: 550;
+  letter-spacing: -0.015em;
+  line-height: 1.4;
+  text-align: left;
+}
+.host .status.win {
+  color: var(--accent);
+}
+.host .status.lose {
+  color: #ff9a8a;
+}
+.host .hint {
+  margin: 0;
+  padding: 0;
+  font-size: 13.5px;
+  line-height: 1.45;
+  text-align: left;
+}
+
+@media (max-width: 859px) {
+  /* Scores, board, then the note and the buttons. */
+  .host-bar {
+    order: 2;
+  }
+  .stage-side {
+    padding: 14px 16px;
+  }
+  .stage-main {
+    padding: 10px;
+  }
+  .stage-note {
+    padding: 0 8px;
+  }
+  .host .stage-note .hint {
+    color: #f4f4f0;
+  }
+}
+
+/* ---------- Wide frames: board left, scores right ---------- */
+@media (min-width: 860px) {
+  .host {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 300px;
+    grid-template-rows: auto auto minmax(0, 1fr);
+    gap: 14px 20px;
+    max-width: 1220px;
+    padding: 20px;
+  }
+  .host-bar {
+    grid-column: 2;
+    grid-row: 3;
+    align-self: end;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    padding: 0 18px 18px;
+  }
+  .host-bar .btn,
+  .host-bar select {
+    width: 100%;
+    flex: none;
+    background-color: #343434;
+  }
+  .host-bar #do-new {
+    background: var(--accent);
+    color: #1c2408;
+  }
+  .host-bar #do-new:hover {
+    background: #e0ff8e;
+  }
+  #game-stage,
+  .stage-wrap {
+    display: contents;
+  }
+  .host::before {
+    content: "";
+    grid-column: 2;
+    grid-row: 1 / 4;
+    border-radius: 28px;
+    background: #1b1b1b;
+    box-shadow: 0 24px 60px rgb(0 0 0 / 0.24);
+  }
+  .stage-side {
+    grid-column: 2;
+    grid-row: 1;
+    gap: 18px;
+    padding: 24px 22px 0;
+    background: none;
+    z-index: 1;
+  }
+  .stage-note {
+    grid-column: 2;
+    grid-row: 2;
+    padding: 0 22px;
+    z-index: 1;
+  }
+  .host-bar {
+    z-index: 1;
+  }
+  .host .scoreboard {
+    flex-wrap: wrap;
+    gap: 14px 18px;
+  }
+  .host .score-cell {
+    flex: 1 1 72px;
+  }
+  .host .score-cell .val {
+    font-size: 32px;
+  }
+  .host .status {
+    font-size: 18px;
+    letter-spacing: -0.025em;
+    text-wrap: pretty;
+  }
+  .stage-main {
+    grid-column: 1;
+    grid-row: 1 / 4;
+    place-self: center;
+    min-width: min(100%, 440px);
+    padding: 24px;
+    border-radius: 30px;
+    box-shadow: 0 24px 60px rgb(0 0 0 / 0.24);
+  }
+}
+
+/* ---------- Dialog and messages ---------- */
+#modal {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: rgb(0 0 0 / 0.62);
+  backdrop-filter: blur(10px);
+}
+#modal[hidden] {
+  display: none;
+}
+.modal-card {
+  width: 100%;
+  max-width: 520px;
+  max-height: min(88dvh, 720px);
+  overflow: auto;
+  padding: 28px 30px 24px;
+  border-radius: 30px;
+  background: #f7f7f7;
+  color: #3f3f3c;
+  font-size: 15.5px;
+}
+.modal-card h2 {
+  margin: 0 0 16px;
+  color: #121212;
+  font-size: 32px;
+  font-weight: 560;
+  letter-spacing: -0.055em;
+  line-height: 1.05;
+}
+/* Some rules colour words for the dark board; the sheet is light. */
+.modal-card :is(b, strong) {
+  color: #121212 !important;
+}
+.modal-card :is(ul, ol) {
+  padding-left: 20px;
+}
+.modal-card li {
+  margin-bottom: 6px;
+}
+.modal-card li::marker {
+  color: var(--tone);
+}
+#modal-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 22px;
+}
+#modal .btn {
+  flex: 1;
+  min-height: 50px;
+  background: #1d1d1d;
+  color: #fff;
+  font-size: 15.5px;
+}
+#modal :focus-visible {
+  outline-color: #557a12;
+}
+#toast-area {
+  position: fixed;
+  left: 50%;
+  bottom: 14px;
+  z-index: 60;
+  transform: translateX(-50%);
+  display: grid;
+  gap: 6px;
+  pointer-events: none;
+}
+#toast-area .toast {
+  position: static;
+  padding: 11px 20px;
+  border: 0;
+  border-radius: 999px;
+  background: #f4f4f0;
+  color: #121212;
+  font-size: 14px;
+  font-weight: 560;
+  white-space: nowrap;
+}
+
+/* ---------- Single games ---------- */
+/* Rows that were meant to stack or wrap. */
+.stage-main > :is(#py2-board, #cw-board, #sp-board) {
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+.stage-main > #py2-board {
+  gap: 0;
+}
+.stage-main > #py2-board > div + div {
+  margin-top: -16px;
+}
+.stage-main > :is(#pm-opts, #pl2-opts, #df-opts, #sb2-answer, #sb2-bank) {
+  flex-wrap: wrap;
+  gap: 8px;
+}
+#df-opts > .df-hintrow {
+  flex-basis: 100%;
+}
+/* White text does not read on lime. */
+html:root
+  .stage-main
+  :is(
+    .bc-digit.shown,
+    .cw2-clue.hot,
+    .hd-cell.locked,
+    .ph-letter.req,
+    .pp-cell.path,
+    .wr-card.back
+  ) {
+  color: #1c2408;
+}
+@media (min-width: 860px) {
+  .stage-main:has(> #yt-card) {
+    width: min(100%, 720px);
+  }
+  .stage-main > #yt-card {
+    max-width: none;
+    columns: 2;
+    column-gap: 0;
+  }
+  .stage-main:has(> #pm-cols) {
+    width: min(100%, 720px);
+  }
+  .stage-main > #pm-cols {
+    flex-wrap: nowrap;
+  }
+  .stage-main > #pm-cols > .pm-col {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+}
+/* A keyboard is at hand, so the on-screen arrows can go. */
+@media (min-width: 860px) and (hover: hover) {
+  .stage-main:has(> .center > canvas) > .dpad {
+    display: none;
+  }
+}
+@media (max-width: 859px) {
+  #cg-table {
+    grid-template-columns: repeat(7, 42px);
+  }
+  .stage-main > .center:has(> [id^="ty-"]) {
+    min-width: 0;
+  }
+}

@@ -1,0 +1,321 @@
+/* /templates, the gallery page only: sky, hero, filter panel and card motion. */
+.tg-home {
+  --out: cubic-bezier(0.22, 1, 0.36, 1);
+  margin-inline: calc((100% - min(100vw - 48px, 1440px)) / 2);
+}
+
+/* ---------- Hero ---------- */
+.tg-home .tg-hero.dsn-hero {
+  display: grid;
+  align-items: center;
+  height: clamp(540px, 66vh, 720px);
+  min-height: 0;
+  padding: 0;
+  text-align: left;
+}
+.tg-hero-copy {
+  position: relative;
+  z-index: 1;
+  width: min(47%, 640px);
+}
+.tg-home .tg-hero h1 {
+  font-size: clamp(3rem, 6.7vw, 6.5rem);
+  font-weight: 560;
+  letter-spacing: -0.065em;
+  line-height: 0.92;
+}
+.tg-home .tg-hero-copy > p {
+  max-width: 31em;
+  margin-top: 24px;
+  font-size: clamp(1.0625rem, 1.35vw, 1.25rem);
+  line-height: 1.4;
+}
+.tg-find {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 28px;
+}
+.tg-search {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  max-width: 500px;
+  padding-inline: 22px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: 0 22px 50px -22px rgb(20 20 40 / 0.45);
+}
+.tg-search:focus-within {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+.tg-search svg {
+  flex: none;
+}
+.tg-search input {
+  width: 100%;
+  min-width: 0;
+  height: 60px;
+  border: 0;
+  outline: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-size: 17px;
+}
+.tg-search input::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+.tg-rest {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--surface) 82%, transparent);
+  color: var(--text);
+  cursor: pointer;
+}
+.tg-rest:hover {
+  background: var(--surface);
+}
+[data-reduce-motion="true"] .tg-rest {
+  display: none;
+}
+
+/* ---------- The wall of sheets ---------- */
+.tg-wall {
+  --w: clamp(150px, 14.5vw, 236px);
+  position: absolute;
+  inset: -150px calc(50% - 50vw) -40px 40%;
+  overflow: hidden;
+  perspective: 1500px;
+  mask:
+    linear-gradient(90deg, transparent 2%, #000 24%),
+    linear-gradient(transparent 6%, #000 24% 78%, transparent 98%);
+  mask-composite: intersect;
+}
+.tg-wall > div {
+  position: absolute;
+  top: -40%;
+  left: 14%;
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  height: 180%;
+  /* Only the sheets take the pointer, never the plane they lie on. */
+  pointer-events: none;
+  transform: rotateX(calc(34deg + var(--lx, 0deg)))
+    rotateY(calc(-10deg + var(--ly, 0deg))) rotateZ(17deg);
+}
+.tg-wall > div > div {
+  flex: none;
+  width: var(--w);
+  will-change: transform;
+}
+.tg-wall button {
+  display: block;
+  width: 100%;
+  margin: 0 0 20px;
+  padding: 0;
+  border: 0;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: -14px 26px 34px -14px rgb(20 20 50 / 0.42);
+  cursor: pointer;
+  pointer-events: auto;
+}
+/* The picture lifts while its button stays put, so a click never misses. */
+.tg-wall img {
+  position: relative;
+  display: block;
+  pointer-events: none;
+  transition:
+    transform 0.5s var(--out),
+    box-shadow 0.5s var(--out);
+  width: 100%;
+  height: auto;
+  border-radius: inherit;
+}
+@media (hover: hover) {
+  .tg-wall button:hover {
+    position: relative;
+    z-index: 1;
+  }
+  .tg-wall button:hover img {
+    box-shadow: -34px 60px 60px -20px rgb(20 20 50 / 0.5);
+    transform: translate(12px, -18px) scale(1.05);
+  }
+}
+
+/* ---------- Filter panel ---------- */
+.tg-dock {
+  position: relative;
+  z-index: 2;
+  padding: 12px;
+  border: 1px solid color-mix(in srgb, var(--line-strong) 70%, transparent);
+  border-radius: 32px;
+  background: color-mix(in srgb, var(--surface) 84%, transparent);
+  box-shadow: 0 24px 50px -30px rgb(20 20 40 / 0.55);
+  backdrop-filter: blur(22px) saturate(1.5);
+}
+.tg-dock .tg-tabs {
+  gap: 2px;
+  margin-top: 0;
+}
+.tg-dock .tg-tabs button:not([aria-pressed="true"]) {
+  border-color: transparent;
+  background: none;
+}
+.tg-dock .tg-tabs button:not([aria-pressed="true"]):hover {
+  background: color-mix(in srgb, var(--text) 8%, transparent);
+}
+.tg-dock .tg-bar {
+  margin-top: 10px;
+  padding: 10px 4px 0 14px;
+  border-top: 1px solid var(--line);
+}
+
+/* ---------- Cards ---------- */
+.tg-results {
+  margin-top: 28px;
+}
+.tg-home .tg-grid article {
+  perspective: 1100px;
+}
+.tg-home .tg-tile {
+  position: relative;
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  background: var(--surface);
+  transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transition:
+    transform 0.5s var(--out),
+    border-color 0.3s;
+}
+/* The tile fills with the colours of its own template. */
+.tg-home .tg-tile::before {
+  content: "";
+  position: absolute;
+  inset: -20%;
+  background: center / cover;
+  filter: blur(36px) saturate(1.7);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.45s;
+}
+.tg-home .tg-open:is(:hover, :focus-visible) .tg-tile::before {
+  background-image: var(--art);
+  opacity: 0.6;
+}
+.tg-home .tg-tile > * {
+  position: relative;
+}
+.tg-home .tg-tile img {
+  border-radius: 6px;
+  transition:
+    transform 0.5s var(--out),
+    box-shadow 0.5s var(--out);
+}
+.tg-home .tg-open:is(:hover, :focus-visible) .tg-tile img {
+  box-shadow: 0 30px 50px -14px rgb(20 20 40 / 0.45);
+  transform: translateY(-6px) scale(1.05);
+}
+.tg-home .tg-title {
+  padding-inline: 6px;
+  font-size: 17px;
+}
+.tg-home .tg-grid article > p {
+  padding-inline: 6px;
+}
+.tg-home .tg-actions {
+  top: 14px;
+  right: 14px;
+}
+.tg-home .tg-actions button {
+  border-radius: 50%;
+}
+
+@media (max-width: 800px) {
+  .tg-home {
+    margin-inline: calc((100% - min(100vw - 32px, 1440px)) / 2);
+  }
+  .tg-home .tg-hero.dsn-hero {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    height: auto;
+    padding-top: 12px;
+  }
+  .tg-hero-copy {
+    width: auto;
+  }
+  .tg-search input {
+    height: 54px;
+  }
+  .tg-wall {
+    position: relative;
+    inset: auto;
+    order: 1;
+    height: 340px;
+    margin: 4px calc(50% - 50vw) -44px;
+    mask: linear-gradient(transparent, #000 22% 84%, transparent);
+  }
+  .tg-wall > div {
+    top: -50%;
+    left: 0;
+  }
+  .tg-dock {
+    border-radius: 28px;
+  }
+  .tg-dock .tg-tabs {
+    margin-inline: -12px;
+    padding: 4px 12px;
+    mask: linear-gradient(90deg, #000 calc(100% - 44px), transparent);
+  }
+  .tg-dock .tg-bar {
+    padding-inline: 4px;
+  }
+  .tg-home .tg-tile {
+    border-radius: 22px;
+  }
+  .tg-home .tg-actions {
+    top: auto;
+    right: -4px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .tg-hero-copy > :is(p, .tg-find) {
+    animation: dsn-rise 0.9s var(--out) 0.3s backwards;
+  }
+  .tg-hero-copy > .tg-find {
+    animation-delay: 0.4s;
+  }
+  .tg-wall {
+    animation: tg-open 1.4s var(--out) 0.15s backwards;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tg-rest {
+    display: none;
+  }
+  .tg-home .tg-open:hover .tg-tile img {
+    transform: none;
+  }
+}
+@keyframes tg-open {
+  from {
+    opacity: 0;
+    transform: translateY(70px);
+  }
+}

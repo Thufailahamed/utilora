@@ -1,0 +1,756 @@
+/* /gradients. The artwork carries the colour, so the chrome stays neutral. */
+.grad {
+  --out: cubic-bezier(0.22, 1, 0.36, 1);
+  --gutter: 20px;
+  margin-inline: calc((100% - min(100vw - 48px, 1440px)) / 2);
+}
+.grad h2 {
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  font-weight: 540;
+  letter-spacing: -0.045em;
+  line-height: 1.05;
+}
+.grad :is(button, a, input, select, summary, label):focus-visible,
+.grad label:has(:focus-visible) {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+/* ---------- Controls ---------- */
+.grad button,
+.grad select,
+.grad input:not([type="checkbox"]),
+.grad .grad-bar > a,
+.grad-more-filters summary {
+  min-height: 44px;
+  padding: 8px 18px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.9375rem;
+}
+.grad button,
+.grad .grad-bar > a,
+.grad-more-filters summary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 520;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    border-color 0.2s,
+    scale 0.2s var(--out);
+}
+.grad button:not(.grad-open):hover,
+.grad .grad-bar > a:hover,
+.grad-more-filters summary:hover {
+  border-color: var(--line-strong);
+  background: var(--surface-muted);
+}
+.grad button:not(.grad-open):active {
+  scale: 0.96;
+}
+.grad button[aria-pressed="true"],
+.grad button[aria-pressed="true"]:hover {
+  border-color: var(--control);
+  background: var(--control);
+  color: var(--control-text);
+}
+.grad .grad-cta,
+.grad .grad-bar > a.grad-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 52px;
+  padding: 10px 26px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 580;
+  transition: scale 0.3s var(--out);
+}
+.grad .grad-cta:hover {
+  scale: 1.03;
+}
+.grad button.icon-button {
+  width: 44px;
+  padding: 0;
+}
+/* Glass buttons that sit on artwork keep one look in both themes. */
+.grad button.grad-round,
+.grad .grad-pick {
+  width: 44px;
+  min-width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgb(18 18 18 / 0.72);
+  color: #fff;
+  backdrop-filter: blur(14px);
+}
+.grad button.grad-round:hover,
+.grad .grad-pick:hover {
+  background: rgb(18 18 18 / 0.92);
+}
+.grad button.grad-round[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+.grad-round[aria-pressed="true"] svg {
+  fill: currentColor;
+}
+.grad input[type="checkbox"] {
+  width: 22px;
+  height: 22px;
+  accent-color: var(--accent-deep);
+}
+
+/* ---------- Artwork ---------- */
+.grad-art {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--surface-muted);
+  object-fit: cover;
+}
+.grad-live {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 0.8s;
+}
+.grad-live[data-ready] {
+  opacity: 1;
+}
+
+/* ---------- Hero ---------- */
+.grad-stage {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  min-height: clamp(560px, 78vh, 800px);
+  margin-top: 8px;
+  overflow: hidden;
+  border-radius: 36px;
+  background: #050507;
+  color: #fff;
+}
+.grad-stage .grad-art {
+  background: none;
+}
+.grad-stage > .grad-art {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+}
+.grad-stage::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse 62% 58% at 50% 42%,
+    rgb(5 5 7 / 0.66),
+    rgb(5 5 7 / 0.34) 60%,
+    transparent
+  );
+}
+.grad-stage-copy {
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 48px 24px 128px;
+  text-align: center;
+}
+.grad-pill {
+  padding: 8px 18px;
+  border: 1px solid rgb(255 255 255 / 0.2);
+  border-radius: 999px;
+  background: rgb(18 18 18 / 0.6);
+  backdrop-filter: blur(14px);
+  font-size: 0.9375rem;
+}
+.grad-stage h1 {
+  max-width: 11em;
+  margin: 24px 0 20px;
+  font-size: clamp(2.75rem, 6.6vw, 6rem);
+  font-weight: 540;
+  letter-spacing: -0.055em;
+  line-height: 0.96;
+  text-wrap: balance;
+}
+.grad-stage-copy > p:not(.grad-pill) {
+  max-width: 34em;
+  margin-bottom: 32px;
+  color: rgb(255 255 255 / 0.86);
+  font-size: clamp(1.0625rem, 1.4vw, 1.25rem);
+  line-height: 1.45;
+  text-wrap: balance;
+}
+.grad-stage-bar {
+  position: absolute;
+  z-index: 1;
+  inset: auto 24px 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.grad-stage-bar > div {
+  display: flex;
+  gap: 8px;
+  margin-right: auto;
+}
+.grad .grad-stage-bar > div button {
+  width: 72px;
+  min-height: 46px;
+  padding: 0;
+  overflow: hidden;
+  border: 2px solid rgb(255 255 255 / 0.28);
+  background: none;
+  border-radius: 14px;
+}
+.grad .grad-stage-bar > div button[aria-pressed="true"] {
+  border-color: #fff;
+}
+.grad-stage-bar .grad-art {
+  height: 44px;
+}
+.grad-stage-bar > a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 999px;
+  background: rgb(18 18 18 / 0.72);
+  color: #fff;
+  backdrop-filter: blur(14px);
+  font-size: 0.9375rem;
+  font-weight: 520;
+}
+
+/* ---------- Studio collections ---------- */
+.grad-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 24px;
+  margin: clamp(56px, 7vw, 96px) 0 24px;
+  scroll-margin-top: var(--header-height);
+}
+.grad-head p {
+  color: var(--muted);
+}
+.grad-packs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--gutter);
+  padding: 0;
+  list-style: none;
+}
+.grad-packs a {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 6px 6px 22px;
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  background: var(--surface);
+  transition: border-color 0.3s;
+}
+.grad-packs a:hover {
+  border-color: var(--line-strong);
+}
+.grad-pack-art {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 1 / 1.04;
+  border-radius: 22px;
+}
+.grad-pack-art .grad-art {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  transition:
+    opacity 0.6s,
+    scale 1.2s var(--out);
+}
+.grad-pack-art .grad-art + .grad-art {
+  opacity: 0;
+}
+.grad-packs a:is(:hover, :focus-visible) .grad-art {
+  scale: 1.06;
+}
+.grad-packs a:is(:hover, :focus-visible) .grad-art + .grad-art {
+  opacity: 1;
+}
+.grad-packs strong {
+  margin: 20px 16px 4px;
+  font-size: 1.25rem;
+  font-weight: 560;
+  letter-spacing: -0.03em;
+}
+.grad-packs a > span:not(.grad-pack-art) {
+  margin: 0 16px 14px;
+  color: var(--muted);
+  line-height: 1.4;
+}
+.grad-packs small {
+  margin: auto 16px 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+/* ---------- Search and filters ---------- */
+.grad-tools {
+  display: flex;
+  gap: 10px;
+}
+.grad-search {
+  position: relative;
+  flex: 1;
+  border-radius: 999px;
+}
+.grad-search svg {
+  position: absolute;
+  top: 50%;
+  left: 22px;
+  color: var(--muted);
+  translate: 0 -50%;
+  pointer-events: none;
+}
+.grad .grad-search input {
+  width: 100%;
+  min-height: 60px;
+  padding-left: 54px;
+  font-size: 1.0625rem;
+}
+.grad .grad-tools button {
+  min-height: 60px;
+  padding-inline: 26px;
+}
+.grad-chips,
+.grad-swatches,
+.grad-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.grad-chips {
+  margin-top: 16px;
+}
+.grad-swatches {
+  gap: 4px;
+  margin: 14px 0 0 -6px;
+}
+.grad .grad-swatches button {
+  width: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.grad-swatches span {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px rgb(128 128 128 / 0.45);
+  transition: scale 0.3s var(--out);
+}
+.grad-swatches button:hover span {
+  scale: 1.12;
+}
+.grad-swatches button[aria-pressed="true"] span {
+  outline: 3px solid var(--text);
+  outline-offset: 3px;
+}
+.grad-more-filters {
+  margin-top: 14px;
+}
+.grad-more-filters summary {
+  list-style: none;
+}
+.grad-more-filters summary::-webkit-details-marker {
+  display: none;
+}
+.grad-filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  align-items: end;
+  gap: 14px;
+  margin-top: 12px;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: var(--surface);
+}
+.grad-filters label,
+.grad-bar label {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+.grad-filters select {
+  width: 100%;
+  min-width: 0;
+}
+.grad .grad-filters input[type="color"] {
+  width: 100%;
+  padding: 6px 12px;
+}
+.grad-filters .grad-check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+}
+.grad-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 14px 0;
+}
+.grad-tabs + p {
+  margin-left: auto;
+  color: var(--muted);
+}
+.grad .grad-tabs button {
+  border-color: transparent;
+  background: none;
+  color: var(--muted);
+}
+.grad .grad-tabs button[aria-pressed="true"] {
+  background: var(--soft);
+  color: var(--text);
+}
+section > .grad-bar {
+  margin: 28px 0 18px;
+}
+.grad-picked {
+  position: sticky;
+  z-index: 5;
+  top: calc(var(--header-height) + 8px);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  width: fit-content;
+  margin-bottom: 16px;
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 32px;
+  background: var(--surface);
+  box-shadow: var(--shadow-md);
+}
+.grad-empty {
+  padding: 72px 24px;
+  border: 1px dashed var(--line-strong);
+  border-radius: 28px;
+  color: var(--muted);
+  text-align: center;
+}
+
+/* ---------- Grid ---------- */
+.grad-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr));
+  gap: 26px var(--gutter);
+  padding: 0;
+  list-style: none;
+}
+.grad-grid.is-masonry {
+  display: block;
+  columns: 320px;
+  column-gap: var(--gutter);
+}
+.grad-grid li {
+  break-inside: avoid;
+  content-visibility: auto;
+  contain-intrinsic-size: 340px 310px;
+}
+.grad-grid.is-masonry li {
+  margin-bottom: 20px;
+}
+.grad-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.grad-card:has(.grad-open:focus-visible) {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+.grad .grad-open {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  cursor: zoom-in;
+}
+.grad-grid .grad-art {
+  transition: scale 1.2s var(--out);
+}
+.grad-grid:not(.is-masonry) .grad-art {
+  aspect-ratio: 4 / 3;
+}
+.grad-grid :is(.grad-card, a):hover .grad-art {
+  scale: 1.04;
+}
+.grad-card .grad-round {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+}
+.grad-card .grad-grab {
+  top: auto;
+  bottom: 12px;
+}
+.grad-card .grad-pick {
+  right: auto;
+  left: 12px;
+  display: grid;
+  place-items: center;
+}
+@media (hover: hover) {
+  .grad-card .grad-round:not([aria-pressed="true"], :has(:checked)) {
+    opacity: 0;
+    transition:
+      opacity 0.25s,
+      background 0.2s;
+  }
+  .grad-card:is(:hover, :focus-within) .grad-round {
+    opacity: 1;
+  }
+}
+.grad-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 2px 6px 0;
+}
+.grad-meta a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 560;
+  letter-spacing: -0.015em;
+}
+.grad-meta a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.grad-meta span {
+  flex: 1;
+  overflow: hidden;
+  color: var(--muted);
+  font-size: 0.875rem;
+  text-align: right;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+/* Collection and "similar" grids link the whole tile. */
+.grad-grid li > a {
+  display: block;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.grad-grid li > a > span {
+  position: relative;
+  display: block;
+  padding: 12px 6px 6px;
+  background: var(--bg);
+  font-weight: 560;
+}
+.grad .grad-more {
+  display: flex;
+  min-height: 52px;
+  margin: 40px auto 0;
+  padding-inline: 32px;
+}
+
+/* ---------- Collections list ---------- */
+.grad nav h2 {
+  margin: clamp(56px, 7vw, 96px) 0 20px;
+}
+.grad-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 0;
+  list-style: none;
+}
+.grad-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 0 20px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  font-weight: 520;
+}
+.grad-links a:hover {
+  border-color: var(--line-strong);
+  background: var(--surface-muted);
+}
+
+/* ---------- Detail page ---------- */
+.grad-frame {
+  position: relative;
+  overflow: hidden;
+  border-radius: 28px;
+}
+.grad-frame > .grad-art {
+  aspect-ratio: 16 / 9;
+}
+.grad-actions > .grad-bar {
+  align-items: end;
+}
+.grad-actions ~ h2 {
+  margin: clamp(48px, 5vw, 72px) 0 16px;
+}
+.grad-actions ~ p {
+  margin-bottom: 16px;
+  color: var(--muted);
+}
+.grad dl a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.grad dt {
+  color: var(--muted);
+}
+.grad-hero {
+  margin-bottom: 20px;
+}
+.grad pre {
+  max-height: 320px;
+  overflow: auto;
+  padding: 18px;
+  border-radius: 20px;
+  background: var(--surface-muted);
+  font: 0.8125rem/1.5 var(--font-mono);
+}
+.grad dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 8px 20px;
+  overflow-wrap: anywhere;
+}
+.grad-dot {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  margin-right: 8px;
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+}
+.grad-palette {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0;
+  list-style: none;
+}
+.grad-palette li {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 16px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font: 0.8125rem var(--font-mono);
+}
+
+/* ---------- Viewer ---------- */
+.grad-viewer {
+  width: min(1240px, 96vw);
+  max-width: 96vw;
+  border-radius: 32px;
+}
+.grad-viewer .grad-frame > .grad-art {
+  max-height: 60vh;
+}
+.grad-viewer-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 16px;
+}
+.grad-viewer-bar .grad-cta {
+  min-height: 44px;
+  margin-left: auto;
+}
+
+@media (max-width: 1100px) {
+  .grad-packs {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 760px) {
+  .grad {
+    --gutter: 12px;
+    margin-inline: calc((100% - (100vw - 24px)) / 2);
+  }
+  .grad-stage {
+    min-height: min(640px, 82vh);
+    border-radius: 28px;
+  }
+  .grad-stage-bar {
+    inset: auto 14px 14px;
+  }
+  .grad-stage-bar > a {
+    display: none;
+  }
+  .grad .grad-stage-bar > div button {
+    width: 58px;
+  }
+  .grad-packs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .grad-packs a > span:not(.grad-pack-art) {
+    font-size: 0.875rem;
+  }
+  .grad-packs :is(strong, small, a > span:not(.grad-pack-art)) {
+    margin-inline: 10px;
+  }
+  .grad-tools {
+    flex-direction: column;
+  }
+  .grad-chips,
+  .grad-tabs {
+    flex-wrap: nowrap;
+    width: 100%;
+    padding: 4px;
+    margin-inline: -4px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .grad-tabs + p {
+    margin-left: 6px;
+  }
+  .grad-viewer-bar .grad-cta {
+    margin-left: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .grad *,
+  .grad *::before,
+  .grad *::after {
+    transition-duration: 0.01ms !important;
+  }
+}

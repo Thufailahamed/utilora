@@ -1,0 +1,28 @@
+Kate Morley palette by Kate Morley
+Licence: CC0 1.0
+Published in the cpt-city archive with the author's permission.
+https://gitlab.com/jjg/cpt-city/-/tree/320373d09bb302446faf424889fa35c3a6f9bbdb/src/0/kmo
+The colours are unchanged. Utilora converted the files to CSS.
+
+Licence record in the archive:
+
+copying:
+  author:
+    - name: Kate Morley
+  licence:
+    informal: CC0 1.0
+    year:
+      - 2025
+    text:
+      href: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+  src:
+    format: Table of colour codes
+    link:
+      - href: https://iamkate.com/
+        content: Kate Morley's website
+      - href: https://iamkate.com/data/12-bit-rainbow/
+        content: Details on design of the scheme
+    remark:
+      - Contributed to the archive by the author February 2025.
+
+The 12-bit rainbow scheme

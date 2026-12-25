@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sprouting switch</title>
+<!--
+Sprouting switch by Creatlydev, from Uiverse
+https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Toggle-switches/Creatlydev_white-vampirebat-27.html
+Demo pictures were replaced with public domain ones.
+
+MIT License
+
+Copyright (c) 2023 Uiverse.io
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+html { background: #212121; color: #111; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; overflow-x: hidden; }
+@media (min-width: 600px) { body { zoom: 3.00; min-height: 33.33vh; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+.toggle {
+  --bg-toggle: hsl(0, 0%, 96%);
+  --bg-circle: hsl(96, 85%, 34%);
+  width: 120px;
+  height: 60px;
+  background-color: var(--bg-toggle);
+  box-shadow: 0 0.3rem 5rem 0 rgba(125, 125, 125, 0.25);
+  border-radius: 4rem;
+  display: flex;
+  align-items: center;
+  padding: 0 0.3rem;
+  transition: background-color 400ms;
+}
+
+.toggle__circle {
+  width: 50px;
+  height: 50px;
+  cursor: pointer;
+  background-color: var(--bg-circle);
+  border-radius: 50%;
+  position: relative;
+  transition:
+    margin 400ms ease-in-out,
+    background-color 1000ms;
+}
+
+.toggle__circle::after,
+.toggle__circle::before {
+  content: "";
+  position: absolute;
+  background-color: var(--bg-toggle);
+  bottom: 118%;
+  transform-origin: bottom left;
+}
+
+.toggle__circle::before {
+  width: 15px;
+  height: 25px;
+  left: 32%;
+  border-radius: 0% 100% 0% 100% / 0% 27% 73% 100%;
+  transform: translateX(-70%) rotate(-2deg);
+}
+
+.toggle__circle::after {
+  width: 25px;
+  height: 30px;
+  left: 48%;
+  border-radius: 100% 0% 100% 0% / 100% 0% 100% 0%;
+  transform: rotate(-20deg);
+}
+
+#checkbox:checked + .toggle > .toggle__circle {
+  margin-left: calc(120px - (0.3rem * 2) - 50px);
+}
+
+#checkbox:checked + .toggle {
+  --bg-toggle: hsl(96, 85%, 34%);
+  --bg-circle: hsl(0, 0%, 96%);
+}
+</style>
+</head>
+<body>
+<input type="checkbox" name="check-toggle" id="checkbox" hidden="" />
+<label for="checkbox" class="toggle">
+  <div class="toggle__circle"></div>
+</label>
+</body>
+</html>

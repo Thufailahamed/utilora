@@ -1,0 +1,52 @@
+<!--
+name: Deep tunnel
+summary: Pictures come at you out of the dark and slide past on every side.
+triggers: scroll
+subject: images
+tags: 3d, depth, tunnel, fly
+auto: scroll
+-->
+<style>
+  .track {
+    height: 560vh;
+  }
+  .pin {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: hidden;
+    perspective: 700px;
+    display: grid;
+    place-items: center;
+  }
+  .pin img {
+    position: absolute;
+    width: 24vw;
+    height: auto;
+    aspect-ratio: 4/3;
+    border-radius: 4px;
+    will-change: transform;
+  }
+  h2 {
+    font-size: clamp(30px, 6vw, 90px);
+  }
+</style>
+<section class="track">
+  <div class="pin">
+    <h2>Keep going</h2>
+    {{imgs:16}}
+  </div>
+</section>
+<script>
+  const cards = all(".pin img");
+  scrub(one(".track"), (p) => {
+    cards.forEach((card, i) => {
+      const angle = i * 2.4;
+      const z = -i * 420 - 500 + p * (cards.length * 420 + 700);
+      card.style.transform = `translate3d(${Math.cos(angle) * 34}vw, ${Math.sin(angle) * 34}vh, ${z}px)`;
+      // Fade in from the distance and out just before the camera.
+      card.style.opacity = span(z, -3200, -1200) * (1 - span(z, 420, 640));
+      card.style.zIndex = Math.round(z + 9000);
+    });
+  });
+</script>

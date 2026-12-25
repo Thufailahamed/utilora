@@ -1,0 +1,65 @@
+<!--
+name: Standing room
+summary: Pictures hang at different depths in a dark room. Moving the mouse looks around it.
+triggers: pointer
+subject: images
+tags: 3d, parallax, room, depth
+auto: pointer
+-->
+<style>
+  main {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+    perspective: 900px;
+  }
+  .room {
+    position: absolute;
+    inset: 0;
+    transform-style: preserve-3d;
+    will-change: transform;
+  }
+  .room img {
+    position: absolute;
+    border-radius: 4px;
+    box-shadow: 0 30px 70px #000c;
+  }
+  h1 {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    font-size: clamp(44px, 12vw, 190px);
+    transform: translateZ(-120px);
+  }
+</style>
+<main>
+  <div class="room">
+    <h1>Private view</h1>
+    {{imgs:9}}
+  </div>
+</main>
+<script>
+  // left, top, width in percent, depth in pixels
+  const spots = [
+    [4, 8, 20, 60],
+    [30, -4, 14, -260],
+    [62, 4, 24, 140],
+    [82, 36, 16, -160],
+    [66, 66, 18, 40],
+    [40, 72, 15, -300],
+    [6, 60, 22, 200],
+    [20, 38, 11, -380],
+    [50, 30, 9, -460],
+  ];
+  all(".room img").forEach((img, i) => {
+    const [x, y, w, z] = spots[i];
+    img.style.cssText = `left:${x}%;top:${y}%;width:${w}%;height:auto;aspect-ratio:${i % 2 ? "3/4" : "4/3"};transform:translateZ(${z}px)`;
+  });
+  const room = one(".room");
+  const m = pointer(0.06);
+  frame(
+    () =>
+      (room.style.transform = `translate(${-m.nx * 5}vw, ${-m.ny * 5}vh) rotateY(${m.nx * 13}deg) rotateX(${-m.ny * 10}deg)`),
+  );
+</script>

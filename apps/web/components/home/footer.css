@@ -1,0 +1,118 @@
+/* Site footer: a lime slab. Loaded with the footer, so every page gets it.
+   The element selector outranks the light card style in globals.css. */
+footer.site-footer {
+  --ink: #1c2408;
+  margin: 88px 12px 12px;
+  overflow: hidden;
+  border: 0;
+  border-radius: clamp(28px, 3vw, 44px);
+  background: #d3fa72;
+  color: var(--ink);
+}
+.site-footer .site-footer-inner {
+  width: min(100% - clamp(40px, 8vw, 120px), 1312px);
+  padding-top: clamp(40px, 5vw, 72px);
+}
+.ft-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 28px 60px;
+}
+.ft-top h2 {
+  max-width: 11em;
+  font-size: clamp(38px, 5vw, 76px);
+  font-weight: 580;
+  line-height: 1;
+  letter-spacing: -0.06em;
+  text-wrap: balance;
+}
+.ft-top p {
+  max-width: 330px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.ft-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+.ft-actions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 0 18px;
+  border: 1px solid var(--ink);
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 560;
+  letter-spacing: -0.02em;
+  transition:
+    background 0.25s,
+    color 0.25s;
+}
+.ft-actions a:first-child,
+.ft-actions a:hover {
+  background: var(--ink);
+  color: #d3fa72;
+}
+.ft-actions a:first-child:hover {
+  background: #fff;
+  color: var(--ink);
+}
+.ft-actions svg {
+  transition: rotate 0.35s cubic-bezier(0.2, 0.9, 0.2, 1);
+}
+.ft-actions a:hover svg {
+  rotate: 45deg;
+}
+.site-footer .footer-nav {
+  gap: 34px 24px;
+  margin-top: clamp(40px, 5vw, 72px);
+  padding: 26px 0 0;
+  border-color: #1c240840;
+}
+.site-footer .footer-group h2 {
+  color: var(--ink);
+  font-size: 16px;
+  font-weight: 640;
+  letter-spacing: -0.025em;
+}
+.site-footer .footer-group a {
+  color: #37470f;
+  background: linear-gradient(currentColor, currentColor) 0 88% / 0 1px
+    no-repeat;
+  transition: background-size 0.35s cubic-bezier(0.2, 0.9, 0.2, 1);
+}
+.site-footer .footer-group a:hover {
+  color: var(--ink);
+  background-size: 100% 1px;
+  text-decoration: none;
+}
+.site-footer :focus-visible {
+  outline-color: var(--ink);
+}
+.site-footer .footer-bottom {
+  align-items: center;
+  margin-top: 40px;
+  border-color: #1c240840;
+  color: #37470f;
+}
+.site-footer .footer-bottom a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  color: var(--ink);
+  font-weight: 560;
+}
+.site-footer .signature {
+  color: var(--ink);
+  letter-spacing: -0.07em;
+}
+@media (max-width: 760px) {
+  .ft-top {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,198 @@
+/* /folders, the gallery page only. Single folders use folders.css. */
+
+/* ---------- Hero ---------- */
+.fold-home .fold-hero.dsn-hero {
+  display: block;
+  min-height: 0;
+  margin: 0;
+  padding: clamp(12px, 2.6vw, 40px) 0 0;
+  overflow: visible;
+  border-radius: 0;
+  background: none;
+}
+.fold-home .fold-hero h1 {
+  font-size: clamp(3rem, 8vw, 7.5rem);
+  line-height: 0.94;
+}
+.fold-home .fold-hero-copy > p {
+  max-width: 33em;
+  margin: 20px auto 24px;
+  font-size: clamp(1.0625rem, 1.35vw, 1.25rem);
+  line-height: 1.4;
+}
+.fold-home .fold-hero-copy {
+  position: relative;
+  padding-inline: 0;
+}
+.fold-home .fold-hero-copy button.fold-rest {
+  width: 52px;
+}
+.fold-home .fold-hero-copy button {
+  background: color-mix(in srgb, var(--surface) 82%, transparent);
+}
+[data-reduce-motion="true"] .fold-home button.fold-rest {
+  display: none;
+}
+
+/* ---------- The fan ---------- */
+.fold-home .fold-fan {
+  --w: clamp(190px, 27vw, 430px);
+  --tuck: 56px;
+  width: auto;
+  height: calc(var(--w) * 0.8 + var(--tuck));
+  margin: clamp(4px, 1vw, 16px) calc(50% - 50vw) 0;
+  /* Clips the outer folders sideways only, so horns and lifts stay whole. */
+  overflow-x: clip;
+}
+.fold-home .fold-fan li {
+  width: var(--w);
+  translate: calc(-50% + var(--i) * min(15.4vw, 250px)) 0;
+}
+.fold-home .fold-fan a {
+  position: relative;
+  transform: perspective(1100px) translateY(var(--up, 0px))
+    rotateX(var(--nod, 0deg)) rotateY(var(--turn, 0deg));
+  filter: drop-shadow(0 22px 22px rgb(20 20 40 / 0.26));
+  will-change: transform;
+}
+.fold-eye > * {
+  position: absolute;
+  aspect-ratio: 1;
+  border-radius: 50%;
+}
+.fold-eye > i {
+  background: radial-gradient(closest-side, #f4f3f9 86%, transparent);
+}
+.fold-eye > em {
+  clip-path: inset(0 0 100% 0);
+}
+
+/* ---------- The drawer front ---------- */
+.fold-home .fold-tools {
+  position: relative;
+  z-index: 5;
+  grid-template-columns: minmax(240px, 420px) 1fr;
+  gap: 10px 20px;
+  margin-top: -56px;
+  padding: 12px;
+  border: 1px solid color-mix(in srgb, var(--line-strong) 70%, transparent);
+  border-radius: 32px;
+  background: color-mix(in srgb, var(--surface) 84%, transparent);
+  box-shadow: 0 24px 50px -30px rgb(20 20 40 / 0.55);
+  backdrop-filter: blur(22px) saturate(1.5);
+}
+.fold-home .fold-tools .fold-chips {
+  gap: 4px;
+}
+.fold-home .fold-chips button:not([aria-pressed="true"]) {
+  border-color: transparent;
+  background: none;
+}
+.fold-home .fold-chips button:not([aria-pressed="true"]):hover {
+  background: color-mix(in srgb, var(--text) 8%, transparent);
+}
+.fold-home .fold-count {
+  padding-right: 8px;
+}
+
+/* ---------- Drawers of folders ---------- */
+.fold-home .fold-head {
+  margin: clamp(56px, 7vw, 104px) 0 24px;
+}
+.fold-home .fold-head h2 {
+  font-size: clamp(2rem, 4.2vw, 3.75rem);
+  letter-spacing: -0.055em;
+}
+.fold-home .fold-head p {
+  font-size: 1.0625rem;
+}
+.fold-home .fold-grid > li {
+  perspective: 900px;
+}
+.fold-home .fold-card {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transition:
+    transform 0.5s var(--out),
+    border-color 0.3s;
+}
+/* The card fills with the colours of its own folder. */
+.fold-home .fold-card::before {
+  content: "";
+  position: absolute;
+  inset: -20%;
+  background: center / cover;
+  filter: blur(34px) saturate(1.5);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.45s;
+}
+.fold-home .fold-card > * {
+  position: relative;
+}
+.fold-home .fold-card img {
+  transition:
+    translate 0.5s var(--out),
+    scale 0.5s var(--out);
+}
+.fold-home .fold-card:is(:hover, :focus-visible)::before {
+  background-image: var(--art);
+  opacity: 0.38;
+}
+.fold-home .fold-card:is(:hover, :focus-visible) img {
+  translate: 0 -8px;
+  scale: 1.1;
+}
+.fold-home .fold-card:hover small {
+  color: var(--text);
+}
+.fold-home [data-picked] .fold-card {
+  border-color: var(--text);
+}
+.fold-home button.fold-more {
+  display: flex;
+  margin: 24px auto 0;
+}
+.fold-home .fold-guide > li {
+  border: 1px solid var(--line);
+}
+
+@media (max-width: 700px) {
+  .fold-home .fold-fan li {
+    translate: calc(-50% + var(--i) * 25vw) 0;
+  }
+  .fold-home .fold-tools {
+    grid-template-columns: minmax(0, 1fr);
+    border-radius: 28px;
+  }
+  .fold-home .fold-tools .fold-chips {
+    margin-inline: -12px;
+    padding: 4px 12px;
+    mask: linear-gradient(90deg, #000 calc(100% - 44px), transparent);
+  }
+  .fold-home .fold-hero-copy > div {
+    gap: 8px;
+  }
+  .fold-home .fold-hero-copy > div > :not(.fold-rest) {
+    padding-inline: 16px;
+  }
+  .fold-home .fold-hero-copy .fold-cta svg {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .fold-home .fold-hero-copy > :is(p, div) {
+    animation: dsn-rise 0.9s var(--out) 0.3s backwards;
+  }
+  .fold-home .fold-hero-copy > div {
+    animation-delay: 0.4s;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fold-home button.fold-rest {
+    display: none;
+  }
+}

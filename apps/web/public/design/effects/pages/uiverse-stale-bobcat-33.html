@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Violet caption field</title>
+<!--
+Violet caption field by roroland, from Uiverse
+https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/roroland_stale-bobcat-33.html
+Demo pictures were replaced with public domain ones.
+
+MIT License
+
+Copyright (c) 2023 Uiverse.io
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+html { background: #212121; color: #111; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; overflow-x: hidden; }
+@media (min-width: 600px) { body { zoom: 1.80; min-height: 55.56vh; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+.label {
+  --border: rgba(66, 66, 66, 0.733);
+  --bgLabel: rgba(120, 120, 120, 1);
+  --bgInput: rgba(255, 255, 255, 1);
+  --color-light: rgb(98, 0, 255);
+  --color-light-a: rgb(133, 123, 150);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: min-content min-content;
+  background: var(--bgLabel);
+  position: relative;
+  font-size: 0.65rem;
+  transition: all 0.3s ease-out;
+}
+
+.label > .label-title {
+  border: 1px solid var(--color-light);
+  color: var(--color-light);
+  box-shadow: 0 2px 2px rgba(120, 120, 120, 0.25);
+  padding: 0.25em 0.5em;
+  background-color: var(--bgInput);
+  grid-column: 1 / span 1;
+  grid-row: 1 / span 1;
+  position: relative;
+  border-radius: 4px;
+  translate: 10px -10px;
+  transition: all 0.5s ease-out 0.5s;
+  z-index: 10;
+}
+
+.label:focus .input,
+.label:focus-within .input {
+  background-color: var(--bgInput);
+  padding: 1em;
+  color: var(--color-light);
+  border: 2px solid var(--color-light);
+  outline: 2px solid var(--color-light);
+  outline-offset: -2px;
+  border-radius: 12px;
+  box-shadow:
+    0 5px 10px rgba(98, 0, 255, 0.25),
+    0 -5px 20px rgba(98, 0, 255, 0.1);
+  scale: 1.15;
+  transition: all 0.5s cubic-bezier(0, 1.46, 1, 1.62) 0.3s;
+}
+
+.label:focus,
+.label:focus-within .label-title {
+  translate: 10px -20px;
+  border-radius: 4px 4px 0 0;
+  z-index: 0;
+  transition: all 0.3s cubic-bezier(0, 1.46, 1, 1.62);
+}
+
+.input {
+  appearance: none;
+  border-top: 2px solid transparent;
+  border-right: 2px solid transparent;
+  border-bottom: 2px solid var(--color-light);
+  border-left: 2px solid transparent;
+  background-color: var(--bgInput);
+  caret-color: var(--color-light);
+  min-width: 200px;
+  padding: 1.25em 1em 0.25em;
+  outline: 0px solid var(--color-light);
+  grid-column: 1/-1;
+  grid-row: 1 / -1;
+  position: relative;
+  transition: all 0.3s cubic-bezier(0.5, 0.6, 0.5, 0.62);
+  z-index: 0;
+}
+
+.input,
+.input::placeholder {
+  color: var(--color-light-a);
+}
+</style>
+</head>
+<body>
+<label for="myInput" class="label">
+  <span class="label-title">My nice input</span>
+  <input
+    id="myInput"
+    class="input"
+    name="text"
+    placeholder="Type something..."
+    type="text"
+  />
+</label>
+</body>
+</html>

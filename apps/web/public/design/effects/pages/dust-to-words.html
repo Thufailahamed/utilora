@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Dust to words</title>
+<!-- Dust to words by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+canvas {
+  display: block;
+  width: 100%;
+  height: 100vh;
+}
+</style>
+</head>
+<body>
+<canvas role="img" aria-label="Sand, wind, glass"></canvas>
+<script>
+const one = (s, root = document) => root.querySelector(s);
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Calls fn(seconds, delta) on every frame. Time stands still for people who
+// prefer reduced motion; input still works.
+const frame = (fn) => {
+  let last = performance.now();
+  let time = 0;
+  const step = (now) => {
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    if (!still) time += dt;
+    fn(time, dt);
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+};
+
+// Smoothed pointer: x and y in pixels, nx and ny from -1 to 1.
+const pointer = (soft = 0.12) => {
+  const m = {
+    x: innerWidth / 2,
+    y: innerHeight / 2,
+    nx: 0,
+    ny: 0,
+    vx: 0,
+    vy: 0,
+    tx: innerWidth / 2,
+    ty: innerHeight / 2,
+    moved: false,
+  };
+  addEventListener("pointermove", (e) => {
+    m.tx = e.clientX;
+    m.ty = e.clientY;
+    m.moved = true;
+  });
+  frame(() => {
+    m.vx = (m.tx - m.x) * soft;
+    m.vy = (m.ty - m.y) * soft;
+    m.x += m.vx;
+    m.y += m.vy;
+    m.nx = (m.x / innerWidth) * 2 - 1;
+    m.ny = (m.y / innerHeight) * 2 - 1;
+  });
+  return m;
+};
+
+// Full-size canvas that follows its element and the screen density.
+const canvas2d = (el) => {
+  const c = el.getContext("2d");
+  const fit = () => {
+    const ratio = Math.min(2, devicePixelRatio);
+    c.w = el.clientWidth;
+    c.h = el.clientHeight;
+    el.width = c.w * ratio;
+    el.height = c.h * ratio;
+    c.setTransform(ratio, 0, 0, ratio, 0, 0);
+  };
+  fit();
+  addEventListener("resize", fit);
+  return c;
+};
+
+const c = canvas2d(one("canvas"));
+const words = ["SAND", "WIND", "GLASS"];
+const m = pointer(0.3);
+const sample = (word) => {
+  const t = document.createElement("canvas");
+  t.width = 320;
+  t.height = 120;
+  const p = t.getContext("2d", { willReadFrequently: true });
+  p.font = '800 104px "Helvetica Neue",Arial,sans-serif';
+  p.textAlign = "center";
+  p.textBaseline = "middle";
+  p.fillText(word, 160, 64, 310);
+  const data = p.getImageData(0, 0, 320, 120).data;
+  const list = [];
+  for (let y = 0; y < 120; y += 2)
+    for (let x = 0; x < 320; x += 2)
+      if (data[(y * 320 + x) * 4 + 3] > 120)
+        list.push([x / 320 - 0.5, (y - 60) / 320]);
+  return list;
+};
+const shapes = words.map(sample);
+const specks = Array.from({ length: 3400 }, (_, i) => ({
+  x: Math.random() * c.w,
+  y: Math.random() * c.h,
+  vx: 0,
+  vy: 0,
+  r: Math.random(),
+  i,
+}));
+frame((time) => {
+  c.clearRect(0, 0, c.w, c.h);
+  const n = Math.floor(Math.max(0, time) / 3.6) % words.length;
+  const loose = time % 3.6 > 3;
+  const shape = shapes[n];
+  const size = Math.min(c.w * 0.92, c.h * 1.9);
+  for (const s of specks) {
+    // A fixed shuffle spreads the specks evenly over the word.
+    const [tx, ty] = shape[(s.i * 7919) % shape.length];
+    const gx = c.w / 2 + tx * size + s.r * 2;
+    const gy = c.h / 2 + ty * size + s.r * 2;
+    const pull = loose ? 0.002 : 0.022 + s.r * 0.02;
+    s.vx +=
+      (gx - s.x) * pull + (loose ? Math.sin(s.y * 0.02 + time * 3) * 0.9 : 0);
+    s.vy +=
+      (gy - s.y) * pull + (loose ? Math.cos(s.x * 0.02 + s.r * 6) * 0.7 : 0);
+    const dx = s.x - m.x;
+    const dy = s.y - m.y;
+    const d = dx * dx + dy * dy;
+    if (m.moved && d < 9000) {
+      s.vx += dx * 0.018;
+      s.vy += dy * 0.018;
+    }
+    s.x += s.vx *= 0.86;
+    s.y += s.vy *= 0.86;
+    c.fillStyle = s.i % 9 ? "#f5f5f2" : "#d3fa72";
+    c.fillRect(s.x, s.y, 1.4 + s.r * 1.6, 1.4 + s.r * 1.6);
+  }
+});
+</script>
+</body>
+</html>

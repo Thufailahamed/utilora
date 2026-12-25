@@ -1,0 +1,71 @@
+<!--
+name: Barrel type
+summary: A list of words turns over a barrel. The one in front is sharp, the rest curve away.
+triggers: scroll
+subject: text
+tags: 3d, list, cylinder, menu
+auto: scroll
+-->
+<style>
+  .track {
+    height: 480vh;
+  }
+  .pin {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: hidden;
+    perspective: 900px;
+    display: grid;
+    place-items: center;
+  }
+  ul {
+    position: relative;
+    list-style: none;
+    padding: 0;
+    transform-style: preserve-3d;
+    width: 100%;
+    height: 1em;
+    font-size: clamp(44px, 11vw, 180px);
+    font-weight: 540;
+    letter-spacing: -0.055em;
+    line-height: 1;
+  }
+  li {
+    position: absolute;
+    inset: 0;
+    text-align: center;
+    backface-visibility: hidden;
+  }
+</style>
+<section class="track">
+  <div class="pin">
+    <ul>
+      <li>Basalt</li>
+      <li>Granite</li>
+      <li>Limestone</li>
+      <li>Marble</li>
+      <li>Obsidian</li>
+      <li>Quartzite</li>
+      <li>Sandstone</li>
+      <li>Slate</li>
+      <li>Travertine</li>
+    </ul>
+  </div>
+</section>
+<script>
+  const list = one("ul");
+  const items = all("li");
+  const step = 24;
+  scrub(one(".track"), (p) => {
+    const radius = list.offsetHeight * 2.5;
+    const turn = p * (items.length - 1) * step;
+    items.forEach((item, i) => {
+      const angle = turn - i * step;
+      item.style.transform = `translateZ(${-radius}px) rotateX(${angle}deg) translateZ(${radius}px)`;
+      const off = Math.abs(angle) / 90;
+      item.style.opacity = clamp(1 - off * 1.05);
+      item.style.color = off < 0.13 ? "#d3fa72" : "";
+    });
+  });
+</script>

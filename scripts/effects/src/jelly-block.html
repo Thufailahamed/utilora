@@ -1,0 +1,95 @@
+<!--
+name: Jelly block
+summary: Pull a soft square by any part. It stretches, wobbles and comes to rest.
+triggers: drag
+subject: background
+tech: Canvas
+tags: physics, soft, spring, wobble
+auto: drag
+-->
+<style>
+  html {
+    background: #efeee9;
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: 100vh;
+    touch-action: none;
+    cursor: grab;
+  }
+</style>
+<canvas aria-label="A soft square to pull" role="img"></canvas>
+<script>
+  const el = one("canvas");
+  const c = canvas2d(el);
+  const n = 9;
+  const points = Array.from({ length: n * n }, (_, i) => ({
+    u: (i % n) / (n - 1) - 0.5,
+    v: Math.floor(i / n) / (n - 1) - 0.5,
+    x: 0,
+    y: 0,
+    vx: 0,
+    vy: 0,
+  }));
+  const m = { x: 0, y: 0, down: false };
+  let grip = [];
+  const size = () => Math.min(c.w, c.h) * 0.5;
+  const at = (e) => ((m.x = e.clientX - c.w / 2), (m.y = e.clientY - c.h / 2));
+  points.forEach((p) => ((p.x = p.u * size()), (p.y = p.v * size())));
+  el.addEventListener("pointerdown", (e) => {
+    at(e);
+    m.down = true;
+    grip = points.map(
+      (p) =>
+        Math.max(0, 1 - Math.hypot(p.x - m.x, p.y - m.y) / (size() * 0.8)) **
+        1.5,
+    );
+    m.sx = m.x;
+    m.sy = m.y;
+    points.forEach((p) => ((p.gx = p.x), (p.gy = p.y)));
+  });
+  addEventListener("pointermove", at);
+  addEventListener("pointerup", () => (m.down = false));
+  frame(() => {
+    const s = size();
+    points.forEach((p, i) => {
+      let fx = (p.u * s - p.x) * 0.045;
+      let fy = (p.v * s - p.y) * 0.045;
+      if (m.down) {
+        fx += (p.gx + m.x - m.sx - p.x) * 0.3 * grip[i];
+        fy += (p.gy + m.y - m.sy - p.y) * 0.3 * grip[i];
+      }
+      // Neighbours pull on each other, which makes the wobble travel.
+      for (const j of [
+        i % n ? i - 1 : -1,
+        (i + 1) % n ? i + 1 : -1,
+        i - n,
+        i + n,
+      ]) {
+        const q = points[j];
+        if (!q) continue;
+        fx += (q.x - q.u * s - (p.x - p.u * s)) * 0.11;
+        fy += (q.y - q.v * s - (p.y - p.v * s)) * 0.11;
+      }
+      p.vx = (p.vx + fx) * 0.9;
+      p.vy = (p.vy + fy) * 0.9;
+    });
+    points.forEach((p) => ((p.x += p.vx), (p.y += p.vy)));
+    c.clearRect(0, 0, c.w, c.h);
+    c.save();
+    c.translate(c.w / 2, c.h / 2);
+    for (let i = 0; i < n * n; i++) {
+      if (!((i + 1) % n) || i >= n * (n - 1)) continue;
+      const quad = [points[i], points[i + 1], points[i + n + 1], points[i + n]];
+      c.fillStyle = c.strokeStyle =
+        ((i % n) + Math.floor(i / n)) % 2 ? "#121212" : "#d3fa72";
+      c.beginPath();
+      quad.forEach((p) => c.lineTo(p.x, p.y));
+      c.closePath();
+      c.fill();
+      c.stroke();
+    }
+    c.restore();
+  });
+</script>

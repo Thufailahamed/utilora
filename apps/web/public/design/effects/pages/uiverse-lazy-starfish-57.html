@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Traffic light</title>
+<!--
+Traffic light by Rodrypaladin, from Uiverse
+https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/Rodrypaladin_lazy-starfish-57.html
+Demo pictures were replaced with public domain ones.
+
+MIT License
+
+Copyright (c) 2023 Uiverse.io
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+html { background: #e8e8e8; color: #111; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; overflow-x: hidden; }
+@media (min-width: 600px) { body { zoom: 1.32; min-height: 76.00vh; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+.loader {
+  width: 70px;
+  height: 190px;
+  background-image: linear-gradient(
+    to right bottom,
+    #000000,
+    #141414,
+    #202020,
+    #2d2d2d,
+    #3a3a3a
+  );
+  border: 5px solid black;
+  border-radius: 18px;
+  position: relative;
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  align-items: center;
+  padding: 5px 0;
+}
+
+.loader:after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  right: 50%;
+  transform: translate(50%, -50%);
+  width: 10px;
+  height: 200px;
+  background-color: rgb(20, 20, 20);
+  z-index: -1000;
+  border: 5px solid black;
+}
+
+.loader-circle {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  position: relative;
+}
+
+.loader-circle::after {
+  position: absolute;
+  content: "";
+  top: 50%;
+  right: 50%;
+  transform: translate(50%, -50%);
+  height: 80%;
+  width: 80%;
+  background-image: linear-gradient(
+    to right bottom,
+    rgba(255, 255, 255, 0.05),
+    rgba(255, 255, 255, 0.1),
+    rgba(255, 255, 255, 0.2),
+    rgba(255, 255, 255, 0.3),
+    rgba(255, 255, 255, 0.4),
+    rgba(255, 255, 255, 0.5)
+  );
+  border-radius: 50%;
+}
+
+.loader-circle:nth-child(1) {
+  background-color: red;
+  animation: changeGrayscale 1s linear infinite;
+  animation-delay: 0.15s;
+}
+
+.loader-circle:nth-child(2) {
+  background-color: rgb(255, 200, 0);
+  animation: changeGrayscale 1s linear infinite;
+  animation-delay: 0.3s;
+}
+
+.loader-circle:nth-child(3) {
+  background-color: rgb(36, 182, 0);
+  animation: changeGrayscale 1s linear infinite;
+  animation-delay: 0.45s;
+}
+
+@keyframes changeGrayscale {
+  0%,
+  100% {
+    filter: brightness(0);
+    /* En grayscale al principio y al final */
+  }
+
+  50% {
+    filter: grayscale(0);
+    /* Sin grayscale en la mitad de la animación */
+  }
+}
+</style>
+</head>
+<body>
+<div class="loader">
+  <div class="loader-circle"></div>
+  <div class="loader-circle"></div>
+  <div class="loader-circle"></div>
+</div>
+</body>
+</html>

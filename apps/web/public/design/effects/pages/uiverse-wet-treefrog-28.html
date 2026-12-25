@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Unfolding card deck</title>
+<!--
+Unfolding card deck by shlomo20, from Uiverse
+https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/shlomo20_wet-treefrog-28.html
+Demo pictures were replaced with public domain ones.
+
+MIT License
+
+Copyright (c) 2023 Uiverse.io
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+html { background: #212121; color: #111; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; overflow-x: hidden; }
+@media (min-width: 600px) { body { zoom: 1.00; min-height: 100.00vh; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+.cards {
+  position: relative;
+}
+
+.card {
+  z-index: 1;
+  position: absolute;
+  width: 254px;
+  height: 190px;
+  border-radius: 10px;
+  transition: all 0.5s ease-out;
+  overflow: hidden;
+  transform: translateX(0px) translateY(0px) perspective(905px) rotateX(0deg)
+    rotateY(0deg) rotateZ(-8deg);
+}
+
+.card.one {
+  top: -120px;
+  left: -150px;
+  background: linear-gradient(180deg, #ff0055 0%, #000066 100%);
+}
+
+.card.two {
+  top: -95px;
+  left: -125px;
+  background: linear-gradient(180deg, #fa00ff 0%, #01f998 99%);
+}
+
+.card.three {
+  top: -70px;
+  left: -100px;
+  background: linear-gradient(180deg, #c0f901 0%, #fa00ff 100%);
+}
+
+.card:hover {
+  z-index: 4;
+  transform: perspective(1000px) rotateX(0deg) rotateY(0deg) rotateZ(0deg) !important;
+  transition: all 0.5s ease-out;
+}
+
+.cardDetails {
+  width: 55%;
+  height: 100%;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-end;
+  background: rgba(0, 0, 0, 0.8);
+  transition: 0.5s;
+  transform-origin: left;
+  transform: perspective(2000px) rotateY(-90deg);
+}
+
+.card:hover .cardDetails {
+  transform: perspective(2000px) rotateY(0deg);
+}
+
+.cardDetailsHaeder {
+  font-weight: 600;
+  color: #edb899;
+}
+
+.cardDetailsButton {
+  padding: 3px 6px;
+  border-radius: 25px;
+  background-color: #edb899;
+  color: #000;
+  font-weight: 600;
+}
+</style>
+</head>
+<body>
+<div class="cards">
+  <div class="card one">
+    <div class="cardDetails">
+      <div class="cardDetailsHaeder">Card Header</div>
+      <div class="cardDetailsButton">Click me</div>
+    </div>
+  </div>
+  <div class="card two">
+    <div class="cardDetails">
+      <div class="cardDetailsHaeder">Card Header</div>
+      <div class="cardDetailsButton">Click me</div>
+    </div>
+  </div>
+  <div class="card three">
+    <div class="cardDetails">
+      <div class="cardDetailsHaeder">Card Header</div>
+      <div class="cardDetailsButton">Click me</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

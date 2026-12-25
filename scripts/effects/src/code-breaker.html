@@ -1,0 +1,78 @@
+<!--
+name: Code breaker
+summary: Text scrambles through random signs and locks into the next line from left to right.
+triggers: click, loop
+subject: text
+tags: scramble, decode, terminal, letters
+auto: click
+-->
+<style>
+  html {
+    background: #0d0f0c;
+    color: #d3fa72;
+  }
+  button {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    height: 100vh;
+    padding: 0 5vw;
+    border: 0;
+    background: none;
+    font:
+      600 clamp(26px, 6.6vw, 104px)/1.05 ui-monospace,
+      Menlo,
+      monospace;
+    letter-spacing: -0.06em;
+    text-align: center;
+  }
+  button:focus-visible {
+    outline: 4px solid #d3fa72;
+    outline-offset: -8px;
+  }
+  b {
+    font-weight: 400;
+    opacity: 0.45;
+  }
+</style>
+<button data-tap aria-live="polite"><span></span></button>
+<script>
+  const lines = [
+    "ACCESS GRANTED",
+    "THE KEY IS BLUE",
+    "MEET AT PIER 9",
+    "BRING THE MAP",
+  ];
+  const signs = "/\\<>[]{}=+*#%&?01";
+  const box = one("span");
+  let n = 0;
+  let start = 0;
+  let time = 0;
+  let done = true;
+  const show = () => {
+    start = time;
+    done = false;
+  };
+  one("button").addEventListener("click", () => {
+    n = (n + 1) % lines.length;
+    if (still) box.textContent = lines[n];
+    else show();
+  });
+  box.textContent = lines[0];
+  if (!still) show();
+  let tick = 0;
+  frame((now) => {
+    time = now;
+    if (done || ++tick % 3) return;
+    const locked = Math.floor((time - start) * 15 - 5);
+    const text = lines[n];
+    done = locked >= text.length;
+    box.innerHTML = [...text]
+      .map((t, i) =>
+        i < locked || t === " "
+          ? t
+          : `<b>${signs[Math.floor(Math.random() * signs.length)].replace("&", "&amp;").replace("<", "&lt;")}</b>`,
+      )
+      .join("");
+  });
+</script>

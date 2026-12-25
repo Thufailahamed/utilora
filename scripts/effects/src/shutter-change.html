@@ -1,0 +1,88 @@
+<!--
+name: Shutter change
+summary: A click closes twelve shutters over the picture and opens them on the next one.
+triggers: click
+subject: images
+tags: slideshow, blinds, transition, strips
+auto: click
+-->
+<style>
+  main {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+    cursor: pointer;
+    border: 0;
+    display: block;
+    width: 100%;
+    padding: 0;
+    background: none;
+  }
+  main .base,
+  main .top {
+    position: absolute;
+    inset: 0;
+  }
+  .top {
+    display: flex;
+  }
+  .top i {
+    flex: 1;
+    margin-right: -1px;
+    background-size: 100vw 100vh;
+  }
+  h1 {
+    position: absolute;
+    left: 4vw;
+    bottom: 4vw;
+    font-size: clamp(40px, 9vw, 150px);
+    mix-blend-mode: difference;
+  }
+</style>
+<main data-tap tabindex="0" role="button" aria-label="Next picture">
+  <img class="base" src="" alt="" />
+  <div class="top"></div>
+  <h1>01</h1>
+</main>
+<script>
+  const pictures = {{list:6}};
+  const main = one("main");
+  const base = one(".base");
+  const count = 12;
+  const strips = Array.from({ length: count }, (_, i) => {
+    const el = document.createElement("i");
+    one(".top").append(el);
+    return el;
+  });
+  let n = 0;
+  let busy = false;
+  base.src = pictures[0];
+  const next = async () => {
+    if (busy) return;
+    busy = true;
+    n = (n + 1) % pictures.length;
+    const img = new Image();
+    img.src = pictures[n];
+    await img.decode();
+    // Size the background like object-fit: cover.
+    const zoom = Math.max(innerWidth / img.width, innerHeight / img.height);
+    const w = img.width * zoom;
+    const h = img.height * zoom;
+    const moves = strips.map((el, i) => {
+      el.style.background = `url("${pictures[n]}") ${(innerWidth - w) / 2 - (i * innerWidth) / count}px ${(innerHeight - h) / 2}px / ${w}px ${h}px`;
+      const from = i % 2 ? "inset(0 0 100% 0)" : "inset(100% 0 0 0)";
+      return el.animate({ clipPath: [from, "inset(0)"], transform: ["scaleY(1.4)", "none"] }, { duration: still ? 0 : 900, delay: still ? 0 : i * 45, easing: "cubic-bezier(.7,0,.15,1)", fill: "both" }).finished;
+    });
+    one("h1").textContent = String(n + 1).padStart(2, "0");
+    await Promise.all(moves);
+    base.src = pictures[n];
+    await base.decode();
+    strips.forEach((el) => {
+      el.getAnimations().forEach((a) => a.cancel());
+      el.style.background = "none";
+    });
+    busy = false;
+  };
+  main.addEventListener("click", next);
+  main.addEventListener("keydown", (e) => (e.key === "Enter" || e.key === " ") && next());
+</script>

@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Juggled dots</title>
+<!--
+Juggled dots by yui540, from yui540
+https://github.com/yui540/css-animations/blob/e30edfcfcc3e0f7a3bd44f3d5566ee23c9aaa186/2026-04-29/tips-4.html
+Demo pictures were replaced with public domain ones. The markup was formatted and drawings were embedded.
+
+MIT License
+
+Copyright (c) 2026 yui540
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+body { margin: 0; }
+@media (min-width: 600px) { body { zoom: 1.35; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+html {
+  background-color: #e0e0e0;
+}
+
+.container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  max-width: 320px;
+  width: 100%;
+  aspect-ratio: 1;
+  background-color: #fff;
+  transform: translate(-50%, -50%);
+  overflow: hidden;
+}
+
+.dots {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  justify-content: center;
+  align-content: center;
+  gap: 30px;
+}
+
+.dots__dot {
+  --size: 30px;
+  position: relative;
+  width: var(--size);
+  height: var(--size);
+
+  &:nth-child(1) {
+    --delay: 0s;
+    --y: -150%;
+    --x: calc(var(--size) * 2);
+  }
+  &:nth-child(2) {
+    --delay: 0.15s;
+    --y: -250%;
+    --x: calc(var(--size) * 2);
+  }
+  &:nth-child(3) {
+    --delay: 0.3s;
+    --y: -300%;
+    --x: calc(var(--size) * -4);
+  }
+}
+
+.dots__dot-inner {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  transform-origin: center bottom;
+  animation: scale1 0.6s ease-in-out calc(0s + var(--delay, 0s)) both;
+
+  &::after {
+    content: "";
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background-color: #888;
+    transform-origin: center bottom;
+    animation:
+      jump 0.6s ease-in-out calc(0.2s + var(--delay, 0s)) both,
+      scale2 0.2s ease-out calc(0.8s + var(--delay, 0s)) forwards;
+  }
+}
+
+@keyframes scale1 {
+  from {
+    transform: scale(1, 1);
+  }
+  20% {
+    transform: scale(1.2, 0.7);
+  }
+  60% {
+    transform: scale(0.8, 1.2);
+  }
+  to {
+    transform: scale(1, 1);
+  }
+}
+
+@keyframes scale2 {
+  from,
+  to {
+    transform: scale(1, 1);
+  }
+  50% {
+    transform: scale(1.2, 0.7);
+  }
+}
+
+@keyframes jump {
+  from {
+    left: 0;
+  }
+  to {
+    left: var(--x);
+  }
+
+  from,
+  to {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(var(--y));
+  }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="dots">
+    <div class="dots__dot">
+      <div class="dots__dot-inner"></div>
+    </div>
+    <div class="dots__dot">
+      <div class="dots__dot-inner"></div>
+    </div>
+    <div class="dots__dot">
+      <div class="dots__dot-inner"></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

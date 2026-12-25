@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Mercury drops</title>
+<!-- Mercury drops by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+canvas {
+  display: block;
+  width: 100%;
+  height: 100vh;
+}
+</style>
+</head>
+<body>
+<canvas></canvas>
+<script>
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+
+const one = (s, root = document) => root.querySelector(s);
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Calls fn(seconds, delta) on every frame. Time stands still for people who
+// prefer reduced motion; input still works.
+const frame = (fn) => {
+  let last = performance.now();
+  let time = 0;
+  const step = (now) => {
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    if (!still) time += dt;
+    fn(time, dt);
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+};
+
+// Smoothed pointer: x and y in pixels, nx and ny from -1 to 1.
+const pointer = (soft = 0.12) => {
+  const m = {
+    x: innerWidth / 2,
+    y: innerHeight / 2,
+    nx: 0,
+    ny: 0,
+    vx: 0,
+    vy: 0,
+    tx: innerWidth / 2,
+    ty: innerHeight / 2,
+    moved: false,
+  };
+  addEventListener("pointermove", (e) => {
+    m.tx = e.clientX;
+    m.ty = e.clientY;
+    m.moved = true;
+  });
+  frame(() => {
+    m.vx = (m.tx - m.x) * soft;
+    m.vy = (m.ty - m.y) * soft;
+    m.x += m.vx;
+    m.y += m.vy;
+    m.nx = (m.x / innerWidth) * 2 - 1;
+    m.ny = (m.y / innerHeight) * 2 - 1;
+  });
+  return m;
+};
+
+// Draws a fragment shader over a canvas. Pictures arrive as tex0, tex1 and so
+// on, with their width / height in ratio0, ratio1. Returns draw(uniforms).
+const shader = (el, code, pictures = []) => {
+  const gl = el.getContext("webgl", { preserveDrawingBuffer: true });
+  if (!gl) return () => {};
+  const compile = (type, source) => {
+    const s = gl.createShader(type);
+    gl.shaderSource(s, source);
+    gl.compileShader(s);
+    if (!gl.getShaderParameter(s, gl.COMPILE_STATUS))
+      throw Error(gl.getShaderInfoLog(s));
+    gl.attachShader(program, s);
+  };
+  const program = gl.createProgram();
+  compile(
+    gl.VERTEX_SHADER,
+    "attribute vec2 p;varying vec2 uv;void main(){uv=p*.5+.5;gl_Position=vec4(p,0,1);}",
+  );
+  compile(
+    gl.FRAGMENT_SHADER,
+    `precision highp float;varying vec2 uv;uniform float ratio,time;
+${pictures.map((_, i) => `uniform sampler2D tex${i};uniform float ratio${i};`).join("")}
+// Reads a picture the way CSS object-fit: cover shows it.
+vec4 cover(sampler2D t,float r,vec2 p){
+  vec2 s=ratio>r?vec2(1.,r/ratio):vec2(ratio/r,1.);
+  return texture2D(t,(p-.5)*s+.5);
+}
+${code}`,
+  );
+  gl.linkProgram(program);
+  gl.useProgram(program);
+  gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+  gl.bufferData(
+    gl.ARRAY_BUFFER,
+    new Float32Array([-1, -1, 3, -1, -1, 3]),
+    gl.STATIC_DRAW,
+  );
+  gl.enableVertexAttribArray(0);
+  gl.vertexAttribPointer(
+    gl.getAttribLocation(program, "p"),
+    2,
+    gl.FLOAT,
+    false,
+    0,
+    0,
+  );
+  const at = (name) => gl.getUniformLocation(program, name);
+  let waiting = pictures.length;
+  pictures.forEach((src, i) => {
+    const img = new Image();
+    img.crossOrigin = "anonymous";
+    img.onload = () => {
+      gl.activeTexture(gl.TEXTURE0 + i);
+      gl.bindTexture(gl.TEXTURE_2D, gl.createTexture());
+      gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, true);
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, img);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+      gl.uniform1i(at(`tex${i}`), i);
+      gl.uniform1f(at(`ratio${i}`), img.width / img.height);
+      waiting--;
+    };
+    img.src = src;
+  });
+  return (values = {}) => {
+    if (waiting) return;
+    const size = Math.min(1.5, devicePixelRatio);
+    const w = Math.round(el.clientWidth * size);
+    const h = Math.round(el.clientHeight * size);
+    if (el.width !== w || el.height !== h) {
+      el.width = w;
+      el.height = h;
+    }
+    gl.viewport(0, 0, w, h);
+    gl.uniform1f(at("ratio"), w / h);
+    for (const [name, v] of Object.entries(values)) {
+      const list = [].concat(v);
+      gl[`uniform${list.length}f`](at(name), ...list);
+    }
+    gl.drawArrays(gl.TRIANGLES, 0, 3);
+  };
+};
+
+const draw = shader(
+  one("canvas"),
+  `
+uniform vec2 at;
+float map(vec3 p){
+  float d=length(p-vec3(at,0.))-.42;
+  for(int i=0;i<5;i++){
+    float f=float(i);
+    vec3 c=vec3(sin(time*.5+f*1.9)*1.05,cos(time*.62+f*2.7)*.55,sin(time*.4+f)*.35);
+    float e=length(p-c)-(.24+.05*f*.6);
+    float k=.42, h=clamp(.5+.5*(d-e)/k,0.,1.);
+    d=mix(d,e,h)-k*h*(1.-h);
+  }
+  return d;
+}
+void main(){
+  vec2 p=(uv-.5)*vec2(ratio,1.)*2.2;
+  vec3 o=vec3(p,2.2), dir=vec3(0.,0.,-1.);
+  float t=0., d=1.;
+  for(int i=0;i<56;i++){d=map(o+dir*t);if(d<.002||t>4.) break;t+=d*.9;}
+  vec3 col=mix(vec3(.93,.925,.905),vec3(.80,.80,.79),length(p)*.32);
+  // Soft shadow of the drops on the backdrop.
+  col*=1.-.32*smoothstep(.5,-.25,map(vec3(p+vec2(-.12,.2),0.)));
+  if(d<.01){
+    vec3 q=o+dir*t; vec2 e=vec2(.003,0.);
+    vec3 n=normalize(vec3(map(q+e.xyy)-map(q-e.xyy),map(q+e.yxy)-map(q-e.yxy),map(q+e.yyx)-map(q-e.yyx)));
+    vec3 r=reflect(dir,n);
+    vec3 env=cover(tex0,ratio0,r.xy*.42+.5).rgb;
+    float rim=pow(1.-max(n.z,0.),3.);
+    col=mix(env*1.05,vec3(1.),rim*.55)+pow(max(dot(r,normalize(vec3(-.4,.7,.6))),0.),40.);
+  }
+  gl_FragColor=vec4(col,1.);
+}`,
+  ["/design/effects/img/savanna.webp"],
+);
+const m = pointer(0.06);
+frame((time) =>
+  draw({
+    time: time + 3,
+    at: [m.nx * (innerWidth / innerHeight) * 0.9, -m.ny * 0.9],
+  }),
+);
+</script>
+</body>
+</html>

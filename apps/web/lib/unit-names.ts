@@ -1,0 +1,16 @@
+export const unitNames: Record<string, string> = {
+  m: "meters",
+  km: "kilometers",
+  cm: "centimeters",
+  mm: "millimeters",
+  mi: "miles",
+  ft: "feet",
+  in: "inches",
+  kg: "kilograms",
+  g: "grams",
+  lb: "pounds",
+  oz: "ounces",
+  C: "degrees Celsius",
+  F: "degrees Fahrenheit",
+  K: "kelvin",
+};

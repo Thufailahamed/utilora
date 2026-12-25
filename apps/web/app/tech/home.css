@@ -1,0 +1,116 @@
+/* /tech only. The hero and tiles come from the /design home page. */
+.tc-home > .dsn-hero {
+  padding-top: 20px;
+}
+.tc-home .tc-cover-more {
+  display: block;
+}
+.tc-latest {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: 14px;
+}
+.tc-latest > section {
+  padding: 22px 22px 10px;
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  background: var(--surface);
+}
+.tc-latest header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+.tc-latest header a {
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+.tc-latest ul {
+  padding: 0;
+  list-style: none;
+}
+.tc-latest li {
+  border-top: 1px solid var(--line);
+}
+.tc-latest li a {
+  display: grid;
+  grid-template-columns: 62px minmax(0, 1fr);
+  align-items: center;
+  gap: 0 14px;
+  padding: 10px 0;
+}
+.tc-latest li .tc-pic {
+  grid-row: span 2;
+  border-radius: 12px;
+  aspect-ratio: 1.2;
+}
+.tc-latest li strong {
+  align-self: end;
+  font-weight: 540;
+  line-height: 1.25;
+}
+.tc-latest li small {
+  align-self: start;
+  color: var(--muted);
+}
+.tc-latest li a:hover strong {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.tc-duels {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.tc-duels a {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 10px;
+  height: 100%;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: var(--surface);
+  text-align: center;
+  font-weight: 540;
+  line-height: 1.25;
+  transition: border-color 0.25s;
+}
+.tc-duels a:hover {
+  border-color: var(--line-strong);
+}
+.tc-duels .tc-pic {
+  margin-bottom: 10px;
+  border-radius: 14px;
+  background: none;
+}
+.tc-duels i {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--control);
+  color: var(--control-text);
+  font-size: 0.8125rem;
+  font-style: normal;
+}
+/* Open PC case with its parts in place, for the builder panel. */
+.tc-parts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+.tc-parts .tc-pic {
+  border-radius: 20px;
+}
+.tc-parts .tc-pic:first-child {
+  grid-column: span 2;
+  grid-row: span 2;
+  aspect-ratio: auto;
+}

@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Marbles on a plank</title>
+<!--
+Marbles on a plank by yui540, from yui540
+https://github.com/yui540/css-animations/blob/e30edfcfcc3e0f7a3bd44f3d5566ee23c9aaa186/2026-04-18/tips-1.html
+Demo pictures were replaced with public domain ones. The markup was formatted and drawings were embedded.
+
+MIT License
+
+Copyright (c) 2026 yui540
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+body { margin: 0; }
+@media (min-width: 600px) { body { zoom: 1.35; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+html {
+  background-color: #e0e0e0;
+}
+
+.container {
+  display: grid;
+  place-content: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  max-width: 320px;
+  width: 100%;
+  aspect-ratio: 1;
+  background-color: #fff;
+  transform: translate(-50%, -50%);
+}
+
+.tsumiki {
+  display: grid;
+  justify-items: center;
+}
+
+.tsumiki__large-ball {
+  position: relative;
+  width: 65px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: linear-gradient(to top, #aaa 0 50%, #777 0);
+  animation:
+    move-large-ball-1 0.7s ease-in-out 0s both,
+    move-large-ball-2 1.2s ease-in-out 0.7s forwards;
+}
+@keyframes move-large-ball-1 {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translate(50%, 3%) rotate(30deg);
+  }
+}
+@keyframes move-large-ball-2 {
+  from {
+    transform: translate(50%, 3%) rotate(30deg);
+  }
+  50% {
+    transform: translate(-50%, 3%) rotate(-35deg);
+  }
+  75% {
+    transform: translate(10%, 1%) rotate(10deg);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.tsumiki__bar {
+  width: 120px;
+  height: 12px;
+  border-radius: 999px;
+  background-color: #aaa;
+  animation:
+    move-bar-1 0.6s ease-in-out 0s both,
+    move-bar-2 1.2s ease-in-out 0.6s forwards;
+}
+@keyframes move-bar-1 {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(8%) rotate(6deg);
+  }
+}
+@keyframes move-bar-2 {
+  from {
+    transform: translateX(8%) rotate(6deg);
+  }
+  50% {
+    transform: translateX(-8%) rotate(-6deg);
+  }
+  75% {
+    transform: translateX(2%) rotate(2deg);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.tsumiki__small-ball {
+  position: relative;
+  width: 35px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: linear-gradient(to top right, #aaa 0 50%, #777 0);
+  animation:
+    move-small-ball-1 0.5s ease-in-out 0s both,
+    move-small-ball-2 1.2s ease-in-out 0.5s forwards;
+}
+@keyframes move-small-ball-1 {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(30%) rotate(25deg);
+  }
+}
+@keyframes move-small-ball-2 {
+  from {
+    transform: translateX(30%) rotate(25deg);
+  }
+  50% {
+    transform: translateX(-30%) rotate(-25deg);
+  }
+  75% {
+    transform: translateX(10%) rotate(5deg);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="tsumiki">
+    <div class="tsumiki__large-ball"></div>
+    <div class="tsumiki__bar"></div>
+    <div class="tsumiki__small-ball"></div>
+  </div>
+</div>
+</body>
+</html>

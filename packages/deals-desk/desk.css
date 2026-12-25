@@ -1,0 +1,186 @@
+/* Staff desk. Uses the theme variables that the website and admin app share. */
+.dk h3 {
+  margin: 28px 0 10px;
+  font-size: 18px;
+}
+.dk p {
+  margin: 0 0 10px;
+}
+.dk-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+.dk button:not(.dk-link),
+.dk select,
+.dk input:not([type="checkbox"]),
+.dk textarea {
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+}
+.dk button:not(.dk-link):hover {
+  background: var(--soft);
+}
+.dk .dk-tabs button[aria-current="page"],
+.dk .dk-form > button {
+  justify-self: start;
+  background: var(--control);
+  border-color: var(--control);
+  color: var(--control-text);
+}
+.dk :is(button, a, input, select, textarea, .dk-table):focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+.dk-link {
+  min-height: 24px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-weight: 560;
+  text-align: left;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.dk a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+.dk-note:empty,
+.dk-error:empty {
+  margin: 0;
+}
+.dk-error,
+.dk-warn {
+  color: var(--danger);
+}
+.dk-muted,
+.dk small {
+  color: var(--muted);
+}
+.dk small {
+  display: block;
+  font-size: 12px;
+}
+.dk-table {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+}
+.dk-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.dk-table th,
+.dk-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+.dk-table th {
+  background: var(--surface-muted);
+  font-weight: 560;
+  white-space: nowrap;
+}
+.dk-table tr:last-child td {
+  border-bottom: 0;
+}
+.dk input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+}
+.dk-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 14px;
+  align-items: end;
+  margin-bottom: 18px;
+}
+.dk-form label {
+  display: grid;
+  gap: 5px;
+  font-size: 14px;
+  min-width: 0;
+}
+.dk-form label > :is(input, select, textarea):not([type="checkbox"]) {
+  width: 100%;
+}
+.dk-form .dk-wide {
+  grid-column: 1 / -1;
+}
+.dk-form .dk-check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+}
+.dk-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.dk-numbers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 34px;
+  margin: 0 0 14px;
+}
+.dk-numbers dt,
+.dk-pairs dt {
+  color: var(--muted);
+  font-size: 13px;
+}
+.dk-numbers dd {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 560;
+}
+.dk-pairs {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 10px;
+  margin: 0 0 12px;
+}
+.dk-pairs dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.dk-card {
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+}
+.dk-cols {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 0 24px;
+}
+.dk-bars {
+  list-style: none;
+  padding: 0;
+}
+.dk-bars li {
+  display: grid;
+  grid-template-columns: 100px minmax(0, 320px) auto;
+  gap: 12px;
+  align-items: center;
+}
+.dk-bars meter {
+  width: 100%;
+}

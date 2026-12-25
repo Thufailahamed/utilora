@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Equaliser button</title>
+<!--
+Equaliser button by tarantino421, from Uiverse
+https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/tarantino421_fast-goose-21.html
+Demo pictures were replaced with public domain ones.
+
+MIT License
+
+Copyright (c) 2023 Uiverse.io
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+html { background: #212121; color: #111; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; overflow-x: hidden; }
+@media (min-width: 600px) { body { zoom: 1.79; min-height: 55.83vh; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+.box {
+  --clr-shadow__border: #3effff;
+  --clr-text: #f6f4eb;
+  --clr-soundwave: #83e4ac;
+  --clr-music: #30858d;
+  --size: 3rem;
+  position: relative;
+  outline: 1px solid var(--clr-shadow__border);
+}
+
+.button {
+  background: transparent;
+  padding: calc(var(--size) / 3) var(--size);
+  font-weight: 600;
+  font-size: 1.5rem;
+  border: none;
+  cursor: pointer;
+  color: var(--clr-text);
+  letter-spacing: 0.2rem;
+  text-shadow:
+    2px 0px var(--clr-shadow__border),
+    0px 2px var(--clr-shadow__border),
+    -2px 0px var(--clr-shadow__border),
+    0px -2px var(--clr-shadow__border);
+}
+
+.music {
+  width: 100%;
+  height: 100%;
+  bottom: 0%;
+  transition: 0.5s ease-in-out;
+  z-index: -1;
+  opacity: 0;
+  overflow: hidden;
+  position: absolute;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  background: var(--clr-music);
+}
+
+.box:hover .music {
+  opacity: 1;
+}
+
+.soundwave {
+  width: 100%;
+  border: 1px solid var(--clr-music);
+  border-bottom: none;
+  background: linear-gradient(
+    to top,
+    var(--clr-soundwave) 70%,
+    var(--clr-music)
+  );
+  animation: music-animation calc(0.03s * var(--i)) linear infinite;
+  opacity: 1;
+}
+
+@keyframes music-animation {
+  0%,
+  100% {
+    height: calc(0.06rem * var(--i));
+  }
+
+  10% {
+    height: calc(0.04rem * var(--i));
+  }
+
+  20% {
+    height: calc(0.05rem * var(--i));
+  }
+
+  30% {
+    height: calc(0.01rem * var(--i));
+  }
+
+  40% {
+    height: calc(0.07rem * var(--i));
+  }
+
+  50% {
+    height: calc(0.04rem * var(--i));
+  }
+
+  60% {
+    height: calc(0.08rem * var(--i));
+  }
+
+  70% {
+    height: calc(0.06rem * var(--i));
+  }
+
+  80% {
+    height: calc(0.09rem * var(--i));
+  }
+
+  90% {
+    height: calc(0.05rem * var(--i));
+  }
+}
+</style>
+</head>
+<body>
+<div class="box">
+  <button class="button">LISTEN</button>
+  <div class="music">
+    <span class="soundwave" style="--i: 12"></span>
+    <span class="soundwave" style="--i: 31"></span>
+    <span class="soundwave" style="--i: 25"></span>
+    <span class="soundwave" style="--i: 18"></span>
+    <span class="soundwave" style="--i: 11"></span>
+    <span class="soundwave" style="--i: 23"></span>
+    <span class="soundwave" style="--i: 16"></span>
+    <span class="soundwave" style="--i: 34"></span>
+    <span class="soundwave" style="--i: 19"></span>
+    <span class="soundwave" style="--i: 14"></span>
+  </div>
+</div>
+</body>
+</html>

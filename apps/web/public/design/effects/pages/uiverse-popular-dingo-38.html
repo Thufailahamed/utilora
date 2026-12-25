@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Heartbeat line</title>
+<!--
+Heartbeat line by vishnu1100, from Uiverse
+https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/vishnu1100_popular-dingo-38.html
+Demo pictures were replaced with public domain ones.
+
+MIT License
+
+Copyright (c) 2023 Uiverse.io
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+html { background: #212121; color: #111; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; overflow-x: hidden; }
+@media (min-width: 600px) { body { zoom: 1.09; min-height: 91.67vh; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+/* Specific styles for .container */
+.container {
+  background: #e8e8e8 none repeat scroll 0 0;
+  color: #999;
+  font-size: 100%;
+  line-height: 24px;
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+/* Specific styles for .heart-rate container */
+.container .heart-rate {
+  width: 150px;
+  height: 73px;
+  position: relative;
+  margin: 20px auto;
+}
+
+/* Styles for the fade-in animation */
+.container .heart-rate .fade-in {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: #e8e8e8;
+  top: 0;
+  right: 0;
+  animation: heartRateIn 2.5s linear infinite;
+}
+
+/* Styles for the fade-out animation */
+.container .heart-rate .fade-out {
+  position: absolute;
+  width: 120%; /* Adjusted width to ensure animation space */
+  height: 100%;
+  background-color: #e8e8e8;
+  top: 0;
+  right: -120%;
+  animation: heartRateOut 2.5s linear infinite;
+}
+
+/* Keyframes for the heartRateIn animation */
+@keyframes heartRateIn {
+  0% {
+    width: 100%;
+  }
+  50% {
+    width: 0;
+  }
+  100% {
+    width: 0;
+  }
+}
+
+/* Keyframes for the heartRateOut animation */
+@keyframes heartRateOut {
+  0% {
+    left: -120%;
+  }
+  30% {
+    left: -120%;
+  }
+  100% {
+    left: 0;
+  }
+}
+</style>
+</head>
+<body>
+<section>
+  <div class="container">
+    <div class="content">
+      <div class="heart-rate">
+        <svg
+          xml:space="preserve"
+          viewBox="0 0 150 73"
+          height="73px"
+          width="150px"
+          y="0px"
+          x="0px"
+          xmlns:xlink="http://www.w3.org/1999/xlink"
+          xmlns="http://www.w3.org/2000/svg"
+          version="1.0"
+        >
+          <polyline
+            points="0,45.486 38.514,45.486 44.595,33.324 50.676,45.486 57.771,45.486 62.838,55.622 71.959,9 80.067,
+    63.729 84.122,45.486 97.297,45.486 103.379,40.419 110.473,45.486 150,45.486"
+            stroke-miterlimit="10"
+            stroke-width="3"
+            stroke="#009B9E"
+            fill="none"
+          ></polyline>
+        </svg>
+
+        <div class="fade-in"></div>
+
+        <div class="fade-out"></div>
+      </div>
+    </div>
+  </div>
+</section>
+</body>
+</html>

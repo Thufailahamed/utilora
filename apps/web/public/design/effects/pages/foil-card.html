@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Foil card</title>
+<!-- Foil card by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+html {
+  background: #17171a;
+}
+main {
+  height: 100vh;
+  display: grid;
+  place-items: center;
+  perspective: 1100px;
+}
+.card {
+  position: relative;
+  width: min(46vh, 70vw);
+  aspect-ratio: 5/7;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 40px 90px #000a;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+.card img {
+  position: absolute;
+  inset: 0;
+}
+.foil,
+.glare {
+  position: absolute;
+  inset: 0;
+}
+.foil {
+  background: repeating-linear-gradient(
+    115deg,
+    #ff5a8a 0 6%,
+    #ffd84d 9% 12%,
+    #69f0ae 15% 19%,
+    #5ab4ff 22% 26%,
+    #b388ff 29% 33%,
+    #ff5a8a 36%
+  );
+  background-size: 260% 260%;
+  background-position: var(--fx, 50%) var(--fy, 50%);
+  mix-blend-mode: color-dodge;
+  opacity: 0.42;
+}
+.glare {
+  background: radial-gradient(
+    circle at var(--gx, 50%) var(--gy, 30%),
+    #fffc,
+    #fff0 55%
+  );
+  mix-blend-mode: overlay;
+}
+.card p {
+  position: absolute;
+  left: 24px;
+  right: 24px;
+  bottom: 22px;
+  display: flex;
+  justify-content: space-between;
+  color: #fff;
+  text-shadow: 0 1px 14px #000;
+}
+</style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <img src="/design/effects/img/surf.webp" alt="" />
+    <div class="foil"></div>
+    <div class="glare"></div>
+    <p><span>Swell</span><span>04 / 12</span></p>
+  </div>
+</main>
+<script>
+const one = (s, root = document) => root.querySelector(s);
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Calls fn(seconds, delta) on every frame. Time stands still for people who
+// prefer reduced motion; input still works.
+const frame = (fn) => {
+  let last = performance.now();
+  let time = 0;
+  const step = (now) => {
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    if (!still) time += dt;
+    fn(time, dt);
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+};
+
+// Smoothed pointer: x and y in pixels, nx and ny from -1 to 1.
+const pointer = (soft = 0.12) => {
+  const m = {
+    x: innerWidth / 2,
+    y: innerHeight / 2,
+    nx: 0,
+    ny: 0,
+    vx: 0,
+    vy: 0,
+    tx: innerWidth / 2,
+    ty: innerHeight / 2,
+    moved: false,
+  };
+  addEventListener("pointermove", (e) => {
+    m.tx = e.clientX;
+    m.ty = e.clientY;
+    m.moved = true;
+  });
+  frame(() => {
+    m.vx = (m.tx - m.x) * soft;
+    m.vy = (m.ty - m.y) * soft;
+    m.x += m.vx;
+    m.y += m.vy;
+    m.nx = (m.x / innerWidth) * 2 - 1;
+    m.ny = (m.y / innerHeight) * 2 - 1;
+  });
+  return m;
+};
+
+const card = one(".card");
+const m = pointer(0.1);
+frame(() => {
+  card.style.transform = `rotateY(${m.nx * 26}deg) rotateX(${-m.ny * 22}deg)`;
+  card.style.setProperty("--fx", `${50 - m.nx * 60}%`);
+  card.style.setProperty("--fy", `${50 - m.ny * 60}%`);
+  card.style.setProperty("--gx", `${50 + m.nx * 55}%`);
+  card.style.setProperty("--gy", `${50 + m.ny * 55}%`);
+});
+</script>
+</body>
+</html>

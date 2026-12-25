@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Round notice</title>
+<!-- Round notice by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+html {
+  background: #efeee9;
+  color: #121212;
+}
+main {
+  height: 100vh;
+  display: grid;
+  place-items: center;
+}
+main > div {
+  position: relative;
+  width: 78vmin;
+  height: 78vmin;
+  display: grid;
+  place-items: center;
+}
+main img {
+  width: 47vmin;
+  height: 47vmin;
+  border-radius: 50%;
+}
+svg {
+  position: absolute;
+  inset: 0;
+  overflow: visible;
+  will-change: transform;
+}
+text {
+  font-size: 21.4px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+</style>
+</head>
+<body>
+<main>
+  <div>
+    <img src="/design/effects/img/bellflower.webp" alt="" /><svg
+      viewBox="0 0 200 200"
+      role="img"
+      aria-label="Open late, all summer long"
+    >
+      <defs><path id="c" d="M100 18a82 82 0 1 1 -.01 0" /></defs>
+      <text aria-hidden="true">
+        <textPath href="#c" textLength="508">
+          Open late ✳ all summer long ✳ open late ✳ all day ✳
+        </textPath>
+      </text>
+    </svg>
+  </div>
+</main>
+<script>
+const one = (s, root = document) => root.querySelector(s);
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Calls fn(seconds, delta) on every frame. Time stands still for people who
+// prefer reduced motion; input still works.
+const frame = (fn) => {
+  let last = performance.now();
+  let time = 0;
+  const step = (now) => {
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    if (!still) time += dt;
+    fn(time, dt);
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+};
+
+const ring = one("svg");
+const flower = one("main img");
+let turn = 0;
+let push = 0;
+addEventListener("wheel", (e) => (push += e.deltaY * 0.02), {
+  passive: true,
+});
+frame((_, dt) => {
+  push *= 0.94;
+  turn += (still ? 0 : dt * 20) + push;
+  ring.style.transform = `rotate(${turn}deg)`;
+  flower.style.transform = `rotate(${-turn * 0.35}deg)`;
+});
+</script>
+</body>
+</html>

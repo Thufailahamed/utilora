@@ -1,0 +1,194 @@
+{
+  "source": {
+    "id": "archdaily",
+    "name": "ArchDaily, headlines",
+    "category": "houses",
+    "url": "https://www.archdaily.com/feed",
+    "method": "Public RSS feed",
+    "license": "External link",
+    "evidence": "Headline and address only; article text and pictures are not copied",
+    "found": 31,
+    "published": 8,
+    "duplicates": 0,
+    "rejected": { "Not about homes": 23 },
+    "importedAt": "2026-12-24T09:24:30.480Z"
+  },
+  "items": [
+    {
+      "category": "houses",
+      "type": "external",
+      "name": "Bangalow Road House / Son Studio",
+      "author": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/1023297/bangalow-road-house-son-studio",
+      "kind": "Project feature",
+      "styles": [],
+      "tags": ["article", "architecture"],
+      "description": "Project feature published by ArchDaily. Opens the original article.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "ArchDaily",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "bangalow-road-house-son-studio-archdaily",
+      "source": "archdaily"
+    },
+    {
+      "category": "houses",
+      "type": "external",
+      "name": "Estrela Azul House / Siqueira + Azul Arquitetura",
+      "author": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/1190624/estrela-azul-house-siqueira-plus-azul-arquitetura",
+      "kind": "Project feature",
+      "styles": [],
+      "tags": ["article", "architecture"],
+      "description": "Project feature published by ArchDaily. Opens the original article.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "ArchDaily",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "estrela-azul-house-siqueira-azul-arquitetura-archdaily",
+      "source": "archdaily"
+    },
+    {
+      "category": "houses",
+      "type": "external",
+      "name": "House Without a Street / URBAstudios",
+      "author": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/1190600/house-without-a-street-urbastudios",
+      "kind": "Project feature",
+      "styles": [],
+      "tags": ["article", "architecture"],
+      "description": "Project feature published by ArchDaily. Opens the original article.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "ArchDaily",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "house-without-a-street-urbastudios-archdaily",
+      "source": "archdaily"
+    },
+    {
+      "category": "houses",
+      "type": "external",
+      "name": "Villa K / KIRYU ATELIER + T Architects Co.",
+      "author": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/1013776/villa-k-kiryu-atelier-plus-t-architects-co",
+      "kind": "Project feature",
+      "styles": [],
+      "tags": ["article", "architecture"],
+      "description": "Project feature published by ArchDaily. Opens the original article.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "ArchDaily",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "villa-k-kiryu-atelier-t-architects-co-archdaily",
+      "source": "archdaily"
+    },
+    {
+      "category": "houses",
+      "type": "external",
+      "name": "Fidar Residence / Jemma Chidiac Architects",
+      "author": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/1190649/fidar-residence-jemma-chidiac-architects",
+      "kind": "Project feature",
+      "styles": [],
+      "tags": ["article", "architecture"],
+      "description": "Project feature published by ArchDaily. Opens the original article.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "ArchDaily",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "fidar-residence-jemma-chidiac-architects-archdaily",
+      "source": "archdaily"
+    },
+    {
+      "category": "houses",
+      "type": "external",
+      "name": "Hokuriku Residence No.4 / Chidori Studio",
+      "author": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/1190045/hokuriku-residence-n-chidori-studio",
+      "kind": "Project feature",
+      "styles": [],
+      "tags": ["article", "architecture"],
+      "description": "Project feature published by ArchDaily. Opens the original article.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "ArchDaily",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "hokuriku-residence-no-4-chidori-studio-archdaily",
+      "source": "archdaily"
+    },
+    {
+      "category": "houses",
+      "type": "external",
+      "name": "Casa da Rocha / HPA Arquitetura e Investimentos",
+      "author": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/1190515/casa-da-rocha-hpa-arquitetura-e-investimentos",
+      "kind": "Project feature",
+      "styles": [],
+      "tags": ["article", "architecture"],
+      "description": "Project feature published by ArchDaily. Opens the original article.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "ArchDaily",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "casa-da-rocha-hpa-arquitetura-e-investimentos-archdaily",
+      "source": "archdaily"
+    },
+    {
+      "category": "houses",
+      "type": "external",
+      "name": "Dique Lujan House / Pieza + IR arquitectura",
+      "author": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/1190666/dique-lujan-house-pieza-plus-ir-arquitectura",
+      "kind": "Project feature",
+      "styles": [],
+      "tags": ["article", "architecture"],
+      "description": "Project feature published by ArchDaily. Opens the original article.",
+      "facts": [
+        {
+          "label": "Publisher",
+          "value": "ArchDaily",
+          "basis": "Publisher's own index page"
+        }
+      ],
+      "colors": [],
+      "files": [],
+      "id": "dique-lujan-house-pieza-ir-arquitectura-archdaily",
+      "source": "archdaily"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Fanning colour cards</title>
+<!--
+Fanning colour cards by Lmickk2, from Uiverse
+https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/Lmickk2_brown-sheep-53.html
+Demo pictures were replaced with public domain ones.
+
+MIT License
+
+Copyright (c) 2023 Uiverse.io
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+html { background: #212121; color: #111; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; overflow-x: hidden; }
+@media (min-width: 600px) { body { zoom: 1.30; min-height: 76.80vh; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+.one-div {
+  width: 8em;
+  height: 12em;
+  background-color: rgb(69, 152, 201);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.one-div::before {
+  content: "One";
+  position: absolute;
+  top: 0;
+  width: 8em;
+  height: 12em;
+  background-color: rgb(235, 110, 101);
+  transition: opacity 0.3s ease-in-out;
+  z-index: -1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.one-div::after {
+  content: "Div";
+  position: absolute;
+  top: 0;
+  width: 8em;
+  height: 12em;
+  background-color: rgb(230, 190, 10);
+  transition: opacity 0.3s ease-in-out;
+  z-index: -1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.one-div:hover:before {
+  left: -7em;
+  margin-top: 1em;
+  transform: rotate(-15deg);
+  animation: slide-left 0.8s;
+  transition: 0.5s ease-in-out;
+}
+
+.one-div:hover:after {
+  right: -7em;
+  margin-top: 1em;
+  transform: rotate(15deg);
+  animation: slide-right 0.8s;
+  transition: 0.5s ease-in-out;
+}
+
+@keyframes slide-left {
+  0% {
+    left: 0;
+  }
+
+  100% {
+    left: -3em;
+  }
+
+  100% {
+    left: -7em;
+  }
+}
+
+@keyframes slide-right {
+  0% {
+    right: 0;
+  }
+
+  100% {
+    right: -3em;
+  }
+
+  100% {
+    right: -7em;
+  }
+}
+
+.one-div:hover {
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.596);
+}
+
+.one-div:hover::after {
+  box-shadow: 3px 1px 10px rgba(0, 0, 0, 0.596);
+}
+
+.one-div:hover::before {
+  box-shadow: -3px 1px 10px rgba(0, 0, 0, 0.596);
+}
+</style>
+</head>
+<body>
+<div class="one-div"></div>
+</body>
+</html>

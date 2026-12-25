@@ -1,0 +1,24 @@
+Seismic colour maps by Duncan Agnew
+Licence: Public domain
+Published in the cpt-city archive with the author's permission.
+https://gitlab.com/jjg/cpt-city/-/tree/320373d09bb302446faf424889fa35c3a6f9bbdb/src/0/dca
+The colours are unchanged. Utilora converted the files to CSS.
+
+Licence record in the archive:
+
+copying:
+  author:
+    - href: https://igppweb.ucsd.edu/~agnew/
+      name: Duncan Agnew
+      org: University of California, San Diego
+  licence:
+    informal: Public domain
+    year:
+      - 2009
+  src:
+    format: GMT cpt
+    remark:
+      - Contributed by email Tue, 29 Dec 2009
+
+Palettes for positive data; originally developed for displaying
+earthquake shaking intensity

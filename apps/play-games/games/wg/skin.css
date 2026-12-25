@@ -1,0 +1,123 @@
+/* Utilora look over mashukui/web-games: category tone behind, ink panel, Geist
+   and lime. Sizes stay with each game, which measures its own layout. --tone is
+   set on <html> by scripts/skin.mjs. */
+@font-face {
+  font-family: "UtiloraGeist";
+  src: url("geist.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+html:root {
+  color-scheme: dark;
+}
+html:root body {
+  background: color-mix(
+    in srgb,
+    var(--tone, #565866) var(--depth, 60%),
+    #0c0c0c
+  );
+  font-family: "UtiloraGeist", system-ui, sans-serif;
+}
+html:root body .panel {
+  background: #1b1b1b;
+  border-color: #1b1b1b;
+  border-radius: 26px;
+  box-shadow: 0 24px 60px rgb(0 0 0 / 0.28);
+}
+html:root body :is(.stat, .hud-item) {
+  border-radius: 14px;
+}
+html:root body .stat {
+  background: #2c2c2c;
+}
+html:root body :is(.stat, .hud-item) small {
+  font-weight: 560;
+  letter-spacing: 0;
+  opacity: 0.8;
+  text-transform: capitalize;
+}
+html:root body :is(.stat, .hud-item) span {
+  font-variant-numeric: tabular-nums;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+html:root body button {
+  font-family: inherit;
+}
+html:root body :is(.btn-primary, .btn-ghost, .start-btn) {
+  border-radius: 999px;
+  box-shadow: none;
+  font-weight: 620;
+  letter-spacing: -0.01em;
+  text-transform: none;
+}
+html:root body :is(.btn-primary, .start-btn) {
+  background: #d3fa72;
+  color: #1c2408;
+}
+html:root body :is(.btn-primary, .start-btn):hover {
+  background: #e0ff8e;
+}
+html:root body .btn-ghost {
+  background: #343434;
+  color: #f4f4f0;
+}
+html:root body .btn-ghost:hover {
+  background: #444;
+}
+html:root body .overlay {
+  background: rgb(20 20 20 / 0.9);
+  backdrop-filter: blur(8px);
+}
+html:root body :is(.over-title, .overlay .title) {
+  font-weight: 600;
+  letter-spacing: -0.045em;
+}
+html:root body .new-record {
+  background: #d3fa72;
+  color: #1c2408;
+}
+html:root body :focus-visible {
+  outline: 3px solid #d3fa72;
+  outline-offset: 2px;
+}
+/* The sound button is an icon; its label stays for screen readers. */
+html:root body #mute-btn .wg-mute-lbl {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+html:root body #btn-roll {
+  border-radius: 999px;
+  background: #d3fa72;
+  box-shadow: none;
+  color: #1c2408;
+}
+html:root body :is(#btn-jump, .overlay button.active) {
+  color: #1c1c1c;
+}
+/* The game sets the free width on the board area; keep the panel to the board. */
+@media (min-width: 720px) {
+  html:root body #board-area.board-area {
+    width: auto !important;
+  }
+}
+/* Dino Run is a short, wide scene; on phones its start card needs more room. */
+@media (max-width: 520px) {
+  html:root body canvas[height="320"] ~ .overlay {
+    gap: 6px;
+    padding: 10px;
+  }
+  html:root body canvas[height="320"] ~ .overlay :is(.icon-big, .sub, .best) {
+    display: none;
+  }
+  html:root body canvas[height="320"] ~ .overlay .title {
+    font-size: 26px;
+  }
+  html:root body canvas[height="320"] ~ .overlay .tip {
+    font-size: 13px;
+    line-height: 1.45;
+  }
+}

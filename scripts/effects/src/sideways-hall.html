@@ -1,0 +1,72 @@
+<!--
+name: Sideways hall
+summary: A pinned row of pictures travels sideways while each picture drifts inside its frame.
+triggers: scroll
+subject: images
+tags: horizontal, parallax, gallery, pinned
+auto: scroll
+-->
+<style>
+  html {
+    background: #efeee9;
+    color: #121212;
+  }
+  .track {
+    height: 460vh;
+  }
+  .pin {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+  }
+  .row {
+    display: flex;
+    gap: 3vw;
+    padding: 0 8vw;
+    align-items: center;
+    will-change: transform;
+  }
+  .row h2 {
+    flex: none;
+    width: 44vw;
+    font-size: clamp(40px, 8vw, 120px);
+  }
+  .cell {
+    flex: none;
+    width: 34vw;
+    height: 62vh;
+    overflow: hidden;
+    border-radius: 4px;
+  }
+  .cell:nth-child(odd) {
+    height: 44vh;
+    width: 28vw;
+  }
+  .cell img {
+    width: 136%;
+    max-width: none;
+  }
+</style>
+<section class="track">
+  <div class="pin">
+    <div class="row">
+      <h2>Take the long way round</h2>
+      {{cells:7}}
+    </div>
+  </div>
+</section>
+<script>
+  const row = one(".row");
+  const pictures = all(".cell img");
+  scrub(one(".track"), (p) => {
+    row.style.transform = `translateX(${-p * (row.scrollWidth - innerWidth)}px)`;
+    for (const img of pictures) {
+      const box = img.parentElement.getBoundingClientRect();
+      const at = clamp((box.left + box.width) / (innerWidth + box.width));
+      img.style.transform = `translateX(${(at - 1) * 26}%)`;
+    }
+  });
+</script>

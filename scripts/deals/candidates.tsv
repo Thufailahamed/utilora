@@ -1,0 +1,136 @@
+# group	name	address	coverage	access	account	affiliate	decision	reason
+Deal communities	Slickdeals	slickdeals.net	US, all	RSS feeds for readers; no public API	none	no	partner	Editorial and member content; reuse needs a written agreement
+Deal communities	Dealabs	www.dealabs.com	France, all	No public API	none	no	partner	Pepper group; member content
+Deal communities	HotUKDeals	www.hotukdeals.com	UK, all	No public API	none	no	partner	Pepper group; member content
+Deal communities	MyDealz	www.mydealz.de	Germany, all	No public API	none	no	partner	Pepper group; member content
+Deal communities	Pepper NL	nl.pepper.com	Netherlands, all	No public API	none	no	partner	Pepper group; member content
+Deal communities	Pepper PL	www.pepper.pl	Poland, all	No public API	none	no	partner	Pepper group; member content
+Deal communities	Chollometro	www.chollometro.com	Spain, all	No public API	none	no	partner	Pepper group; member content
+Deal communities	Promodescuentos	www.promodescuentos.com	Mexico, all	No public API	none	no	partner	Pepper group; member content
+Deal communities	Pelando	www.pelando.com.br	Brazil, all	No public API	none	no	partner	Member content
+Deal communities	OzBargain	www.ozbargain.com.au	Australia, all	RSS feeds for readers	none	no	partner	Member content; republishing needs permission
+Deal communities	ChoiceCheapies	www.cheapies.nz	New Zealand, all	RSS feeds for readers	none	no	partner	Same owner as OzBargain
+Deal communities	RedFlagDeals	www.redflagdeals.com	Canada, all	RSS for forums	none	no	partner	Member content
+Deal communities	DesiDime	www.desidime.com	India, all	No public API	none	no	partner	Member content
+Deal communities	DealNews	www.dealnews.com	US, all	RSS feeds for readers	none	no	partner	Written by its own editors
+Deal communities	Brad's Deals	www.bradsdeals.com	US, retail	No public API	none	no	partner	Written by its own editors
+Deal communities	Reddit r/FreeGameFindings	www.reddit.com	Worldwide, games	Data API with OAuth	developer app	no	partner	Commercial use needs a contract with Reddit
+Coupon sites	RetailMeNot	www.retailmenot.com	US, codes	None	none	no	rejected	Competing database; no reuse licence
+Coupon sites	CouponFollow	couponfollow.com	US, codes	None	none	no	rejected	Competing database; no reuse licence
+Coupon sites	VoucherCodes	www.vouchercodes.co.uk	UK, codes	None	none	no	rejected	Competing database; no reuse licence
+Coupon sites	Groupon	www.groupon.com	Many, local	Partner feed	publisher	yes	network	Only through the affiliate programme
+Software deals	AppSumo	appsumo.com	Worldwide, software	Affiliate feed	publisher	yes	network	Apply to the affiliate programme first
+Software deals	StackSocial	www.stacksocial.com	Worldwide, software	Affiliate feed	publisher	yes	network	Apply to the affiliate programme first
+Software deals	Dealify	dealify.com	Worldwide, software	Affiliate programme	publisher	yes	network	Apply first
+Software deals	PitchGround	pitchground.com	Worldwide, software	Affiliate programme	publisher	yes	network	Apply first
+Software deals	DealMirror	dealmirror.com	Worldwide, software	Affiliate programme	publisher	yes	network	Apply first
+Software deals	SaaS Mantra	www.saasmantra.com	Worldwide, software	Affiliate programme	publisher	yes	network	Apply first
+Software deals	Giveaway of the Day	www.giveawayoftheday.com	Worldwide, software	RSS feed for readers	none	no	partner	One-day licences; ask before republishing the feed
+Software deals	SharewareOnSale	sharewareonsale.com	Worldwide, software	RSS feed for readers	none	no	partner	Ask before republishing the feed
+Software deals	Product Hunt	www.producthunt.com	Worldwide, software	GraphQL API	developer token	no	partner	API terms do not allow commercial use without approval
+Software deals	BitsDuJour	www.bitsdujour.com	Worldwide, software	None	none	no	partner	Ask first
+Games	CheapShark	www.cheapshark.com	Worldwide, PC games	Free JSON API	none	no	live	Redirect links required; no bulk copy
+Games	GamerPower	www.gamerpower.com	Worldwide, giveaways	Free JSON API	none	no	live	Commercial use allowed with an active link
+Games	itch.io	itch.io	Worldwide, indie games	Public RSS feeds	none	no	live	Links go to the maker's page
+Games	IsThereAnyDeal	isthereanydeal.com	Worldwide, PC games	JSON API	API key	no	candidate	Free key after registration; read the terms on reuse of links
+Games	Steam	store.steampowered.com	Worldwide, PC games	No supported store price API	none	no	indirect	Prices come through CheapShark
+Games	Epic Games Store	store.epicgames.com	Worldwide, PC games	No documented API	none	yes	indirect	Free games come through GamerPower
+Games	GOG	www.gog.com	Worldwide, PC games	No documented API	none	yes	indirect	Prices come through CheapShark
+Games	Humble Bundle	www.humblebundle.com	Worldwide, bundles	Partner feed	publisher	yes	network	Bundles need the partner programme
+Games	Fanatical	www.fanatical.com	Worldwide, PC games	Affiliate feed	publisher	yes	indirect	Prices come through CheapShark
+Games	Green Man Gaming	www.greenmangaming.com	Worldwide, PC games	Affiliate feed	publisher	yes	indirect	Prices come through CheapShark
+Games	GamesPlanet	us.gamesplanet.com	US and Europe, PC games	Affiliate feed	publisher	yes	indirect	Prices come through CheapShark
+Games	Indiegala	www.indiegala.com	Worldwide, PC games	Affiliate programme	publisher	yes	indirect	Giveaways come through GamerPower
+Games	Xbox	www.xbox.com	Many, console	Official pages	none	yes	pages	Single offers read from the official page
+Games	PlayStation Store	store.playstation.com	Many, console	None	none	no	rejected	No permitted access to prices
+Games	Nintendo eShop	www.nintendo.com	Many, console	None	none	no	rejected	No permitted access to prices
+Games	Prime Gaming	gaming.amazon.com	Many, PC games	None	none	no	indirect	Free games come through GamerPower
+Learning	Microsoft Learn	learn.microsoft.com	Worldwide, courses	Catalogue API	none	no	live	Microsoft APIs Terms of Use
+Learning	Open Textbook Library	open.umn.edu	Worldwide, textbooks	JSON catalogue	none	no	live	CC BY 4.0; wait 120 seconds between requests
+Learning	Udemy	www.udemy.com	Worldwide, courses	Affiliate API	publisher	yes	network	Apply through the affiliate programme
+Learning	Coursera	www.coursera.org	Worldwide, courses	Affiliate feed	publisher	yes	network	Apply through the affiliate programme
+Learning	edX	www.edx.org	Worldwide, courses	Affiliate feed	publisher	yes	network	Apply through the affiliate programme
+Learning	Skillshare	www.skillshare.com	Worldwide, courses	Affiliate programme	publisher	yes	network	Apply first
+Learning	Khan Academy	www.khanacademy.org	Worldwide, school	Official pages	none	no	pages	One general entry
+Learning	MIT OpenCourseWare	ocw.mit.edu	Worldwide, university	Official pages	none	no	pages	CC BY-NC-SA; facts and a link only
+Learning	OpenStax	openstax.org	Worldwide, textbooks	Official pages	none	no	indirect	CC BY; many titles come through the Open Textbook Library
+Learning	Harvard Online	pll.harvard.edu	Worldwide, courses	Official pages	none	no	pages	One general entry
+Learning	Class Central	www.classcentral.com	Worldwide, courses	None	none	no	partner	Competing database
+Learning	freeCodeCamp	www.freecodecamp.org	Worldwide, code	Official pages	none	no	candidate	Official page can be added as a single offer
+Books	Project Gutenberg	www.gutenberg.org	Worldwide, books	Catalogue files; Gutendex API	none	no	live	Imported once, then switched off
+Books	Standard Ebooks	standardebooks.org	Worldwide, books	Open new releases feed	none	no	live	CC0
+Books	LibriVox	librivox.org	Worldwide, audiobooks	JSON API	none	no	live	Public domain recordings; summaries are our own
+Books	Internet Archive	archive.org	Worldwide, media	JSON API	none	no	candidate	Rights differ per item, so each needs a check
+Books	Open Library	openlibrary.org	Worldwide, books	JSON API	none	no	pages	One general entry
+Books	BookBub	www.bookbub.com	US and others, ebooks	None	none	no	partner	Curated list; ask first
+Books	Amazon Kindle offers	www.amazon.com	Many, all	Product Advertising API	associate account	yes	network	Prices only through the API, with a time stamp
+Students	GitHub Education	education.github.com	Worldwide, developer	Official pages	none	no	pages	One entry per benefit we could confirm
+Students	UNiDAYS	www.myunidays.com	Many, students	None	none	yes	partner	Offers sit behind a student login
+Students	Student Beans	www.studentbeans.com	Many, students	None	publisher	yes	partner	Offers sit behind a student login
+Students	ID.me Shop	shop.id.me	US, groups	None	none	no	partner	Offers sit behind a login
+Students	Apple Education	www.apple.com	Many, electronics	Official pages	none	yes	pages	Prices differ per country
+Students	JetBrains	www.jetbrains.com	Worldwide, developer	Official pages	none	no	pages	Read from the official page
+Students	Autodesk Education	www.autodesk.com	Worldwide, design	Official pages	none	yes	pages	Read from the official page
+Startups	AWS Activate	aws.amazon.com	Worldwide, cloud	Official pages	none	no	pages	Terms can change per programme
+Startups	Microsoft for Startups	www.microsoft.com	Worldwide, cloud	Official pages	none	no	pages	Read from the official page
+Startups	Google for Startups	cloud.google.com	Worldwide, cloud	Official pages	none	no	pages	Read from the official page
+Startups	NVIDIA Inception	www.nvidia.com	Worldwide, AI	Official pages	none	no	pages	Read from the official page
+Startups	Stripe Atlas	stripe.com	Many, business	Official pages	none	no	pages	Read from the official page
+Startups	Notion for Startups	www.notion.com	Worldwide, software	Official pages	none	yes	pages	Read from the official page
+Startups	Secret	www.joinsecret.com	Worldwide, software	None	member	yes	partner	Paid membership; ask first
+Startups	FounderPass	founderpass.com	Worldwide, software	None	member	yes	partner	Paid membership; ask first
+Design	Creative Market	creativemarket.com	Worldwide, assets	Affiliate programme	publisher	yes	network	Weekly free goods need permission to list
+Design	Design Bundles	designbundles.net	Worldwide, assets	Affiliate programme	publisher	yes	network	Apply first
+Design	Creative Fabrica	www.creativefabrica.com	Worldwide, assets	Affiliate programme	publisher	yes	network	Apply first
+Design	Envato	elements.envato.com	Worldwide, assets	Affiliate programme	publisher	yes	network	Apply first
+Design	Adobe	www.adobe.com	Many, design	Official pages	none	yes	candidate	Prices differ per country, so each entry needs its country
+Design	Figma	www.figma.com	Worldwide, design	Official pages	none	no	pages	Read from the official page
+Cloud and hosting	Cloudflare	www.cloudflare.com	Worldwide, cloud	Official pages	none	no	pages	Free plan entry
+Cloud and hosting	Oracle Cloud	www.oracle.com	Worldwide, cloud	Official pages	none	no	pages	Free tier entry
+Cloud and hosting	Vercel	vercel.com	Worldwide, hosting	Official pages	none	no	pages	Free plan entry
+Cloud and hosting	Netlify	www.netlify.com	Worldwide, hosting	Official pages	none	no	pages	Free plan entry
+Cloud and hosting	Namecheap	www.namecheap.com	Worldwide, domains	Affiliate feed	publisher	yes	network	The promotion page refuses automated checks
+Cloud and hosting	Hostinger	www.hostinger.com	Worldwide, hosting	Affiliate programme	publisher	yes	network	Prices change with the visitor's country
+Cloud and hosting	RackNerd	www.racknerd.com	Worldwide, hosting	Official pages	none	yes	pages	The code is printed on its home page
+Cloud and hosting	OVHcloud	www.ovhcloud.com	Worldwide, hosting	Official pages	none	yes	candidate	Prices differ per country
+Retail	eBay	www.ebay.com	Many, all	Browse API	developer key	yes	network	Partner Network account and API licence
+Retail	Best Buy	www.bestbuy.com	US, electronics	Developer API	API key	yes	candidate	Free key; terms limit storage time
+Retail	Walmart	www.walmart.com	US, all	Affiliate API	publisher	yes	network	Through the affiliate programme
+Retail	Target	www.target.com	US, all	Affiliate feed	publisher	yes	network	Through the affiliate programme
+Retail	Newegg	www.newegg.com	US and others, electronics	Affiliate feed	publisher	yes	network	The promotion page refuses automated checks
+Retail	AliExpress	www.aliexpress.com	Many, all	Affiliate API	publisher	yes	network	Through the affiliate portal
+Retail	Etsy	www.etsy.com	Many, crafts	Open API	API key	yes	candidate	API terms limit caching
+Retail	Flipkart	www.flipkart.com	India, all	Affiliate API	publisher	yes	network	Through the affiliate programme
+Retail	Daraz	www.daraz.lk	Sri Lanka and region, all	Affiliate programme	publisher	yes	network	Useful for Sri Lanka
+Retail	Lazada	www.lazada.sg	South-East Asia, all	Affiliate programme	publisher	yes	network	Through the affiliate programme
+Retail	Shopee	shopee.sg	South-East Asia, all	Affiliate API	publisher	yes	network	Through the affiliate programme
+Retail	Snapfish	www.snapfish.com	US and UK, photo	Official pages	none	yes	pages	Codes are printed on the offer page
+Retail	Walgreens Photo	photo.walgreens.com	US, photo	Official pages	none	yes	pages	Codes are printed on the offer page
+Travel and food	Booking.com	www.booking.com	Worldwide, travel	Affiliate API	publisher	yes	network	Through the affiliate programme
+Travel and food	Skyscanner	www.skyscanner.net	Worldwide, travel	Partner API	API key	yes	network	Approval needed
+Travel and food	US National Park Service	www.nps.gov	US, travel	Official pages; API	none	no	pages	Public-sector information
+Travel and food	Tate	www.tate.org.uk	UK, culture	Official pages	none	no	pages	Read from the official page
+Travel and food	Too Good To Go	www.toogoodtogo.com	Many, food	None	none	no	rejected	App only, no permitted access
+Mobile apps	Apple App Store	apps.apple.com	Many, apps	iTunes Search API	none	yes	candidate	For promoting store content only; price history terms need a check
+Mobile apps	Google Play	play.google.com	Many, apps	None	none	no	rejected	No permitted access to prices
+Mobile apps	F-Droid	f-droid.org	Worldwide, Android	Public index file	none	no	candidate	All apps are free; adds little value as offers
+Affiliate networks	Amazon Associates	affiliate-program.amazon.com	Many, all	Product Advertising API	associate account	yes	network	Needs an approved account with sales
+Affiliate networks	Awin	www.awin.com	Many, all	Product and offer feeds	publisher	yes	network	Adapter ready; each advertiser approves
+Affiliate networks	Impact	impact.com	Many, all	REST API and feeds	publisher	yes	network	Use the partner feed adapter
+Affiliate networks	CJ Affiliate	www.cj.com	Many, all	GraphQL and link search API	publisher	yes	network	Use the partner feed adapter
+Affiliate networks	Rakuten Advertising	rakutenadvertising.com	Many, all	Coupon and product APIs	publisher	yes	network	Use the partner feed adapter
+Affiliate networks	PartnerStack	partnerstack.com	Worldwide, software	Partner API	publisher	yes	network	Use the partner feed adapter
+Affiliate networks	Admitad	www.admitad.com	Many, all	Coupon API	publisher	yes	network	Use the partner feed adapter
+Affiliate networks	FlexOffers	www.flexoffers.com	Many, all	Promotions API	publisher	yes	network	Use the partner feed adapter
+Affiliate networks	ShareASale	www.shareasale.com	US, all	Moved to Awin	publisher	yes	network	Use Awin
+Affiliate networks	Webgains	www.webgains.com	Europe, all	Feeds	publisher	yes	network	Use the partner feed adapter
+Affiliate networks	TradeDoubler	www.tradedoubler.com	Europe, all	Voucher and product APIs	publisher	yes	network	Use the partner feed adapter
+Affiliate networks	Commission Factory	www.commissionfactory.com	Australia and Asia, all	Coupon API	publisher	yes	network	Use the partner feed adapter
+Affiliate networks	vCommission	www.vcommission.com	India, all	Coupon feed	publisher	yes	network	Use the partner feed adapter
+Open lists	StartupPerks	startupperks.co	Worldwide, startup programmes	Open dataset on GitHub	none	no	live	CC BY 4.0; each entry is proved on the provider's page
+Open lists	TheStudentRepo	github.com	Worldwide, student offers	Open dataset on GitHub	none	no	live	CC BY 4.0; each entry is proved on the provider's page
+Open lists	Awesome Free AI Tools	github.com	Worldwide, AI tools	Open dataset on GitHub	none	no	live	MIT licence; each entry is proved on the provider's page
+Open lists	free-for-dev	github.com	Worldwide, developer tools	Markdown list	none	no	rejected	No licence for reuse
+Open lists	discount-for-student-dev	github.com	Worldwide, student offers	Markdown list	none	no	rejected	No licence for reuse
+Open lists	CreditVault	github.com	Worldwide, startup credits	Open dataset on GitHub	none	no	rejected	MIT label, but the records were copied from other sites
+Open lists	makerperks	github.com	Worldwide, startup credits	Open dataset on GitHub	none	no	rejected	Partly copied from another site

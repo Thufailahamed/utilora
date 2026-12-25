@@ -1,0 +1,1285 @@
+/* The look of Utilora Deals: light, tickets and the wall. Layout and controls
+   live in deals.css. --tone is the category colour, --mx/--my the pointer. */
+.dl {
+  --out: cubic-bezier(0.22, 1, 0.36, 1);
+  --round: 24px;
+  position: relative;
+}
+
+/* ---------- Bar ---------- */
+.dl-bar {
+  position: relative;
+  z-index: 5;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  background: color-mix(in srgb, var(--surface) 86%, transparent);
+  box-shadow: 0 26px 50px -40px rgb(20 20 40 / 0.55);
+  backdrop-filter: blur(18px);
+}
+.dl-search {
+  border-color: transparent;
+  border-radius: 18px;
+  background: var(--soft);
+}
+.dl-search-wide {
+  width: 100%;
+  min-height: 60px;
+  border-color: var(--line-strong);
+  background: var(--surface);
+}
+.dl .breadcrumbs {
+  position: relative;
+  z-index: 1;
+}
+
+/* ---------- Light behind a head ---------- */
+.dl-glow {
+  position: absolute;
+  z-index: -1;
+  inset: -230px calc(50% - 50vw) -90px;
+  overflow: hidden;
+  mask-image: linear-gradient(#000 55%, transparent);
+  pointer-events: none;
+}
+.dl-glow i {
+  position: absolute;
+  width: 62%;
+  height: 92%;
+  border-radius: 50%;
+  background: radial-gradient(
+    closest-side,
+    color-mix(in srgb, var(--tone, #0eac81) 42%, transparent),
+    transparent
+  );
+  animation: dl-float 19s ease-in-out infinite alternate;
+}
+.dl-glow i:first-child {
+  top: -18%;
+  right: -8%;
+}
+.dl-glow i:nth-child(2) {
+  bottom: -14%;
+  left: -14%;
+  background: radial-gradient(
+    closest-side,
+    color-mix(in srgb, var(--tone, #0eac81) 30%, rgb(66 91 255 / 0.3)),
+    transparent
+  );
+  opacity: 0.6;
+  animation-duration: 26s;
+  animation-direction: alternate-reverse;
+}
+/* Dots that light up around the pointer. */
+.dl-glow b {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+      circle,
+      color-mix(in srgb, var(--tone, #0eac81) 72%, var(--text)) 1.6px,
+      transparent 2.2px
+    )
+    0 0 / 24px 24px;
+  mask-image: radial-gradient(
+    240px circle at var(--gx, 70%) var(--gy, 50%),
+    #000,
+    transparent
+  );
+  opacity: 0;
+  transition: opacity 0.5s;
+}
+.dl-glow[data-near] b {
+  opacity: 0.6;
+}
+@keyframes dl-float {
+  to {
+    transform: translate(9%, 12%) scale(1.14);
+  }
+}
+
+/* ---------- Heads ---------- */
+.dl .dl-head {
+  position: relative;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 32px 56px;
+  align-items: center;
+  margin: 22px 0 44px;
+}
+.dl-head-copy {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  padding: 18px 0;
+}
+.dl-head-copy > :is(.chip-row, .dl-row, .dl-stats, .button) {
+  justify-self: start;
+  margin-top: 16px;
+}
+.dl-head-copy > p {
+  max-width: 58ch;
+  margin-top: 12px;
+  color: color-mix(in srgb, var(--text) 78%, transparent);
+  font-size: 17px;
+  line-height: 1.5;
+}
+.dl .dl-head h1 {
+  font-size: clamp(2.5rem, 6vw, 5.25rem);
+  line-height: 0.98;
+  letter-spacing: -0.055em;
+  overflow-wrap: anywhere;
+}
+.dl-dot-big {
+  width: 64px;
+  height: 64px;
+  margin-bottom: 14px;
+  border-radius: 20px;
+  background: var(--tone, var(--control));
+  background: linear-gradient(
+    150deg,
+    color-mix(in srgb, var(--tone, #0eac81) 72%, #fff),
+    color-mix(in srgb, var(--tone, #0eac81) 82%, #000)
+  );
+  box-shadow: 0 20px 34px -18px var(--tone, #0eac81);
+  color: #fff;
+}
+
+/* ---------- Small tickets ---------- */
+.dl-mini {
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--surface);
+  color: var(--text);
+  container-type: inline-size;
+  box-shadow: 0 26px 44px -30px rgb(10 10 30 / 0.6);
+}
+.dl-mini-art {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 460 / 215;
+  background: var(--soft);
+}
+.dl-mini-art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* The price as a picture, on tickets and on cards. */
+.dl-mini-art.is-price,
+.dl-art-price {
+  background:
+    radial-gradient(
+      circle at 88% 0%,
+      color-mix(in srgb, var(--tone) 62%, transparent),
+      transparent 62%
+    ),
+    color-mix(in srgb, var(--tone) 22%, var(--surface));
+  color: color-mix(in srgb, var(--tone) 42%, var(--text));
+}
+:is(.is-price, .dl-art-price) > svg {
+  position: absolute;
+  right: -10px;
+  bottom: -16px;
+  opacity: 0.26;
+  rotate: -12deg;
+  transition:
+    rotate 0.7s var(--out),
+    scale 0.7s var(--out);
+}
+.dl-mini-art b {
+  position: absolute;
+  inset: auto 12px 9px;
+  font-size: clamp(17px, 13cqi, 34px);
+  font-weight: 640;
+  line-height: 1;
+  letter-spacing: -0.045em;
+}
+.dl-mini-text {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 13px 11px;
+  font-size: 13px;
+}
+.dl-mini-text > * {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.dl-mini-text > :first-child {
+  flex: 1;
+  font-weight: 560;
+}
+.dl-mini-text b {
+  flex: none;
+  font-weight: 640;
+}
+.dl-mini-text small {
+  max-width: 42%;
+  color: var(--muted);
+}
+
+/* ---------- Opening of /deals ---------- */
+.dl .dsn-sky {
+  position: absolute;
+  z-index: -2;
+  /* The sky starts at the top of the document, behind the site header. */
+  inset: -130px calc(50% - 50vw) auto;
+  overflow: hidden;
+  height: clamp(760px, 112vh, 1100px);
+  background:
+    radial-gradient(50% 40% at 62% 30%, rgb(14 172 129 / 0.3), transparent),
+    radial-gradient(48% 42% at 86% 30%, rgb(134 86 245 / 0.3), transparent);
+  mask-image: linear-gradient(90deg, rgb(0 0 0 / 0.4), #000 62%);
+  pointer-events: none;
+}
+.dl .dsn-sky:has([data-ready]) {
+  background: none;
+}
+.dl .dsn-sky canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.dl .dsn-sky canvas:not([data-ready]) {
+  visibility: hidden;
+}
+.dl-stage {
+  position: static;
+  display: grid;
+  align-items: center;
+  min-height: clamp(520px, calc(100vh - 290px), 720px);
+  margin-bottom: 44px;
+}
+.dl-stage-copy {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 700px);
+}
+.dl .dl-stage h1 {
+  font-size: clamp(2.75rem, 6.2vw, 6rem);
+  line-height: 0.96;
+  letter-spacing: -0.06em;
+  text-wrap: balance;
+}
+.dl-stage h1 .wt {
+  display: inline;
+}
+.dl-marker {
+  position: relative;
+  display: inline-block;
+  isolation: isolate;
+  color: var(--accent-ink);
+}
+.dl-marker::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0.06em -0.12em -0.06em;
+  border-radius: 0.16em 0.3em 0.2em 0.26em;
+  background: var(--accent);
+  rotate: -1.6deg;
+  transform-origin: 0 50%;
+  animation: dl-mark 0.9s 0.5s var(--out) backwards;
+}
+@keyframes dl-mark {
+  from {
+    transform: scaleX(0);
+  }
+}
+.dl-stage-copy > p {
+  max-width: 33em;
+  margin-top: 24px;
+  color: color-mix(in srgb, var(--text) 84%, transparent);
+  font-size: 18px;
+  line-height: 1.5;
+}
+.dl-stage-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin: 28px 0 32px;
+}
+.dl-cta {
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  min-height: 54px;
+  padding: 0 26px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 580;
+  transition: translate 0.4s var(--out);
+}
+.dl-cta:hover {
+  translate: 0 -3px;
+}
+.dl-cta svg {
+  transition: translate 0.4s var(--out);
+}
+.dl-cta:hover svg {
+  translate: 4px 0;
+}
+.dl-cta.is-quiet {
+  border-color: var(--line-strong);
+  background: var(--surface);
+  color: var(--text);
+}
+.dl .grad-round {
+  display: inline-grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--control);
+  color: var(--control-text);
+  cursor: pointer;
+}
+.dl-wall {
+  position: absolute;
+  z-index: 0;
+  top: 0;
+  right: calc(50% - 50vw);
+  overflow: hidden;
+  width: min(56vw, 940px);
+  height: clamp(780px, calc(100vh - 60px), 980px);
+  perspective: 1500px;
+  mask-image:
+    linear-gradient(transparent 12%, #000 30%, #000 76%, transparent),
+    linear-gradient(90deg, transparent, #000 26%);
+  mask-composite: intersect;
+}
+.dl-wall > div {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  width: 104%;
+  transform: rotateX(calc(20deg - var(--py, 0) * 12deg))
+    rotateY(calc(-14deg + var(--px, 0) * 14deg)) rotateZ(9deg)
+    translate(calc(var(--px, 0) * -34px), calc(-120px - var(--py, 0) * 30px));
+}
+.dl-wall-column {
+  display: grid;
+  align-content: start;
+  height: max-content;
+  animation: dl-drift 70s linear infinite;
+}
+.dl-wall-column:nth-child(2) {
+  animation-duration: 88s;
+  animation-direction: reverse;
+}
+.dl-wall-column:nth-child(3) {
+  animation-duration: 78s;
+}
+/* Padding, not a gap, so that half of the column is one exact lap. */
+.dl-wall-column > a {
+  display: block;
+  padding-bottom: 20px;
+}
+.dl-wall-column .dl-mini {
+  transition:
+    translate 0.5s var(--out),
+    scale 0.5s var(--out),
+    box-shadow 0.5s;
+}
+.dl-wall-column > a:hover .dl-mini {
+  translate: 0 -8px;
+  scale: 1.05;
+  box-shadow: 0 34px 60px -24px color-mix(in srgb, var(--tone) 70%, #10102a);
+}
+.dl-wall:hover .dl-wall-column,
+[data-paused] .dl-wall-column {
+  animation-play-state: paused;
+}
+@keyframes dl-drift {
+  to {
+    transform: translateY(-50%);
+  }
+}
+
+/* ---------- A hand of offers ---------- */
+.dl-fan {
+  position: relative;
+  width: 400px;
+  height: 270px;
+}
+.dl-fan > a {
+  position: absolute;
+  inset: 34px auto auto 84px;
+  width: 226px;
+  transform-origin: 50% 160%;
+  rotate: calc(var(--i) * 15deg);
+  transition:
+    rotate 0.7s var(--out),
+    translate 0.7s var(--out),
+    scale 0.5s var(--out);
+}
+.dl-fan > a:nth-child(1) {
+  --i: -1.5;
+}
+.dl-fan > a:nth-child(2) {
+  --i: -0.5;
+}
+.dl-fan > a:nth-child(3) {
+  --i: 0.5;
+}
+.dl-fan > a:nth-child(4) {
+  --i: 1.5;
+}
+.dl-fan[data-count="3"] > a {
+  translate: 14px 0;
+}
+.dl-fan:hover > a {
+  rotate: calc(var(--i) * 20deg);
+}
+.dl-fan > a:hover {
+  z-index: 1;
+  translate: 0 -16px;
+  scale: 1.06;
+}
+
+/* ---------- Tiles that answer the pointer ---------- */
+.dl :is(.dl-grid, .dl-rail) > .dl-card,
+.dl-sets a,
+.dl-cats a,
+.dl-stores a {
+  position: relative;
+  transform: perspective(1100px) rotateX(var(--rx, 0deg))
+    rotateY(var(--ry, 0deg));
+  transition:
+    transform 0.5s var(--out),
+    box-shadow 0.5s var(--out),
+    border-color 0.3s;
+}
+.dl :is(.dl-grid, .dl-rail) > .dl-card:hover,
+:is(.dl-sets, .dl-cats, .dl-stores) a:is(:hover, :focus-visible) {
+  z-index: 1;
+  box-shadow: 0 34px 54px -32px color-mix(in srgb, var(--tone) 80%, #10102a);
+}
+/* The edge nearest the pointer lights up, across neighbouring tiles too. */
+.dl :is(.dl-grid, .dl-rail) > .dl-card::before,
+:is(.dl-sets, .dl-cats, .dl-stores) a::before {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  inset: -1px;
+  padding: 2px;
+  border-radius: inherit;
+  background: radial-gradient(
+    280px circle at var(--mx, 50%) var(--my, 50%),
+    var(--tone),
+    transparent
+  );
+  mask:
+    linear-gradient(#000 0 0) content-box exclude,
+    linear-gradient(#000 0 0);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s;
+}
+[data-lit] :is(.dl-card, a)::before {
+  opacity: 1 !important;
+}
+
+/* ---------- Cards ---------- */
+.dl .dl-card:not(.dl-card-row) .dl-art {
+  position: relative;
+  border-radius: 23px 23px 0 0;
+}
+.dl-art img {
+  transition: scale 0.9s var(--out);
+}
+.dl-card:hover .dl-art img {
+  scale: 1.06;
+}
+.dl-card:hover .dl-art-price > svg,
+a:hover .is-price > svg {
+  rotate: 4deg;
+  scale: 1.12;
+}
+.dl-art-price {
+  container-type: inline-size;
+}
+.dl-art-price .dl-price {
+  position: absolute;
+  inset: auto 60px 14px 18px;
+}
+.dl-art-price .dl-price strong {
+  font-size: clamp(24px, 14cqi, 60px);
+  font-weight: 640;
+  line-height: 0.96;
+  letter-spacing: -0.055em;
+}
+.dl-art-price .dl-price s {
+  color: inherit;
+}
+/* Tear line between the picture and the terms. */
+.dl-card:not(.dl-card-row) .dl-card-body {
+  position: relative;
+  padding: 16px 18px 18px;
+  border-top: 2px dashed var(--line-strong);
+}
+.dl-card:not(.dl-card-row) .dl-card-body::before,
+.dl-card:not(.dl-card-row) .dl-card-body::after {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: -10px;
+  width: 18px;
+  height: 18px;
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  background: var(--bg);
+  clip-path: inset(0 0 0 50%);
+}
+.dl-card:not(.dl-card-row) .dl-card-body::after {
+  right: -10px;
+  left: auto;
+  clip-path: inset(0 50% 0 0);
+}
+.dl-card:not(.dl-card-row) .dl-store {
+  min-height: 0;
+  padding: 0;
+}
+.dl-card h3 {
+  font-size: 18px;
+  letter-spacing: -0.015em;
+}
+.dl-card:not(.dl-card-row) .dl-foot {
+  padding-top: 8px;
+  border: 0;
+}
+.dl .dl-save {
+  z-index: 3;
+  border: 0;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--surface) 88%, transparent);
+}
+.dl-facts {
+  gap: 6px;
+}
+.dl-facts li {
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--soft);
+  color: var(--text);
+  font-size: 12.5px;
+}
+.dl-grid {
+  gap: 20px;
+}
+.dl-rail {
+  gap: 20px;
+  grid-auto-columns: minmax(250px, 290px);
+  margin: -20px -24px -24px;
+  padding: 20px 24px 44px;
+  scroll-padding: 24px;
+}
+/* The two strongest offers: full colour. */
+.dl-section-feature .dl-card:nth-child(-n + 2) .dl-art {
+  aspect-ratio: 460 / 170;
+}
+.dl-section-feature .dl-card:nth-child(-n + 2) .dl-art-price {
+  background:
+    radial-gradient(
+      circle at 85% -10%,
+      color-mix(in srgb, var(--tone) 58%, #fff),
+      transparent 60%
+    ),
+    linear-gradient(
+      120deg,
+      color-mix(in srgb, var(--tone) 62%, #000),
+      color-mix(in srgb, var(--tone) 80%, #000)
+    );
+  color: #fff;
+}
+.dl-section-feature .dl-card:nth-child(-n + 2) .dl-art-price > svg {
+  right: 5%;
+  bottom: -6%;
+  width: auto;
+  height: 96%;
+  opacity: 0.34;
+}
+.dl-card-row {
+  padding: 6px 0;
+}
+.dl-card-row .dl-art {
+  width: 148px;
+  border-radius: 16px;
+}
+.dl-sponsored {
+  border-radius: 32px;
+}
+
+/* ---------- Sections ---------- */
+.dl-section {
+  margin-top: 84px;
+}
+.dl-section-head {
+  margin-bottom: 22px;
+}
+.dl-section-head h2,
+.dl-section > h2 {
+  font-size: clamp(1.75rem, 3.4vw, 3rem);
+  line-height: 1.02;
+  letter-spacing: -0.05em;
+}
+.dl-section-head > a {
+  padding: 0 18px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--surface);
+}
+.dl .dl-section-head > a:hover {
+  border-color: var(--text);
+  text-decoration: none;
+}
+.dl-section-head > a svg {
+  transition: translate 0.4s var(--out);
+}
+.dl-section-head > a:hover svg {
+  translate: 4px 0;
+}
+
+/* ---------- Aisles ---------- */
+.dl-cats {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(178px, 1fr));
+  gap: 12px;
+}
+.dl-cats a {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 1px 12px;
+  align-items: center;
+  min-height: 74px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--surface);
+  font-size: 15px;
+  font-weight: 560;
+  line-height: 1.2;
+}
+.dl-cats .dl-dot {
+  grid-row: span 2;
+  width: 48px;
+  height: 48px;
+  border-radius: 15px;
+  transition:
+    background 0.3s,
+    color 0.3s,
+    rotate 0.5s var(--out);
+}
+.dl-cats a > span:not(.dl-dot) {
+  align-self: end;
+}
+.dl-cats small {
+  align-self: start;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 400;
+}
+.dl-cats a:is(:hover, :focus-visible) .dl-dot {
+  background: color-mix(in srgb, var(--tone) 82%, #000);
+  color: #fff;
+  rotate: -8deg;
+}
+
+/* ---------- Stores and countries ---------- */
+.dl-stores {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
+  gap: 12px;
+}
+.dl-stores a {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  height: 100%;
+  min-height: 76px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--surface);
+}
+.dl-mark {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 50px;
+  height: 50px;
+  border-radius: 16px;
+  background: linear-gradient(
+    145deg,
+    color-mix(in srgb, var(--tone) 34%, var(--surface)),
+    color-mix(in srgb, var(--tone) 14%, var(--surface))
+  );
+  color: color-mix(in srgb, var(--tone) 48%, var(--text));
+  font-size: 21px;
+  font-weight: 640;
+  letter-spacing: -0.04em;
+  transition: rotate 0.5s var(--out);
+}
+.dl-stores a:hover .dl-mark {
+  rotate: -8deg;
+}
+.dl-store-name {
+  min-width: 0;
+}
+.dl-store-name > * {
+  display: block;
+}
+.dl-store-name strong {
+  overflow-wrap: anywhere;
+  font-weight: 560;
+  line-height: 1.2;
+}
+.dl-store-name small {
+  margin-top: 3px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.dl .dl-az {
+  position: sticky;
+  z-index: 4;
+  top: 92px;
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 2px;
+  overflow-x: auto;
+  padding: 6px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--surface) 88%, transparent);
+  backdrop-filter: blur(16px);
+  scrollbar-width: none;
+}
+.dl .dl-az .chip {
+  flex: 1 0 44px;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0;
+  border-color: transparent;
+  background: none;
+}
+.dl .dl-az .chip:hover {
+  background: var(--soft);
+}
+.dl-letter-group {
+  margin-top: 44px;
+}
+.dl-letter-group h2 {
+  margin-bottom: 14px;
+  scroll-margin-top: 168px;
+  font-size: 2.5rem;
+  letter-spacing: -0.05em;
+}
+
+/* ---------- Collections and guides ---------- */
+.dl-sets {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 310px), 1fr));
+  gap: 20px;
+}
+.dl-sets a {
+  display: grid;
+  gap: 6px;
+  align-content: start;
+  height: 100%;
+  padding: 10px 10px 22px;
+  border: 1px solid var(--line);
+  border-radius: 32px;
+  background: var(--surface);
+}
+.dl-sets a > :not(.dl-set-art) {
+  padding: 0 14px;
+}
+.dl-sets strong {
+  margin-top: 12px;
+  font-size: 22px;
+  font-weight: 580;
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+}
+.dl-sets a > span:not(.dl-set-art),
+.dl-sets a > small {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.45;
+}
+.dl-set-art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  height: 200px;
+  border-radius: 24px;
+  background:
+    radial-gradient(
+      circle at 82% 0%,
+      color-mix(in srgb, var(--tone) 60%, transparent),
+      transparent 66%
+    ),
+    color-mix(in srgb, var(--tone) 24%, var(--surface));
+}
+.dl-set-art > svg {
+  color: color-mix(in srgb, var(--tone) 52%, var(--text));
+  transition:
+    rotate 0.6s var(--out),
+    scale 0.6s var(--out);
+}
+.dl-sets a:hover .dl-set-art > svg {
+  rotate: -8deg;
+  scale: 1.16;
+}
+.dl-set-art .dl-mini {
+  position: absolute;
+  top: 40px;
+  left: calc(50% - 90px);
+  width: 180px;
+  border-radius: 16px;
+  rotate: calc(var(--i) * 7deg);
+  translate: calc(var(--i) * 26px) calc(var(--i) * var(--i) * 8px);
+  transition:
+    rotate 0.7s var(--out),
+    translate 0.7s var(--out);
+}
+.dl-set-art .dl-mini:nth-child(1) {
+  --i: -1;
+}
+.dl-set-art .dl-mini:nth-child(2) {
+  --i: 1;
+}
+.dl-set-art .dl-mini:nth-child(3) {
+  --i: 0;
+}
+.dl-sets a:is(:hover, :focus-visible) .dl-set-art .dl-mini {
+  rotate: calc(var(--i) * 13deg);
+  translate: calc(var(--i) * 78px) calc(var(--i) * var(--i) * 18px - 6px);
+}
+
+@media (min-width: 1100px) {
+  .dl-home .dl-sets {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* ---------- Lists with filters ---------- */
+.dl-tools {
+  position: relative;
+  z-index: 1;
+  padding: 8px 10px 8px 20px;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: var(--surface);
+}
+.dl-tools [role="status"] {
+  font-weight: 580;
+}
+.dl-side {
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  background: var(--surface);
+}
+.dl-listing {
+  gap: 20px 28px;
+  grid-template-columns: 280px minmax(0, 1fr);
+}
+
+/* ---------- Offer page ---------- */
+.dl-deal {
+  position: relative;
+  margin-top: 26px;
+}
+.dl .dl-deal h1 {
+  font-size: clamp(2.125rem, 4.6vw, 4rem);
+  line-height: 1;
+  letter-spacing: -0.05em;
+}
+.dl-deal > .dl-glow {
+  bottom: auto;
+  height: 900px;
+}
+.dl-deal .dl-store {
+  margin-bottom: 8px;
+}
+.dl-deal-art {
+  position: relative;
+  overflow: visible;
+  margin-bottom: 30px;
+  background: none;
+}
+/* The picture lights the page around it. */
+.dl-deal-art::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 8% 4% -6%;
+  background: var(--art) center / cover;
+  filter: blur(46px) saturate(1.5);
+  opacity: 0.7;
+}
+.dl-deal-art img {
+  max-height: 340px;
+  border-radius: 28px;
+  object-fit: cover;
+}
+.dl-deal-main > section {
+  margin-top: 48px;
+}
+.dl-deal-main > section h2 {
+  font-size: 1.75rem;
+  letter-spacing: -0.04em;
+}
+.dl-deal-main .dl-steps {
+  gap: 10px;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+.dl-deal-main .dl-steps li {
+  position: relative;
+  min-height: 60px;
+  padding: 18px 20px 18px 66px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--surface);
+  counter-increment: step;
+}
+.dl-deal-main .dl-steps li::before {
+  content: counter(step);
+  position: absolute;
+  top: 13px;
+  left: 16px;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 620;
+}
+.dl-ticket {
+  border-color: var(--line);
+  border-radius: 32px;
+  box-shadow: 0 44px 70px -44px
+    color-mix(in srgb, var(--tone, #0eac81) 80%, #10102a);
+  background:
+    linear-gradient(
+        color-mix(in srgb, var(--tone, #0eac81) 20%, transparent),
+        transparent
+      )
+      0 0 / 100% 190px no-repeat,
+    var(--surface);
+}
+.dl-ticket > .dl-price strong {
+  font-size: clamp(44px, 5vw, 64px);
+  font-weight: 640;
+  line-height: 0.96;
+  letter-spacing: -0.06em;
+}
+.dl-ticket .dl-terms {
+  position: relative;
+}
+.dl-ticket .dl-terms::before,
+.dl-ticket .dl-terms::after {
+  content: "";
+  position: absolute;
+  top: -13px;
+  left: -13px;
+  width: 24px;
+  height: 24px;
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  background: var(--bg);
+  clip-path: inset(0 0 0 50%);
+}
+.dl-ticket .dl-terms::after {
+  right: -13px;
+  left: auto;
+  clip-path: inset(0 50% 0 0);
+}
+
+/* ---------- Newsletter and foot ---------- */
+.dl-letter {
+  position: relative;
+  display: grid;
+  gap: 14px;
+  justify-items: start;
+  overflow: hidden;
+  isolation: isolate;
+  margin-top: 96px;
+  padding: clamp(32px, 6vw, 80px);
+  border-radius: 48px;
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+.dl-letter::before,
+.dl-letter::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  right: -8%;
+  bottom: -70%;
+  width: 60%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(
+    closest-side,
+    rgb(14 172 129 / 0.75),
+    transparent
+  );
+  animation: dl-float 17s ease-in-out infinite alternate;
+}
+.dl-letter::after {
+  right: 24%;
+  bottom: -100%;
+  background: radial-gradient(closest-side, rgb(6 168 220 / 0.55), transparent);
+  animation-duration: 23s;
+}
+.dl-letter h2 {
+  max-width: 11em;
+  font-size: clamp(2.25rem, 5.4vw, 4.75rem);
+  line-height: 0.96;
+  letter-spacing: -0.06em;
+}
+.dl-letter p {
+  font-size: 18px;
+}
+.dl .dl-letter .button {
+  min-height: 54px;
+  margin-top: 10px;
+  padding: 0 28px;
+  border-radius: 999px;
+  background: #1c2408;
+  color: #fff;
+}
+.dl-table,
+.dl-games {
+  border-radius: 24px;
+}
+.dl-games {
+  display: grid;
+  gap: 10px;
+  border: 0;
+}
+.dl-games li {
+  padding: 4px 20px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--surface);
+}
+/* Narrow pages: the light measures itself against the whole section. */
+.dl .dl-narrow > .dl-head {
+  position: static;
+}
+:is(.dl-prose, .dl-narrow) .dl-glow {
+  top: -130px;
+  bottom: auto;
+  height: 760px;
+}
+.dl-prose .dl-terms {
+  margin-bottom: 20px;
+}
+.dl-prose h1 {
+  font-size: clamp(2.5rem, 6vw, 4.75rem);
+  line-height: 0.98;
+  letter-spacing: -0.055em;
+}
+
+/* ---------- Entrances, by scroll position alone ---------- */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    html:not([data-reduce-motion="true"])
+      .dl
+      :is(
+        .dl-section-head,
+        .dl-grid > .dl-card,
+        .dl-sets > li,
+        .dl-stores > li,
+        .dl-rail,
+        .dl-letter
+      ) {
+      animation: dl-rise linear backwards;
+      animation-timeline: view();
+      animation-range: entry 0% entry 55%;
+    }
+  }
+}
+@keyframes dl-rise {
+  from {
+    opacity: 0;
+    translate: 0 46px;
+    scale: 0.97;
+  }
+}
+
+@media (max-width: 1100px) {
+  .dl-fan {
+    display: none;
+  }
+  .dl .dl-head {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 999px) {
+  .dl-listing {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  /* The wall moves under the text. */
+  .dl-stage {
+    display: block;
+    min-height: 0;
+    margin-top: 40px;
+  }
+  .dl-stage-copy {
+    width: auto;
+  }
+  .dl-stage {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 8px;
+  }
+  .dl-wall {
+    position: relative;
+    right: auto;
+    width: 100vw;
+    height: 420px;
+    margin-left: calc(50% - 50vw);
+    mask-image: linear-gradient(transparent, #000 24%, #000 74%, transparent);
+  }
+  .dl-deal .dl-glow {
+    order: 0;
+  }
+}
+@media (max-width: 680px) {
+  .dl-glow {
+    top: -330px;
+  }
+  .dl-deal > .dl-glow {
+    height: 1000px;
+  }
+  .dl-glow i {
+    width: 150%;
+    height: 64%;
+  }
+  .dl-glow i:first-child {
+    right: -62%;
+  }
+  .dl-glow i:nth-child(2) {
+    left: -70%;
+  }
+  .dl-stage .dl-stats {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    justify-content: start;
+    gap: 14px 40px;
+  }
+  /* The home page has many sections: on a phone each one is a single row. */
+  .dl-home .dl-section-grid .dl-grid {
+    grid-auto-flow: column;
+    grid-template-columns: none;
+    grid-auto-columns: 272px;
+    gap: 14px;
+    margin: -10px -16px -20px;
+    padding: 10px 16px 30px;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    scroll-padding: 16px;
+  }
+  .dl-home .dl-section-grid .dl-card {
+    animation: none !important;
+    scroll-snap-align: start;
+  }
+  .dl-bar {
+    border-radius: 24px;
+  }
+  .dl .dl-head {
+    margin: 14px 0 30px;
+  }
+  .dl .dl-stage h1 {
+    font-size: clamp(2.75rem, 13.4vw, 4rem);
+  }
+  .dl-stage-actions {
+    margin: 22px 0 26px;
+  }
+  .dl-stats {
+    gap: 12px 24px;
+  }
+  .dl-stats dd {
+    font-size: 21px;
+  }
+  .dl-wall > div {
+    gap: 12px;
+    width: 150%;
+    margin-left: -25%;
+  }
+  .dl-wall-column > a {
+    padding-bottom: 12px;
+  }
+  .dl-cats {
+    grid-template-rows: repeat(3, auto);
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: 216px;
+    gap: 10px;
+    margin: 0 -16px;
+    padding: 0 16px 10px;
+    overflow-x: auto;
+  }
+  .dl-cats a {
+    white-space: normal;
+  }
+  .dl-rail {
+    margin-inline: -16px;
+    padding-inline: 16px;
+    scroll-padding: 16px;
+  }
+  .dl-section {
+    margin-top: 60px;
+  }
+  .dl-section-head > a {
+    margin-left: 0;
+  }
+  .dl-card-row .dl-art {
+    width: 104px;
+  }
+  .dl-letter {
+    border-radius: 32px;
+  }
+  .dl .dl-az {
+    top: 80px;
+    border-radius: 24px;
+  }
+  .dl-tools {
+    padding: 10px 12px 10px 16px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dl :is(.dl-glow i, .dl-wall-column, .dl-marker, .dl-letter),
+  .dl :is(.dl-marker, .dl-letter)::before,
+  .dl .dl-letter::after {
+    animation: none;
+  }
+}
+[data-reduce-motion="true"]
+  .dl
+  :is(.dl-glow i, .dl-wall-column, .dl-marker, .dl-letter),
+[data-reduce-motion="true"] .dl :is(.dl-marker, .dl-letter)::before,
+[data-reduce-motion="true"] .dl .dl-letter::after {
+  animation: none;
+}

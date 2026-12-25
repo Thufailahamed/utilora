@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Four tiles</title>
+<!--
+Four tiles by shadowmurphy, from Uiverse
+https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/shadowmurphy_big-lionfish-7.html
+Demo pictures were replaced with public domain ones.
+
+MIT License
+
+Copyright (c) 2023 Uiverse.io
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+html { background: #e8e8e8; color: #111; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; overflow-x: hidden; }
+@media (min-width: 600px) { body { zoom: 1.95; min-height: 51.20vh; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+.pl1 {
+  display: block;
+  width: 8em;
+  height: 8em;
+}
+
+.pl1__g,
+.pl1__rect {
+  animation: pl1-a 1.5s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+
+.pl1__g {
+  transform-origin: 64px 64px;
+}
+
+.pl1__rect:first-child {
+  animation-name: pl1-b;
+}
+
+.pl1__rect:nth-child(2) {
+  animation-name: pl1-c;
+}
+
+@keyframes pl1-a {
+  from {
+    transform: rotate(0);
+  }
+
+  80%,
+  to {
+    animation-timing-function: steps(1, start);
+    transform: rotate(90deg);
+  }
+}
+
+@keyframes pl1-b {
+  from {
+    animation-timing-function: cubic-bezier(0.33, 0, 0.67, 0);
+    width: 40px;
+    height: 40px;
+  }
+
+  20% {
+    animation-timing-function: steps(1, start);
+    width: 40px;
+    height: 0;
+  }
+
+  60% {
+    animation-timing-function: cubic-bezier(0.65, 0, 0.35, 1);
+    width: 0;
+    height: 40px;
+  }
+
+  80%,
+  to {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+@keyframes pl1-c {
+  from {
+    animation-timing-function: cubic-bezier(0.33, 0, 0.67, 0);
+    width: 40px;
+    height: 40px;
+    transform: translate(0, 48px);
+  }
+
+  20% {
+    animation-timing-function: cubic-bezier(0.33, 1, 0.67, 1);
+    width: 40px;
+    height: 88px;
+    transform: translate(0, 0);
+  }
+
+  40% {
+    animation-timing-function: cubic-bezier(0.33, 0, 0.67, 0);
+    width: 40px;
+    height: 40px;
+    transform: translate(0, 0);
+  }
+
+  60% {
+    animation-timing-function: cubic-bezier(0.33, 1, 0.67, 1);
+    width: 88px;
+    height: 40px;
+    transform: translate(0, 0);
+  }
+
+  80%,
+  to {
+    width: 40px;
+    height: 40px;
+    transform: translate(48px, 0);
+  }
+}
+</style>
+</head>
+<body>
+<main>
+  <svg height="128px" width="128px" viewBox="0 0 128 128" class="pl1">
+    <defs>
+      <linearGradient y2="1" x2="1" y1="0" x1="0" id="pl-grad">
+        <stop stop-color="#000" offset="0%"></stop>
+        <stop stop-color="#fff" offset="100%"></stop>
+      </linearGradient>
+      <mask id="pl-mask">
+        <rect fill="url(#pl-grad)" height="128" width="128" y="0" x="0"></rect>
+      </mask>
+    </defs>
+    <g fill="var(--primary)">
+      <g class="pl1__g">
+        <g transform="translate(20,20) rotate(0,44,44)">
+          <g class="pl1__rect-g">
+            <rect height="40" width="40" ry="8" rx="8" class="pl1__rect"></rect>
+            <rect
+              transform="translate(0,48)"
+              height="40"
+              width="40"
+              ry="8"
+              rx="8"
+              class="pl1__rect"
+            ></rect>
+          </g>
+          <g transform="rotate(180,44,44)" class="pl1__rect-g">
+            <rect height="40" width="40" ry="8" rx="8" class="pl1__rect"></rect>
+            <rect
+              transform="translate(0,48)"
+              height="40"
+              width="40"
+              ry="8"
+              rx="8"
+              class="pl1__rect"
+            ></rect>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g mask="url(#pl-mask)" fill="hsl(343,90%,50%)">
+      <g class="pl1__g">
+        <g transform="translate(20,20) rotate(0,44,44)">
+          <g class="pl1__rect-g">
+            <rect height="40" width="40" ry="8" rx="8" class="pl1__rect"></rect>
+            <rect
+              transform="translate(0,48)"
+              height="40"
+              width="40"
+              ry="8"
+              rx="8"
+              class="pl1__rect"
+            ></rect>
+          </g>
+          <g transform="rotate(180,44,44)" class="pl1__rect-g">
+            <rect height="40" width="40" ry="8" rx="8" class="pl1__rect"></rect>
+            <rect
+              transform="translate(0,48)"
+              height="40"
+              width="40"
+              ry="8"
+              rx="8"
+              class="pl1__rect"
+            ></rect>
+          </g>
+        </g>
+      </g>
+    </g>
+  </svg>
+</main>
+</body>
+</html>

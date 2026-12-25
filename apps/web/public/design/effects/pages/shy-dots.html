@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Shy dots</title>
+<!-- Shy dots by Utilora, MIT licence -->
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#0b0b0c;color:#f5f5f2;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;font:500 16px/1.2 Geist,Inter,"Helvetica Neue",Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:540;letter-spacing:-.05em;line-height:.98}
+button{font:inherit;color:inherit;cursor:pointer}
+canvas {
+  display: block;
+  width: 100%;
+  height: 100vh;
+}
+</style>
+</head>
+<body>
+<canvas></canvas>
+<script>
+const lerp = (a, b, t) => a + (b - a) * t;
+
+const one = (s, root = document) => root.querySelector(s);
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Calls fn(seconds, delta) on every frame. Time stands still for people who
+// prefer reduced motion; input still works.
+const frame = (fn) => {
+  let last = performance.now();
+  let time = 0;
+  const step = (now) => {
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    if (!still) time += dt;
+    fn(time, dt);
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+};
+
+// Smoothed pointer: x and y in pixels, nx and ny from -1 to 1.
+const pointer = (soft = 0.12) => {
+  const m = {
+    x: innerWidth / 2,
+    y: innerHeight / 2,
+    nx: 0,
+    ny: 0,
+    vx: 0,
+    vy: 0,
+    tx: innerWidth / 2,
+    ty: innerHeight / 2,
+    moved: false,
+  };
+  addEventListener("pointermove", (e) => {
+    m.tx = e.clientX;
+    m.ty = e.clientY;
+    m.moved = true;
+  });
+  frame(() => {
+    m.vx = (m.tx - m.x) * soft;
+    m.vy = (m.ty - m.y) * soft;
+    m.x += m.vx;
+    m.y += m.vy;
+    m.nx = (m.x / innerWidth) * 2 - 1;
+    m.ny = (m.y / innerHeight) * 2 - 1;
+  });
+  return m;
+};
+
+// Full-size canvas that follows its element and the screen density.
+const canvas2d = (el) => {
+  const c = el.getContext("2d");
+  const fit = () => {
+    const ratio = Math.min(2, devicePixelRatio);
+    c.w = el.clientWidth;
+    c.h = el.clientHeight;
+    el.width = c.w * ratio;
+    el.height = c.h * ratio;
+    c.setTransform(ratio, 0, 0, ratio, 0, 0);
+  };
+  fit();
+  addEventListener("resize", fit);
+  return c;
+};
+
+const c = canvas2d(one("canvas"));
+const m = pointer(0.2);
+const gap = 26;
+let dots = [];
+const plant = () => {
+  dots = [];
+  for (let y = gap / 2; y < c.h; y += gap)
+    for (let x = gap / 2; x < c.w; x += gap)
+      dots.push({ x, y, ox: 0, oy: 0, vx: 0, vy: 0 });
+};
+plant();
+addEventListener("resize", plant);
+frame(() => {
+  c.clearRect(0, 0, c.w, c.h);
+  const reach = Math.min(c.w, c.h) * 0.36;
+  for (const d of dots) {
+    const dx = d.x + d.ox - m.x;
+    const dy = d.y + d.oy - m.y;
+    const far = Math.hypot(dx, dy) || 1;
+    const push = far < reach ? ((1 - far / reach) ** 2 * 9) / far : 0;
+    d.vx = (d.vx + dx * push - d.ox * 0.06) * 0.84;
+    d.vy = (d.vy + dy * push - d.oy * 0.06) * 0.84;
+    d.ox += d.vx;
+    d.oy += d.vy;
+    const moved = Math.min(1, Math.hypot(d.ox, d.oy) / 34);
+    c.fillStyle =
+      moved > 0.12
+        ? `rgb(${lerp(110, 211, moved)},${lerp(110, 250, moved)},${lerp(114, 114, moved)})`
+        : "#6e6e72";
+    c.beginPath();
+    c.arc(d.x + d.ox, d.y + d.oy, 2 + moved * 3.4, 0, 7);
+    c.fill();
+  }
+});
+</script>
+</body>
+</html>

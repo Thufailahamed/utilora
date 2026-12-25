@@ -1,0 +1,50 @@
+<!--
+name: Fairground ring
+summary: Spin a full ring of pictures around you. It keeps turning when you let go.
+triggers: drag, loop
+subject: images
+tags: 3d, ring, carousel, inertia
+auto: drag
+-->
+<style>
+  main {
+    height: 100vh;
+    overflow: hidden;
+    perspective: 1000px;
+    display: grid;
+    place-items: center;
+  }
+  .ring {
+    position: relative;
+    width: 21vw;
+    height: 27vw;
+    transform-style: preserve-3d;
+    pointer-events: none;
+  }
+  .ring img {
+    position: absolute;
+    inset: 0;
+    border-radius: 5px;
+  }
+</style>
+<main tabindex="0" aria-label="Drag to spin">
+  <div class="ring">{{imgs:12}}</div>
+</main>
+<script>
+  const ring = one(".ring");
+  const cards = all("img", ring);
+  const step = 360 / cards.length;
+  cards.forEach(
+    (c, i) => (c.style.transform = `rotateY(${i * step}deg) translateZ(44vw)`),
+  );
+  const d = drag(one("main"), 0.965);
+  let turn = 0;
+  let tip = 0;
+  frame((_, dt) => {
+    if (!d.down && !still) d.x -= 24 * dt;
+    turn = lerp(turn, d.x * 0.16, 0.14);
+    tip = lerp(tip, clamp(d.y * -0.05, -16, 16), 0.1);
+    if (!d.down) d.y *= 0.95;
+    ring.style.transform = `translateZ(-46vw) rotateX(${-7 + tip}deg) rotateY(${turn}deg)`;
+  });
+</script>

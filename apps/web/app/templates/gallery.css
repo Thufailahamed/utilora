@@ -1,0 +1,378 @@
+/* Template gallery (/templates). Detail and editor styles live in templates.css. */
+.tg-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 28px;
+}
+.tg-tabs button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 0 13px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 550;
+  letter-spacing: -0.015em;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.tg-tabs button span {
+  color: var(--muted);
+  font-weight: 450;
+  font-variant-numeric: tabular-nums;
+}
+.tg-tabs button:hover {
+  border-color: var(--line-strong);
+  background: var(--soft);
+}
+.tg-tabs button[aria-pressed="true"] {
+  border-color: transparent;
+  background: var(--control);
+  color: var(--control-text);
+}
+.tg-tabs button[aria-pressed="true"] span {
+  color: inherit;
+}
+
+.tg-bar,
+.tg-bar > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.tg-bar {
+  justify-content: space-between;
+  margin-top: 28px;
+}
+.tg-bar p {
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+}
+.tg-bar select {
+  min-height: 44px;
+  max-width: 100%;
+  padding: 0 10px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+.tg-bar select:hover {
+  background: var(--soft);
+}
+.tg-bar option {
+  background: var(--surface);
+  color: var(--text);
+}
+.tg-note {
+  margin-top: 8px;
+  color: var(--muted);
+}
+.tg-form-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  border: 0;
+  background: none;
+  color: var(--text);
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  cursor: pointer;
+}
+
+.tg-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(250px, 100%), 1fr));
+  gap: 36px 20px;
+  margin-top: 20px;
+}
+.tg-grid[data-wide] {
+  grid-template-columns: repeat(auto-fill, minmax(min(310px, 100%), 1fr));
+}
+.tg-grid article {
+  position: relative;
+  min-width: 0;
+}
+.tg-open {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-lg);
+  background: none;
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.tg-tile {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1 / 1.14;
+  padding: 26px;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  background: var(--soft);
+  transition: background 0.25s ease;
+}
+.tg-grid[data-wide] .tg-tile {
+  aspect-ratio: 4 / 3;
+  padding: 22px;
+}
+.tg-tile img {
+  display: block;
+  width: auto;
+  height: auto;
+  min-width: 0;
+  min-height: 0;
+  max-width: 100%;
+  max-height: 100%;
+  border-radius: 4px;
+  background: #fff;
+  box-shadow:
+    0 1px 2px rgb(0 0 0 / 0.08),
+    0 10px 26px rgb(0 0 0 / 0.1);
+  transition:
+    transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 0.35s ease;
+}
+.tg-open:hover .tg-tile img {
+  transform: translateY(-5px) scale(1.015);
+  box-shadow:
+    0 2px 4px rgb(0 0 0 / 0.08),
+    0 22px 44px rgb(0 0 0 / 0.18);
+}
+.tg-number {
+  max-width: 100%;
+  color: var(--muted);
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.tg-title {
+  display: block;
+  margin-top: 14px;
+  overflow: hidden;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.025em;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.tg-grid article > p {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  margin-top: 3px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+.tg-grid article > p span:first-child {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.tg-grid article > p span:last-child {
+  flex: none;
+}
+.tg-actions {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  gap: 6px;
+}
+.tg-actions button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+  transition: opacity 0.18s ease;
+}
+.tg-actions button:hover {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+.tg-actions button[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+.tg-actions button[aria-pressed="true"] svg {
+  fill: currentColor;
+}
+@media (hover: hover) {
+  .tg-grid
+    article:not(:hover, :focus-within)
+    .tg-actions
+    button:not([aria-pressed="true"]) {
+    opacity: 0;
+  }
+}
+.tg-more {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  margin-top: 48px;
+  color: var(--muted);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+
+.dialog.tg-dialog {
+  width: min(1120px, 100%);
+}
+.tg-preview {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: 28px;
+}
+.tg-stage {
+  display: grid;
+  place-items: center;
+  min-height: 320px;
+  padding: 28px;
+  border-radius: var(--radius-lg);
+  background: var(--soft);
+}
+.tg-stage img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 64dvh;
+  border-radius: 4px;
+  background: #fff;
+  box-shadow: var(--shadow-md);
+}
+.tg-info {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+.tg-info > p {
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.tg-info-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.tg-move {
+  margin-top: auto;
+}
+.tg-info .tg-hint {
+  color: var(--muted);
+  font-size: 13px;
+}
+.tg-info dl {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 8px 18px;
+  margin: 4px 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+}
+.tg-info dt {
+  color: var(--muted);
+}
+.tg-info dd {
+  margin: 0;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+.tg-info dl a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 800px) {
+  .tg-tabs {
+    flex-wrap: nowrap;
+    margin-inline: -16px;
+    padding: 4px 16px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .tg-bar > div {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+  }
+  .tg-bar select {
+    width: 100%;
+    border-color: var(--line);
+    background: var(--surface);
+  }
+  .tg-grid:not([data-wide]) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 26px 12px;
+  }
+  .tg-grid:not([data-wide]) .tg-tile {
+    padding: 14px;
+  }
+  /* Saving sits beside the title so it never covers a small preview. */
+  .tg-actions button:first-child,
+  .tg-grid article > p span:last-child {
+    display: none;
+  }
+  .tg-actions {
+    top: auto;
+    right: -8px;
+    bottom: 0;
+  }
+  .tg-actions button:not([aria-pressed="true"]) {
+    background: none;
+    box-shadow: none;
+  }
+  .tg-title,
+  .tg-grid article > p {
+    padding-right: 42px;
+  }
+  .tg-preview {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .tg-stage {
+    min-height: 0;
+    padding: 16px;
+  }
+  .tg-stage img {
+    max-height: 46dvh;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tg-tile img {
+    transition: none;
+  }
+  .tg-open:hover .tg-tile img {
+    transform: none;
+  }
+}

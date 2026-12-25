@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Dark cube</title>
+<!--
+Dark cube by jeremyssocial, from Uiverse
+https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/jeremyssocial_great-horse-35.html
+Demo pictures were replaced with public domain ones.
+
+MIT License
+
+Copyright (c) 2023 Uiverse.io
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+html { background: #e8e8e8; color: #111; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; overflow-x: hidden; }
+@media (min-width: 600px) { body { zoom: 1.56; min-height: 64.00vh; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 10em;
+  perspective: 800px;
+}
+
+.loader-cube {
+  position: relative;
+  width: 5em;
+  height: 5em;
+  transform-style: preserve-3d;
+  animation: rotateCube 2s infinite linear;
+}
+
+.loader-side {
+  position: absolute;
+  width: 5em;
+  height: 5em;
+  background: #333; /* Custom property for theming */
+  border: 0.1em solid #fff; /* Relative sizing for border */
+}
+
+.front {
+  transform: translateZ(2.5em);
+}
+.back {
+  transform: rotateY(180deg) translateZ(2.5em);
+}
+.right {
+  transform: rotateY(90deg) translateZ(2.5em);
+}
+.left {
+  transform: rotateY(-90deg) translateZ(2.5em);
+}
+.top {
+  transform: rotateX(90deg) translateZ(2.5em);
+}
+.bottom {
+  transform: rotateX(-90deg) translateZ(2.5em);
+}
+
+/* Keyframes for continuous rotation */
+@keyframes rotateCube {
+  from {
+    transform: rotateX(0deg) rotateY(0deg);
+  }
+  to {
+    transform: rotateX(360deg) rotateY(360deg);
+  }
+}
+
+/* Interactive states using pseudo-classes */
+.loader-side:hover {
+  background: #555; /* Darker shade on hover */
+}
+
+.loader-side:focus {
+  border: 0.1em solid #999; /* Different border color on focus */
+}
+
+.loader-side:active {
+  opacity: 0.8; /* Slight transparency on active */
+}
+</style>
+</head>
+<body>
+<div class="loader-container">
+  <div class="loader-cube">
+    <div class="loader-side front"></div>
+    <div class="loader-side back"></div>
+    <div class="loader-side left"></div>
+    <div class="loader-side right"></div>
+    <div class="loader-side top"></div>
+    <div class="loader-side bottom"></div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "@utilora/play-games",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "serve": "node scripts/serve-games.mjs",
+    "import": "node scripts/import.mjs",
+    "thumbnails": "node scripts/thumbnails.mjs",
+    "smoke": "node scripts/smoke.mjs"
+  }
+}

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Star ring</title>
+<!--
+Star ring by AqFox, from Uiverse
+https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/AqFox_clever-eel-67.html
+Demo pictures were replaced with public domain ones.
+
+MIT License
+
+Copyright (c) 2023 Uiverse.io
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style data-page>
+* { box-sizing: border-box; }
+html { background: #e8e8e8; color: #111; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; overflow-x: hidden; }
+@media (min-width: 600px) { body { zoom: 3.00; min-height: 33.33vh; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+<style>
+.spinner {
+  position: relative;
+  width: 56px;
+  height: 56px;
+  animation: spinner-3a5251 1.25s infinite linear;
+}
+
+.spinner div {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-left: 3.6px solid transparent;
+  border-right: 3.6px solid transparent;
+  border-bottom: 10.8px solid #004dff;
+  transform-origin: center 10.8px;
+}
+
+.spinner div:before,
+.spinner div:after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 0;
+  display: block;
+  border-left: 10.8px solid transparent;
+  border-right: 10.8px solid transparent;
+  border-bottom: 7.2px solid #004dff;
+}
+
+.spinner div:before {
+  transform: translate(-10.8px, 7.2px) rotate(35deg);
+}
+
+.spinner div:after {
+  transform: translate(-10.8px, 7.2px) rotate(-35deg);
+}
+
+.spinner div:nth-child(1) {
+  transform: translate(-50%, -10.8px) rotate(51.42857deg) translate(0, 320%);
+}
+
+.spinner div:nth-child(2) {
+  transform: translate(-50%, -10.8px) rotate(102.85714deg) translate(0, 320%);
+}
+
+.spinner div:nth-child(3) {
+  transform: translate(-50%, -10.8px) rotate(154.28571deg) translate(0, 320%);
+}
+
+.spinner div:nth-child(4) {
+  transform: translate(-50%, -10.8px) rotate(205.71429deg) translate(0, 320%);
+}
+
+.spinner div:nth-child(5) {
+  transform: translate(-50%, -10.8px) rotate(257.14286deg) translate(0, 320%);
+}
+
+.spinner div:nth-child(6) {
+  transform: translate(-50%, -10.8px) rotate(308.57143deg) translate(0, 320%);
+}
+
+.spinner div:nth-child(7) {
+  transform: translate(-50%, -10.8px) rotate(360deg) translate(0, 320%);
+}
+
+@keyframes spinner-3a5251 {
+  to {
+    transform: rotate(360deg);
+  }
+}
+</style>
+</head>
+<body>
+<div class="spinner">
+  <div></div>
+  <div></div>
+  <div></div>
+  <div></div>
+  <div></div>
+  <div></div>
+  <div></div>
+</div>
+</body>
+</html>

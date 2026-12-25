@@ -1,0 +1,52 @@
+<!--
+name: Dealt hand
+summary: A closed deck of pictures fans out into an arc across the screen.
+triggers: scroll
+subject: images
+tags: cards, fan, deck, arc
+auto: scroll
+-->
+<style>
+  html {
+    background: #1f3a2c;
+  }
+  .track {
+    height: 320vh;
+  }
+  .pin {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: hidden;
+  }
+  .card {
+    position: absolute;
+    left: 50%;
+    top: 22vh;
+    width: 19vw;
+    height: 27vw;
+    margin-left: -9.5vw;
+    padding: 0.5vw;
+    border-radius: 1vw;
+    background: #f7f6f0;
+    transform-origin: 50% 62vw;
+    box-shadow: 0 1vw 3vw #0006;
+    will-change: transform;
+  }
+  .card img {
+    border-radius: 0.6vw;
+  }
+</style>
+<section class="track"><div class="pin">{{cells:9:0:card}}</div></section>
+<script>
+  const cards = all(".card");
+  const middle = (cards.length - 1) / 2;
+  scrub(one(".track"), (p) => {
+    const open = smooth(span(p, 0.05, 0.55));
+    const lift = span(p, 0.55, 1) * (cards.length - 1);
+    cards.forEach((card, i) => {
+      const near = Math.max(0, 1 - Math.abs(lift - i)) * span(p, 0.5, 0.6);
+      card.style.transform = `rotate(${(i - middle) * 8.4 * open + (1 - open) * (i - middle) * 0.5}deg) translateY(${-near * 5}vw)`;
+    });
+  });
+</script>

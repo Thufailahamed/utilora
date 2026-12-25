@@ -1,0 +1,19 @@
+Piecrust Design gradients by Piecrust Design
+Licence: Public domain
+Published in the cpt-city archive with the author's permission.
+https://gitlab.com/jjg/cpt-city/-/tree/320373d09bb302446faf424889fa35c3a6f9bbdb/src/0/pd
+The colours are unchanged. Utilora converted the files to CSS.
+
+Licence record in the archive:
+
+copying:
+  author:
+    - name: Piecrust Design
+  licence:
+    informal: Public domain
+    year:
+      - 2007
+  src:
+    format: PNG file
+
+Gradients from photographs

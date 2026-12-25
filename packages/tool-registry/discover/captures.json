@@ -1,0 +1,958 @@
+{
+  "2027-design-report": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.8 0.006 110)"
+  },
+  "a-life-in-storeys": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.032 64)"
+  },
+  "a-list-apart": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.8 0.006 110)"
+  },
+  "a-soft-murmur": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.86 0.006 110)"
+  },
+  "active-theory": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.86 0.006 110)"
+  },
+  "adhoc-studio": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.053 52)"
+  },
+  "adopt-dont-shop": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.86 0.006 110)"
+  },
+  "agrobex-deweloper": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.052 276)"
+  },
+  "ai-for-devs": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.040 264)"
+  },
+  "airtix": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.039 252)"
+  },
+  "alessio-biscotto": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.046 189)"
+  },
+  "andrea-serrani": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.86 0.006 110)"
+  },
+  "arboresens": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.060 46)"
+  },
+  "armada": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.050 39)"
+  },
+  "artem-aleksandrov": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.054 306)"
+  },
+  "artis-concept": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.86 0.006 110)"
+  },
+  "ascencia-integrated-report-2026": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.86 0.006 110)"
+  },
+  "askane": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.032 38)"
+  },
+  "atlas-obscura": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.037 237)"
+  },
+  "atlas-of-uzbekistan": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 278)"
+  },
+  "awwwards": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.86 0.006 110)"
+  },
+  "baan-tepa": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.068 250)"
+  },
+  "baarro": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.8 0.006 110)"
+  },
+  "babs-vakwerkhuis": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.048 26)"
+  },
+  "baseline-studio": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.8 0.006 110)"
+  },
+  "bbc-learning-english": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.038 193)"
+  },
+  "bbf": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.038 233)"
+  },
+  "beevrac": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.036 70)"
+  },
+  "billion-oyster-project": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.042 70)"
+  },
+  "biodiversitats-monitor-osterreich": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.032 251)"
+  },
+  "bitwarden": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 261)"
+  },
+  "blooms-of-bengaluru": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.051 67)"
+  },
+  "blr-music": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 33)"
+  },
+  "booleansequence": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 29)"
+  },
+  "breakpoint-tennis-club": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.038 87)"
+  },
+  "bruno-simon": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 326)"
+  },
+  "cafe-troebel": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.060 36)"
+  },
+  "cal-com": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.8 0.006 110)"
+  },
+  "capezzone-architecture": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.057 68)"
+  },
+  "cardenden-boy": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.037 27)"
+  },
+  "carlos-sainz": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.053 23)"
+  },
+  "casa-momo": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.067 82)"
+  },
+  "casa-tori": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.045 66)"
+  },
+  "chawan": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.86 0.006 110)"
+  },
+  "chetwoods": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.041 68)"
+  },
+  "clairamor": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.062 24)"
+  },
+  "colors-la-garriga": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.040 354)"
+  },
+  "coolors": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.037 265)"
+  },
+  "creative-matter": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.86 0.006 110)"
+  },
+  "crusoe": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.034 67)"
+  },
+  "csarts": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.8 0.006 110)"
+  },
+  "cuetone-media": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.034 335)"
+  },
+  "dada-montreal": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.055 25)"
+  },
+  "daddy-yankee": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 257)"
+  },
+  "dark-reader": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.033 34)"
+  },
+  "davaris-textiles": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 65)"
+  },
+  "david-montero": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.037 57)"
+  },
+  "dazed-mena-100": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.068 100)"
+  },
+  "deriva": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.86 0.006 110)"
+  },
+  "design-house": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.032 100)"
+  },
+  "disc-archive": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.86 0.006 110)"
+  },
+  "discover-forgiveness": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.053 113)"
+  },
+  "dock9": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.034 230)"
+  },
+  "dominik-kostolnik": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.057 82)"
+  },
+  "dont-board-me": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 7)"
+  },
+  "doubletake": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.032 35)"
+  },
+  "druva": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 276)"
+  },
+  "dufour-collaborative": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.035 23)"
+  },
+  "duolingo": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.035 137)"
+  },
+  "dwell": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.061 84)"
+  },
+  "earth-nullschool": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 264)"
+  },
+  "eat-out-skg": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 36)"
+  },
+  "elm-ridge-country-club": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.038 162)"
+  },
+  "emmaus-a-g-i-r": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.042 94)"
+  },
+  "ente-rewind-2026": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 144)"
+  },
+  "equinox": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.059 52)"
+  },
+  "esm-geneve": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 264)"
+  },
+  "everwell": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.040 69)"
+  },
+  "excalidraw": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.8 0.006 110)"
+  },
+  "f-droid": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.042 251)"
+  },
+  "false-saint": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 24)"
+  },
+  "fine-acts": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 329)"
+  },
+  "first-chair": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 40)"
+  },
+  "fitlab": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.055 70)"
+  },
+  "folio-n4-26": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.86 0.006 110)"
+  },
+  "fonts-ninja": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.035 21)"
+  },
+  "four-forty": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.86 0.006 110)"
+  },
+  "fox-studio-lot": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.062 251)"
+  },
+  "frank-elstner": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 86)"
+  },
+  "frantz-lamothe": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.8 0.006 110)"
+  },
+  "frederic-jouvenot": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.034 282)"
+  },
+  "fwa-top-100-wallpapers": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.039 25)"
+  },
+  "geode": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.046 296)"
+  },
+  "github": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.8 0.006 110)"
+  },
+  "google-ai-studio": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.86 0.006 110)"
+  },
+  "google-arts-culture": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 27)"
+  },
+  "google-earth": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.061 264)"
+  },
+  "grand-hotel-vesuvio": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.045 82)"
+  },
+  "gui-ferreira": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.033 56)"
+  },
+  "hotel-du-tasso": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.033 232)"
+  },
+  "hugging-face": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.033 56)"
+  },
+  "humo": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 42)"
+  },
+  "huxley": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.032 289)"
+  },
+  "ikea": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 98)"
+  },
+  "inaturalist": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.043 142)"
+  },
+  "infinity-socks": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.056 70)"
+  },
+  "inkscape": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.037 69)"
+  },
+  "instinctor-chord": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.033 69)"
+  },
+  "intercomm-foods": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.049 112)"
+  },
+  "international-disability-alliance": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 267)"
+  },
+  "it-hynder-fan-harich": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 317)"
+  },
+  "jaguar-tcs-racing": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 260)"
+  },
+  "jammie": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 23)"
+  },
+  "journalist-house": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.86 0.006 110)"
+  },
+  "julie-cate-christman": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.032 69)"
+  },
+  "justin-jefferson": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.040 38)"
+  },
+  "kader-sylla": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.033 98)"
+  },
+  "keanis": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.063 47)"
+  },
+  "kim-gordon-designs": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.038 53)"
+  },
+  "kino-pavasaris": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.034 229)"
+  },
+  "krita": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.057 233)"
+  },
+  "kurasou-wakasa": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.034 259)"
+  },
+  "la-vida-group": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.037 113)"
+  },
+  "lain": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.8 0.006 110)"
+  },
+  "lando-norris": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.038 51)"
+  },
+  "leadership-design": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.033 96)"
+  },
+  "libreoffice": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.040 142)"
+  },
+  "loaf-purr": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.037 82)"
+  },
+  "loopsii": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.040 123)"
+  },
+  "luna-black-tattoos": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.042 36)"
+  },
+  "lusion": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.070 265)"
+  },
+  "m-mode": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.048 33)"
+  },
+  "made-good": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.86 0.006 110)"
+  },
+  "made-in-evolve": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.86 0.006 110)"
+  },
+  "maison-mg": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.054 52)"
+  },
+  "mana-yerba-mate": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 129)"
+  },
+  "markys11": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.86 0.006 110)"
+  },
+  "matteo-munno": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.8 0.006 110)"
+  },
+  "mdn-web-docs": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.035 258)"
+  },
+  "medlineplus": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.043 229)"
+  },
+  "messenger": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 191)"
+  },
+  "meteora-media": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 141)"
+  },
+  "milk-honey": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.86 0.006 110)"
+  },
+  "mohit-sharma": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.043 122)"
+  },
+  "monet-100": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.041 81)"
+  },
+  "monolith": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.034 295)"
+  },
+  "monument": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 36)"
+  },
+  "movie-advent": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.037 172)"
+  },
+  "nama": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.061 22)"
+  },
+  "never-just-a-building": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.037 275)"
+  },
+  "nhs": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.070 252)"
+  },
+  "no-mercy-michel": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 247)"
+  },
+  "noomo": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.8 0.006 110)"
+  },
+  "notion": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.034 172)"
+  },
+  "o-net-online": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.034 260)"
+  },
+  "obsidian": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.034 295)"
+  },
+  "one-page-love": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.032 261)"
+  },
+  "onion-creative-studio": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.86 0.006 110)"
+  },
+  "open-library": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.034 80)"
+  },
+  "openstreetmap": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.034 142)"
+  },
+  "orano-innovation": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.044 292)"
+  },
+  "pangram-pangram": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.061 312)"
+  },
+  "paparazza": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.034 38)"
+  },
+  "parikrama": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.051 23)"
+  },
+  "pda-architecture": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.033 95)"
+  },
+  "penpot": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.033 110)"
+  },
+  "pep-pals": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 43)"
+  },
+  "perplexity": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.8 0.006 110)"
+  },
+  "photopea": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.043 326)"
+  },
+  "playback-2026": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.8 0.006 110)"
+  },
+  "pluck": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 282)"
+  },
+  "pointer-pointer": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.032 5)"
+  },
+  "pomofocus": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 22)"
+  },
+  "premotio": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.035 26)"
+  },
+  "privalia": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.037 250)"
+  },
+  "pro-art-films": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.042 54)"
+  },
+  "project-gutenberg": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.034 218)"
+  },
+  "pudding-by-houses-of-bandra": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.053 100)"
+  },
+  "radio-garden": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 145)"
+  },
+  "re-cycle": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.052 117)"
+  },
+  "recipetin-eats": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.044 53)"
+  },
+  "red-dot-tours": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.034 50)"
+  },
+  "rekhchand-sahu": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.037 231)"
+  },
+  "rove": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 308)"
+  },
+  "runout": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 304)"
+  },
+  "runtimewire": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.8 0.006 110)"
+  },
+  "sail-racing": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.8 0.006 110)"
+  },
+  "sease-point-of-view": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.86 0.006 110)"
+  },
+  "see-italy": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.038 53)"
+  },
+  "selva-del-rey": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.061 113)"
+  },
+  "sevengrid": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.86 0.006 110)"
+  },
+  "shah-studios": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.043 131)"
+  },
+  "shopify": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.068 56)"
+  },
+  "sidewaysss": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 291)"
+  },
+  "silencio-supermarket": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.8 0.006 110)"
+  },
+  "slate": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.035 227)"
+  },
+  "sonder-tattoo-studio": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.035 8)"
+  },
+  "stackblitz": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.033 312)"
+  },
+  "star-party-silverlake": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.8 0.006 110)"
+  },
+  "stay-veluwe": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 259)"
+  },
+  "stellarium": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.061 267)"
+  },
+  "strava": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.037 97)"
+  },
+  "stripe": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.040 65)"
+  },
+  "studio-finity": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.86 0.006 110)"
+  },
+  "superlocal-2026": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 47)"
+  },
+  "surya-aditya": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.86 0.006 110)"
+  },
+  "switched-on": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 170)"
+  },
+  "synchronized": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.86 0.006 110)"
+  },
+  "the-aviator": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 246)"
+  },
+  "the-fold": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.035 100)"
+  },
+  "the-great-harvest": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 358)"
+  },
+  "the-last-reviews": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.032 110)"
+  },
+  "the-moral-catch": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.8 0.006 110)"
+  },
+  "the-pudding": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.050 325)"
+  },
+  "the-spark": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.042 77)"
+  },
+  "the-useless-web": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.035 352)"
+  },
+  "three-js": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.036 54)"
+  },
+  "todoist": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.032 29)"
+  },
+  "topas": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 33)"
+  },
+  "trello": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.036 260)"
+  },
+  "tuccio-studio": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 83)"
+  },
+  "tysha": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.032 63)"
+  },
+  "ublock-origin": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.8 0.006 110)"
+  },
+  "uzu": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.8 0.006 110)"
+  },
+  "vensa-one": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.043 21)"
+  },
+  "verdiqt": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.053 41)"
+  },
+  "vlc": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.036 69)"
+  },
+  "voyc": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.039 39)"
+  },
+  "weiss-lameraner": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.8 0.006 110)"
+  },
+  "wellfound": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.036 354)"
+  },
+  "where-opportunity-takes-root": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.8 0.006 110)"
+  },
+  "wheres-walfredo": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.040 26)"
+  },
+  "wikipedia": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.032 262)"
+  },
+  "wikivoyage": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.050 66)"
+  },
+  "windowswap": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.072 68)"
+  },
+  "y-combinator": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.8 0.006 110)"
+  },
+  "youth-mental-health-coalition": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.075 250)"
+  },
+  "zalgirio-arena": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.037 358)"
+  },
+  "zoo-productions": {
+    "date": "2026-12-24",
+    "mat": "oklch(0.82 0.052 93)"
+  }
+}

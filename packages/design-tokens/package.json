@@ -1,0 +1,6 @@
+{
+  "name": "@utilora/design-tokens",
+  "private": true,
+  "type": "module",
+  "exports": "./index.ts"
+}
