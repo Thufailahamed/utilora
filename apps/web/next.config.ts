@@ -48,11 +48,24 @@ const config: NextConfig = {
     "@utilora/deals-engine",
     "@utilora/deals-desk",
     "@utilora/tech-engine",
+    "@utilora/watch-core",
+    "@utilora/watch-db",
+    "@utilora/watch-ingestion",
   ],
   poweredByHeader: false,
   // Utilora Play talks to the API same-origin, so its cookie stays first-party.
   env: { NEXT_PUBLIC_PLAY_API: process.env.UTILORA_PLAY_API_URL ? "1" : "" },
   webpack(config, { isServer, dev }) {
+    config.resolve = config.resolve ?? {};
+    config.resolve.extensionAlias = {
+      ...(config.resolve.extensionAlias ?? {}),
+      ".js": [".ts", ".tsx", ".js"],
+      ".mjs": [".mts", ".mjs"],
+    };
+    if (isServer) {
+      const externals = Array.isArray(config.externals) ? config.externals : [config.externals].filter(Boolean);
+      config.externals = [...externals, "node:sqlite"];
+    }
     if (isServer && !dev) {
       // Client components are also built for the first render on the server.
       // What they load later with import() from our own packages (the tool
