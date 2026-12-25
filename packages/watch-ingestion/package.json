@@ -1,0 +1,21 @@
+{
+  "name": "@utilora/watch-ingestion",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "typecheck": "tsc --noEmit",
+    "seed": "tsx src/seed.ts",
+    "ingest:real": "tsx src/ingest-real.ts"
+  },
+  "dependencies": {
+    "@utilora/watch-db": "workspace:*"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
