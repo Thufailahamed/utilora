@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev --webpack",
     "build": "next build --webpack",
     "start": "next start",
     "typecheck": "tsc --noEmit",
@@ -24,6 +24,9 @@
     "@utilora/processing-router": "workspace:*",
     "@utilora/product-infrastructure": "workspace:*",
     "@utilora/tech-engine": "workspace:*",
+    "@utilora/watch-core": "workspace:*",
+    "@utilora/watch-db": "workspace:*",
+    "@utilora/watch-ingestion": "workspace:*",
     "@utilora/text-engine": "workspace:*",
     "@utilora/tool-registry": "workspace:*",
     "@utilora/tool-runtime": "workspace:*",
