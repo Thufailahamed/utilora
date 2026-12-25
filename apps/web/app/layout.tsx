@@ -10,6 +10,7 @@ import { initialWebMonetizationConfig } from "@/lib/monetization/server";
 import { JsonLd } from "@/components/seo/json-ld";
 import { OG_IMAGE, organizationJsonLd } from "@/lib/seo";
 import { OfflineFoundation } from "./components/offline";
+import { HideOnWatch } from "@/components/watch/hide-on-watch";
 import "./globals.css";
 import "./motion.css";
 
@@ -91,12 +92,16 @@ export default function RootLayout({
         <OfflineFoundation />
         <MonetizationProvider initialConfig={initialMonetizationConfig}>
           <ToastProvider>
-            <SiteHeader />
+            <HideOnWatch>
+              <SiteHeader />
+            </HideOnWatch>
             <main id="main-content" className="site-main" tabIndex={-1}>
               {children}
             </main>
-            <SiteFooter />
-            <AdSlot placement="mobile_anchor" />
+            <HideOnWatch>
+              <SiteFooter />
+              <AdSlot placement="mobile_anchor" />
+            </HideOnWatch>
             <ConsentBanner />
           </ToastProvider>
         </MonetizationProvider>
