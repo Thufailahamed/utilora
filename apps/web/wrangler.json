@@ -33,7 +33,7 @@
     {
       "binding": "WATCH_DB",
       "database_name": "utilora-watch",
-      "database_id": "REPLACE_WITH_D1_DATABASE_ID",
+      "database_id": "91d0f2f8-23d5-4c9a-ae88-185811e8b38b",
       "migrations_dir": "../../packages/watch-db/migrations"
     }
   ],
@@ -64,7 +64,7 @@
         {
           "binding": "WATCH_DB",
           "database_name": "utilora-watch",
-          "database_id": "REPLACE_WITH_D1_DATABASE_ID",
+          "database_id": "91d0f2f8-23d5-4c9a-ae88-185811e8b38b",
           "migrations_dir": "../../packages/watch-db/migrations"
         }
       ],
@@ -106,7 +106,7 @@
         {
           "binding": "WATCH_DB",
           "database_name": "utilora-watch",
-          "database_id": "REPLACE_WITH_D1_DATABASE_ID",
+          "database_id": "91d0f2f8-23d5-4c9a-ae88-185811e8b38b",
           "migrations_dir": "../../packages/watch-db/migrations"
         }
       ]
