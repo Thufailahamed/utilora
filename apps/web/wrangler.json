@@ -29,6 +29,14 @@
       "bucket_name": "utilora-page-cache"
     }
   ],
+  "d1_databases": [
+    {
+      "binding": "WATCH_DB",
+      "database_name": "utilora-watch",
+      "database_id": "REPLACE_WITH_D1_DATABASE_ID",
+      "migrations_dir": "../../packages/watch-db/migrations"
+    }
+  ],
   "env": {
     "staging": {
       "name": "utilora-web-staging",
@@ -50,6 +58,14 @@
         {
           "binding": "NEXT_INC_CACHE_R2_BUCKET",
           "bucket_name": "utilora-page-cache"
+        }
+      ],
+      "d1_databases": [
+        {
+          "binding": "WATCH_DB",
+          "database_name": "utilora-watch",
+          "database_id": "REPLACE_WITH_D1_DATABASE_ID",
+          "migrations_dir": "../../packages/watch-db/migrations"
         }
       ],
       "cache": {
@@ -84,6 +100,14 @@
         {
           "binding": "NEXT_INC_CACHE_R2_BUCKET",
           "bucket_name": "utilora-page-cache"
+        }
+      ],
+      "d1_databases": [
+        {
+          "binding": "WATCH_DB",
+          "database_name": "utilora-watch",
+          "database_id": "REPLACE_WITH_D1_DATABASE_ID",
+          "migrations_dir": "../../packages/watch-db/migrations"
         }
       ]
     }
