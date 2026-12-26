@@ -1,12 +1,12 @@
 /* ==========================================================================
-   Utilora Workspace — Scoped Magical Design System
-   Uses canonical Utilora tokens (--bg, --surface, --text, --muted, --line,
+   ZappyKit Workspace — Scoped Magical Design System
+   Uses canonical ZappyKit tokens (--bg, --surface, --text, --muted, --line,
    --accent) and canonical category tones. Supports light & dark modes.
    ========================================================================== */
 
 .ws-layout,
 .ws-scope {
-  /* Canonical Utilora category & brand tone palette */
+  /* Canonical ZappyKit category & brand tone palette */
   --ws-lime: #d3fa72;
   --ws-lime-vivid: #bafa45;
   --ws-lime-ink: #1c2408;

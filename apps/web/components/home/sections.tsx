@@ -18,7 +18,7 @@ export function Sections({ sections }: { sections: Section[] }) {
         <h2 id="sections-title">
           <WeightText>More than tools.</WeightText>
         </h2>
-        <p>Every part of Utilora is open to guests. Pick where to start.</p>
+        <p>Every part of ZappyKit is open to guests. Pick where to start.</p>
       </header>
       <div className="hs-body">
         <ul className="hs-list">

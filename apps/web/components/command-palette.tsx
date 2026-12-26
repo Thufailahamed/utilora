@@ -258,7 +258,7 @@ export function CommandPalette() {
           aria-activedescendant={
             flatItems[activeIndex] ? `command-item-${activeIndex}` : undefined
           }
-          aria-label="Search Utilora"
+          aria-label="Search ZappyKit"
           placeholder="Search tools, categories and pages…"
           value={query}
           onChange={(event) => setQuery(event.target.value)}

@@ -330,7 +330,7 @@ export function ImageStudio({
         if (!picked.valid)
           throw new Error(
             picked.issues.find((issue) => issue.severity === "error")
-              ?.message ?? "This file is not an image Utilora can open.",
+              ?.message ?? "This file is not an image ZappyKit can open.",
           );
         const view = await drawable(
           picked.bytes,

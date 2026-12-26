@@ -57,7 +57,7 @@ export async function openVideo(file: File): Promise<OpenedVideo> {
 
 async function probe(file: File, input: Input): Promise<OpenedVideo> {
   if (!(await input.canRead()))
-    throw new Error("This is not a video Utilora can read. Try MP4 or WebM.");
+    throw new Error("This is not a video ZappyKit can read. Try MP4 or WebM.");
   const video = await input.getPrimaryVideoTrack();
   if (!video)
     throw new Error(

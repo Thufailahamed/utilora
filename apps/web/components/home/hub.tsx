@@ -27,7 +27,7 @@ export function HomeSearchBox() {
       }}
     >
       <label className="grad-search">
-        <span className="sr-only">Search Utilora Home</span>
+        <span className="sr-only">Search ZappyKit Home</span>
         <Search size={20} aria-hidden />
         <input
           type="search"
@@ -87,7 +87,7 @@ export function HomeSearchAll() {
     <>
       <div className="grad-tools">
         <label className="grad-search">
-          <span className="sr-only">Search all of Utilora Home</span>
+          <span className="sr-only">Search all of ZappyKit Home</span>
           <Search size={20} aria-hidden />
           <input
             type="search"

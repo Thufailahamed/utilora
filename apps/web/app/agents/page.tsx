@@ -24,9 +24,9 @@ import { AdSlot } from "@/components/ads/ad-slot";
 import { CodeBlock } from "@/components/ui/code-block";
 
 export const metadata: Metadata = {
-  title: "Agent Hub — Utilora for AI agents",
+  title: "Agent Hub — ZappyKit for AI agents",
   description:
-    "Connect AI agents to Utilora tools through local stdio MCP, authenticated remote MCP, REST and canonical tool schemas.",
+    "Connect AI agents to ZappyKit tools through local stdio MCP, authenticated remote MCP, REST and canonical tool schemas.",
   alternates: { canonical: "/agents" },
 };
 
@@ -89,7 +89,7 @@ export default function AgentsPage() {
         <p className="eyebrow">Agent Hub · MCP & API for AI agents</p>
         <h1>Give your agent real tools, with clear boundaries.</h1>
         <p>
-          Utilora exposes {registry.length} published utilities to AI agents
+          ZappyKit exposes {registry.length} published utilities to AI agents
           using canonical machine-readable names, validated JSON schemas and two
           MCP transports: local stdio for on-device agents and authenticated
           remote Streamable HTTP for hosted agents.
@@ -147,7 +147,7 @@ export default function AgentsPage() {
       <section className="section" aria-labelledby="agent-what-heading">
         <SectionHeading
           id="agent-what-heading"
-          eyebrow="What Utilora provides"
+          eyebrow="What ZappyKit provides"
           title="Structured tools instead of vague commands"
           description="Every agent tool has one canonical ID, an input schema, an output schema, a validated example and explicit authentication and environment requirements."
         />

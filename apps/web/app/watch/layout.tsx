@@ -7,8 +7,8 @@ import "./watch-theme.css";
 
 export const metadata: Metadata = {
   title: {
-    default: "Utilora Watch — Global Movie, TV, Anime & Documentary Discovery",
-    template: "%s | Utilora Watch",
+    default: "ZappyKit Watch — Global Movie, TV, Anime & Documentary Discovery",
+    template: "%s | ZappyKit Watch",
   },
   description:
     "Discover movies, television series, anime, and documentaries by mood, language, runtime, and legal streaming availability.",

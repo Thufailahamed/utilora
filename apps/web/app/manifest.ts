@@ -3,8 +3,8 @@ import type { MetadataRoute } from "next";
 export default function manifest(): MetadataRoute.Manifest {
   return {
     id: "/",
-    name: "Utilora — Everyday tools. One place.",
-    short_name: "Utilora",
+    name: "ZappyKit — Everyday tools. One place.",
+    short_name: "ZappyKit",
     description:
       "A complete digital toolkit for people, developers and AI agents. Guest-first, local where possible.",
     lang: "en",
@@ -25,7 +25,7 @@ export default function manifest(): MetadataRoute.Manifest {
       {
         name: "Browse tools",
         short_name: "Tools",
-        description: "Search every published Utilora tool.",
+        description: "Search every published ZappyKit tool.",
         url: "/tools",
         icons: [{ src: "/icon-192.png", sizes: "192x192", type: "image/png" }],
       },

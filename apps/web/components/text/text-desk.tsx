@@ -175,7 +175,7 @@ export function TextDesk() {
     );
     const anchor = document.createElement("a");
     anchor.href = url;
-    anchor.download = "utilora-text.txt";
+    anchor.download = "zappykit-text.txt";
     anchor.click();
     setTimeout(() => URL.revokeObjectURL(url), 10_000);
   }

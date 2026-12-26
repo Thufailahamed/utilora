@@ -111,7 +111,7 @@ export const pdfToolUi: Record<string, ToolUiConfig> = {
       },
       {
         q: "Why can't I see metadata for a password-protected PDF?",
-        a: "Encrypted metadata cannot be read without the password. Use Unlock PDF with the authorized password first; Utilora never bypasses access controls.",
+        a: "Encrypted metadata cannot be read without the password. Use Unlock PDF with the authorized password first; ZappyKit never bypasses access controls.",
       },
     ],
   }),
@@ -148,7 +148,7 @@ export const pdfToolUi: Record<string, ToolUiConfig> = {
       },
       {
         q: "Can I send the extracted PDF to another tool?",
-        a: "Yes. After processing, open the result in a compatible Utilora tool through a local temporary transfer without re-uploading.",
+        a: "Yes. After processing, open the result in a compatible ZappyKit tool through a local temporary transfer without re-uploading.",
       },
     ],
   }),
@@ -1524,10 +1524,10 @@ export const pdfToolUi: Record<string, ToolUiConfig> = {
     faqs: [
       {
         q: "Is this the same as a digital certificate signature?",
-        a: "No. A certificate-based digital signature uses a private key and certificate with a cryptographic hash. Utilora's tool adds a visual signature image or script text.",
+        a: "No. A certificate-based digital signature uses a private key and certificate with a cryptographic hash. ZappyKit's tool adds a visual signature image or script text.",
       },
       {
-        q: "Does Utilora save my signature?",
+        q: "Does ZappyKit save my signature?",
         a: "No. Signature data exists only in the current page while you work and is cleared when you close or refresh the page.",
       },
     ],
@@ -1642,7 +1642,7 @@ export const pdfToolUi: Record<string, ToolUiConfig> = {
     faqs: [
       {
         q: "Why not just draw a black rectangle over text?",
-        a: "A rectangle drawn on top leaves the original text in the PDF, where it can be copied or extracted. Utilora's redaction renders each page with boxes burned in and discards the original content entirely.",
+        a: "A rectangle drawn on top leaves the original text in the PDF, where it can be copied or extracted. ZappyKit's redaction renders each page with boxes burned in and discards the original content entirely.",
       },
       {
         q: "Can I still search text in a redacted PDF?",
@@ -1854,7 +1854,7 @@ export const pdfToolUi: Record<string, ToolUiConfig> = {
       },
       {
         q: "Can I recover a forgotten owner password?",
-        a: "No. Utilora does not implement password cracking and cannot recover forgotten passwords.",
+        a: "No. ZappyKit does not implement password cracking and cannot recover forgotten passwords.",
       },
     ],
   }),
@@ -1888,8 +1888,8 @@ export const pdfToolUi: Record<string, ToolUiConfig> = {
       "The password and PDF are processed locally in your browser. The password is used only to decrypt this execution and is never logged, stored or sent anywhere.",
     faqs: [
       {
-        q: "I don't know the password — can Utilora remove it?",
-        a: "No. Utilora only unlocks PDFs with the authorized password. It does not crack or bypass passwords.",
+        q: "I don't know the password — can ZappyKit remove it?",
+        a: "No. ZappyKit only unlocks PDFs with the authorized password. It does not crack or bypass passwords.",
       },
       {
         q: "What happens if I enter the wrong password?",
@@ -1934,7 +1934,7 @@ export const pdfToolUi: Record<string, ToolUiConfig> = {
       "The invisible text layer uses a standard Latin font, so non-Latin scripts are not fully searchable in the PDF text layer. Rotation correction (OSD) is not yet implemented.",
     ],
     privacy:
-      "OCR runs locally using PDF.js rendering and Tesseract.js with WASM and language models served from utilora's own origin. Pages and extracted text are not uploaded.",
+      "OCR runs locally using PDF.js rendering and Tesseract.js with WASM and language models served from ZappyKit's own origin. Pages and extracted text are not uploaded.",
     faqs: [
       {
         q: "How do I turn a scanned PDF into a searchable PDF?",
@@ -1949,7 +1949,7 @@ export const pdfToolUi: Record<string, ToolUiConfig> = {
   pdf_repair: config({
     inputTitle: "Repair a damaged PDF",
     inputDescription:
-      "Choose a damaged or corrupted PDF. Utilora attempts safe structural recovery without modifying the original file.",
+      "Choose a damaged or corrupted PDF. ZappyKit attempts safe structural recovery without modifying the original file.",
     resultTitle: "Repaired PDF",
     runLabel: "Repair PDF",
     modeFields: [],
@@ -1975,7 +1975,7 @@ export const pdfToolUi: Record<string, ToolUiConfig> = {
       },
       {
         q: "Will the original file be changed?",
-        a: "No. Utilora only reads your local file and offers a separate repaired download.",
+        a: "No. ZappyKit only reads your local file and offers a separate repaired download.",
       },
     ],
   }),

@@ -5,7 +5,7 @@ import { WorkflowExecutions } from "@/components/workflows/workflow-local";
 
 export const metadata: Metadata = {
   title: "Workflow executions",
-  description: "Local execution history for a Utilora workflow.",
+  description: "Local execution history for a ZappyKit workflow.",
   robots: { index: false, follow: false },
 };
 

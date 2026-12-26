@@ -338,7 +338,7 @@ export function BatchProcessingPanel({
           mime: file.mime,
           bytes: file.bytes,
         })),
-        `utilora-${tool.slug}-batch`,
+        `zappykit-${tool.slug}-batch`,
       );
     } catch (cause) {
       setError(

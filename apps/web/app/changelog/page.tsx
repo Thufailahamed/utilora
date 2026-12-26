@@ -12,7 +12,7 @@ import {
 export const metadata: Metadata = {
   title: "Changelog",
   description:
-    "Verified product changes to Utilora: the website-first strategy update, Phase 1 product organization and the Phase 0 toolkit foundation.",
+    "Verified product changes to ZappyKit: the website-first strategy update, Phase 1 product organization and the Phase 0 toolkit foundation.",
   alternates: { canonical: "/changelog" },
 };
 

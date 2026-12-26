@@ -29,7 +29,7 @@ export function SubcategoryPage({
   const Icon = getCategoryIcon(category.id);
   const group =
     categoryGroups.find((item) => item.id === category.group)?.name ??
-    "Utilora";
+    "ZappyKit";
   const toneStyle = {
     "--tone": category.color,
     "--category-tone": category.color,
@@ -309,7 +309,7 @@ export function SubcategoryPage({
               </li>
               <li>
                 <LockKeyhole size={16} aria-hidden="true" />
-                The tool interface does not upload inputs to Utilora servers.
+                The tool interface does not upload inputs to ZappyKit servers.
               </li>
               <li>
                 <CheckCircle2 size={16} aria-hidden="true" />

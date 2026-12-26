@@ -315,7 +315,7 @@ export const primaryNav: MegaMenu[] = [
         title: "Browse",
         links: [
           {
-            label: "Utilora Home",
+            label: "ZappyKit Home",
             href: "/home",
             description: "Houses, rooms, plans and materials",
           },
@@ -334,7 +334,7 @@ export const primaryNav: MegaMenu[] = [
     href: "/developers",
     columns: [
       {
-        title: "Build with Utilora",
+        title: "Build with ZappyKit",
         links: [
           {
             label: "Open source",
@@ -545,7 +545,11 @@ export const quickLinks = [
     href: "/developers",
     description: "API, MCP, SDKs and docs",
   },
-  { label: "Agent Hub", href: "/agents", description: "Utilora for AI agents" },
+  {
+    label: "Agent Hub",
+    href: "/agents",
+    description: "ZappyKit for AI agents",
+  },
   {
     label: "Workflows",
     href: "/workflows",

@@ -83,7 +83,7 @@ export function WhereToWatchPanel({
         <div className="h-14 animate-pulse rounded-lg bg-white/5" />
       ) : items.length === 0 ? (
         <div className="rounded-lg border border-dashed border-white/10 bg-black/20 p-4 text-xs text-zinc-400">
-          No verified streaming availability recorded for <strong>{region}</strong> yet. Utilora
+          No verified streaming availability recorded for <strong>{region}</strong> yet. ZappyKit
           Watch never assumes global availability or fabricates streaming links.
         </div>
       ) : (

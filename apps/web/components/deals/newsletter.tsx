@@ -74,7 +74,7 @@ export function Newsletter() {
         <a className="dl-link" href="/deals/feed.xml">
           RSS feed
         </a>{" "}
-        has the same offers, and alerts inside Utilora already work.
+        has the same offers, and alerts inside ZappyKit already work.
       </Callout>
     );
   return (

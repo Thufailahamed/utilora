@@ -5,7 +5,7 @@ import "../../design/design.css";
 import "../home.css";
 
 export const metadata = {
-  title: "Search Utilora Home",
+  title: "Search ZappyKit Home",
   description: "Search houses, rooms, gardens, furniture and materials.",
   robots: { index: false, follow: true },
   alternates: { canonical: "/home/search" },
@@ -16,11 +16,11 @@ export default function Page() {
       <Breadcrumbs
         items={[
           { label: "Home", href: "/" },
-          { label: "Utilora Home", href: "/home" },
+          { label: "ZappyKit Home", href: "/home" },
           { label: "Search" },
         ]}
       />
-      <PageHeader title="Search Utilora Home" />
+      <PageHeader title="Search ZappyKit Home" />
       <HomeSearchAll />
     </div>
   );

@@ -12,7 +12,7 @@ import {
 export const metadata: Metadata = {
   title: "Pricing & plans",
   description:
-    "Utilora is free to use today. Compare the available Free guest plan with planned human, developer and business foundations. No payments are active.",
+    "ZappyKit is free to use today. Compare the available Free guest plan with planned human, developer and business foundations. No payments are active.",
   alternates: { canonical: "/pricing" },
 };
 
@@ -137,7 +137,7 @@ export default function PricingPage() {
       <PageHeader
         eyebrow="Pricing foundations"
         title="Free today. Paid plans are foundations, not offers."
-        description="Utilora is free to use while paid infrastructure is being prepared. The plans below describe product direction from the entitlement model; no prices are final and no purchase button is enabled."
+        description="ZappyKit is free to use while paid infrastructure is being prepared. The plans below describe product direction from the entitlement model; no prices are final and no purchase button is enabled."
         actions={<Badge tone="warning">No payments active</Badge>}
       />
 

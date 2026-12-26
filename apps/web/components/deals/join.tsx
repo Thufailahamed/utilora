@@ -5,7 +5,7 @@ import { CopyButton } from "@/components/ui/copy-button";
 import { dealsApi, messageFor } from "@/lib/deals/client";
 import { HumanCheck } from "./human";
 
-/** One Utilora profile serves Play and Deals. It needs no email or password. */
+/** One ZappyKit profile serves Play and Deals. It needs no email or password. */
 export function JoinDialog({
   open,
   onClose,

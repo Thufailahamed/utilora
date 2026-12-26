@@ -4,7 +4,7 @@ import { LegalDraftPage } from "@/components/content/legal-page";
 export const metadata: Metadata = {
   title: "Privacy policy — draft",
   description:
-    "Draft privacy policy describing what the current Utilora implementation stores locally and when remote requests occur.",
+    "Draft privacy policy describing what the current ZappyKit implementation stores locally and when remote requests occur.",
   alternates: { canonical: "/privacy" },
 };
 

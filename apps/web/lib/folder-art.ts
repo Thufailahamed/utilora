@@ -203,7 +203,7 @@ export async function downloadPack(
   });
   saveFile(
     new Blob([new Uint8Array(bytes)], { type: "application/zip" }),
-    `utilora-folders-${format}.zip`,
+    `zappykit-folders-${format}.zip`,
   );
 }
 

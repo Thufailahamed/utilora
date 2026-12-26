@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Play privacy, cookies and community rules",
   description:
-    "What Utilora Play stores, the one cookie it sets, rules for players and how to remove your data.",
+    "What ZappyKit Play stores, the one cookie it sets, rules for players and how to remove your data.",
   alternates: { canonical: "/play/policies" },
 };
 
@@ -13,7 +13,7 @@ export default function PoliciesPage() {
     <div className="pl-prose">
       <h1>Privacy, cookies and community rules</h1>
       <p>
-        These notes cover Utilora Play. The site-wide{" "}
+        These notes cover ZappyKit Play. The site-wide{" "}
         <Link href="/privacy">privacy policy</Link>,{" "}
         <Link href="/terms">terms</Link> and{" "}
         <Link href="/cookies">cookie policy</Link> also apply.

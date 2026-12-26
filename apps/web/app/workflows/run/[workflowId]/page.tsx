@@ -54,7 +54,7 @@ export async function generateMetadata({
     description: ui.description,
     alternates: { canonical: `/workflows/run/${workflow.id}` },
     openGraph: {
-      title: `${ui.title} workflow | Utilora`,
+      title: `${ui.title} workflow | ZappyKit`,
       description: ui.description,
       url: `/workflows/run/${workflow.id}`,
       type: "website",
@@ -62,7 +62,7 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: `${ui.title} workflow | Utilora`,
+      title: `${ui.title} workflow | ZappyKit`,
       description: ui.description,
       images: [OG_IMAGE.url],
     },

@@ -36,13 +36,13 @@ const API = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8787";
 export const developerPages: Record<string, DeveloperDocPage> = {
   docs: {
     title: "Documentation",
-    lead: "Everything a developer or AI agent needs to discover, inspect and execute Utilora tools through REST, MCP, SDKs and the CLI.",
+    lead: "Everything a developer or AI agent needs to discover, inspect and execute ZappyKit tools through REST, MCP, SDKs and the CLI.",
     sections: [
       {
         id: "start-here",
         title: "Start here",
         paragraphs: [
-          "Utilora exposes one canonical tool registry through several interfaces. Schemas, examples and limits in this portal are generated from that registry so the docs stay aligned with the implementation.",
+          "ZappyKit exposes one canonical tool registry through several interfaces. Schemas, examples and limits in this portal are generated from that registry so the docs stay aligned with the implementation.",
         ],
         links: [
           {
@@ -95,13 +95,13 @@ export const developerPages: Record<string, DeveloperDocPage> = {
   },
   quickstart: {
     title: "Quickstart",
-    lead: "Make your first authenticated Utilora tool execution in four steps using a scoped API key.",
+    lead: "Make your first authenticated ZappyKit tool execution in four steps using a scoped API key.",
     sections: [
       {
         id: "prerequisites",
         title: "Prerequisites",
         bullets: [
-          "A running Utilora API Worker. Local development defaults to http://localhost:8787.",
+          "A running ZappyKit API Worker. Local development defaults to http://localhost:8787.",
           "A scoped API key created by an operator (development keys are provisioned through the admin API).",
           "The key must include the tools:execute scope to run tools.",
         ],
@@ -431,12 +431,12 @@ export const developerPages: Record<string, DeveloperDocPage> = {
   },
   playground: {
     title: "API playground",
-    lead: "Send a real authenticated request to the configured Utilora API. Nothing is simulated: if the request fails, you see the real error and status.",
+    lead: "Send a real authenticated request to the configured ZappyKit API. Nothing is simulated: if the request fails, you see the real error and status.",
     sections: [],
   },
   mcp: {
     title: "MCP overview",
-    lead: "Utilora ships a local stdio MCP server and a remote Streamable HTTP MCP server built with the official TypeScript MCP SDK.",
+    lead: "ZappyKit ships a local stdio MCP server and a remote Streamable HTTP MCP server built with the official TypeScript MCP SDK.",
     sections: [
       {
         id: "two-transports",
@@ -489,7 +489,7 @@ export const developerPages: Record<string, DeveloperDocPage> = {
   },
   "mcp/local": {
     title: "Local MCP",
-    lead: "Run Utilora's stdio MCP server from a local MCP client. Tool calls stay on your machine and use the shared runtime directly.",
+    lead: "Run ZappyKit's stdio MCP server from a local MCP client. Tool calls stay on your machine and use the shared runtime directly.",
     sections: [
       {
         id: "configure",
@@ -542,7 +542,7 @@ export const developerPages: Record<string, DeveloperDocPage> = {
   },
   "mcp/remote": {
     title: "Remote MCP",
-    lead: "Connect a remote agent to Utilora through an authenticated Streamable HTTP MCP endpoint that delegates execution to the REST API.",
+    lead: "Connect a remote agent to ZappyKit through an authenticated Streamable HTTP MCP endpoint that delegates execution to the REST API.",
     sections: [
       {
         id: "endpoint",
@@ -638,7 +638,7 @@ export const developerPages: Record<string, DeveloperDocPage> = {
   },
   "sdk/typescript": {
     title: "TypeScript SDK",
-    lead: "A small typed client for the Utilora REST API located at packages/sdk-typescript.",
+    lead: "A small typed client for the ZappyKit REST API located at packages/sdk-typescript.",
     sections: [
       {
         id: "usage",
@@ -743,7 +743,7 @@ except UtiloraError as error:
   },
   cli: {
     title: "CLI",
-    lead: "The Utilora command line runs tools locally in Node or calls the remote API with --remote.",
+    lead: "The ZappyKit command line runs tools locally in Node or calls the remote API with --remote.",
     sections: [
       {
         id: "commands",
@@ -787,7 +787,7 @@ node packages/cli/index.ts mcp start`,
   },
   integrations: {
     title: "Integrations",
-    lead: "Which ways of connecting to Utilora are verified, which are unverified, and what does not exist yet.",
+    lead: "Which ways of connecting to ZappyKit are verified, which are unverified, and what does not exist yet.",
     sections: [
       {
         id: "matrix",
@@ -973,7 +973,7 @@ node packages/cli/index.ts mcp start`,
   },
   "rate-limits": {
     title: "Rate limits & quotas",
-    lead: "Utilora separates optional edge rate limiting from per-account quotas and credits enforced atomically in D1.",
+    lead: "ZappyKit separates optional edge rate limiting from per-account quotas and credits enforced atomically in D1.",
     sections: [
       {
         id: "account-quotas",
@@ -1043,7 +1043,7 @@ node packages/cli/index.ts mcp start`,
         title: "Current key lifecycle",
         bullets: [
           "An operator creates an account and issues a scoped key through the admin API.",
-          "The raw key is shown once. Utilora stores only its SHA-256 digest, metadata and last-used timestamp.",
+          "The raw key is shown once. ZappyKit stores only its SHA-256 digest, metadata and last-used timestamp.",
           "Operators can rotate a key (new secret, old key revoked) or revoke a key.",
           "Keys support seven scopes (tools:execute, usage:read, executions:read, files:write, files:read, jobs:write, jobs:read), an optional expiry and a per-key daily limit.",
         ],

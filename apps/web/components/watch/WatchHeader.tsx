@@ -92,9 +92,9 @@ export function WatchHeader() {
       <header
         className={`uw-header ${stuck ? "uw-stuck" : ""} ${!isHome ? "uw-inner" : ""}`}
       >
-        <Link href="/watch" className="uw-brand" aria-label="Utilora Watch home">
+        <Link href="/watch" className="uw-brand" aria-label="ZappyKit Watch home">
           <img alt="" width={30} height={30} src="/watch-ui/mark.svg" />
-          <b>utilora</b>
+          <b>zappykit</b>
           <span>watch</span>
         </Link>
 

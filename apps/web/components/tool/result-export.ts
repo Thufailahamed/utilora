@@ -51,7 +51,7 @@ export function getResultExport(
   inputs: Record<string, unknown>,
 ): ResultExport {
   const data = asRecord(output);
-  const baseName = `utilora-${toolSlug}-result`;
+  const baseName = `zappykit-${toolSlug}-result`;
   const json = JSON.stringify(data, null, 2);
   if (toolId === "percentage_calculator") {
     const value = Number(data.value);
@@ -93,7 +93,7 @@ export function getResultExport(
       downloadContent: svg,
       mime: "image/svg+xml",
       extension: "svg",
-      filename: "utilora-qr.svg",
+      filename: "zappykit-qr.svg",
     };
   }
   if (toolId === "sha256_checksum") {
@@ -103,7 +103,7 @@ export function getResultExport(
       downloadContent: `${result}\n`,
       mime: "text/plain",
       extension: "txt",
-      filename: "utilora-sha256.txt",
+      filename: "zappykit-sha256.txt",
     };
   }
   if (toolId === "uuid_generator") {
@@ -114,7 +114,7 @@ export function getResultExport(
       downloadContent: `${text}\n`,
       mime: "text/plain",
       extension: "txt",
-      filename: "utilora-uuids.txt",
+      filename: "zappykit-uuids.txt",
     };
   }
   if (toolId === "base64_converter") {

@@ -23,7 +23,7 @@ import { techMeta } from "@/lib/tech/seo";
 export const metadata = techMeta({
   title: "Search Tech",
   description:
-    "Search products, calculators, guides and terms in Utilora Tech.",
+    "Search products, calculators, guides and terms in ZappyKit Tech.",
   path: "/tech/search",
   index: false,
 });

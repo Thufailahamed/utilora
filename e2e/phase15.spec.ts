@@ -12,7 +12,7 @@ const designs = allDesigns.filter((design) => SAMPLE.includes(design.id));
 import { readFile } from "node:fs/promises";
 test("library, saved templates and accessible filters", async ({ page }) => {
   await page.goto("/templates", { waitUntil: "networkidle" });
-  await page.getByLabel("Opens in").selectOption("Utilora");
+  await page.getByLabel("Opens in").selectOption("ZappyKit");
   await expect(page.locator(".tg-bar p[role='status']")).toHaveText(
     `${allDesigns.length} templates`,
   );
@@ -175,7 +175,7 @@ test("collections, data graphics and untrusted JSON", async ({
 }) => {
   page.on("dialog", (d) => d.accept("Study"));
   await page.goto("/templates", { waitUntil: "networkidle" });
-  await page.getByLabel("Opens in").selectOption("Utilora");
+  await page.getByLabel("Opens in").selectOption("ZappyKit");
   if (!isMobile) {
     const card = page.locator('[data-id="typst-minimal-cv"]');
     await page

@@ -10,7 +10,7 @@ export default function WatchNotFound() {
       </p>
       <div className="flex justify-center gap-3 pt-2">
         <Link href="/watch" className="uw-btn uw-btn-primary">
-          Explore Utilora Watch
+          Explore ZappyKit Watch
         </Link>
         <Link href="/watch/discover" className="uw-btn uw-btn-ghost">
           Search Catalog

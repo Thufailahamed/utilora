@@ -142,7 +142,7 @@ function MobileDrawer({
             className="brand"
             href="/"
             onClick={onClose}
-            aria-label="Utilora home"
+            aria-label="ZappyKit home"
           >
             <Asterisk
               className="brand-mark"
@@ -371,14 +371,14 @@ export function SiteHeader() {
           </ul>
         </div>
         <div className="sh-bar">
-          <Link className="brand" href="/" aria-label="Utilora home">
+          <Link className="brand" href="/" aria-label="ZappyKit home">
             <Asterisk
               className="brand-mark"
               size={26}
               strokeWidth={3.4}
               aria-hidden="true"
             />
-            <span>utilora</span>
+            <span>zappykit</span>
           </Link>
 
           <nav className="sh-nav" aria-label="Primary">
@@ -514,7 +514,7 @@ export function SiteHeader() {
                 <div className="account-menu">
                   <div className="account-menu-head">
                     <span className="badge badge-accent">Guest</span>
-                    <strong>Using Utilora locally</strong>
+                    <strong>Using ZappyKit locally</strong>
                     <p>No account is required for tools or workspace data.</p>
                   </div>
                   <div role="menu" aria-label="Account">

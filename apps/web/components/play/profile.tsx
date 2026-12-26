@@ -45,7 +45,7 @@ export function ProfileView({ all }: { all: Card[] }) {
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = "utilora-play-progress.json";
+    a.download = "zappykit-play-progress.json";
     a.click();
     URL.revokeObjectURL(url);
   }

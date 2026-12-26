@@ -1,5 +1,5 @@
 /**
- * Hub content for Utilora Daily: collections, education and quick timers.
+ * Hub content for ZappyKit Daily: collections, education and quick timers.
  * Kept free of engine imports so category pages stay light.
  */
 
@@ -82,7 +82,7 @@ export const DAILY_EDUCATION: {
 }[] = [
   {
     title: "Why timestamp-based timers survive background tabs",
-    body: "Browsers throttle timers in background tabs, sometimes to once a minute. Instead of counting ticks, Utilora records the end timestamp and computes remaining time from the clock every time it renders. A throttled tab simply shows the right time when it wakes up.",
+    body: "Browsers throttle timers in background tabs, sometimes to once a minute. Instead of counting ticks, ZappyKit records the end timestamp and computes remaining time from the clock every time it renders. A throttled tab simply shows the right time when it wakes up.",
     minutes: 3,
   },
   {
@@ -92,7 +92,7 @@ export const DAILY_EDUCATION: {
   },
   {
     title: "Estimates are not guarantees",
-    body: "Electricity bills depend on your tariff and appliances. Expiry dates are estimates. Weighted decisions reflect the weights you give. Utilora labels estimates clearly and shows the formula so you can check the assumptions.",
+    body: "Electricity bills depend on your tariff and appliances. Expiry dates are estimates. Weighted decisions reflect the weights you give. ZappyKit labels estimates clearly and shows the formula so you can check the assumptions.",
     minutes: 2,
   },
   {

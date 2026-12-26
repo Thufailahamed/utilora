@@ -25,7 +25,7 @@ const config: Record<
 > = {
   login: {
     eyebrow: "Account access",
-    title: "Sign in to Utilora",
+    title: "Sign in to ZappyKit",
     lead: "Account sign-in is planned for a future phase when a real authentication service is configured.",
     submit: "Sign in unavailable",
     fields: [
@@ -48,7 +48,7 @@ const config: Record<
   },
   register: {
     eyebrow: "Create an account",
-    title: "Create a Utilora account",
+    title: "Create a ZappyKit account",
     lead: "Accounts will let you sync workspace data across devices once identity and cloud storage are configured.",
     submit: "Registration unavailable",
     fields: [
@@ -153,7 +153,7 @@ export const authMeta: Record<
   register: {
     title: "Create account",
     description:
-      "Registration is not enabled yet. Use Utilora as a guest with a local workspace.",
+      "Registration is not enabled yet. Use ZappyKit as a guest with a local workspace.",
   },
   forgot: {
     title: "Forgot password",

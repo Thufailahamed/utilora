@@ -8,7 +8,7 @@ import { getDeals } from "@/lib/deals/server";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
-  title: "How Utilora checks offers and earns money",
+  title: "How ZappyKit checks offers and earns money",
   description:
     "Where offers come from, what each check label means, how the order is decided, what affiliate links do and how to ask for a removal.",
   alternates: { canonical: "/deals/how-it-works" },

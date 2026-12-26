@@ -1,4 +1,4 @@
-/* Utilora Play. Uses the site's theme variables; classes are prefixed pl-. */
+/* ZappyKit Play. Uses the site's theme variables; classes are prefixed pl-. */
 .site-main:has(.pl) {
   width: min(100% - 48px, 1400px);
 }

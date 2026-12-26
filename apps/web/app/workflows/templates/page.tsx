@@ -32,7 +32,7 @@ import {
 export const metadata: Metadata = {
   title: "Workflow templates",
   description:
-    "Implemented workflow templates available in Utilora, with planned workflows clearly separated.",
+    "Implemented workflow templates available in ZappyKit, with planned workflows clearly separated.",
   alternates: { canonical: "/workflows/templates" },
 };
 

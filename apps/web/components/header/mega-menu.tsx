@@ -102,7 +102,7 @@ const ICONS: Record<string, LucideIcon> = {
   "Room planner": DraftingCompass,
   "Home calculators": Calculator,
   "Home projects": ClipboardList,
-  "Utilora Home": House,
+  "ZappyKit Home": House,
   "Home collections": FolderKanban,
 };
 

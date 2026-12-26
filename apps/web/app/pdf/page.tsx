@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     "47 local-first PDF tools: merge, split, organize, compress to a target size, convert PDFs and images, edit, sign, fill forms, redact, OCR and compare.",
   alternates: { canonical: "/pdf" },
   openGraph: {
-    title: "Utilora PDF — complete local-first PDF toolkit",
+    title: "ZappyKit PDF — complete local-first PDF toolkit",
     description:
       "Organize, convert, edit, compress, protect and inspect PDFs in your browser. No upload required for standard tools.",
     url: "/pdf",
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Utilora PDF — 47 PDF tools that run locally",
+    title: "ZappyKit PDF — 47 PDF tools that run locally",
     description:
       "Merge, split, convert, edit, compress, sign, redact, OCR and compare PDFs locally in your browser.",
     images: [OG_IMAGE.url],
@@ -95,7 +95,7 @@ const CHAINS: { title: string; note: string; steps: [string, string][] }[] = [
 
 const PDF_FAQS = [
   {
-    q: "Are Utilora PDF tools free and private?",
+    q: "Are ZappyKit PDF tools free and private?",
     a: "Yes. Standard PDF tools are free, guest-first and run locally in your browser using PDF.js, pdf-lib, Canvas and WebAssembly. Your files are not uploaded. Remote API execution happens only when you explicitly call the API with an authorized key.",
   },
   {
@@ -107,16 +107,16 @@ const PDF_FAQS = [
     a: "Yes. Redact PDF re-renders every page with your boxes painted black and writes a brand-new image-only PDF without the original text layer, metadata, annotations, forms, attachments, scripts or hidden layers. The trade-off is that output text is no longer searchable.",
   },
   {
-    q: "Can Utilora compress any PDF to an exact size such as 200 KB?",
+    q: "Can ZappyKit compress any PDF to an exact size such as 200 KB?",
     a: "Not always. Compress PDF to target size runs at most 10 bounded optimization attempts and shows the actual output size and every attempt. If your target is unreachable without unacceptable quality loss, it returns the closest achievable result with targetMet=false instead of pretending it succeeded.",
   },
   {
-    q: "Can Utilora remove a PDF password I do not know?",
+    q: "Can ZappyKit remove a PDF password I do not know?",
     a: "No. Unlock PDF requires the authorized password and never cracks, brute-forces or bypasses passwords. Protect PDF uses AES-256 or AES-128 encryption with user and owner passwords.",
   },
   {
     q: "Are visual signatures legally binding digital signatures?",
-    a: "No. Sign PDF adds a visual electronic signature (drawn, typed or uploaded image). It is not a certificate-based cryptographic signature and does not guarantee legal validity in every jurisdiction. Utilora warns when existing signature fields are present.",
+    a: "No. Sign PDF adds a visual electronic signature (drawn, typed or uploaded image). It is not a certificate-based cryptographic signature and does not guarantee legal validity in every jurisdiction. ZappyKit warns when existing signature fields are present.",
   },
   {
     q: "Can I edit text that already exists inside a PDF?",
@@ -171,7 +171,7 @@ export default function PdfCategoryHome() {
   const jsonLd = [
     breadcrumbJsonLd(breadcrumbItems),
     collectionPageJsonLd({
-      name: "Utilora PDF tools",
+      name: "ZappyKit PDF tools",
       description: metadata.description as string,
       path: "/pdf",
       tools: allTools,

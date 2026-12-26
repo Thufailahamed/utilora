@@ -56,7 +56,7 @@ function landingJsonLd({
       softwareVersion: tool.version,
       publisher: {
         "@type": "Organization",
-        name: "Utilora",
+        name: "ZappyKit",
         url: absoluteUrl("/"),
       },
     },

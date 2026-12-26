@@ -18,7 +18,7 @@ import {
 export const metadata: Metadata = {
   title: "Roadmap",
   description:
-    "Utilora follows a website-first development strategy. See what is live now, what is next for the website, developer platform and tools, and which native mobile work is deferred.",
+    "ZappyKit follows a website-first development strategy. See what is live now, what is next for the website, developer platform and tools, and which native mobile work is deferred.",
   alternates: { canonical: "/roadmap" },
 };
 
@@ -95,7 +95,7 @@ export default function RoadmapPage() {
       <PageHeader
         eyebrow="Roadmap"
         title="Website-first: what exists, what is next, and what is deferred."
-        description="Utilora is built in verified increments. The public website, backend, shared tool engines, developer APIs, MCP servers, developer portal and admin dashboard come first. Native iOS and Android development is deferred."
+        description="ZappyKit is built in verified increments. The public website, backend, shared tool engines, developer APIs, MCP servers, developer portal and admin dashboard come first. Native iOS and Android development is deferred."
         actions={
           <Link href="/explore" className="button button-primary">
             Explore current divisions

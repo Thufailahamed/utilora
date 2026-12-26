@@ -45,7 +45,7 @@ export default async function Page(props: Props) {
       <Breadcrumbs
         items={[
           { label: "Home", href: "/" },
-          { label: "Utilora Home", href: "/home" },
+          { label: "ZappyKit Home", href: "/home" },
           { label: "Collections", href: "/home/collections" },
           { label: c.title },
         ]}

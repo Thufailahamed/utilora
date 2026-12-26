@@ -38,7 +38,7 @@ export default function TechLayout({
         <Link href="/tech/glossary">Glossary</Link>
         <Link href="/tech/brands">Brands</Link>
       </nav>
-      <nav className="tc-end is-more" aria-label="More on Utilora">
+      <nav className="tc-end is-more" aria-label="More on ZappyKit">
         <Link href="/deals/category/electronics">Tech deals</Link>
         <Link href="/discover">Sites worth knowing</Link>
         <Link href="/play">Browser games</Link>

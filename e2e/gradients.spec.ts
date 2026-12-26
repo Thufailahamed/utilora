@@ -136,7 +136,7 @@ test("raster page offers no upscaled size", async ({ page }) => {
 test("applies a gradient in the template editor", async ({ page }) => {
   page.on("dialog", (d) => d.accept());
   await page.goto("/gradients/sunrise-drift", { waitUntil: "networkidle" });
-  await page.getByRole("link", { name: "Use in Utilora Templates" }).click();
+  await page.getByRole("link", { name: "Use in ZappyKit Templates" }).click();
   await page.waitForURL("**/templates");
   await page.goto("/templates/typst-invoice-pro", { waitUntil: "networkidle" });
   const edit = page

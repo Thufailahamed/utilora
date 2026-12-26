@@ -104,7 +104,7 @@ export async function generateMetadata({
     description: tool.description,
     alternates: { canonical: `/${tool.category}/${tool.slug}` },
     openGraph: {
-      title: `${tool.name} | Utilora`,
+      title: `${tool.name} | ZappyKit`,
       description: tool.description,
       url: `/${tool.category}/${tool.slug}`,
       type: "website",
@@ -112,7 +112,7 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: `${tool.name} | Utilora`,
+      title: `${tool.name} | ZappyKit`,
       description: tool.description,
       images: [OG_IMAGE.url],
     },
@@ -322,7 +322,7 @@ UTILORA_API_URL=${apiBase} UTILORA_API_KEY=... \\
               />
               <CollectionPicker toolId={tool.id} toolName={tool.name} />
               <ShareButton
-                title={`${tool.name} — Utilora`}
+                title={`${tool.name} — ZappyKit`}
                 text={tool.description}
               />
             </div>
@@ -363,7 +363,7 @@ UTILORA_API_URL=${apiBase} UTILORA_API_KEY=... \\
               <Callout title="Your files stay local" tone="accent">
                 Files selected in this tool are read in your browser for this
                 execution. They are not uploaded. Use “Save locally” only if you
-                explicitly want to keep a copy in your Utilora file library on
+                explicitly want to keep a copy in your ZappyKit file library on
                 this device.
               </Callout>
             )}

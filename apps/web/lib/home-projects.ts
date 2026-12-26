@@ -101,7 +101,10 @@ export function createHomeProject(name: string): HomeProject {
   const now = Date.now();
   let linked: string | undefined;
   try {
-    linked = createProject(name, "Home project. Open it from Utilora Home.").id;
+    linked = createProject(
+      name,
+      "Home project. Open it from ZappyKit Home.",
+    ).id;
   } catch {
     // The general workspace is full. The home project works without it.
   }

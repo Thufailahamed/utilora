@@ -1,4 +1,4 @@
-/* The look of Utilora Deals: light, tickets and the wall. Layout and controls
+/* The look of ZappyKit Deals: light, tickets and the wall. Layout and controls
    live in deals.css. --tone is the category colour, --mx/--my the pointer. */
 .dl {
   --out: cubic-bezier(0.22, 1, 0.36, 1);

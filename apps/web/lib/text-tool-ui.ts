@@ -62,7 +62,7 @@ function build(id: string, spec: Spec): ToolUiConfig {
       ...(spec.faq ?? []).map(([q, a]) => ({ q, a })),
       {
         q: "Is my text uploaded?",
-        a: "No. This tool runs in your browser. Text is only sent to the Utilora API or MCP server if you deliberately call those interfaces yourself.",
+        a: "No. This tool runs in your browser. Text is only sent to the ZappyKit API or MCP server if you deliberately call those interfaces yourself.",
       },
       {
         q: "What is the input limit?",

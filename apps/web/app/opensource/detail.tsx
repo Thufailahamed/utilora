@@ -336,7 +336,7 @@ function ReadmeSteps({ r, s }: { r: Repo; s: Setup }) {
               : "The README has no plain install commands we could copy"}
             , at commit{" "}
             <a href={base + "/commit/" + s.sha}>{s.sha.slice(0, 10)}</a> on{" "}
-            {setupDate}. Utilora has not run them.
+            {setupDate}. ZappyKit has not run them.
           </p>
           <Out href={s.readme}>Open the README</Out>
         </section>
@@ -648,7 +648,7 @@ export function Detail({ r, crumbs }: { r: Repo; crumbs: ReactNode }) {
             </p>
             <p>
               Names, logos and pictures belong to their owners. Showing them
-              does not mean the project endorses Utilora.
+              does not mean the project endorses ZappyKit.
             </p>
           </section>
         </div>

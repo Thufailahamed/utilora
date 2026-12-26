@@ -19,7 +19,7 @@ import {
 
 export const metadata: Metadata = {
   title: "Account overview",
-  description: "Your Utilora account status.",
+  description: "Your ZappyKit account status.",
   robots: { index: false, follow: false },
 };
 
@@ -95,7 +95,7 @@ export default function AccountPage() {
       />
       <PageHeader
         eyebrow="Account status"
-        title="You are using Utilora as a guest."
+        title="You are using ZappyKit as a guest."
         description="Every published browser tool and the local workspace work without an account. End-user authentication is not configured on this deployment, so no profile, session or cloud sync is shown as active."
         actions={
           <>

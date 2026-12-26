@@ -3,7 +3,7 @@
 import { useEffect, useRef } from "react";
 
 /**
- * Moving version of a Utilora Studio design. It sits over the still preview,
+ * Moving version of a ZappyKit Studio design. It sits over the still preview,
  * stops off screen, and draws nothing when WebGL is missing. `paused` holds the
  * current frame, and `bend` lets a mouse push the artwork around. Reduced
  * motion gets one still frame.

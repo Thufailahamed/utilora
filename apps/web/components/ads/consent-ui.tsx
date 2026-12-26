@@ -30,14 +30,14 @@ export function ConsentBanner() {
         <strong>
           {honourGpc
             ? "Global Privacy Control detected"
-            : "Choose how Utilora may use optional data"}
+            : "Choose how ZappyKit may use optional data"}
         </strong>
         <p>
           {honourGpc
             ? "Your browser sent a Global Privacy Control signal. Optional analytics and advertising are off. "
             : config.enabled
-              ? "Utilora can show ads from Google AdSense and measure aggregate usage to keep tools free. Optional scripts load only after you choose. "
-              : "Utilora offers optional privacy choices for analytics and advertising. Optional scripts load only after you choose. "}
+              ? "ZappyKit can show ads from Google AdSense and measure aggregate usage to keep tools free. Optional scripts load only after you choose. "
+              : "ZappyKit offers optional privacy choices for analytics and advertising. Optional scripts load only after you choose. "}
           <Link href="/privacy-choices">Manage preferences</Link> ·{" "}
           <Link href="/cookies">Cookies</Link> ·{" "}
           <Link href="/privacy">Privacy</Link>

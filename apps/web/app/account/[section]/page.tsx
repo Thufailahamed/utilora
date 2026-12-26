@@ -23,7 +23,7 @@ const sections = {
   devices: {
     title: "Devices",
     description:
-      "Utilora does not track signed-in devices because there are no end-user sessions. Local workspace data is tied to this browser, not an account.",
+      "ZappyKit does not track signed-in devices because there are no end-user sessions. Local workspace data is tied to this browser, not an account.",
   },
   preferences: {
     title: "Preferences",
@@ -38,7 +38,7 @@ const sections = {
   notifications: {
     title: "Notifications",
     description:
-      "No email, browser push or account notifications are configured. Utilora does not send messages you did not trigger.",
+      "No email, browser push or account notifications are configured. ZappyKit does not send messages you did not trigger.",
   },
   subscription: {
     title: "Subscription",
@@ -175,7 +175,7 @@ export default async function AccountSectionPage({
           <Badge tone="outline">No session service</Badge>
         </div>
         <p className="muted">
-          Utilora cannot show a list of signed-in devices because no sign-in
+          ZappyKit cannot show a list of signed-in devices because no sign-in
           service exists. The local workspace on this browser may contain
           favorites, saved results, collections, projects and local files; those
           are not an account and cannot be remotely revoked from this page.
@@ -264,7 +264,7 @@ export default async function AccountSectionPage({
     delete: (
       <div className="stack">
         <Callout title="No account exists to delete" tone="neutral">
-          You are using Utilora as a guest. Account deletion, export and
+          You are using ZappyKit as a guest. Account deletion, export and
           retention workflows will be implemented only when accounts exist. To
           erase local workspace data now, use Settings → Local storage.
         </Callout>

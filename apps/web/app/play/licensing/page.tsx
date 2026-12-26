@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Game licensing and takedowns",
   description:
-    "How games on Utilora Play are reviewed, and how to report a copyright problem.",
+    "How games on ZappyKit Play are reviewed, and how to report a copyright problem.",
   alternates: { canonical: "/play/licensing" },
 };
 

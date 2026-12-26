@@ -43,7 +43,7 @@ crons = ["*/15 * * * *"]
 [env.production]
 name = "utilora-api-production"
 [env.production.vars]
-WEB_ORIGIN = "https://utilora-web-production.thufailahamed627.workers.dev"
+WEB_ORIGIN = "https://zappykit.com"
 [[env.production.d1_databases]]
 binding = "DB"
 database_name = "utilora-production"

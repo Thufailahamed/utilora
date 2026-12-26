@@ -24,7 +24,7 @@ import { developerNav } from "@/lib/developer-nav";
 export const metadata: Metadata = {
   title: "Developer portal",
   description:
-    "Build with Utilora through the REST API, local and remote MCP servers, TypeScript and Python SDKs, CLI and the real API playground.",
+    "Build with ZappyKit through the REST API, local and remote MCP servers, TypeScript and Python SDKs, CLI and the real API playground.",
   alternates: { canonical: "/developers" },
 };
 
@@ -127,8 +127,8 @@ export default function DevelopersPage() {
         items={[{ label: "Home", href: "/" }, { label: "Developers" }]}
       />
       <section className="docs-overview-hero">
-        <p className="eyebrow">Utilora developers</p>
-        <h1>Build with Utilora.</h1>
+        <p className="eyebrow">ZappyKit developers</p>
+        <h1>Build with ZappyKit.</h1>
         <p>
           One canonical registry of validated tools, exposed through the
           versioned REST API, local and remote MCP servers, TypeScript and

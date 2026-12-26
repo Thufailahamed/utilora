@@ -7,7 +7,7 @@ import { games } from "@/lib/play/games";
 export const metadata: Metadata = {
   title: "Game leaderboards",
   description:
-    "Daily, weekly, monthly and all-time score tables for Utilora Play.",
+    "Daily, weekly, monthly and all-time score tables for ZappyKit Play.",
   alternates: { canonical: "/play/leaderboards" },
   ...(hasPlayApi ? {} : { robots: { index: false } }),
 };

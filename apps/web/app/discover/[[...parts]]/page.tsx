@@ -61,7 +61,7 @@ export async function generateMetadata({ params }: Props) {
       site?.description ??
       "Explore " +
         title.toLowerCase() +
-        " on Utilora. Find websites and apps, compare features and save favorites to your browser.",
+        " on ZappyKit. Find websites and apps, compare features and save favorites to your browser.",
     alternates: { canonical: path },
     robots: { index, follow: true },
   };

@@ -6,7 +6,7 @@ import "../gradients.css";
 export const metadata = {
   title: "Gradient sources and licences",
   description:
-    "Where every Utilora gradient comes from, its licence, and libraries we link to but do not copy.",
+    "Where every ZappyKit gradient comes from, its licence, and libraries we link to but do not copy.",
   alternates: { canonical: "/gradients/sources" },
 };
 

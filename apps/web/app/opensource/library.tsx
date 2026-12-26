@@ -115,7 +115,7 @@ const labels = {
   popular: "Most stars",
   active: "Last push",
   new: "Newest",
-  trending: "Utilora Trending",
+  trending: "ZappyKit Trending",
   fastest: "Fastest growing",
   emerging: "Emerging",
   guides: "Setup guides",
@@ -128,7 +128,7 @@ const heroes: Record<string, [title: string, text: string]> = {
   ],
   trending: [
     "What is moving now.",
-    "Projects gaining stars, measured between Utilora snapshots.",
+    "Projects gaining stars, measured between ZappyKit snapshots.",
   ],
   new: ["Fresh off the first commit.", "The newest repositories come first."],
   categories: ["Pick a topic.", "Thirty topics, from databases to robotics."],
@@ -522,7 +522,7 @@ export function Directory({
         )}
         {ranked && (
           <p className="os-note">
-            Utilora Trending uses observed star and fork changes, relative
+            ZappyKit Trending uses observed star and fork changes, relative
             growth, age and push activity. Projects need 25 baseline stars, five
             new stars and a push within 90 days. Forks and archived projects are
             excluded. Emerging projects have fewer than 1,000 stars.

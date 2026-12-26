@@ -7,7 +7,7 @@ import { getWorkspaceSection } from "@/lib/workspace-meta";
 
 export const metadata: Metadata = {
   title: "Workspace overview",
-  description: "Your local-first Utilora workspace overview.",
+  description: "Your local-first ZappyKit workspace overview.",
   robots: { index: false, follow: false },
 };
 

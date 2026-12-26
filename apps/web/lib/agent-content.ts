@@ -5,7 +5,7 @@ const API = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8787";
 export const agentPages: Record<string, DeveloperDocPage> = {
   mcp: {
     title: "MCP for agents",
-    lead: "Utilora provides the same published tools over two Model Context Protocol transports: local stdio for on-device agents and authenticated remote Streamable HTTP for hosted agents.",
+    lead: "ZappyKit provides the same published tools over two Model Context Protocol transports: local stdio for on-device agents and authenticated remote Streamable HTTP for hosted agents.",
     sections: [
       {
         id: "transports",
@@ -64,7 +64,7 @@ export const agentPages: Record<string, DeveloperDocPage> = {
   },
   local: {
     title: "Local MCP",
-    lead: "Give a local agent access to Utilora tools over stdio without network calls or API keys.",
+    lead: "Give a local agent access to ZappyKit tools over stdio without network calls or API keys.",
     sections: [
       {
         id: "configure",
@@ -109,7 +109,7 @@ export const agentPages: Record<string, DeveloperDocPage> = {
   },
   remote: {
     title: "Remote MCP",
-    lead: "Connect hosted agents to Utilora through an authenticated Streamable HTTP MCP endpoint that preserves API authorization and quotas.",
+    lead: "Connect hosted agents to ZappyKit through an authenticated Streamable HTTP MCP endpoint that preserves API authorization and quotas.",
     sections: [
       {
         id: "endpoint",
@@ -189,7 +189,7 @@ export const agentPages: Record<string, DeveloperDocPage> = {
   },
   "get-started": {
     title: "Agent quickstart",
-    lead: "Go from an empty agent configuration to a validated Utilora tool call in four steps.",
+    lead: "Go from an empty agent configuration to a validated ZappyKit tool call in four steps.",
     sections: [
       {
         id: "choose",
@@ -262,7 +262,7 @@ export const agentPages: Record<string, DeveloperDocPage> = {
   },
   integrations: {
     title: "Agent integrations",
-    lead: "Utilora exposes verified protocol surfaces. No specific third-party AI client is certified or advertised as supported.",
+    lead: "ZappyKit exposes verified protocol surfaces. No specific third-party AI client is certified or advertised as supported.",
     sections: [
       {
         id: "tested",

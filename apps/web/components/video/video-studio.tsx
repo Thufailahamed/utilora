@@ -465,7 +465,7 @@ export function VideoStudio() {
       setResult({
         ...made,
         url: URL.createObjectURL(made.blob),
-        name: `${stem}-utilora.${made.extension}`,
+        name: `${stem}-zappykit.${made.extension}`,
       });
       setStatus(
         `Done. ${FORMAT_NAMES[made.extension]}, ${formatBytes(made.blob.size)}.`,

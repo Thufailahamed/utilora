@@ -179,7 +179,7 @@ function Card({
           <span className="hm-print" aria-hidden="true">
             <span>{shown.line}</span>
             <span>
-              <Asterisk strokeWidth={3.4} /> utilora
+              <Asterisk strokeWidth={3.4} /> zappykit
             </span>
           </span>
         )}
@@ -312,7 +312,7 @@ export function HeroStage({
             <span aria-hidden="true">
               <Search size={17} />
             </span>
-            Search Utilora
+            Search ZappyKit
           </button>
         </div>
         <nav className="hm-strip" aria-label="Sections">

@@ -32,7 +32,7 @@ import { quickTools, toolsInCategory } from "@/lib/catalog";
 export const metadata: Metadata = {
   title: "Explore all product divisions",
   description:
-    "See every Utilora product division, what is live today, and what is being prepared. Every live division links to validated, published tools.",
+    "See every ZappyKit product division, what is live today, and what is being prepared. Every live division links to validated, published tools.",
   alternates: { canonical: "/explore" },
 };
 
@@ -47,8 +47,8 @@ export default function ExplorePage() {
       />
       <PageHeader
         eyebrow="Product map"
-        title="Explore the Utilora ecosystem."
-        description="Utilora is organized into clear product divisions. Live divisions contain validated tools; divisions in development show their planned structure without fake tools or dead controls."
+        title="Explore the ZappyKit ecosystem."
+        description="ZappyKit is organized into clear product divisions. Live divisions contain validated tools; divisions in development show their planned structure without fake tools or dead controls."
         actions={
           <>
             <Link href="/tools" className="button button-primary">
@@ -94,7 +94,7 @@ export default function ExplorePage() {
           id="map-heading"
           eyebrow="Complete product map"
           title="All divisions by group"
-          description="Product divisions are grouped for browsing now and for navigation as Utilora grows past thousands of tools."
+          description="Product divisions are grouped for browsing now and for navigation as ZappyKit grows past thousands of tools."
         />
         {categoryGroups.map((group) => {
           const categories = productCategories.filter(
@@ -225,9 +225,10 @@ export default function ExplorePage() {
 
       <div style={{ marginTop: 28 }}>
         <Callout title="Why some divisions are empty" tone="neutral">
-          Utilora only publishes validated, implemented tools. Divisions such as
-          Studio and Games remain visible here as transparent roadmap previews,
-          excluded from search indexing until they contain real tools. See the{" "}
+          ZappyKit only publishes validated, implemented tools. Divisions such
+          as Studio and Games remain visible here as transparent roadmap
+          previews, excluded from search indexing until they contain real tools.
+          See the{" "}
           <Link href="/roadmap" style={{ textDecoration: "underline" }}>
             roadmap
           </Link>{" "}

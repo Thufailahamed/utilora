@@ -102,7 +102,7 @@ export function GradientActions({ gradient: g }: { gradient: Gradient }) {
       countUse(g.id);
       recordWorkspaceDownload({
         toolId: "gradients",
-        toolName: "Utilora Gradients",
+        toolName: "ZappyKit Gradients",
         filename: name,
       });
       say(`Downloaded ${name}.`);
@@ -152,7 +152,7 @@ export function GradientActions({ gradient: g }: { gradient: Gradient }) {
           href="/templates"
           onClick={() => writeJSON("gradient-selected", g.id)}
         >
-          Use in Utilora Templates
+          Use in ZappyKit Templates
         </Link>
       </div>
       <div className="grad-bar">

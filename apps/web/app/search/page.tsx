@@ -6,7 +6,7 @@ import { parseSearchFilters } from "@/lib/filters";
 export const metadata: Metadata = {
   title: "Search",
   description:
-    "Search published Utilora tools by name, task, alias or category.",
+    "Search published ZappyKit tools by name, task, alias or category.",
   robots: { index: false, follow: true },
 };
 
@@ -24,7 +24,7 @@ export default async function SearchPage({
       />
       <PageHeader
         eyebrow="Universal search"
-        title="Search Utilora."
+        title="Search ZappyKit."
         description="Search every published tool by name, task, format or alias. Use category and platform filters to narrow results. Unfinished or unpublished tools never appear."
       />
       <SearchExperience initialFilters={initialFilters} />

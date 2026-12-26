@@ -20,7 +20,7 @@ import {
 export const metadata: Metadata = {
   title: "Mobile status & future plan",
   description:
-    "Utilora is website-first. The responsive website and installable PWA are the current mobile experience; native iOS and Android development is deferred while existing Expo code is preserved.",
+    "ZappyKit is website-first. The responsive website and installable PWA are the current mobile experience; native iOS and Android development is deferred while existing Expo code is preserved.",
   alternates: { canonical: "/mobile" },
 };
 
@@ -76,7 +76,7 @@ export default function MobilePage() {
       />
       <PageHeader
         eyebrow="Website-first · Mobile"
-        title="Use Utilora on your phone today through the responsive website."
+        title="Use ZappyKit on your phone today through the responsive website."
         description="Native iOS and Android development is deferred until explicitly authorized. The existing Expo app source is preserved for the future, while the website is now the primary mobile experience."
         actions={
           <>
@@ -90,7 +90,7 @@ export default function MobilePage() {
       />
 
       <Callout title="Website-first development strategy" tone="warning">
-        Utilora currently prioritizes the public website, backend, shared tool
+        ZappyKit currently prioritizes the public website, backend, shared tool
         engines, developer APIs, MCP servers, developer portal and
         administrative dashboard. Native iOS and Android application development
         is deferred until explicitly authorized. Existing mobile code and shared
@@ -135,9 +135,9 @@ export default function MobilePage() {
           <div className="phone-screen">
             <div className="phone-status">
               <span>9:41</span>
-              <span>Utilora</span>
+              <span>ZappyKit</span>
             </div>
-            <div className="phone-brand">✳ utilora</div>
+            <div className="phone-brand">✳ zappykit</div>
             <div className="phone-search">
               <span>Search tools</span>
             </div>

@@ -40,7 +40,7 @@ export async function generateMetadata({
     description: pair.description,
     alternates: { canonical: path },
     openGraph: {
-      title: `${pair.title} | Utilora`,
+      title: `${pair.title} | ZappyKit`,
       description: pair.description,
       url: path,
       type: "website",
@@ -48,7 +48,7 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: `${pair.title} | Utilora`,
+      title: `${pair.title} | ZappyKit`,
       description: pair.description,
       images: [OG_IMAGE.url],
     },

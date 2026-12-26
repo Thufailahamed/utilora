@@ -11,7 +11,7 @@ import { Breadcrumbs, Callout, PageHeader } from "@/components/ui/primitives";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "How to reach the Utilora team today and what contact channels are not yet configured.",
+    "How to reach the ZappyKit team today and what contact channels are not yet configured.",
   alternates: { canonical: "/contact" },
 };
 
@@ -50,8 +50,8 @@ export default function ContactPage() {
       />
       <PageHeader
         eyebrow="Company · Contact"
-        title="Get in touch with Utilora."
-        description="Utilora is in active development. A public support email address, phone number and live chat channel are not configured, so none are invented here. Use the available channels below."
+        title="Get in touch with ZappyKit."
+        description="ZappyKit is in active development. A public support email address, phone number and live chat channel are not configured, so none are invented here. Use the available channels below."
       />
       <div className="docs-overview-grid">
         {channels.map(({ href, title, description, status, Icon }) => (

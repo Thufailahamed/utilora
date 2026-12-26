@@ -91,7 +91,7 @@ export async function GET(
         `<text x="36" y="${520 + idx * 42}" fill="#f8fafc" font-family="Georgia, serif" font-size="34" font-weight="700">${escapeXml(line)}</text>`
     )
     .join("\n  ")}
-  <text x="36" y="${h - 32}" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="12" letter-spacing="2">UTILORA WATCH ARCHIVE</text>`
+  <text x="36" y="${h - 32}" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="12" letter-spacing="2">ZAPPYKIT WATCH ARCHIVE</text>`
   }
 </svg>`;
 

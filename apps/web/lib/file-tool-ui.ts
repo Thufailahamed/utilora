@@ -52,7 +52,7 @@ function build(id: string, spec: Spec): ToolUiConfig {
       ...(spec.faq ?? []).map(([q, a]) => ({ q, a })),
       {
         q: "Are my files uploaded?",
-        a: "No. Processing happens in your browser. Files only reach the Utilora API or MCP server if you deliberately call those interfaces yourself.",
+        a: "No. Processing happens in your browser. Files only reach the ZappyKit API or MCP server if you deliberately call those interfaces yourself.",
       },
       {
         q: "What are the file limits?",

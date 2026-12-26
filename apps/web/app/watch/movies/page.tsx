@@ -7,7 +7,7 @@ import { DiscoverFiltersBar } from "@/components/watch/DiscoverFiltersBar";
 
 export const metadata: Metadata = {
   title: "Movies",
-  description: "Browse feature films, animated movies, and documentaries on Utilora Watch.",
+  description: "Browse feature films, animated movies, and documentaries on ZappyKit Watch.",
 };
 
 export const dynamic = "force-dynamic";

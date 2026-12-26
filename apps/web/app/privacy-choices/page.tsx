@@ -6,7 +6,7 @@ import { ConsentCenter } from "@/components/ads/consent-ui";
 export const metadata: Metadata = {
   title: "Privacy choices",
   description:
-    "Manage analytics and advertising consent for Utilora. Choices are stored on this device and can be withdrawn at any time.",
+    "Manage analytics and advertising consent for ZappyKit. Choices are stored on this device and can be withdrawn at any time.",
   alternates: { canonical: "/privacy-choices" },
 };
 
@@ -23,7 +23,7 @@ export default function PrivacyChoicesPage() {
       <PageHeader
         eyebrow="Privacy controls"
         title="Your privacy choices, in one place."
-        description="Choose whether Utilora may load optional analytics or Google AdSense. Tools stay free and fully functional whichever option you choose."
+        description="Choose whether ZappyKit may load optional analytics or Google AdSense. Tools stay free and fully functional whichever option you choose."
       />
       <ConsentCenter />
       <div className="card-grid" style={{ marginTop: 20 }}>

@@ -143,7 +143,7 @@ export function SearchOverlay({
             </div>
           ) : !query.trim() ? (
             <p className="px-3 py-6 text-sm text-[#acadb1]">
-              Type to search across Utilora Watch&apos;s catalog, or press Enter in Discover for
+              Type to search across ZappyKit Watch&apos;s catalog, or press Enter in Discover for
               combinable filters.
             </p>
           ) : allHits.length === 0 ? (

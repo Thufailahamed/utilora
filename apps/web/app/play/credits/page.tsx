@@ -5,7 +5,7 @@ import { games, gamesOrigin } from "@/lib/play/games";
 export const metadata: Metadata = {
   title: "Credits and licences",
   description:
-    "Developer, licence, source commit and changes for every game on Utilora Play.",
+    "Developer, licence, source commit and changes for every game on ZappyKit Play.",
   alternates: { canonical: "/play/credits" },
 };
 

@@ -570,7 +570,7 @@ export function DeveloperWorkspace({
                   className="button button-ghost button-small"
                   onClick={() =>
                     downloadText(
-                      `utilora-${capabilityId}.${extension(result.format)}`,
+                      `zappykit-${capabilityId}.${extension(result.format)}`,
                       result.output,
                     )
                   }

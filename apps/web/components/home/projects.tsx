@@ -365,7 +365,7 @@ function Project({
                 new Blob([JSON.stringify(p, null, 2)], {
                   type: "application/json",
                 }),
-                `${slug(p.name)}.utilora-home.json`,
+                `${slug(p.name)}.zappykit-home.json`,
               )
             }
           >

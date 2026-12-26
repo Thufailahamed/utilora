@@ -127,7 +127,7 @@ export function HubPage({
             { label: category.name },
           ]),
           collectionPageJsonLd({
-            name: `Utilora ${category.name} tools`,
+            name: `ZappyKit ${category.name} tools`,
             description,
             path: `/${id}`,
             tools,

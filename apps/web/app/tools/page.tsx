@@ -8,7 +8,7 @@ import { registry } from "@utilora/tool-registry";
 export const metadata: Metadata = {
   title: "All tools",
   description:
-    "Search and filter every published Utilora tool by category, task, platform, offline availability and favorites.",
+    "Search and filter every published ZappyKit tool by category, task, platform, offline availability and favorites.",
   alternates: { canonical: "/tools" },
 };
 

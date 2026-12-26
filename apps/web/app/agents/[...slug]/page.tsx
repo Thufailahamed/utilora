@@ -33,12 +33,12 @@ export async function generateMetadata({
     return {
       title: "Agent tool directory",
       description:
-        "Searchable directory of Utilora tools for AI agents with canonical names, schemas and examples.",
+        "Searchable directory of ZappyKit tools for AI agents with canonical names, schemas and examples.",
       alternates: { canonical: "/agents/tools" },
       openGraph: {
-        title: "Agent tool directory | Utilora",
+        title: "Agent tool directory | ZappyKit",
         description:
-          "Searchable directory of Utilora tools for AI agents with canonical names, schemas and examples.",
+          "Searchable directory of ZappyKit tools for AI agents with canonical names, schemas and examples.",
         url: "/agents/tools",
         images: [OG_IMAGE],
       },
@@ -52,14 +52,14 @@ export async function generateMetadata({
       description,
       alternates: { canonical: `/agents/tools/${tool.id}` },
       openGraph: {
-        title: `${tool.name} — agent tool | Utilora`,
+        title: `${tool.name} — agent tool | ZappyKit`,
         description,
         url: `/agents/tools/${tool.id}`,
         images: [OG_IMAGE],
       },
       twitter: {
         card: "summary_large_image",
-        title: `${tool.name} — agent tool | Utilora`,
+        title: `${tool.name} — agent tool | ZappyKit`,
         description,
         images: [OG_IMAGE.url],
       },
@@ -72,7 +72,7 @@ export async function generateMetadata({
     description: page.lead,
     alternates: { canonical: `/agents/${key}` },
     openGraph: {
-      title: `${page.title} — Agent Hub | Utilora`,
+      title: `${page.title} — Agent Hub | ZappyKit`,
       description: page.lead,
       url: `/agents/${key}`,
       images: [OG_IMAGE],

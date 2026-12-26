@@ -76,7 +76,7 @@ test("template gallery, previews, filters and accessibility", async ({
   );
   await page.getByLabel("License").selectOption("");
   await page.getByRole("button", { name: /^All/ }).click();
-  await page.getByLabel("Opens in").selectOption("Utilora");
+  await page.getByLabel("Opens in").selectOption("ZappyKit");
   await expect(status).toHaveText(`${templateCatalog.length} templates`);
   await page.getByLabel("Opens in").selectOption("");
 

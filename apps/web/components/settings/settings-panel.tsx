@@ -310,11 +310,11 @@ export function SettingsPanel({ showNav = true }: { showNav?: boolean }) {
           <SettingsSection
             id="appearance"
             title="Appearance"
-            description="Choose how Utilora looks. Your choice is saved on this device."
+            description="Choose how ZappyKit looks. Your choice is saved on this device."
           >
             <SettingRow
               title="Theme"
-              description="Follow your system preference or keep Utilora light or dark."
+              description="Follow your system preference or keep ZappyKit light or dark."
             >
               <div className="theme-choice" role="group" aria-label="Theme">
                 {(
@@ -374,7 +374,7 @@ export function SettingsPanel({ showNav = true }: { showNav?: boolean }) {
           >
             <SettingRow
               title="Email and browser notifications"
-              description="Utilora does not send notifications, reminders or marketing messages. There is no notification provider configured, so there are no switches to enable."
+              description="ZappyKit does not send notifications, reminders or marketing messages. There is no notification provider configured, so there are no switches to enable."
             >
               <span className="badge badge-outline">
                 <Bell size={13} aria-hidden="true" />
@@ -453,7 +453,7 @@ export function SettingsPanel({ showNav = true }: { showNav?: boolean }) {
           <SettingsSection
             id="storage"
             title="Local storage & data"
-            description="This is what Utilora currently stores in this browser. Nothing here is synced to a server."
+            description="This is what ZappyKit currently stores in this browser. Nothing here is synced to a server."
           >
             <div className="data-usage-list">
               {storageRows.map(([label, value]) => (
@@ -492,7 +492,7 @@ export function SettingsPanel({ showNav = true }: { showNav?: boolean }) {
                   setPending({
                     title: "Clear local files?",
                     description:
-                      "All files saved in the local Utilora file library will be deleted from this browser. This cannot be undone.",
+                      "All files saved in the local ZappyKit file library will be deleted from this browser. This cannot be undone.",
                     confirmLabel: "Clear local files",
                     action: async () => {
                       await clearLocalFiles();
@@ -570,7 +570,7 @@ export function SettingsPanel({ showNav = true }: { showNav?: boolean }) {
           <SettingsSection
             id="account"
             title="Account"
-            description="Utilora is guest-first. End-user accounts are not configured on this deployment."
+            description="ZappyKit is guest-first. End-user accounts are not configured on this deployment."
           >
             <SettingRow
               title="Account status"
@@ -593,7 +593,7 @@ export function SettingsPanel({ showNav = true }: { showNav?: boolean }) {
           >
             <SettingRow
               title="Browser sessions and keys"
-              description="There is no signed-in web session to manage. API keys used in the playground stay only in that form and are never placed in URLs or browser storage by Utilora."
+              description="There is no signed-in web session to manage. API keys used in the playground stay only in that form and are never placed in URLs or browser storage by ZappyKit."
             >
               <Link
                 href="/account/security"
@@ -608,7 +608,7 @@ export function SettingsPanel({ showNav = true }: { showNav?: boolean }) {
           <SettingsSection
             id="capabilities"
             title="Browser processing capabilities"
-            description="Detected in this browser now using feature checks. Utilora uses these signals for local-first routing and graceful fallbacks."
+            description="Detected in this browser now using feature checks. ZappyKit uses these signals for local-first routing and graceful fallbacks."
           >
             <BrowserCapabilitiesSetting />
           </SettingsSection>
@@ -635,7 +635,7 @@ export function SettingsPanel({ showNav = true }: { showNav?: boolean }) {
           <SettingsSection
             id="help"
             title="Help & about"
-            description="Get support or learn how Utilora is put together."
+            description="Get support or learn how ZappyKit is put together."
           >
             <div className="row">
               <Link
@@ -653,7 +653,7 @@ export function SettingsPanel({ showNav = true }: { showNav?: boolean }) {
               </Link>
               <Link href="/about" className="button button-ghost button-small">
                 <Info size={14} aria-hidden="true" />
-                About Utilora
+                About ZappyKit
               </Link>
               <Link href="/status" className="button button-ghost button-small">
                 <ShieldCheck size={14} aria-hidden="true" />

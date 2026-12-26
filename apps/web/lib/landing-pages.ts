@@ -67,11 +67,11 @@ export const LANDING_PAGES: readonly LandingPage[] = [
       "Encrypted or damaged PDFs must be unlocked or repaired first. PDFs with complex transparency, embedded fonts or huge scanned pages may compress less than expected.",
     ],
     privacy:
-      "Compression runs locally with the shared Utilora PDF and image engines. Your file, page content and metadata never leave this device.",
+      "Compression runs locally with the shared ZappyKit PDF and image engines. Your file, page content and metadata never leave this device.",
     faqs: [
       {
         q: "Can every PDF be compressed to exactly 100 KB?",
-        a: "No. A multi-page scanned document can lose legibility long before 100 KB. Utilora runs bounded attempts and returns the closest honest result with targetMet=false instead of claiming success.",
+        a: "No. A multi-page scanned document can lose legibility long before 100 KB. ZappyKit runs bounded attempts and returns the closest honest result with targetMet=false instead of claiming success.",
       },
       {
         q: "Will compressing to 100 KB remove text?",
@@ -126,7 +126,7 @@ export const LANDING_PAGES: readonly LandingPage[] = [
       "Passwords and encryption are not bypassed. Unlock the PDF with its authorized password first, then compress.",
     ],
     privacy:
-      "All parsing, rendering and encoding happens locally in the browser. No document bytes, filenames or metadata are sent to Utilora.",
+      "All parsing, rendering and encoding happens locally in the browser. No document bytes, filenames or metadata are sent to ZappyKit.",
     faqs: [
       {
         q: "Why did my PDF end up at 260 KB instead of 200 KB?",
@@ -305,7 +305,7 @@ export const LANDING_PAGES: readonly LandingPage[] = [
     ],
     detailsTitle: "HEIC decoding details and limits",
     details: [
-      "Decoding uses the approved LGPL-3.0 libheif/libde265 WebAssembly build shipped with Utilora. HEIC files containing HEVC image sequences or unusual auxiliary images may fail with a clear message.",
+      "Decoding uses the approved LGPL-3.0 libheif/libde265 WebAssembly build shipped with ZappyKit. HEIC files containing HEVC image sequences or unusual auxiliary images may fail with a clear message.",
       "HEIC encoding is not provided, and HDR gain maps are not authored. The output is a standard 8-bit JPG with the requested quality.",
       "The converted JPG is usually larger than the original HEIC because HEVC is more efficient than JPEG; compress to a target size afterwards if needed.",
       "Maximum input is 16 MB; images above the 16 MP cap are rejected rather than exhausting device memory.",
@@ -442,7 +442,7 @@ export const LANDING_PAGES: readonly LandingPage[] = [
       "QR generation and PDF export happen locally. The page has no network goroutine or upload step and does not store your password.",
     ],
     privacy:
-      "Your SSID, password and generated QR image are processed entirely in the browser. Nothing is logged, uploaded or saved by Utilora.",
+      "Your SSID, password and generated QR image are processed entirely in the browser. Nothing is logged, uploaded or saved by ZappyKit.",
     faqs: [
       {
         q: "Is it safe to share a Wi-Fi QR code?",
@@ -627,7 +627,7 @@ export function landingPageMetadata(slug: string) {
     description: page.description,
     alternates: { canonical: path },
     openGraph: {
-      title: `${page.title} | Utilora`,
+      title: `${page.title} | ZappyKit`,
       description: page.description,
       url: path,
       type: "website" as const,
@@ -636,13 +636,13 @@ export function landingPageMetadata(slug: string) {
           url: "/og-default.png",
           width: 1200,
           height: 630,
-          alt: `${page.h1} — Utilora`,
+          alt: `${page.h1} — ZappyKit`,
         },
       ],
     },
     twitter: {
       card: "summary_large_image" as const,
-      title: `${page.title} | Utilora`,
+      title: `${page.title} | ZappyKit`,
       description: page.description,
       images: ["/og-default.png"],
     },

@@ -56,7 +56,7 @@ export async function generateMetadata({ params }: Props) {
         : undefined) ??
       "Browse " +
         title +
-        " on Utilora. Discover GitHub projects, compare licenses and read sourced setup guides.",
+        " on ZappyKit. Discover GitHub projects, compare licenses and read sourced setup guides.",
     alternates: { canonical: path },
     robots: { index: !!g || page === "home", follow: true },
   };

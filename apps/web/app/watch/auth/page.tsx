@@ -128,7 +128,7 @@ export default function AuthPage() {
         <div className="flex items-center justify-between">
           <div>
             <span className="text-[11px] font-semibold uppercase tracking-widest text-amber-400">
-              Utilora Account
+              ZappyKit Account
             </span>
             <h1 className="mt-1 font-serif text-2xl font-bold text-white">{user.display_name}</h1>
             <p className="text-xs text-zinc-400">
@@ -224,7 +224,7 @@ export default function AuthPage() {
 
       <div>
         <h1 className="font-serif text-2xl font-bold text-white">
-          {mode === "login" ? "Welcome back to Utilora Watch" : "Create your Utilora account"}
+          {mode === "login" ? "Welcome back to ZappyKit Watch" : "Create your ZappyKit account"}
         </h1>
         <p className="mt-1 text-xs text-zinc-400">
           Sync your watchlist, episode progress, and ratings across devices. Any local watchlist

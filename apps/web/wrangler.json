@@ -60,9 +60,10 @@
       "name": "utilora-web-production",
       "workers_dev": true,
       "vars": {
-        "NEXT_PUBLIC_SITE_URL": "https://utilora-web-production.thufailahamed627.workers.dev",
+        "NEXT_PUBLIC_SITE_URL": "https://zappykit.com",
         "NEXT_PUBLIC_API_URL": "https://utilora-api-production.thufailahamed627.workers.dev",
         "UTILORA_API_URL": "https://utilora-api-production.thufailahamed627.workers.dev",
+        "NEXT_PUBLIC_ADSENSE_CLIENT": "ca-pub-6701356322329716",
         "NEXT_INC_CACHE_R2_PREFIX": "production"
       },
       "services": [

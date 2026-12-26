@@ -519,7 +519,7 @@ export function SearchExperience({
                 className="button button-primary"
                 href={"/home/search?q=" + encodeURIComponent(query)}
               >
-                Search Utilora Home
+                Search ZappyKit Home
               </Link>
               {homes.map(({ name, href }) => (
                 <Link

@@ -12,7 +12,7 @@ import { CollectionCard } from "@/components/cards";
 export const metadata: Metadata = {
   title: "Curated tool collections",
   description:
-    "Actionable Utilora collections built only from published tools: essentials, student, developer, business, creator, document and image toolkits.",
+    "Actionable ZappyKit collections built only from published tools: essentials, student, developer, business, creator, document and image toolkits.",
   alternates: { canonical: "/collections" },
 };
 

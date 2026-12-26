@@ -91,7 +91,7 @@ export default function Page() {
         <h2>Effects</h2>
         <p>
           {effects.filter((e) => e.source === "utilora").length} effects are
-          written by Utilora under the MIT licence.{" "}
+          written by ZappyKit under the MIT licence.{" "}
           {effects.filter((e) => e.file).length} are shaders from{" "}
           <a href={TRANSITIONS_REPO} rel="noopener noreferrer">
             GL Transitions

@@ -6,6 +6,7 @@ import { ToastProvider } from "@/components/ui/toast";
 import { AdSlot } from "@/components/ads/ad-slot";
 import { ConsentBanner } from "@/components/ads/consent-ui";
 import { MonetizationProvider } from "@/components/ads/monetization-provider";
+import { parsePublisherId } from "@/lib/ads";
 import { initialWebMonetizationConfig } from "@/lib/monetization/server";
 import { JsonLd } from "@/components/seo/json-ld";
 import { OG_IMAGE, organizationJsonLd } from "@/lib/seo";
@@ -23,29 +24,33 @@ const geist = localFont({
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 const initialAdConfig = initialWebMonetizationConfig();
-const adsenseMeta =
-  initialAdConfig.enabled &&
-  initialAdConfig.provider.enabled &&
-  initialAdConfig.provider.publisherId
-    ? { "google-adsense-account": initialAdConfig.provider.publisherId }
-    : undefined;
+// Emit the ownership meta tag whenever a valid publisher ID is configured,
+// even while ad serving itself remains disabled pending review and consent.
+const adsenseAccountId =
+  parsePublisherId(process.env.NEXT_PUBLIC_ADSENSE_CLIENT) ??
+  (initialAdConfig.enabled && initialAdConfig.provider.enabled
+    ? parsePublisherId(initialAdConfig.provider.publisherId)
+    : null);
+const adsenseMeta = adsenseAccountId
+  ? { "google-adsense-account": adsenseAccountId }
+  : undefined;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Utilora — Everyday tools. One place.",
-    template: "%s | Utilora",
+    default: "ZappyKit — Everyday tools. One place.",
+    template: "%s | ZappyKit",
   },
   description:
     "A complete digital toolkit for people, developers and AI agents. Use practical browser tools, save favorites locally and connect through the API, MCP, SDKs and CLI.",
-  applicationName: "Utilora",
-  authors: [{ name: "Utilora" }],
-  creator: "Utilora",
+  applicationName: "ZappyKit",
+  authors: [{ name: "ZappyKit" }],
+  creator: "ZappyKit",
   openGraph: {
     type: "website",
-    siteName: "Utilora",
+    siteName: "ZappyKit",
     locale: "en_US",
-    title: "Utilora — Everyday tools. One place.",
+    title: "ZappyKit — Everyday tools. One place.",
     description:
       "Practical tools for text, images, files, calculations and code. Guest-first, local where possible, and available to developers and AI agents.",
     url: "/",
@@ -53,7 +58,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Utilora — Everyday tools. One place.",
+    title: "ZappyKit — Everyday tools. One place.",
     description:
       "Practical tools for text, images, files, calculations and code.",
     images: [OG_IMAGE.url],
@@ -68,7 +73,7 @@ export const metadata: Metadata = {
   icons: { icon: "/icon.png", apple: "/icon-192.png" },
   appleWebApp: {
     capable: true,
-    title: "Utilora",
+    title: "ZappyKit",
     statusBarStyle: "default",
   },
 };
