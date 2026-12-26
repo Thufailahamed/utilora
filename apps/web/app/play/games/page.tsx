@@ -5,7 +5,7 @@ import { cards, categories } from "@/lib/play/games";
 export const metadata: Metadata = {
   title: "All games",
   description:
-    "Browse and filter every game on Utilora Play by category, difficulty and play style.",
+    "Browse and filter every game on ZappyKit Play by category, difficulty and play style.",
   alternates: { canonical: "/play/games" },
 };
 

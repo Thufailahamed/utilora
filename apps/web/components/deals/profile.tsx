@@ -52,7 +52,7 @@ export function Profile() {
   return (
     <Gate
       title={me ? me.nickname : "Profile"}
-      intro="One Utilora profile for Deals and Play."
+      intro="One ZappyKit profile for Deals and Play."
       error={error}
       loading={!data}
       retry={() => void reload()}
@@ -250,7 +250,7 @@ export function Profile() {
             }
             description={
               asking === "all"
-                ? "This deletes saves, alerts, votes and comments, and also your Utilora Play progress and scores. It cannot be undone."
+                ? "This deletes saves, alerts, votes and comments, and also your ZappyKit Play progress and scores. It cannot be undone."
                 : "This deletes saves, collections, follows, alerts, votes, comments and history. Your Play profile stays. It cannot be undone."
             }
             onConfirm={async () => {

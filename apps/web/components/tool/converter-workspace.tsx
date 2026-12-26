@@ -516,7 +516,7 @@ export function ConverterWorkspace({
                 className="button button-ghost button-small"
                 onClick={() =>
                   downloadText(
-                    `utilora-${tool.slug}-result.txt`,
+                    `zappykit-${tool.slug}-result.txt`,
                     `${result.display}\n\n${result.formula}\n\n${result.steps.join("\n")}\n`,
                   )
                 }
@@ -628,7 +628,7 @@ export function ConverterWorkspace({
                     style={{ marginTop: 10 }}
                     onClick={() =>
                       downloadText(
-                        `utilora-${tool.slug}-table.csv`,
+                        `zappykit-${tool.slug}-table.csv`,
                         `input,output\\n${result.table.map((row) => `${row.input},${row.output}`).join("\\n")}\\n`,
                         "text/csv",
                       )

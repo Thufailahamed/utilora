@@ -903,7 +903,7 @@ export const imageUiEntriesB: Record<string, ImageUiEntry> = {
     faqs: [
       {
         q: "Are the thumbnail templates copyrighted?",
-        a: "No. The left/center/banner layouts are original Utilora compositions drawn by code, using system fonts and no third-party brand assets.",
+        a: "No. The left/center/banner layouts are original ZappyKit compositions drawn by code, using system fonts and no third-party brand assets.",
       },
       {
         q: "How do I keep text readable on small screens?",

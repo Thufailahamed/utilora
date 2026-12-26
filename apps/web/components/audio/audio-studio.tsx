@@ -495,7 +495,7 @@ export function AudioStudio() {
       const stem = clip.files[0]!.name.replace(/\.[^.]+$/, "");
       setResult({
         blob,
-        name: `${stem}-utilora.${recipe.format}`,
+        name: `${stem}-zappykit.${recipe.format}`,
         seconds: buffer.duration,
       });
       setStatus(

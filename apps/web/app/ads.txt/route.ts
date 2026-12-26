@@ -8,11 +8,17 @@ export async function GET(request: NextRequest) {
   const { config } = await getPublicMonetizationConfigForRequest(
     request.headers,
   );
+  const publisherId =
+    config.provider.publisherId ||
+    process.env.NEXT_PUBLIC_ADSENSE_CLIENT ||
+    null;
   const authorized =
-    config.provider.enabled &&
-    Boolean(config.provider.publisherId) &&
-    (config.enabled || config.managed);
-  const record = authorized ? adsTxtRecord(config.provider.publisherId) : null;
+    Boolean(publisherId) &&
+    (config.provider.enabled ||
+      config.enabled ||
+      config.managed ||
+      Boolean(process.env.NEXT_PUBLIC_ADSENSE_CLIENT));
+  const record = authorized ? adsTxtRecord(publisherId) : null;
   if (!record) {
     return new Response("Not found\n", {
       status: 404,

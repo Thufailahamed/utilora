@@ -125,8 +125,8 @@ const items: Item[] = [
     id: t.id,
     title: t.title,
     category: editableCategory(t),
-    app: "Utilora",
-    author: t.author ?? "Utilora",
+    app: "ZappyKit",
+    author: t.author ?? "ZappyKit",
     license: t.license,
     preview: t.previewPath,
     width: t.width,
@@ -486,7 +486,7 @@ export function Library({ formCount }: { formCount: number }) {
                   "Opens in",
                   app,
                   setApp,
-                  ["Utilora", "Typst", "draw.io", "HTML"],
+                  ["ZappyKit", "Typst", "draw.io", "HTML"],
                   "Opens in any app",
                 )}
                 {select(
@@ -592,7 +592,7 @@ export function Library({ formCount }: { formCount: number }) {
                   <p>
                     <span>{item.author}</span>
                     <span>
-                      {item.app === "Utilora" ? "Edit here" : item.app}
+                      {item.app === "ZappyKit" ? "Edit here" : item.app}
                     </span>
                   </p>
                   {actions(item.id, item.title)}

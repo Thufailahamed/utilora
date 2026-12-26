@@ -23,7 +23,7 @@ export const GENERATOR_WORKFLOW_UI: Record<string, GeneratorWorkflowUi> = {
         key: "text",
         label: "Text",
         kind: "textarea",
-        defaultValue: "Utilora generators",
+        defaultValue: "ZappyKit generators",
         hint: "UTF-8 text; nothing leaves this browser.",
       },
     ],

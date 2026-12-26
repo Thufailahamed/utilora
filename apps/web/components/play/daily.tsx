@@ -36,7 +36,7 @@ export function Daily({ all }: { all: Card[] }) {
       const [slug, diff] = x.split(":");
       return `${all.find((g) => g.slug === slug)?.title ?? slug} (${diff})`;
     });
-    const text = `Utilora Play ${date}: solved ${names.join(", ")}`;
+    const text = `ZappyKit Play ${date}: solved ${names.join(", ")}`;
     try {
       if (navigator.share) await navigator.share({ text });
       else {

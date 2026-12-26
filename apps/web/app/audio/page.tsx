@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   alternates: { canonical: "/audio" },
   openGraph: {
-    title: "Utilora Audio — edit sound in your browser",
+    title: "ZappyKit Audio — edit sound in your browser",
     description: DESCRIPTION,
     url: "/audio",
     type: "website",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Utilora Audio — edit sound in your browser",
+    title: "ZappyKit Audio — edit sound in your browser",
     description: DESCRIPTION,
     images: [OG_IMAGE.url],
   },
@@ -137,7 +137,7 @@ export default function AudioCategoryHome() {
       { label: "Audio" },
     ]),
     collectionPageJsonLd({
-      name: "Utilora Audio tools",
+      name: "ZappyKit Audio tools",
       description: DESCRIPTION,
       path: "/audio",
       tools,

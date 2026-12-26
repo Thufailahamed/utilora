@@ -197,7 +197,7 @@ test("showcase leads to project pages with cited setup steps", async ({
             }),
         )
         .toBe(true);
-    await expect(page.getByText(/Utilora has not run them/)).toBeVisible();
+    await expect(page.getByText(/ZappyKit has not run them/)).toBeVisible();
     await expect(
       page.getByRole("heading", { name: "License", exact: true }),
     ).toBeVisible();

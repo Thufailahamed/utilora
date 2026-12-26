@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description: game.description,
     alternates: { canonical: `/play/${game.slug}` },
     openGraph: {
-      title: `${game.title} — Utilora Play`,
+      title: `${game.title} — ZappyKit Play`,
       description: game.description,
       images: [`/play/thumbs/${game.slug}.jpg`],
     },

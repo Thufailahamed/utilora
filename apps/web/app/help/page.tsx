@@ -8,7 +8,7 @@ import { helpArticles } from "@/lib/site-content";
 export const metadata: Metadata = {
   title: "Help centre",
   description:
-    "Guides for using Utilora: getting started, search, favorites, local workspace, offline tools, privacy, API and MCP.",
+    "Guides for using ZappyKit: getting started, search, favorites, local workspace, offline tools, privacy, API and MCP.",
   alternates: { canonical: "/help" },
 };
 
@@ -21,7 +21,7 @@ export default function HelpPage() {
       <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Help" }]} />
       <PageHeader
         eyebrow="Help centre"
-        title="How can we help you use Utilora?"
+        title="How can we help you use ZappyKit?"
         description="Short, accurate guides based on the current product. For developer specifics, the developer portal and Agent Hub go deeper."
         actions={
           <>

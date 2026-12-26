@@ -8,7 +8,7 @@ import "../../design/design.css";
 import "../home.css";
 
 export const metadata = {
-  title: "Utilora Home sources and licences",
+  title: "ZappyKit Home sources and licences",
   description:
     "Where every house, room, garden, furniture and material entry comes from, how its licence was checked and how to report a problem.",
   alternates: { canonical: "/home/sources" },
@@ -20,7 +20,7 @@ export default function Page() {
       <Breadcrumbs
         items={[
           { label: "Home", href: "/" },
-          { label: "Utilora Home", href: "/home" },
+          { label: "ZappyKit Home", href: "/home" },
           { label: "Sources" },
         ]}
       />

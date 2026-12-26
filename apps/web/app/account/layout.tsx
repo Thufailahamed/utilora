@@ -3,7 +3,7 @@ import { AccountNav } from "@/components/account/account-nav";
 
 export const metadata: Metadata = {
   title: "Account",
-  description: "Utilora guest account status and account settings boundaries.",
+  description: "ZappyKit guest account status and account settings boundaries.",
   robots: { index: false, follow: false },
 };
 

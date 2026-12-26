@@ -55,7 +55,7 @@ import type { DirectoryFilters } from "@/lib/filters";
 function categoryGroupLabel(category: CategoryDefinition) {
   return (
     categoryGroups.find((group) => group.id === category.group)?.name ??
-    "Utilora"
+    "ZappyKit"
   );
 }
 
@@ -224,7 +224,7 @@ function CategoryExplainer({ category }: { category: CategoryDefinition }) {
             id="about-category-heading"
             style={{ marginTop: 6, fontSize: 24 }}
           >
-            {category.name} on Utilora
+            {category.name} on ZappyKit
           </h2>
           <div className="prose" style={{ marginTop: 10 }}>
             <p>{category.description}</p>
@@ -251,7 +251,7 @@ function CategoryExplainer({ category }: { category: CategoryDefinition }) {
             </li>
             <li>
               <LockKeyhole size={16} aria-hidden="true" />
-              The tool interface does not upload inputs to Utilora servers.
+              The tool interface does not upload inputs to ZappyKit servers.
             </li>
             <li>
               <CheckCircle2 size={16} aria-hidden="true" />

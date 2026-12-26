@@ -135,7 +135,7 @@ export function DailyHub({ tools, groups, reused }: DailyHubProps) {
     <div className="daily-hub">
       <section className="daily-hub-hero" aria-labelledby="daily-hero-title">
         <div>
-          <p className="eyebrow">Utilora Daily</p>
+          <p className="eyebrow">ZappyKit Daily</p>
           <h2 id="daily-hero-title">Everything for today, in one place</h2>
           <p className="muted">
             {all.length} everyday utilities for time, plans, lists, travel,

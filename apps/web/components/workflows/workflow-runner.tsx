@@ -22,7 +22,7 @@ export function WorkflowRunner({
   workflowId: string;
   workflowName: string;
 }) {
-  const [text, setText] = useState('{"name":"Utilora"}');
+  const [text, setText] = useState('{"name":"ZappyKit"}');
   const [result, setResult] = useState<Completed | null>(null);
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
@@ -85,7 +85,7 @@ export function WorkflowRunner({
 
   function reset() {
     abortRef.current?.abort();
-    setText('{"name":"Utilora"}');
+    setText('{"name":"ZappyKit"}');
     setResult(null);
     setError("");
   }
@@ -155,7 +155,7 @@ export function WorkflowRunner({
               <span className="field-hint">Examples</span>
               <div className="chip-row">
                 {[
-                  ['{"name":"Utilora"}', "Object"],
+                  ['{"name":"ZappyKit"}', "Object"],
                   ['[{"id":1},{"id":2}]', "Array of objects"],
                   ['{"valid":true,"count":3}', "Nested values"],
                 ].map(([value, label]) => (

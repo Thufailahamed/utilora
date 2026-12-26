@@ -1,4 +1,4 @@
-// Server-only access to Utilora Home. Summaries are bundled; records are read
+// Server-only access to ZappyKit Home. Summaries are bundled; records are read
 // from the published static files on demand.
 import { SHARDS, shardOf } from "@utilora/tool-registry/design";
 import {

@@ -16,7 +16,7 @@ export default function GamePrices() {
         <p>
           Type a title to see today’s price in every store that CheapShark
           tracks. Your search goes from your browser straight to CheapShark;
-          Utilora does not see it.
+          ZappyKit does not see it.
         </p>
         <p>
           <Link className="dl-link" href="/deals/category/pc-games">

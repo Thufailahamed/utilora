@@ -38,7 +38,7 @@ export function SiteFooter() {
           ))}
         </nav>
         <div className="footer-bottom">
-          <p>© 2026 Utilora. Product in active development.</p>
+          <p>© 2026 ZappyKit. Product in active development.</p>
           <Link href="/status">Service status</Link>
           <Link href="/mobile">Mobile app status</Link>
           <p>
@@ -47,7 +47,7 @@ export function SiteFooter() {
         </div>
         <div className="signature" aria-hidden="true">
           <WeightText rest={640} peak={260}>
-            utilora
+            zappykit
           </WeightText>
         </div>
       </div>

@@ -138,7 +138,7 @@ const PATHS = [
 const LEARN = [
   {
     title: "Nominal rate and effective rate",
-    body: "A nominal rate is quoted per year without accounting for how often interest compounds. The effective annual rate (EAR) includes compounding: 12% nominal compounded monthly is about 12.68% effective. Investment projections in Utilora report the effective rate alongside the nominal input.",
+    body: "A nominal rate is quoted per year without accounting for how often interest compounds. The effective annual rate (EAR) includes compounding: 12% nominal compounded monthly is about 12.68% effective. Investment projections in ZappyKit report the effective rate alongside the nominal input.",
   },
   {
     title: "Why a loan starts with mostly interest",
@@ -150,7 +150,7 @@ const LEARN = [
   },
   {
     title: "Tax rules need a year and a source",
-    body: "Brackets, deductions and contribution limits change. Utilora's tax calculators name the jurisdiction and tax year, cite the official source, and exclude state or local rules unless explicitly modeled. Custom brackets are user supplied, not official data.",
+    body: "Brackets, deductions and contribution limits change. ZappyKit's tax calculators name the jurisdiction and tax year, cite the official source, and exclude state or local rules unless explicitly modeled. Custom brackets are user supplied, not official data.",
   },
 ];
 

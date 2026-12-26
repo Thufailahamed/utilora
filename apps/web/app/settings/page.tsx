@@ -5,7 +5,7 @@ import { SettingsPanel } from "@/components/settings/settings-panel";
 export const metadata: Metadata = {
   title: "Settings",
   description:
-    "Manage Utilora appearance, privacy, local storage, offline tools and data.",
+    "Manage ZappyKit appearance, privacy, local storage, offline tools and data.",
   robots: { index: false, follow: false },
 };
 

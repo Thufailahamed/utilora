@@ -52,7 +52,7 @@ export function ImageSampler({ effects }: { effects: Effect[] }) {
           src="/utilora-toolkit.webp"
           fill
           unoptimized
-          alt="Utilora’s lime glass block, metal dial and floating keys"
+          alt="ZappyKit’s lime glass block, metal dial and floating keys"
         />
         <Image
           className="sample-effect"

@@ -6,7 +6,7 @@ import { Feedback } from "../components/feedback";
 export const metadata: Metadata = {
   title: "Send feedback",
   description:
-    "Share product feedback or report a problem with Utilora. Do not include private files, credentials or sensitive information.",
+    "Share product feedback or report a problem with ZappyKit. Do not include private files, credentials or sensitive information.",
   alternates: { canonical: "/feedback" },
 };
 
@@ -23,7 +23,7 @@ export default function FeedbackPage() {
       <PageHeader
         eyebrow="Contact · Feedback"
         title="Tell us what is working — or what is not."
-        description="Feedback is sent to the configured Utilora feedback endpoint and stored for operator review. If the endpoint is not reachable, the form shows the real error instead of pretending it succeeded."
+        description="Feedback is sent to the configured ZappyKit feedback endpoint and stored for operator review. If the endpoint is not reachable, the form shows the real error instead of pretending it succeeded."
       />
       <div className="support-grid">
         <Feedback />

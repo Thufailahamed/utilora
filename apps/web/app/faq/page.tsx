@@ -8,7 +8,7 @@ import { faqItems } from "@/lib/site-content";
 export const metadata: Metadata = {
   title: "Frequently asked questions",
   description:
-    "Answers about using Utilora tools, local privacy, workspace storage, search, offline behavior, developers and AI agents.",
+    "Answers about using ZappyKit tools, local privacy, workspace storage, search, offline behavior, developers and AI agents.",
   alternates: { canonical: "/faq" },
 };
 
@@ -19,7 +19,7 @@ export default function FaqPage() {
       <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "FAQ" }]} />
       <PageHeader
         eyebrow="Frequently asked questions"
-        title="Straight answers about how Utilora works."
+        title="Straight answers about how ZappyKit works."
         description="These answers describe the current implementation, including what is not configured yet. If something is not available, it is labelled that way."
         actions={
           <Link href="/help" className="button button-secondary">

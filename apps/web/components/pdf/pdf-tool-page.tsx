@@ -75,7 +75,7 @@ export function PdfToolPage({
           <FavoriteButton toolId={tool.id} toolName={tool.name} />
           <CollectionPicker toolId={tool.id} toolName={tool.name} />
           <ShareButton
-            title={`${tool.name} — Utilora`}
+            title={`${tool.name} — ZappyKit`}
             text={tool.description}
           />
         </div>

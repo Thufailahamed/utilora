@@ -89,10 +89,10 @@ export default async function GuidePage({ params }: Props) {
             dateModified: updated.slice(0, 10),
             author: {
               "@type": "Organization",
-              name: "Utilora",
+              name: "ZappyKit",
               url: absoluteUrl("/about"),
             },
-            publisher: { "@type": "Organization", name: "Utilora" },
+            publisher: { "@type": "Organization", name: "ZappyKit" },
             mainEntityOfPage: absoluteUrl(`/tech/guides/${g.slug}`),
           },
           listJsonLd(
@@ -114,8 +114,8 @@ export default async function GuidePage({ params }: Props) {
       <header className="tc-head">
         <h1>{g.title}</h1>
         <p className="tc-small">
-          By Utilora. Published {day(g.published)}, data updated {day(updated)}.
-          Specification-based analysis, not a hands-on test.
+          By ZappyKit. Published {day(g.published)}, data updated {day(updated)}
+          . Specification-based analysis, not a hands-on test.
         </p>
         <div className="tc-actions">
           <ShareButton title={g.title} className="tc-action" />

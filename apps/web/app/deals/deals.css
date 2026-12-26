@@ -1,4 +1,4 @@
-/* Utilora Deals. An offer is a shelf label: the price is the picture.
+/* ZappyKit Deals. An offer is a shelf label: the price is the picture.
    Uses the theme variables only; --tone is the category colour. The light,
    tiles and heads are in look.css. */
 .site-main:has(.dl) {

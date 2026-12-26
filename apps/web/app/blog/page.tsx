@@ -13,7 +13,7 @@ import { blogPosts } from "@/lib/site-content";
 export const metadata: Metadata = {
   title: "Blog",
   description:
-    "Product, privacy and engineering notes from the Utilora team about building a unified utility ecosystem.",
+    "Product, privacy and engineering notes from the ZappyKit team about building a unified utility ecosystem.",
   alternates: { canonical: "/blog" },
 };
 
@@ -22,7 +22,7 @@ export default function BlogPage() {
     <div className="content-page">
       <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Blog" }]} />
       <PageHeader
-        eyebrow="Utilora journal"
+        eyebrow="ZappyKit journal"
         title="Notes on building a calmer toolkit."
         description="Product decisions, privacy choices and engineering notes from the repository. Every article describes work that actually exists in this codebase."
       />

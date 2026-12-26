@@ -56,7 +56,7 @@ function groupConfig(group: (typeof CONVERTER_GROUPS)[number]): ToolUiConfig {
     privacy:
       group.id === "L"
         ? "Conversions run in your browser. Currency conversion contacts the exchange-rate provider only when you run it; no API key is exposed. Explicitly supplied rates stay local."
-        : "Conversions run entirely in your browser. Values, units and context are not sent to Utilora.",
+        : "Conversions run entirely in your browser. Values, units and context are not sent to ZappyKit.",
     faqs: [
       {
         q: "Why do I need a density, molar mass or PPI?",
@@ -132,7 +132,7 @@ const advanced: Record<string, ToolUiConfig> = {
       "Context-dependent conversions still require a known ingredient density or a dedicated converter.",
     ],
     privacy:
-      "Parsing and conversion run in your browser. The text is not sent to Utilora.",
+      "Parsing and conversion run in your browser. The text is not sent to ZappyKit.",
     faqs: [
       {
         q: "Does this use an AI model?",

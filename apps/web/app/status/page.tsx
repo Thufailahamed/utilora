@@ -25,7 +25,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "Status",
   description:
-    "Current configuration and reachability checks for the Utilora website and configured API. No fabricated uptime history.",
+    "Current configuration and reachability checks for the ZappyKit website and configured API. No fabricated uptime history.",
   alternates: { canonical: "/status" },
   robots: { index: false, follow: true },
 };
@@ -105,7 +105,7 @@ export default async function StatusPage() {
 
   const services = [
     {
-      name: "Utilora website",
+      name: "ZappyKit website",
       detail:
         "Operational if this server-rendered page is visible. Client-side features may still depend on your browser and network.",
       state: "operational" as const,

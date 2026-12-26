@@ -4,7 +4,7 @@ import { LegalDraftPage } from "@/components/content/legal-page";
 export const metadata: Metadata = {
   title: "Terms of service — draft",
   description:
-    "Draft terms of service for the development-stage Utilora product.",
+    "Draft terms of service for the development-stage ZappyKit product.",
   alternates: { canonical: "/terms" },
 };
 

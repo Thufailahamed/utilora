@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${c.title}: free downloads`,
     description: c.blurb
-      ? `${c.blurb} Original Utilora designs, free to export at up to 4K.`
+      ? `${c.blurb} Original ZappyKit designs, free to export at up to 4K.`
       : `${c.title} with the creator and licence on every design.`,
     alternates: { canonical: `/gradients/collections/${slug}` },
   };

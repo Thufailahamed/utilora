@@ -214,7 +214,7 @@ export function Gallery({
               cssText(g)!.replaceAll(".gradient", `.gradient-${g.id}`),
             )
             .join("\n");
-    saveFile(new Blob([body]), `utilora-gradients.${format}`);
+    saveFile(new Blob([body]), `zappykit-gradients.${format}`);
   };
 
   const select = (

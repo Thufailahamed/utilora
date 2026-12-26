@@ -17,7 +17,7 @@ export async function generateMetadata({
         ? "JSON format & SHA-256 checksum workflow"
         : "Workflow",
     description:
-      "Run a local Utilora workflow and review its formatted output and checksum.",
+      "Run a local ZappyKit workflow and review its formatted output and checksum.",
     robots: { index: id === BUILT_IN_WORKFLOW_ID, follow: true },
   };
 }

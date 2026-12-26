@@ -299,7 +299,7 @@ export function Originals({ item }: { item: ImageResource }) {
         Files come straight from {new URL(item.files[0]!.url).hostname}.{" "}
         {item.link
           ? "So does this preview."
-          : "Utilora hosts the preview only."}
+          : "ZappyKit hosts the preview only."}
       </p>
     </>
   );

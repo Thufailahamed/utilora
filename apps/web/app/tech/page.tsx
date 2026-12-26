@@ -459,7 +459,7 @@ export default async function TechHome() {
       <section className="tc-section tc-mail" aria-labelledby="mail">
         <h2 id="mail">Price drops by email</h2>
         <p>
-          Tech price drops go out with the Utilora Deals newsletter, once shops
+          Tech price drops go out with the ZappyKit Deals newsletter, once shops
           share their prices with us.
         </p>
         <Link className="grad-cta" href="/deals/newsletter">

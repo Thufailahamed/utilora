@@ -371,7 +371,7 @@ export function CollectionPanel({
     printHtml(
       toPrintableHtml({
         title: name,
-        subtitle: `Printed from Utilora Daily · ${store.items.length} ${config.itemName}${store.items.length === 1 ? "" : "s"}`,
+        subtitle: `Printed from ZappyKit Daily · ${store.items.length} ${config.itemName}${store.items.length === 1 ? "" : "s"}`,
         sections: [
           { heading: "Your list", table: { headers, rows } },
           ...(metrics.length
@@ -386,7 +386,7 @@ export function CollectionPanel({
               ]
             : []),
         ],
-        footer: "Saved on your device. Utilora did not upload this list.",
+        footer: "Saved on your device. ZappyKit did not upload this list.",
       }),
       name,
     );

@@ -44,7 +44,7 @@ export async function exportPlan(
   if (format === "json")
     return saveFile(
       new Blob([JSON.stringify(plan, null, 2)], { type: "application/json" }),
-      `${name}.utilora-plan.json`,
+      `${name}.zappykit-plan.json`,
     );
   const floor = plan.floors.length > 1 ? `-${index + 1}` : "";
   if (format === "svg")

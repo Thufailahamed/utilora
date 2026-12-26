@@ -9,7 +9,7 @@ export const OG_IMAGE = {
   url: "/og-default.png",
   width: 1200,
   height: 630,
-  alt: "Utilora — Everyday tools. One place.",
+  alt: "ZappyKit — Everyday tools. One place.",
 };
 
 export function defaultOgImages() {
@@ -20,7 +20,7 @@ export function organizationJsonLd() {
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: "Utilora",
+    name: "ZappyKit",
     url: absoluteUrl("/"),
     logo: absoluteUrl("/icon-512.png"),
     description:
@@ -56,7 +56,7 @@ export function websiteJsonLd() {
   return {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: "Utilora",
+    name: "ZappyKit",
     url: absoluteUrl("/"),
     description:
       "A universal toolkit for humans, developers and AI agents with browser tools, a REST API, MCP servers, SDKs and a CLI.",
@@ -97,7 +97,7 @@ export function toolJsonLd({
       softwareVersion: tool.version,
       publisher: {
         "@type": "Organization",
-        name: "Utilora",
+        name: "ZappyKit",
         url: absoluteUrl("/"),
       },
     },
@@ -145,12 +145,12 @@ export function articleJsonLd({
     inLanguage: "en",
     author: {
       "@type": "Organization",
-      name: "Utilora",
+      name: "ZappyKit",
       url: absoluteUrl("/"),
     },
     publisher: {
       "@type": "Organization",
-      name: "Utilora",
+      name: "ZappyKit",
       url: absoluteUrl("/"),
     },
   };
@@ -173,7 +173,7 @@ export function collectionPageJsonLd({
     name,
     description,
     url: absoluteUrl(path),
-    isPartOf: { "@type": "WebSite", name: "Utilora", url: absoluteUrl("/") },
+    isPartOf: { "@type": "WebSite", name: "ZappyKit", url: absoluteUrl("/") },
     mainEntity: {
       "@type": "ItemList",
       numberOfItems: tools.length,

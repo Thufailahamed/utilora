@@ -367,7 +367,7 @@ export function GeneratorWorkspace({
 
   function exportPreset() {
     downloadText(
-      `utilora-${capability.id}-settings.json`,
+      `zappykit-${capability.id}-settings.json`,
       JSON.stringify({ capability: capability.id, inputs }, null, 2),
       "application/json",
     );
@@ -640,7 +640,7 @@ export function GeneratorWorkspace({
                   className="button button-ghost button-small"
                   onClick={() =>
                     downloadText(
-                      `utilora-${capability.id}.${extension(result.format)}`,
+                      `zappykit-${capability.id}.${extension(result.format)}`,
                       result.output,
                     )
                   }

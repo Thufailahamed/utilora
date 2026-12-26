@@ -22,7 +22,7 @@ export function AdPreferences() {
         <div className="setting-row-copy">
           <strong>Advertising</strong>
           <span>
-            No advertising provider is configured in this build. Utilora does
+            No advertising provider is configured in this build. ZappyKit does
             not load third-party ad scripts or set ad cookies. The consent-aware
             AdSense integration stays inactive until an operator configures a
             publisher ID and ad unit IDs.{" "}

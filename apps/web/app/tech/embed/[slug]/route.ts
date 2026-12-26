@@ -31,7 +31,7 @@ export async function GET(
   const html = `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>${esc(p.name)}</title>
 <style>:root{color-scheme:light dark}body{margin:0;padding:16px;font:15px/1.45 system-ui,sans-serif;background:light-dark(#fff,#242424);color:light-dark(#111,#f5f5f2)}h1{margin:0 0 10px;font-size:18px;font-weight:560}table{width:100%;border-collapse:collapse}th,td{padding:8px 0;border-top:1px solid light-dark(#e6e6e3,#3a3a38);text-align:left;vertical-align:top;font-weight:400}th{width:42%;color:light-dark(#5c5c58,#b4b4ae)}p{margin:12px 0 0;font-size:13px;color:light-dark(#5c5c58,#b4b4ae)}a{color:inherit}</style>
 <h1><a href="${absoluteUrl(productPath(p.slug))}" target="_blank" rel="noopener">${esc(p.name)}</a></h1><table>${rows.join("")}</table>
-<p>From <a href="${absoluteUrl(productPath(p.slug))}" target="_blank" rel="noopener">Utilora Tech</a>. Sources: ${p.sources.map((s) => esc(`${sourceById(s.id)?.name ?? s.id} (${sourceById(s.id)?.license ?? ""})`)).join(", ")}. Read ${esc(p.checked)}.</p></html>`;
+<p>From <a href="${absoluteUrl(productPath(p.slug))}" target="_blank" rel="noopener">ZappyKit Tech</a>. Sources: ${p.sources.map((s) => esc(`${sourceById(s.id)?.name ?? s.id} (${sourceById(s.id)?.license ?? ""})`)).join(", ")}. Read ${esc(p.checked)}.</p></html>`;
   return new Response(html, {
     headers: {
       "Content-Type": "text/html; charset=utf-8",

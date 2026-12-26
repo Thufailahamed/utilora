@@ -27,7 +27,7 @@ export default async function BudgetComparePage() {
       {rows.length === 0 ? (
         <div className="rounded-2xl border border-white/10 bg-[#151619] p-6 text-sm text-[#acadb1]">
           No verified budget or box-office revenue records are currently loaded in the local
-          database. Utilora Watch never fabricates financial figures; verified budget/revenue data
+          database. ZappyKit Watch never fabricates financial figures; verified budget/revenue data
           populates when commercial TMDB or Wikidata box-office properties are synced.
         </div>
       ) : (

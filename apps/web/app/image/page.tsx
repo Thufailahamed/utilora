@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     "80 local-first image tools: convert formats, compress to a target size, resize, crop, edit, create collages, passport photos, favicons, OCR and metadata removal.",
   alternates: { canonical: "/image" },
   openGraph: {
-    title: "Utilora Image — complete local-first image toolkit",
+    title: "ZappyKit Image — complete local-first image toolkit",
     description:
       "Convert, compress, resize, edit, create and inspect images in your browser. No upload required for standard tools.",
     url: "/image",
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Utilora Image — 80 image tools that run locally",
+    title: "ZappyKit Image — 80 image tools that run locally",
     description:
       "Convert, compress, resize, crop, enhance, create and inspect images locally in your browser.",
     images: [OG_IMAGE.url],
@@ -196,7 +196,7 @@ const IMAGE_GROUPS: ImageGroup[] = [
 
 const IMAGE_FAQS = [
   {
-    q: "Are Utilora image tools free and private?",
+    q: "Are ZappyKit image tools free and private?",
     a: "Yes. Standard image tools are guest-first, free and process files locally in your browser using Canvas/Skia, WebAssembly codecs and pixel algorithms. Images are not uploaded. The REST API only runs when you explicitly call it with an authorized key.",
   },
   {
@@ -208,7 +208,7 @@ const IMAGE_FAQS = [
     a: "Yes — the default AI mode uses the local U²-Netp salient-object segmentation model (about 4.6 MB, Apache-2.0) via ONNX Runtime Web in your browser. It is a lightweight neural matte, not an external service; hair and complex edges still need review. A classical color-flood method remains available and auto mode falls back with an explicit warning only if the model cannot load.",
   },
   {
-    q: "Can Utilora guarantee a 50 KB image?",
+    q: "Can ZappyKit guarantee a 50 KB image?",
     a: "Not always. Compress to target size runs a bounded search over quality and (optionally) dimensions and reports targetMet=true or false with the closest achievable result. No compressor can guarantee arbitrary exact byte sizes without unacceptable quality loss.",
   },
   {
@@ -347,7 +347,7 @@ export default function ImageCategoryHome() {
       { label: "Image" },
     ]),
     collectionPageJsonLd({
-      name: "Utilora Image tools",
+      name: "ZappyKit Image tools",
       description: metadata.description as string,
       path: "/image",
       tools: allTools,

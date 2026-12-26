@@ -99,7 +99,7 @@ export function SavedResultsView() {
 
   function download(item: SavedItem) {
     const content = JSON.stringify(item.value, null, 2);
-    const filename = `utilora-${item.toolId}-${item.id.slice(0, 8)}.json`;
+    const filename = `zappykit-${item.toolId}-${item.id.slice(0, 8)}.json`;
     const blob = new Blob([`${content}\n`], { type: "application/json" });
     const href = URL.createObjectURL(blob);
     const anchor = document.createElement("a");

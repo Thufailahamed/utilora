@@ -130,7 +130,7 @@ test("command palette supports keyboard search, navigation and escape", async ({
   await page.keyboard.press("Control+K");
   const dialog = page.getByRole("dialog", { name: "Universal search" });
   await expect(dialog).toBeVisible();
-  const input = dialog.getByRole("combobox", { name: "Search Utilora" });
+  const input = dialog.getByRole("combobox", { name: "Search ZappyKit" });
   await expect(input).toBeFocused();
   await input.fill("percent");
   await expect(

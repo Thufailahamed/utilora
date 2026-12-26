@@ -43,7 +43,7 @@ export const GUIDES: Guide[] = [
       {
         heading: "How we label trials",
         text: [
-          "A trial is never listed as free on Utilora. Its page says whether a card is needed when the provider states it, and says “not stated” when it does not.",
+          "A trial is never listed as free on ZappyKit. Its page says whether a card is needed when the provider states it, and says “not stated” when it does not.",
         ],
       },
     ],

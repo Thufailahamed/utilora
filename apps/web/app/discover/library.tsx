@@ -1081,7 +1081,7 @@ function Feed({ page }: { page: string }) {
         ? "Your interests come first, picked from sites you saved or viewed."
         : "A reviewed collection of useful, beautiful and curious places on the web.",
       trending:
-        "Ranked by visits and saves on Utilora over the last " +
+        "Ranked by visits and saves on ZappyKit over the last " +
         (days === 1 ? "UTC day." : days + " UTC days."),
       "hidden-gems":
         "Our editors’ picks for a less familiar corner of the web.",

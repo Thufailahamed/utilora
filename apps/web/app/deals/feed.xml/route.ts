@@ -35,7 +35,7 @@ export async function GET(request: Request) {
     )
     .join("");
   return new Response(
-    `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Utilora Deals</title><link>${xml(absoluteUrl("/deals"))}</link><description>The newest checked offers.</description><language>en</language>${items}</channel></rss>\n`,
+    `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>ZappyKit Deals</title><link>${xml(absoluteUrl("/deals"))}</link><description>The newest checked offers.</description><language>en</language>${items}</channel></rss>\n`,
     {
       headers: {
         "Content-Type": "application/rss+xml; charset=utf-8",

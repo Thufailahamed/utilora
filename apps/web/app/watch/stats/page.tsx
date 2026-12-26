@@ -67,7 +67,7 @@ export default function StatsPage() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = "utilora-watch-2026-recap.json";
+    a.download = "zappykit-watch-2026-recap.json";
     a.click();
     URL.revokeObjectURL(url);
   }

@@ -165,7 +165,7 @@ export function PdfForms({ files, onChange, disabled }: VisualProps) {
               <div>
                 <strong>Dynamic XFA form not supported</strong>
                 <p style={{ marginTop: 4 }}>
-                  XFA forms are a different interactive technology. Utilora
+                  XFA forms are a different interactive technology. ZappyKit
                   supports static AcroForm fields only. Flatten this form in a
                   trusted PDF application or request an AcroForm version.
                 </p>

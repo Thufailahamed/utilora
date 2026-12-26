@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   alternates: { canonical: "/video" },
   openGraph: {
-    title: "Utilora Video — edit a video in your browser",
+    title: "ZappyKit Video — edit a video in your browser",
     description: DESCRIPTION,
     url: "/video",
     type: "website",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Utilora Video — edit a video in your browser",
+    title: "ZappyKit Video — edit a video in your browser",
     description: DESCRIPTION,
     images: [OG_IMAGE.url],
   },
@@ -142,7 +142,7 @@ export default function VideoCategoryHome() {
       { label: "Video" },
     ]),
     collectionPageJsonLd({
-      name: "Utilora Video tools",
+      name: "ZappyKit Video tools",
       description: DESCRIPTION,
       path: "/video",
       tools,

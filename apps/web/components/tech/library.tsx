@@ -180,7 +180,7 @@ export function Library() {
         { type: "application/json" },
       ),
     );
-    a.download = "utilora-tech.json";
+    a.download = "zappykit-tech.json";
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 5000);
   };

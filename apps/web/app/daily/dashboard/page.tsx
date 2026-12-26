@@ -17,7 +17,7 @@ export default function DailyDashboardPage() {
   return (
     <div className="content-page daily-dashboard-page">
       <PageHeader
-        eyebrow="Utilora Daily"
+        eyebrow="ZappyKit Daily"
         title="Your daily dashboard"
         description="Add, remove and rearrange widgets for the things you check every day. Everything is stored in this browser; no account is needed."
         actions={

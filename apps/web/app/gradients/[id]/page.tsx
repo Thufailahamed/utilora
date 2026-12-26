@@ -94,7 +94,7 @@ export default async function Page({ params }: Props) {
         <dt>Original</dt>
         <dd>
           <a href={g.sourceUrl} rel="noreferrer">
-            {g.source === "utilora" ? "Utilora Studio" : g.sourceUrl}
+            {g.source === "utilora" ? "ZappyKit Studio" : g.sourceUrl}
           </a>
         </dd>
         <dt>Licence</dt>

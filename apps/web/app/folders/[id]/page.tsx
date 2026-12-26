@@ -73,7 +73,7 @@ export default async function Page({ params }: Props) {
           name: `${folder.name} folder icon`,
           url: `${site}/folders/${id}`,
           contentUrl: `${site}${folderFile(id)}`,
-          creator: { "@type": "Organization", name: "Utilora" },
+          creator: { "@type": "Organization", name: "ZappyKit" },
         }}
       />
       <Breadcrumbs

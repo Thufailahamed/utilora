@@ -16,7 +16,7 @@ export type HelpArticle = {
 export const helpArticles: HelpArticle[] = [
   {
     slug: "getting-started",
-    title: "Getting started with Utilora",
+    title: "Getting started with ZappyKit",
     description:
       "Find a tool, run it locally and keep the tools you use close.",
     category: "Getting started",
@@ -48,7 +48,7 @@ export const helpArticles: HelpArticle[] = [
         ],
         links: [
           { label: "Open the tools directory", href: "/tools" },
-          { label: "Search Utilora", href: "/search" },
+          { label: "Search ZappyKit", href: "/search" },
         ],
       },
     ],
@@ -138,7 +138,7 @@ export const helpArticles: HelpArticle[] = [
           "Collections: named groups of published tools (up to 50 collections).",
           "Projects: named local containers with a description and pinned tools.",
           "Saved files: files you explicitly add up to 1 MB each (up to 25 files), stored as bytes in IndexedDB.",
-          "Download history: file name, source tool and time; the exported file itself is not stored by Utilora.",
+          "Download history: file name, source tool and time; the exported file itself is not stored by ZappyKit.",
           "Workflow runs: state, duration and time only; workflow inputs and outputs are not retained in history.",
         ],
       },
@@ -146,7 +146,7 @@ export const helpArticles: HelpArticle[] = [
         id: "editing",
         title: "Editing and deleting",
         paragraphs: [
-          "Saved results, files and collections can be searched, renamed and deleted. Destructive actions ask for confirmation first. Deleting local browser data from your browser settings also removes everything Utilora stored.",
+          "Saved results, files and collections can be searched, renamed and deleted. Destructive actions ask for confirmation first. Deleting local browser data from your browser settings also removes everything ZappyKit stored.",
         ],
         links: [{ label: "Open workspace", href: "/workspace" }],
       },
@@ -245,7 +245,7 @@ export const blogPosts: BlogPost[] = [
     slug: "phase-1-product-foundation",
     title: "Phase 1: one product, one clear path through it",
     excerpt:
-      "How we organized Utilora’s navigation, workspace, developer portal, Agent Hub and mobile app without changing the visual identity or inventing tools.",
+      "How we organized ZappyKit’s navigation, workspace, developer portal, Agent Hub and mobile app without changing the visual identity or inventing tools.",
     date: "2026-12-21",
     dateLabel: "21 December 2026",
     tag: "Product",
@@ -255,7 +255,7 @@ export const blogPosts: BlogPost[] = [
         id: "why-organize",
         title: "Why organization came before more tools",
         paragraphs: [
-          "Utilora already had twelve validated tools, REST and MCP execution, SDKs, a CLI and local-first web and mobile apps. What it did not have was a complete map. One page handled categories, the workspace and static pages; the developer portal covered nine sections; mobile reused one catalog for three tabs.",
+          "ZappyKit already had twelve validated tools, REST and MCP execution, SDKs, a CLI and local-first web and mobile apps. What it did not have was a complete map. One page handled categories, the workspace and static pages; the developer portal covered nine sections; mobile reused one catalog for three tabs.",
           "Phase 1 focused on the product around the tools: clear information architecture, global navigation, consistent page templates and honest states for everything that is not available yet.",
         ],
       },
@@ -371,7 +371,7 @@ export const legalDrafts: Record<LegalDraft["slug"], LegalDraft> = {
     title: "Privacy policy — draft",
     updated: "24 December 2026",
     intro:
-      "This draft describes what the current Utilora implementation actually does with data. It is not a finalized or legally reviewed privacy policy and must be reviewed by qualified counsel before production use.",
+      "This draft describes what the current ZappyKit implementation actually does with data. It is not a finalized or legally reviewed privacy policy and must be reviewed by qualified counsel before production use.",
     sections: [
       {
         id: "summary",
@@ -380,21 +380,21 @@ export const legalDrafts: Record<LegalDraft["slug"], LegalDraft> = {
           "Published browser tools process inputs locally on your device.",
           "Favorites, recents, saved results, local files, collections, projects and settings are stored in your browser.",
           "There are no end-user accounts, live advertisements, notification providers or third-party analytics scripts configured by default. Optional analytics and advertising are disabled until an operator configures them and you opt in.",
-          "Data is sent to a Utilora API only when you explicitly use remote features such as the API playground, developer usage lookup, feedback or a remote API/MCP client.",
+          "Data is sent to a ZappyKit API only when you explicitly use remote features such as the API playground, developer usage lookup, feedback or a remote API/MCP client.",
         ],
       },
       {
         id: "design-previews",
         title: "Pictures and fonts from publishers",
         paragraphs: [
-          "Many previews in the design library load straight from the publisher instead of from Utilora: Wikimedia Commons, NASA, the Cleveland Museum of Art, the European Southern Observatory, ESA and the jsDelivr network. Opening those pages gives the publisher your IP address, browser type and the address of this site, as any picture on another site does. Images you add to a mockup or template are not sent to them.",
+          "Many previews in the design library load straight from the publisher instead of from ZappyKit: Wikimedia Commons, NASA, the Cleveland Museum of Art, the European Southern Observatory, ESA and the jsDelivr network. Opening those pages gives the publisher your IP address, browser type and the address of this site, as any picture on another site does. Images you add to a mockup or template are not sent to them.",
         ],
       },
       {
         id: "data-you-provide",
         title: "Data you enter into tools",
         paragraphs: [
-          "Tool inputs and selected files are processed in your browser to produce a result. The tool interface does not transmit them to Utilora. If you select “Save result” or “Save locally”, the output or file bytes are stored on your device in IndexedDB until you delete them or clear browser storage.",
+          "Tool inputs and selected files are processed in your browser to produce a result. The tool interface does not transmit them to ZappyKit. If you select “Save result” or “Save locally”, the output or file bytes are stored on your device in IndexedDB until you delete them or clear browser storage.",
           "If you copy or download a result, the file is created and handled by your browser and device.",
         ],
       },
@@ -414,7 +414,7 @@ export const legalDrafts: Record<LegalDraft["slug"], LegalDraft> = {
         id: "remote-processing",
         title: "Remote requests and feedback",
         paragraphs: [
-          "The API playground, developer dashboard/usage and execution lookup send requests to the API origin configured for the deployment. The API key you enter is kept in memory for the page view and is not stored by Utilora. Remote requests are subject to API authentication, quota and accounting rules.",
+          "The API playground, developer dashboard/usage and execution lookup send requests to the API origin configured for the deployment. The API key you enter is kept in memory for the page view and is not stored by ZappyKit. Remote requests are subject to API authentication, quota and accounting rules.",
           "The feedback form sends the message you submit to the configured feedback endpoint. Do not include sensitive personal, financial or confidential information in feedback.",
           "Remote API and MCP execution involves the inputs you send and execution metadata such as account, tool, state, duration and time, as implemented by the API Worker and D1 schema.",
         ],
@@ -430,7 +430,7 @@ export const legalDrafts: Record<LegalDraft["slug"], LegalDraft> = {
         id: "children-rights-contact",
         title: "Children, rights and contact",
         paragraphs: [
-          "Utilora is a general utility product and is not directed at children. Because the product is in development, formal data-subject request procedures and a verified contact channel are not yet configured. Before production launch, this policy needs legally reviewed contact, retention, lawful-basis, international-transfer and rights procedures.",
+          "ZappyKit is a general utility product and is not directed at children. Because the product is in development, formal data-subject request procedures and a verified contact channel are not yet configured. Before production launch, this policy needs legally reviewed contact, retention, lawful-basis, international-transfer and rights procedures.",
         ],
       },
     ],
@@ -446,7 +446,7 @@ export const legalDrafts: Record<LegalDraft["slug"], LegalDraft> = {
         id: "status",
         title: "Development status",
         paragraphs: [
-          "Utilora is under active development. Features may change, be incomplete or be unavailable. No paid plans, payments, subscriptions or service-level commitments are active.",
+          "ZappyKit is under active development. Features may change, be incomplete or be unavailable. No paid plans, payments, subscriptions or service-level commitments are active.",
         ],
       },
       {
@@ -493,7 +493,7 @@ export const legalDrafts: Record<LegalDraft["slug"], LegalDraft> = {
         id: "public-website",
         title: "Public website",
         paragraphs: [
-          "The public Utilora website does not set first-party tracking cookies. Optional analytics and advertising are disabled by default. When configured by an operator, only privacy-preserving aggregate analytics and Google AdSense can load, and only after you opt in through the privacy consent banner or Privacy choices page. Google Consent Mode v2 defaults are set to denied before any ad script loads. Rejecting or withdrawing consent unmounts ad slots, stops first-party analytics collection and updates Consent Mode to denied. The site uses localStorage, IndexedDB and Cache Storage for local features and to remember your privacy choice; these are described in the privacy draft.",
+          "The public ZappyKit website does not set first-party tracking cookies. Optional analytics and advertising are disabled by default. When configured by an operator, only privacy-preserving aggregate analytics and Google AdSense can load, and only after you opt in through the privacy consent banner or Privacy choices page. Google Consent Mode v2 defaults are set to denied before any ad script loads. Rejecting or withdrawing consent unmounts ad slots, stops first-party analytics collection and updates Consent Mode to denied. The site uses localStorage, IndexedDB and Cache Storage for local features and to remember your privacy choice; these are described in the privacy draft.",
         ],
       },
       {
@@ -517,7 +517,7 @@ export const legalDrafts: Record<LegalDraft["slug"], LegalDraft> = {
     title: "Accessibility statement — draft",
     updated: "23 December 2026",
     intro:
-      "Utilora aims to meet WCAG 2.2 AA for applicable website interfaces. This statement reports what has been implemented and what still requires independent verification.",
+      "ZappyKit aims to meet WCAG 2.2 AA for applicable website interfaces. This statement reports what has been implemented and what still requires independent verification.",
     sections: [
       {
         id: "measures",
@@ -597,13 +597,13 @@ export const faqItems: {
   answer: string;
 }[] = [
   {
-    category: "Using Utilora",
+    category: "Using ZappyKit",
     question: "Do I need an account to use the tools?",
     answer:
       "No. Every published browser tool works without registration, and favorites, recents, saved results and local files work as a guest on this device. Account sign-in is not configured in this phase.",
   },
   {
-    category: "Using Utilora",
+    category: "Using ZappyKit",
     question: "Are the tools free?",
     answer:
       "Yes. Browser tools are free to use, and no paid plan or payment provider is active. Remote API access is governed by operator-issued keys, quotas and credits; commercial pricing is not set.",

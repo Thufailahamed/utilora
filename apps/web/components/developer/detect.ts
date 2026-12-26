@@ -370,7 +370,7 @@ export const SAMPLES: [name: string, text: string][] = [
     "JSON",
     '{"order":1042,"paid":true,"customer":{"name":"Noor","city":"Utrecht"},"items":[{"sku":"MUG-01","qty":2},{"sku":"TEE-07","qty":1}]}',
   ],
-  ["Broken JSON", '{\n  "name": "utilora",\n  "live": true,\n}'],
+  ["Broken JSON", '{\n  "name": "zappykit",\n  "live": true,\n}'],
   [
     "cURL",
     'curl -X POST https://api.example.com/orders \\\n  -H \'Content-Type: application/json\' \\\n  -d \'{"sku":"MUG-01","qty":2}\'',

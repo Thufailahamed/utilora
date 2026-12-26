@@ -48,7 +48,7 @@ function buildConfig(tool: RegisteredTool): ToolUiConfig {
         : "WAV processing runs everywhere; browsers decode more formats with Web Audio.",
     ],
     privacy:
-      "Your media stays in your browser. Files are processed locally and are not uploaded to Utilora.",
+      "Your media stays in your browser. Files are processed locally and are not uploaded to ZappyKit.",
     faqs: [
       {
         q: "What file formats are supported?",

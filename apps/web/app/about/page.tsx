@@ -23,7 +23,7 @@ import {
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Utilora is a unified, local-first digital utility ecosystem for people, developers and AI agents. Read what exists today and what is still being built.",
+    "ZappyKit is a unified, local-first digital utility ecosystem for people, developers and AI agents. Read what exists today and what is still being built.",
   alternates: { canonical: "/about" },
 };
 
@@ -58,9 +58,9 @@ export default function AboutPage() {
     <div className="content-page">
       <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "About" }]} />
       <PageHeader
-        eyebrow="About Utilora"
+        eyebrow="About ZappyKit"
         title="A complete digital toolkit, built one verified piece at a time."
-        description="Utilora brings everyday utilities into one calm, coherent ecosystem for people, developers and AI agents. The foundation is real: 12 validated tools, local-first web and native apps, a REST API, MCP servers, SDKs, a CLI and one reference workflow. Much more is on the way."
+        description="ZappyKit brings everyday utilities into one calm, coherent ecosystem for people, developers and AI agents. The foundation is real: 12 validated tools, local-first web and native apps, a REST API, MCP servers, SDKs, a CLI and one reference workflow. Much more is on the way."
         actions={
           <>
             <Link href="/tools" className="button button-primary">
@@ -86,9 +86,9 @@ export default function AboutPage() {
       <section aria-labelledby="about-what-heading">
         <SectionHeading
           id="about-what-heading"
-          eyebrow="What Utilora is"
+          eyebrow="What ZappyKit is"
           title="One ecosystem instead of scattered single-purpose sites"
-          description="Utilora is organized into clear product divisions — productivity and files, calculations, developer and AI tools, creativity, education, and everyday life — with a personal local workspace connecting them."
+          description="ZappyKit is organized into clear product divisions — productivity and files, calculations, developer and AI tools, creativity, education, and everyday life — with a personal local workspace connecting them."
         />
         <div className="docs-overview-grid">
           {[

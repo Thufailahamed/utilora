@@ -21,7 +21,7 @@ export default function Page() {
       <Breadcrumbs
         items={[
           { label: "Home", href: "/" },
-          { label: "Utilora Home", href: "/home" },
+          { label: "ZappyKit Home", href: "/home" },
           { label: "Calculators" },
         ]}
       />

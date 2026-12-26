@@ -157,7 +157,7 @@ const baseToolUi: Record<string, ToolUiConfig> = {
       "The calculator rounds display output for readability; copy the result to see the stored precision.",
     ],
     privacy:
-      "The calculation runs entirely in your browser. The numbers you enter are not sent to Utilora.",
+      "The calculation runs entirely in your browser. The numbers you enter are not sent to ZappyKit.",
     faqs: [
       {
         q: "What is the difference between percentage change and percentage difference?",
@@ -238,7 +238,7 @@ const baseToolUi: Record<string, ToolUiConfig> = {
       {
         label: "Two paragraphs",
         inputs: {
-          text: "Utilora keeps everyday tools in one place.\n\nPaste an essay draft here to check its length before submitting.",
+          text: "ZappyKit keeps everyday tools in one place.\n\nPaste an essay draft here to check its length before submitting.",
         },
       },
     ],
@@ -274,7 +274,7 @@ const baseToolUi: Record<string, ToolUiConfig> = {
     modeFields: ["mode"],
     fieldUi: {
       text: {
-        placeholder: '{"name":"Utilora","tools":12}',
+        placeholder: '{"name":"ZappyKit","tools":12}',
         hint: "Paste raw JSON. Syntax is validated before formatting or minifying.",
         rows: 13,
       },
@@ -290,7 +290,7 @@ const baseToolUi: Record<string, ToolUiConfig> = {
       {
         label: "Minify nested JSON",
         inputs: {
-          text: '{\n  "name": "Utilora",\n  "tags": ["tools", "api"]\n}',
+          text: '{\n  "name": "ZappyKit",\n  "tags": ["tools", "api"]\n}',
           mode: "minify",
         },
       },
@@ -331,7 +331,7 @@ const baseToolUi: Record<string, ToolUiConfig> = {
     modeFields: [],
     fieldUi: {
       text: {
-        placeholder: "https://utilora.com",
+        placeholder: "https://zappykit.com",
         hint: "Up to 1,000 characters.",
         singleLine: true,
       },
@@ -339,12 +339,12 @@ const baseToolUi: Record<string, ToolUiConfig> = {
     },
     examples: [
       {
-        label: "Utilora website",
-        inputs: { text: "https://utilora.com", size: 256 },
+        label: "ZappyKit website",
+        inputs: { text: "https://zappykit.com", size: 256 },
       },
       {
         label: "Short message, larger",
-        inputs: { text: "Hello from Utilora", size: 320 },
+        inputs: { text: "Hello from ZappyKit", size: 320 },
       },
     ],
     howTo: [
@@ -358,7 +358,7 @@ const baseToolUi: Record<string, ToolUiConfig> = {
       "The generator creates an SVG image; it does not shorten links or host content.",
     ],
     privacy:
-      "QR generation happens in your browser. The text you encode is not sent to Utilora.",
+      "QR generation happens in your browser. The text you encode is not sent to ZappyKit.",
     faqs: [
       {
         q: "Can I use the generated QR code commercially?",
@@ -384,7 +384,7 @@ const baseToolUi: Record<string, ToolUiConfig> = {
     examples: [],
     howTo: [
       "Select or drop a PNG, GIF or JPEG file up to 1 MB.",
-      "Optionally save a copy to your local Utilora file library for reuse. Saving is explicit.",
+      "Optionally save a copy to your local ZappyKit file library for reuse. Saving is explicit.",
       "Select Inspect image to read dimensions, format, aspect ratio and byte size.",
     ],
     limitations: [
@@ -474,7 +474,7 @@ const baseToolUi: Record<string, ToolUiConfig> = {
       "UUIDs are identifiers, not secrets or authentication tokens.",
     ],
     privacy:
-      "UUIDs are generated in your browser and are not sent to Utilora or stored automatically.",
+      "UUIDs are generated in your browser and are not sent to ZappyKit or stored automatically.",
     faqs: [
       {
         q: "Are these UUIDs unique?",
@@ -635,7 +635,7 @@ const baseToolUi: Record<string, ToolUiConfig> = {
     ],
     howTo: [
       "Paste CSV text or choose one of the examples.",
-      "Choose whether the first row is a header, there is no header, or let Utilora detect it.",
+      "Choose whether the first row is a header, there is no header, or let ZappyKit detect it.",
       "Select Inspect CSV to see row and column counts, headers and missing values per column.",
     ],
     limitations: [
@@ -689,7 +689,7 @@ const baseToolUi: Record<string, ToolUiConfig> = {
       },
       {
         q: "Why can't I inspect an encrypted PDF?",
-        a: "Utilora does not bypass document passwords or encryption. Remove protection in a trusted PDF app first.",
+        a: "ZappyKit does not bypass document passwords or encryption. Remove protection in a trusted PDF app first.",
       },
     ],
   },
@@ -720,7 +720,7 @@ const baseToolUi: Record<string, ToolUiConfig> = {
     faqs: [
       {
         q: "Why does the preview look different in different browsers?",
-        a: "Utilora delegates PDF rendering to the browser's native PDF engine to avoid downloading a large PDF renderer. Browser viewers differ slightly.",
+        a: "ZappyKit delegates PDF rendering to the browser's native PDF engine to avoid downloading a large PDF renderer. Browser viewers differ slightly.",
       },
       {
         q: "Can I preview a password-protected PDF?",
@@ -762,7 +762,7 @@ const baseToolUi: Record<string, ToolUiConfig> = {
       },
       {
         q: "Can I send the extracted PDF to a merge tool?",
-        a: "Use the result actions to open compatible Utilora tools without re-uploading; the temporary file reference is local to this browser session.",
+        a: "Use the result actions to open compatible ZappyKit tools without re-uploading; the temporary file reference is local to this browser session.",
       },
     ],
   },
@@ -877,7 +877,7 @@ const baseToolUi: Record<string, ToolUiConfig> = {
     ],
     limitations: [
       "WebP encoding is available only in browsers with Canvas WebP support.",
-      "Actual size reduction depends on the image; Utilora reports the real size, never a guarantee.",
+      "Actual size reduction depends on the image; ZappyKit reports the real size, never a guarantee.",
     ],
     privacy:
       "Compression runs locally in your browser. The image and result are not uploaded.",
@@ -888,7 +888,7 @@ const baseToolUi: Record<string, ToolUiConfig> = {
       },
       {
         q: "Why did my file get larger?",
-        a: "Re-encoding or converting formats can increase size for some images. Utilora shows the measured change before you download.",
+        a: "Re-encoding or converting formats can increase size for some images. ZappyKit shows the measured change before you download.",
       },
     ],
   },
@@ -1005,7 +1005,7 @@ const baseToolUi: Record<string, ToolUiConfig> = {
       },
       {
         q: "What happens if two files have the same name?",
-        a: "Utilora automatically adds a numeric suffix so every entry is preserved without overwriting.",
+        a: "ZappyKit automatically adds a numeric suffix so every entry is preserved without overwriting.",
       },
     ],
   },
@@ -1035,7 +1035,7 @@ const baseToolUi: Record<string, ToolUiConfig> = {
     faqs: [
       {
         q: "What is a compression ratio warning?",
-        a: "A very high ratio can indicate a compression bomb. Utilora flags entries whose uncompressed size is far larger than their compressed size.",
+        a: "A very high ratio can indicate a compression bomb. ZappyKit flags entries whose uncompressed size is far larger than their compressed size.",
       },
       {
         q: "Does a safe inspection mean the archive is trusted?",
@@ -1260,7 +1260,7 @@ const baseToolUi: Record<string, ToolUiConfig> = {
     examples: [
       {
         label: "One changed word",
-        inputs: { before: "Hello\nworld", after: "Hello\nUtilora" },
+        inputs: { before: "Hello\nworld", after: "Hello\nZappyKit" },
       },
       {
         label: "Added lines",

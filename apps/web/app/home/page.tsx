@@ -33,7 +33,7 @@ export default function Page() {
   return (
     <div className="content-page grad dsn hom">
       <Breadcrumbs
-        items={[{ label: "Home", href: "/" }, { label: "Utilora Home" }]}
+        items={[{ label: "Home", href: "/" }, { label: "ZappyKit Home" }]}
       />
       <header className="dsn-hero">
         <h1>Plan the home you want to live in</h1>

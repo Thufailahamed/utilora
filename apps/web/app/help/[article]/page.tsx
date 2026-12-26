@@ -28,7 +28,7 @@ export async function generateMetadata({
     description: entry.description,
     alternates: { canonical: `/help/${entry.slug}` },
     openGraph: {
-      title: `${entry.title} — Utilora Help`,
+      title: `${entry.title} — ZappyKit Help`,
       description: entry.description,
       url: `/help/${entry.slug}`,
       type: "website",
@@ -36,7 +36,7 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: `${entry.title} — Utilora Help`,
+      title: `${entry.title} — ZappyKit Help`,
       description: entry.description,
       images: [OG_IMAGE.url],
     },

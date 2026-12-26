@@ -141,7 +141,7 @@ export default function LibraryPage() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = "utilora-watch-library.json";
+    a.download = "zappykit-watch-library.json";
     a.click();
     URL.revokeObjectURL(url);
   }
@@ -164,7 +164,7 @@ export default function LibraryPage() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = "utilora-watch-library.csv";
+    a.download = "zappykit-watch-library.csv";
     a.click();
     URL.revokeObjectURL(url);
   }
@@ -190,7 +190,7 @@ export default function LibraryPage() {
           </h1>
           <p className="mt-1 text-sm text-[#acadb1]">
             {isAuthed
-              ? "Synced with your Utilora account across devices."
+              ? "Synced with your ZappyKit account across devices."
               : "Stored locally in your browser. Sign in to sync across devices."}
           </p>
         </div>

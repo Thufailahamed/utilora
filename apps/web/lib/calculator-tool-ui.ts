@@ -196,7 +196,7 @@ function buildConfig(spec: (typeof CALCULATORS)[number]): ToolUiConfig {
         : "This is an educational calculation, not professional advice.",
     ],
     privacy:
-      "This calculation runs entirely in your browser. The values you enter are not sent to Utilora.",
+      "This calculation runs entirely in your browser. The values you enter are not sent to ZappyKit.",
     faqs: [
       {
         q: "What formula is used?",

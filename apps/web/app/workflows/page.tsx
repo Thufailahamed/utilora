@@ -22,7 +22,7 @@ import { BUILT_IN_WORKFLOW_ID } from "@/lib/local-store";
 export const metadata: Metadata = {
   title: "Workflows",
   description:
-    "Run sequential Utilora tool workflows locally, including six image workflows and the JSON format and SHA-256 checksum reference workflow.",
+    "Run sequential ZappyKit tool workflows locally, including six image workflows and the JSON format and SHA-256 checksum reference workflow.",
   alternates: { canonical: "/workflows" },
 };
 

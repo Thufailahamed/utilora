@@ -146,7 +146,7 @@ export function CalendarPanel({
       toPrintableHtml({
         title: `${name} · ${monthLabel(month)}`,
         subtitle:
-          "Printed from Utilora Daily. Events are stored on your device.",
+          "Printed from ZappyKit Daily. Events are stored on your device.",
         sections: [
           {
             heading: "Events this month",
