@@ -7,7 +7,7 @@ const TITLE_POSTER_MAP: Record<string, string> = {
   "solar drift": "/watch-ui/art/p0.webp",
   "harbor of ash": "/watch-ui/art/p1.webp",
   "monsoon tracks": "/watch-ui/art/p2.webp",
-  "redline": "/watch-ui/art/p3.webp",
+  redline: "/watch-ui/art/p3.webp",
   "glass meridian": "/watch-ui/art/p4.webp",
   "chronicle of the silent orbit": "/watch-ui/art/p5.webp",
   "silent orbit": "/watch-ui/art/p5.webp",
@@ -16,7 +16,7 @@ const TITLE_POSTER_MAP: Record<string, string> = {
   "midnight at the conservatory": "/watch-ui/art/p8.webp",
   "the conservatory": "/watch-ui/art/p8.webp",
   "beneath the pack ice": "/watch-ui/art/p9.webp",
-  "northline": "/watch-ui/art/p9.webp",
+  northline: "/watch-ui/art/p9.webp",
   "velvet static": "/watch-ui/art/p10.webp",
   "after hours": "/watch-ui/art/p10.webp",
   "the clockwork baker": "/watch-ui/art/p11.webp",
@@ -24,18 +24,33 @@ const TITLE_POSTER_MAP: Record<string, string> = {
   "the ledger of steel": "/watch-ui/art/p4.webp",
 };
 
-const TITLE_BACKDROP_MAP: Record<string, { src: string; objectPosition?: string }> = {
+const TITLE_BACKDROP_MAP: Record<
+  string,
+  { src: string; objectPosition?: string }
+> = {
   "solar drift": { src: "/watch-ui/art/hero.webp", objectPosition: "68% 0%" },
-  "chronicle of the silent orbit": { src: "/watch-ui/art/hero.webp", objectPosition: "68% 0%" },
-  "harbor of ash": { src: "/watch-ui/art/harbor.webp", objectPosition: "73% center" },
-  "monsoon tracks": { src: "/watch-ui/art/train.webp", objectPosition: "68% center" },
-  "glass meridian": { src: "/watch-ui/art/race.webp", objectPosition: "68% center" },
-  "redline": { src: "/watch-ui/art/race.webp", objectPosition: "68% center" },
+  "chronicle of the silent orbit": {
+    src: "/watch-ui/art/hero.webp",
+    objectPosition: "68% 0%",
+  },
+  "harbor of ash": {
+    src: "/watch-ui/art/harbor.webp",
+    objectPosition: "73% center",
+  },
+  "monsoon tracks": {
+    src: "/watch-ui/art/train.webp",
+    objectPosition: "68% center",
+  },
+  "glass meridian": {
+    src: "/watch-ui/art/race.webp",
+    objectPosition: "68% center",
+  },
+  redline: { src: "/watch-ui/art/race.webp", objectPosition: "68% center" },
 };
 
 export function getAuthorizedPoster(
   title: string,
-  provenanceSource?: string | null
+  provenanceSource?: string | null,
 ): string | null {
   if (provenanceSource && provenanceSource !== "dev_fixture") {
     return null;
@@ -45,7 +60,7 @@ export function getAuthorizedPoster(
 
 export function getAuthorizedBackdrop(
   title: string,
-  provenanceSource?: string | null
+  provenanceSource?: string | null,
 ): { src: string; objectPosition?: string } | null {
   if (provenanceSource && provenanceSource !== "dev_fixture") {
     return null;

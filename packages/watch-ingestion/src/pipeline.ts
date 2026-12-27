@@ -28,7 +28,11 @@ function slugify(input: string): string {
     .replace(/^-|-$/g, "");
 }
 
-async function withRetry<T>(fn: () => Promise<T>, maxRetries = 3, baseDelayMs = 200): Promise<T> {
+async function withRetry<T>(
+  fn: () => Promise<T>,
+  maxRetries = 3,
+  baseDelayMs = 200,
+): Promise<T> {
   let lastError: unknown;
   for (let attempt = 0; attempt <= maxRetries; attempt++) {
     try {
@@ -57,17 +61,19 @@ function validateTitle(t: NormalizedTitle): string | null {
 export async function runIngestionPipeline(
   db: DbAdapter,
   adapter: ProviderAdapter,
-  options: IngestionOptions
+  options: IngestionOptions,
 ): Promise<IngestionSummary> {
   const jobId = `job_${crypto.randomUUID()}`;
   const maxPages = options.maxPages ?? 50;
   const pageSize = options.pageSize ?? 25;
   const maxRetries = options.maxRetries ?? 3;
-  const minIntervalMs = Math.ceil(1000 / Math.max(1, adapter.rateLimitPerSecond));
+  const minIntervalMs = Math.ceil(
+    1000 / Math.max(1, adapter.rateLimitPerSecond),
+  );
 
   await db.run(
     `INSERT INTO ingestion_jobs (id, provider, mode, status) VALUES (?, ?, ?, 'running')`,
-    [jobId, adapter.name, options.mode]
+    [jobId, adapter.name, options.mode],
   );
 
   let cursor: string | null = null;
@@ -79,7 +85,10 @@ export async function runIngestionPipeline(
   try {
     for (let pageIndex = 0; pageIndex < maxPages; pageIndex++) {
       const pageStart = Date.now();
-      const pageResult = await withRetry(() => adapter.fetchPage(cursor, pageSize), maxRetries);
+      const pageResult = await withRetry(
+        () => adapter.fetchPage(cursor, pageSize),
+        maxRetries,
+      );
 
       for (const item of pageResult.items) {
         processedCount++;
@@ -88,7 +97,12 @@ export async function runIngestionPipeline(
           failedCount++;
           await db.run(
             `INSERT INTO ingestion_audit_logs (id, job_id, level, external_id, message) VALUES (?, ?, 'error', ?, ?)`,
-            [`log_${crypto.randomUUID()}`, jobId, item.externalId, validationError]
+            [
+              `log_${crypto.randomUUID()}`,
+              jobId,
+              item.externalId,
+              validationError,
+            ],
           );
           continue;
         }
@@ -96,7 +110,12 @@ export async function runIngestionPipeline(
         if (options.mode === "dry_run") {
           await db.run(
             `INSERT INTO ingestion_audit_logs (id, job_id, level, external_id, message) VALUES (?, ?, 'info', ?, ?)`,
-            [`log_${crypto.randomUUID()}`, jobId, item.externalId, `Dry-run validated: ${item.title}`]
+            [
+              `log_${crypto.randomUUID()}`,
+              jobId,
+              item.externalId,
+              `Dry-run validated: ${item.title}`,
+            ],
           );
           continue;
         }
@@ -104,10 +123,11 @@ export async function runIngestionPipeline(
         try {
           const existing = await db.get<{ id: string }>(
             `SELECT id FROM titles WHERE (provenance_source = ? AND provenance_external_id = ?) OR slug = ? LIMIT 1`,
-            [item.provenanceSource, item.externalId, item.slug]
+            [item.provenanceSource, item.externalId, item.slug],
           );
 
-          const titleId = existing?.id ?? `ttl_${slugify(item.slug).slice(0, 48)}`;
+          const titleId =
+            existing?.id ?? `ttl_${slugify(item.slug).slice(0, 48)}`;
           if (existing) {
             updatedCount++;
           } else {
@@ -183,7 +203,7 @@ export async function runIngestionPipeline(
               item.isFeatured ? 1 : 0,
               item.provenanceSource,
               item.externalId,
-            ]
+            ],
           );
 
           // Upsert Genres
@@ -192,11 +212,11 @@ export async function runIngestionPipeline(
             const gId = `gen_${gSlug}`;
             await db.run(
               `INSERT OR IGNORE INTO genres (id, slug, name) VALUES (?, ?, ?)`,
-              [gId, gSlug, genreName]
+              [gId, gSlug, genreName],
             );
             await db.run(
               `INSERT OR IGNORE INTO title_genres (title_id, genre_id) VALUES (?, ?)`,
-              [titleId, gId]
+              [titleId, gId],
             );
           }
 
@@ -206,11 +226,11 @@ export async function runIngestionPipeline(
             const kId = `kw_${kSlug}`;
             await db.run(
               `INSERT OR IGNORE INTO keywords (id, slug, name) VALUES (?, ?, ?)`,
-              [kId, kSlug, kwName]
+              [kId, kSlug, kwName],
             );
             await db.run(
               `INSERT OR IGNORE INTO title_keywords (title_id, keyword_id) VALUES (?, ?)`,
-              [titleId, kId]
+              [titleId, kId],
             );
           }
 
@@ -219,12 +239,18 @@ export async function runIngestionPipeline(
             const mId = `mood_${m.slug}`;
             await db.run(
               `INSERT OR IGNORE INTO moods (id, slug, name) VALUES (?, ?, ?)`,
-              [mId, m.slug, m.slug.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase())]
+              [
+                mId,
+                m.slug,
+                m.slug
+                  .replace(/-/g, " ")
+                  .replace(/\b\w/g, (c) => c.toUpperCase()),
+              ],
             );
             await db.run(
               `INSERT INTO title_moods (title_id, mood_id, weight) VALUES (?, ?, ?)
                ON CONFLICT(title_id, mood_id) DO UPDATE SET weight = excluded.weight`,
-              [titleId, mId, m.weight]
+              [titleId, mId, m.weight],
             );
           }
 
@@ -244,11 +270,12 @@ export async function runIngestionPipeline(
                 credit.name,
                 credit.biography ?? null,
                 credit.profilePath ?? null,
-                credit.knownForDepartment ?? (credit.roleType === "cast" ? "Acting" : "Directing"),
+                credit.knownForDepartment ??
+                  (credit.roleType === "cast" ? "Acting" : "Directing"),
                 credit.popularityScore ?? 50,
                 JSON.stringify(credit.awards ?? []),
                 item.provenanceSource,
-              ]
+              ],
             );
             const cId = `crd_${titleId}_${pId}_${credit.roleType}_${credit.billingOrder}`;
             await db.run(
@@ -262,7 +289,7 @@ export async function runIngestionPipeline(
                 credit.characterName ?? null,
                 credit.jobTitle ?? null,
                 credit.billingOrder,
-              ]
+              ],
             );
           }
 
@@ -285,7 +312,7 @@ export async function runIngestionPipeline(
                   season.airDate ?? null,
                   season.episodes.length,
                   season.posterPath ?? null,
-                ]
+                ],
               );
               for (const ep of season.episodes) {
                 const epId = `ep_${titleId}_s${ep.seasonNumber}e${ep.episodeNumber}`;
@@ -308,7 +335,7 @@ export async function runIngestionPipeline(
                     ep.airDate ?? null,
                     ep.runtimeMinutes ?? null,
                     ep.voteAverage ?? 0,
-                  ]
+                  ],
                 );
               }
             }
@@ -320,7 +347,7 @@ export async function runIngestionPipeline(
               const provId = `prov_${avail.providerSlug}`;
               await db.run(
                 `INSERT OR IGNORE INTO streaming_providers (id, slug, name) VALUES (?, ?, ?)`,
-                [provId, avail.providerSlug, avail.providerName]
+                [provId, avail.providerSlug, avail.providerName],
               );
               const avId = `av_${titleId}_${avail.countryCode}_${avail.providerSlug}_${avail.monetizationType}`;
               await db.run(
@@ -339,7 +366,7 @@ export async function runIngestionPipeline(
                   avail.isAffiliate ? 1 : 0,
                   item.provenanceSource,
                   avail.verifiedAt,
-                ]
+                ],
               );
             }
           }
@@ -347,7 +374,12 @@ export async function runIngestionPipeline(
           failedCount++;
           await db.run(
             `INSERT INTO ingestion_audit_logs (id, job_id, level, external_id, message) VALUES (?, ?, 'error', ?, ?)`,
-            [`log_${crypto.randomUUID()}`, jobId, item.externalId, err instanceof Error ? err.message : String(err)]
+            [
+              `log_${crypto.randomUUID()}`,
+              jobId,
+              item.externalId,
+              err instanceof Error ? err.message : String(err),
+            ],
           );
         }
       }
@@ -355,7 +387,14 @@ export async function runIngestionPipeline(
       cursor = pageResult.nextCursor;
       await db.run(
         `UPDATE ingestion_jobs SET checkpoint_cursor = ?, processed_count = ?, created_count = ?, updated_count = ?, failed_count = ? WHERE id = ?`,
-        [cursor, processedCount, createdCount, updatedCount, failedCount, jobId]
+        [
+          cursor,
+          processedCount,
+          createdCount,
+          updatedCount,
+          failedCount,
+          jobId,
+        ],
       );
 
       if (!pageResult.hasMore) break;
@@ -367,16 +406,20 @@ export async function runIngestionPipeline(
 
     await db.run(
       `UPDATE ingestion_jobs SET status = 'completed', finished_at = datetime('now') WHERE id = ?`,
-      [jobId]
+      [jobId],
     );
   } catch (err) {
     await db.run(
       `UPDATE ingestion_jobs SET status = 'failed', finished_at = datetime('now') WHERE id = ?`,
-      [jobId]
+      [jobId],
     );
     await db.run(
       `INSERT INTO ingestion_audit_logs (id, job_id, level, message) VALUES (?, ?, 'error', ?)`,
-      [`log_${crypto.randomUUID()}`, jobId, err instanceof Error ? err.message : String(err)]
+      [
+        `log_${crypto.randomUUID()}`,
+        jobId,
+        err instanceof Error ? err.message : String(err),
+      ],
     );
     throw err;
   }

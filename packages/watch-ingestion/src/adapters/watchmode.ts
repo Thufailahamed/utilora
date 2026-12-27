@@ -14,21 +14,27 @@ export class WatchmodeAdapter implements ProviderAdapter {
   async fetchPage(cursor?: string | null): Promise<ProviderPageResult> {
     if (!this.apiKey) {
       throw new Error(
-        "WATCHMODE_API_KEY is not configured. Add a Watchmode API key for live regional availability."
+        "WATCHMODE_API_KEY is not configured. Add a Watchmode API key for live regional availability.",
       );
     }
     const page = cursor ? Number(cursor) : 1;
     const res = await fetch(
-      `https://api.watchmode.com/v1/list-titles/?apiKey=${encodeURIComponent(this.apiKey)}&page=${page}&limit=50`
+      `https://api.watchmode.com/v1/list-titles/?apiKey=${encodeURIComponent(this.apiKey)}&page=${page}&limit=50`,
     );
     if (!res.ok) {
       throw new Error(`Watchmode API error ${res.status}: ${await res.text()}`);
     }
-    const data = (await res.json()) as { page: number; total_pages: number; titles: Array<Record<string, unknown>> };
+    const data = (await res.json()) as {
+      page: number;
+      total_pages: number;
+      titles: Array<Record<string, unknown>>;
+    };
     return {
       items: data.titles.map((t) => ({
         externalId: String(t.id),
-        slug: `${String(t.title ?? "title").toLowerCase().replace(/[^a-z0-9]+/g, "-")}-wm-${t.id}`,
+        slug: `${String(t.title ?? "title")
+          .toLowerCase()
+          .replace(/[^a-z0-9]+/g, "-")}-wm-${t.id}`,
         mediaType: t.type === "tv_series" ? "tv" : "movie",
         title: String(t.title ?? "Untitled"),
         originalTitle: String(t.title ?? "Untitled"),

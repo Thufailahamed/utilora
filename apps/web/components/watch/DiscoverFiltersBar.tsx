@@ -176,7 +176,9 @@ export function DiscoverFiltersBar({
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between">
-              <h2 className="text-base font-semibold text-white">Discovery Filters</h2>
+              <h2 className="text-base font-semibold text-white">
+                Discovery Filters
+              </h2>
               <button
                 type="button"
                 onClick={() => setDrawerOpen(false)}

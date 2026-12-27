@@ -19,14 +19,21 @@ export default async function WatchHomePage() {
   const db = await getWatchDb();
   const [data, under90, wikidataGlobal] = await Promise.all([
     getHomePageData(db),
-    discoverTitles(db, { mediaType: "movie", maxRuntime: 90, sort: "rating", limit: 12 }),
+    discoverTitles(db, {
+      mediaType: "movie",
+      maxRuntime: 90,
+      sort: "rating",
+      limit: 12,
+    }),
     discoverTitles(db, { sort: "newest", limit: 12 }),
   ]);
 
   // Keep shelves distinct by avoiding repeating the exact same items across adjacent rows
   const heroPool = [
     ...data.featured,
-    ...data.popularMovies.filter((m) => !data.featured.some((f) => f.id === m.id)),
+    ...data.popularMovies.filter(
+      (m) => !data.featured.some((f) => f.id === m.id),
+    ),
   ];
 
   return (
@@ -80,7 +87,10 @@ export default async function WatchHomePage() {
             <Link href="/watch/movie/velvet-static" className="uw-fanart">
               <img src="/watch-ui/art/p10.webp" alt="" />
             </Link>
-            <Link href="/watch/movie/beneath-the-pack-ice" className="uw-fanart">
+            <Link
+              href="/watch/movie/beneath-the-pack-ice"
+              className="uw-fanart"
+            >
               <img src="/watch-ui/art/p9.webp" alt="" />
             </Link>
             <Link href="/watch/movie/clockwork-baker" className="uw-fanart">
@@ -109,12 +119,18 @@ export default async function WatchHomePage() {
                 href={`/watch/collections/${col.slug}`}
                 className="uw-edition"
               >
-                <img src={EDITION_COVERS[idx % EDITION_COVERS.length]} alt="" loading="lazy" />
+                <img
+                  src={EDITION_COVERS[idx % EDITION_COVERS.length]}
+                  alt=""
+                  loading="lazy"
+                />
                 <div>
                   <b className="block text-[clamp(1.45rem,2.2vw,2.8rem)] font-semibold tracking-[-0.05em] text-white">
                     {col.title}
                   </b>
-                  <p className="mt-1 text-sm text-[#ffffffcf]">{col.description}</p>
+                  <p className="mt-1 text-sm text-[#ffffffcf]">
+                    {col.description}
+                  </p>
                 </div>
               </Link>
             ))}

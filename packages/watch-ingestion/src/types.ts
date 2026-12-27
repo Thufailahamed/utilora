@@ -9,11 +9,7 @@ export type MediaType =
   | "special";
 
 export type MonetizationType =
-  | "subscription"
-  | "free_with_ads"
-  | "free"
-  | "rent"
-  | "buy";
+  "subscription" | "free_with_ads" | "free" | "rent" | "buy";
 
 export interface ExternalRating {
   source: string;
@@ -94,7 +90,8 @@ export interface NormalizedTitle {
   officialTrailerUrl?: string;
   officialWebsite?: string;
   externalIds: Record<string, string>;
-  seriesStatus?: "returning" | "ended" | "canceled" | "in_production" | "planned";
+  seriesStatus?:
+    "returning" | "ended" | "canceled" | "in_production" | "planned";
   network?: string;
   totalSeasons?: number;
   totalEpisodes?: number;
@@ -120,5 +117,8 @@ export interface ProviderAdapter {
   readonly name: string;
   readonly requiresCommercialLicense: boolean;
   readonly rateLimitPerSecond: number;
-  fetchPage(cursor?: string | null, limit?: number): Promise<ProviderPageResult>;
+  fetchPage(
+    cursor?: string | null,
+    limit?: number,
+  ): Promise<ProviderPageResult>;
 }

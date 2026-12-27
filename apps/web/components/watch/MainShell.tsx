@@ -10,7 +10,11 @@ export function MainShell({ children }: { children: React.ReactNode }) {
     <main
       id="main"
       tabIndex={-1}
-      className={isHome ? "min-h-[80vh] outline-none" : "uw-sub min-h-[80vh] outline-none"}
+      className={
+        isHome
+          ? "min-h-[80vh] outline-none"
+          : "uw-sub min-h-[80vh] outline-none"
+      }
     >
       {children}
     </main>

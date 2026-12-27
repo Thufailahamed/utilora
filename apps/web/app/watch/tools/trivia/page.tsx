@@ -14,7 +14,9 @@ export default function TriviaPage() {
   useEffect(() => {
     fetch("/api/watch/discover?limit=12")
       .then((r) => r.json())
-      .then((d: { items: TitleCard[] }) => setItems(d.items.filter((t) => Boolean(t.release_year))));
+      .then((d: { items: TitleCard[] }) =>
+        setItems(d.items.filter((t) => Boolean(t.release_year))),
+      );
   }, []);
 
   const current = items[idx];
@@ -25,7 +27,7 @@ export default function TriviaPage() {
           String((current.release_year ?? 2025) - 2),
           String((current.release_year ?? 2025) + 1),
           String((current.release_year ?? 2025) - 4),
-        ])
+        ]),
       ).sort()
     : [];
 
@@ -39,12 +41,15 @@ export default function TriviaPage() {
       ) : (
         <div className="max-w-xl space-y-5 rounded-2xl border border-white/10 bg-[#151619] p-6">
           <div className="flex items-center justify-between text-xs text-[#acadb1]">
-            <span>Question {idx + 1} of {Math.min(items.length, 6)}</span>
+            <span>
+              Question {idx + 1} of {Math.min(items.length, 6)}
+            </span>
             <span className="font-semibold text-[#c2fb55]">Score: {score}</span>
           </div>
           <h2 className="flex items-center gap-2 text-xl font-bold text-white">
             <HelpCircle className="h-5 w-5 text-[#c2fb55]" />
-            In what year was &ldquo;{current.title}&rdquo; ({current.media_type}) released?
+            In what year was &ldquo;{current.title}&rdquo; ({current.media_type}
+            ) released?
           </h2>
           <div className="grid grid-cols-2 gap-3">
             {years.map((y) => {

@@ -12,9 +12,14 @@ export async function GET(req: Request) {
   const db = await getWatchDb();
   const [titles, people] = await Promise.all([
     searchTitlesFts(db, q, 8),
-    db.all<{ id: string; slug: string; name: string; known_for_department: string | null }>(
+    db.all<{
+      id: string;
+      slug: string;
+      name: string;
+      known_for_department: string | null;
+    }>(
       `SELECT id, slug, name, known_for_department FROM people WHERE name LIKE ? ORDER BY popularity_score DESC LIMIT 4`,
-      [`%${q}%`]
+      [`%${q}%`],
     ),
   ]);
 

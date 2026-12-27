@@ -24,7 +24,7 @@ export async function GET() {
   const [watchlistMeta, items] = await Promise.all([
     db.get<{ id: string; name: string; slug: string; is_public: number }>(
       `SELECT id, name, slug, is_public FROM watchlists WHERE id = ?`,
-      [wlId]
+      [wlId],
     ),
     db.all<{
       id: string;
@@ -46,7 +46,7 @@ export async function GET() {
        JOIN titles t ON t.id = wi.title_id
        WHERE wi.user_id = ?
        ORDER BY wi.updated_at DESC`,
-      [user.id]
+      [user.id],
     ),
   ]);
 
@@ -72,7 +72,10 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "titleId is required" }, { status: 400 });
   }
 
-  const status = body.status && VALID_STATUSES.has(body.status) ? body.status : "want_to_watch";
+  const status =
+    body.status && VALID_STATUSES.has(body.status)
+      ? body.status
+      : "want_to_watch";
   const db = await getWatchDb();
   const watchlistId = await ensureDefaultWatchlist(db, user.id);
 
@@ -94,9 +97,12 @@ export async function POST(req: Request) {
       status,
       body.personalRating ?? null,
       body.personalNotes ?? null,
-      body.watchedAt ?? (status === "completed" ? new Date().toISOString() : null),
-      typeof body.rewatchCount === "number" ? Math.max(0, body.rewatchCount) : 0,
-    ]
+      body.watchedAt ??
+        (status === "completed" ? new Date().toISOString() : null),
+      typeof body.rewatchCount === "number"
+        ? Math.max(0, body.rewatchCount)
+        : 0,
+    ],
   );
 
   return NextResponse.json({ ok: true, status });
@@ -119,32 +125,39 @@ export async function PATCH(req: Request) {
 
   if (typeof body.isPublic === "boolean") {
     const wlId = await ensureDefaultWatchlist(db, user.id);
-    await db.run(`UPDATE watchlists SET is_public = ? WHERE id = ? AND user_id = ?`, [
-      body.isPublic ? 1 : 0,
-      wlId,
-      user.id,
-    ]);
+    await db.run(
+      `UPDATE watchlists SET is_public = ? WHERE id = ? AND user_id = ?`,
+      [body.isPublic ? 1 : 0, wlId, user.id],
+    );
     return NextResponse.json({ ok: true, isPublic: body.isPublic });
   }
 
   if (body.incrementRewatchTitleId) {
     await db.run(
       `UPDATE watchlist_items SET rewatch_count = rewatch_count + 1, updated_at = datetime('now') WHERE user_id = ? AND title_id = ?`,
-      [user.id, body.incrementRewatchTitleId]
+      [user.id, body.incrementRewatchTitleId],
     );
     return NextResponse.json({ ok: true });
   }
 
-  if (Array.isArray(body.titleIds) && body.titleIds.length > 0 && body.status && VALID_STATUSES.has(body.status)) {
+  if (
+    Array.isArray(body.titleIds) &&
+    body.titleIds.length > 0 &&
+    body.status &&
+    VALID_STATUSES.has(body.status)
+  ) {
     const placeholders = body.titleIds.map(() => "?").join(",");
     await db.run(
       `UPDATE watchlist_items SET status = ?, updated_at = datetime('now') WHERE user_id = ? AND title_id IN (${placeholders})`,
-      [body.status, user.id, ...body.titleIds]
+      [body.status, user.id, ...body.titleIds],
     );
     return NextResponse.json({ ok: true, updated: body.titleIds.length });
   }
 
-  return NextResponse.json({ error: "Invalid bulk update payload" }, { status: 400 });
+  return NextResponse.json(
+    { error: "Invalid bulk update payload" },
+    { status: 400 },
+  );
 }
 
 export async function DELETE(req: Request) {
@@ -160,9 +173,9 @@ export async function DELETE(req: Request) {
   }
 
   const db = await getWatchDb();
-  await db.run(`DELETE FROM watchlist_items WHERE user_id = ? AND title_id = ?`, [
-    user.id,
-    titleId,
-  ]);
+  await db.run(
+    `DELETE FROM watchlist_items WHERE user_id = ? AND title_id = ?`,
+    [user.id, titleId],
+  );
   return NextResponse.json({ ok: true });
 }

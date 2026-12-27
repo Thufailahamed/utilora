@@ -30,7 +30,9 @@ export function TvEpisodeBrowser({
   seasons: Season[];
   episodes: Episode[];
 }) {
-  const [selectedSeason, setSelectedSeason] = useState(seasons[0]?.season_number ?? 1);
+  const [selectedSeason, setSelectedSeason] = useState(
+    seasons[0]?.season_number ?? 1,
+  );
   const [watchedIds, setWatchedIds] = useState<string[]>([]);
   const [isAuthed, setIsAuthed] = useState(false);
   const dirtyRef = useRef(false);
@@ -49,7 +51,8 @@ export function TvEpisodeBrowser({
           return;
         }
         const raw = localStorage.getItem(`utilora_ep_progress_${titleId}`);
-        if (raw && !dirtyRef.current) setWatchedIds(JSON.parse(raw) as string[]);
+        if (raw && !dirtyRef.current)
+          setWatchedIds(JSON.parse(raw) as string[]);
       })
       .catch(() => {});
   }, [titleId]);
@@ -57,7 +60,9 @@ export function TvEpisodeBrowser({
   async function toggleEpisode(epId: string) {
     dirtyRef.current = true;
     const willWatch = !watchedIds.includes(epId);
-    const next = willWatch ? [...watchedIds, epId] : watchedIds.filter((id) => id !== epId);
+    const next = willWatch
+      ? [...watchedIds, epId]
+      : watchedIds.filter((id) => id !== epId);
     setWatchedIds(next);
 
     if (isAuthed) {
@@ -68,7 +73,10 @@ export function TvEpisodeBrowser({
       });
     } else {
       try {
-        localStorage.setItem(`utilora_ep_progress_${titleId}`, JSON.stringify(next));
+        localStorage.setItem(
+          `utilora_ep_progress_${titleId}`,
+          JSON.stringify(next),
+        );
       } catch {
         // Ignore
       }
@@ -76,9 +84,13 @@ export function TvEpisodeBrowser({
   }
 
   if (seasons.length === 0) return null;
-  const seasonEpisodes = episodes.filter((e) => e.season_number === selectedSeason);
+  const seasonEpisodes = episodes.filter(
+    (e) => e.season_number === selectedSeason,
+  );
   const progressPct =
-    episodes.length > 0 ? Math.round((watchedIds.length / episodes.length) * 100) : 0;
+    episodes.length > 0
+      ? Math.round((watchedIds.length / episodes.length) * 100)
+      : 0;
 
   return (
     <section className="space-y-4 rounded-xl border border-white/10 bg-[#111116] p-6">
@@ -88,7 +100,8 @@ export function TvEpisodeBrowser({
             <Tv className="h-4 w-4 text-amber-400" /> Seasons & Episodes
           </h2>
           <p className="mt-0.5 text-xs text-zinc-400">
-            Series progress: {watchedIds.length} / {episodes.length} episodes watched ({progressPct}%)
+            Series progress: {watchedIds.length} / {episodes.length} episodes
+            watched ({progressPct}%)
           </p>
         </div>
 
@@ -121,7 +134,10 @@ export function TvEpisodeBrowser({
         {seasonEpisodes.map((ep) => {
           const isWatched = watchedIds.includes(ep.id);
           return (
-            <div key={ep.id} className="flex items-start justify-between gap-4 py-3.5">
+            <div
+              key={ep.id}
+              className="flex items-start justify-between gap-4 py-3.5"
+            >
               <div className="space-y-1">
                 <div className="flex items-center gap-2">
                   <span className="text-xs font-semibold text-amber-400">
@@ -129,14 +145,20 @@ export function TvEpisodeBrowser({
                   </span>
                   <h3 className="text-sm font-medium text-white">{ep.name}</h3>
                   {ep.runtime_minutes ? (
-                    <span className="text-xs text-zinc-500">· {ep.runtime_minutes}m</span>
+                    <span className="text-xs text-zinc-500">
+                      · {ep.runtime_minutes}m
+                    </span>
                   ) : null}
                 </div>
                 {ep.overview ? (
-                  <p className="text-xs leading-relaxed text-zinc-400">{ep.overview}</p>
+                  <p className="text-xs leading-relaxed text-zinc-400">
+                    {ep.overview}
+                  </p>
                 ) : null}
                 {ep.air_date ? (
-                  <p className="text-[11px] text-zinc-500">Air date: {ep.air_date}</p>
+                  <p className="text-[11px] text-zinc-500">
+                    Air date: {ep.air_date}
+                  </p>
                 ) : null}
               </div>
 

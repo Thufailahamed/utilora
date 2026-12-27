@@ -19,7 +19,12 @@ export function SearchOverlay({
   const [query, setQuery] = useState("");
   const [titles, setTitles] = useState<TitleCard[]>([]);
   const [people, setPeople] = useState<
-    Array<{ id: string; slug: string; name: string; known_for_department: string | null }>
+    Array<{
+      id: string;
+      slug: string;
+      name: string;
+      known_for_department: string | null;
+    }>
   >([]);
   const [activeIndex, setActiveIndex] = useState(0);
   const [loading, setLoading] = useState(false);
@@ -44,7 +49,9 @@ export function SearchOverlay({
     const timer = setTimeout(async () => {
       setLoading(true);
       try {
-        const res = await fetch(`/api/watch/search?q=${encodeURIComponent(query.trim())}`);
+        const res = await fetch(
+          `/api/watch/search?q=${encodeURIComponent(query.trim())}`,
+        );
         if (res.ok) {
           const data = await res.json();
           setTitles(data.titles ?? []);
@@ -143,13 +150,17 @@ export function SearchOverlay({
             </div>
           ) : !query.trim() ? (
             <p className="px-3 py-6 text-sm text-[#acadb1]">
-              Type to search across ZappyKit Watch&apos;s catalog, or press Enter in Discover for
-              combinable filters.
+              Type to search across ZappyKit Watch&apos;s catalog, or press
+              Enter in Discover for combinable filters.
             </p>
           ) : allHits.length === 0 ? (
             <div className="px-3 py-6">
-              <p className="text-sm font-medium text-white">No instant matches for &ldquo;{query}&rdquo;</p>
-              <p className="mt-1 text-xs text-[#acadb1]">Try a different title, genre, or language.</p>
+              <p className="text-sm font-medium text-white">
+                No instant matches for &ldquo;{query}&rdquo;
+              </p>
+              <p className="mt-1 text-xs text-[#acadb1]">
+                Try a different title, genre, or language.
+              </p>
             </div>
           ) : (
             <div>
@@ -166,7 +177,9 @@ export function SearchOverlay({
                       router.push(hit.href);
                     }}
                     className={`flex w-full items-center gap-4 rounded-[13px] p-2.5 text-left transition ${
-                      idx === activeIndex ? "bg-white/[0.07]" : "hover:bg-white/[0.05]"
+                      idx === activeIndex
+                        ? "bg-white/[0.07]"
+                        : "hover:bg-white/[0.05]"
                     }`}
                   >
                     {hit.poster ? (
@@ -181,8 +194,12 @@ export function SearchOverlay({
                       </div>
                     )}
                     <div className="min-w-0 flex-1">
-                      <b className="block truncate text-sm font-semibold text-white">{hit.title}</b>
-                      <small className="mt-0.5 block text-xs text-[#acadb1]">{hit.meta}</small>
+                      <b className="block truncate text-sm font-semibold text-white">
+                        {hit.title}
+                      </b>
+                      <small className="mt-0.5 block text-xs text-[#acadb1]">
+                        {hit.meta}
+                      </small>
                     </div>
                     <ChevronRight
                       className={`h-4 w-4 ${idx === activeIndex ? "text-[#c2fb55]" : "text-zinc-500"}`}
@@ -195,12 +212,20 @@ export function SearchOverlay({
         </div>
 
         <p className="hidden border-t border-white/15 px-6 py-4 text-xs text-[#c1c1c1] sm:block">
-          <kbd className="mr-1 rounded border border-white/20 px-1.5 py-0.5">↑</kbd>
-          <kbd className="mr-2 rounded border border-white/20 px-1.5 py-0.5">↓</kbd>
+          <kbd className="mr-1 rounded border border-white/20 px-1.5 py-0.5">
+            ↑
+          </kbd>
+          <kbd className="mr-2 rounded border border-white/20 px-1.5 py-0.5">
+            ↓
+          </kbd>
           Navigate &nbsp;
-          <kbd className="mx-1 rounded border border-white/20 px-1.5 py-0.5">Enter</kbd>
+          <kbd className="mx-1 rounded border border-white/20 px-1.5 py-0.5">
+            Enter
+          </kbd>
           Open &nbsp;
-          <kbd className="mx-1 rounded border border-white/20 px-1.5 py-0.5">Esc</kbd>
+          <kbd className="mx-1 rounded border border-white/20 px-1.5 py-0.5">
+            Esc
+          </kbd>
           Close
         </p>
       </div>

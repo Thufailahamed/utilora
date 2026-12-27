@@ -23,7 +23,11 @@ export default function TierListPage() {
       description="Rank films and series into S, A, B, C, and D tiers."
     >
       <div className="flex justify-end">
-        <button type="button" onClick={() => setTiers({})} className="uw-btn uw-btn-ghost">
+        <button
+          type="button"
+          onClick={() => setTiers({})}
+          className="uw-btn uw-btn-ghost"
+        >
           <RotateCcw className="h-4 w-4" /> Reset Tiers
         </button>
       </div>

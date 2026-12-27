@@ -36,8 +36,13 @@ export function RecentlyViewedRow() {
       </div>
       <div className="flex flex-wrap gap-2.5">
         {items.map((item) => {
-          const isTv = item.media_type === "tv" || item.media_type === "miniseries" || item.media_type === "anime";
-          const href = isTv ? `/watch/tv/${item.slug}` : `/watch/movie/${item.slug}`;
+          const isTv =
+            item.media_type === "tv" ||
+            item.media_type === "miniseries" ||
+            item.media_type === "anime";
+          const href = isTv
+            ? `/watch/tv/${item.slug}`
+            : `/watch/movie/${item.slug}`;
           return (
             <Link
               key={item.slug}

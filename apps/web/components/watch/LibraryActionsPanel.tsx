@@ -49,9 +49,12 @@ export function LibraryActionsPanel({
   useEffect(() => {
     try {
       const rvRaw = localStorage.getItem("utilora_recently_viewed");
-      const rv: Array<{ slug: string; title: string; media_type: string; release_year?: number | null }> = rvRaw
-        ? JSON.parse(rvRaw)
-        : [];
+      const rv: Array<{
+        slug: string;
+        title: string;
+        media_type: string;
+        release_year?: number | null;
+      }> = rvRaw ? JSON.parse(rvRaw) : [];
       const nextRv = [
         { slug, title, media_type: mediaType, release_year: releaseYear },
         ...rv.filter((x) => x.slug !== slug),
@@ -83,7 +86,9 @@ export function LibraryActionsPanel({
         }
         // Anonymous fallback
         const libRaw = localStorage.getItem("utilora_library");
-        const lib: Record<string, LibraryEntry> = libRaw ? JSON.parse(libRaw) : {};
+        const lib: Record<string, LibraryEntry> = libRaw
+          ? JSON.parse(libRaw)
+          : {};
         const existing = lib[titleId];
         if (existing) {
           setStatus(existing.status);
@@ -94,13 +99,20 @@ export function LibraryActionsPanel({
       .catch(() => {});
   }, [titleId, slug, title, mediaType, releaseYear]);
 
-  async function saveEntry(nextStatus: string, nextRating: number, nextNotes: string) {
+  async function saveEntry(
+    nextStatus: string,
+    nextRating: number,
+    nextNotes: string,
+  ) {
     const resolvedStatus = nextStatus || "want_to_watch";
     if (isAuthed) {
       if (!nextStatus && !nextRating && !nextNotes) {
-        await fetch(`/api/watch/library?titleId=${encodeURIComponent(titleId)}`, {
-          method: "DELETE",
-        });
+        await fetch(
+          `/api/watch/library?titleId=${encodeURIComponent(titleId)}`,
+          {
+            method: "DELETE",
+          },
+        );
       } else {
         await fetch("/api/watch/library", {
           method: "POST",
@@ -116,7 +128,9 @@ export function LibraryActionsPanel({
     } else {
       try {
         const libRaw = localStorage.getItem("utilora_library");
-        const lib: Record<string, LibraryEntry> = libRaw ? JSON.parse(libRaw) : {};
+        const lib: Record<string, LibraryEntry> = libRaw
+          ? JSON.parse(libRaw)
+          : {};
         if (!nextStatus && !nextRating && !nextNotes) {
           delete lib[titleId];
         } else {
@@ -155,10 +169,13 @@ export function LibraryActionsPanel({
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="flex items-center gap-2">
           <Bookmark className="h-4 w-4 text-amber-400" />
-          <span className="text-sm font-semibold text-white">Personal Library & Tracking</span>
+          <span className="text-sm font-semibold text-white">
+            Personal Library & Tracking
+          </span>
           {savedFlash ? (
             <span className="inline-flex items-center gap-1 rounded-full bg-emerald-400/15 px-2 py-0.5 text-[11px] font-medium text-emerald-300">
-              <Check className="h-3 w-3" /> {isAuthed ? "Synced" : "Saved locally"}
+              <Check className="h-3 w-3" />{" "}
+              {isAuthed ? "Synced" : "Saved locally"}
             </span>
           ) : null}
         </div>
@@ -167,14 +184,20 @@ export function LibraryActionsPanel({
           onClick={handleShare}
           className="inline-flex items-center gap-1.5 rounded-lg border border-white/10 bg-white/5 px-3 py-1.5 text-xs font-medium text-zinc-200 hover:bg-white/10"
         >
-          {copied ? <Check className="h-3.5 w-3.5 text-emerald-400" /> : <Share2 className="h-3.5 w-3.5" />}
+          {copied ? (
+            <Check className="h-3.5 w-3.5 text-emerald-400" />
+          ) : (
+            <Share2 className="h-3.5 w-3.5" />
+          )}
           {copied ? "Link Copied" : "Share"}
         </button>
       </div>
 
       <div className="grid gap-3 sm:grid-cols-2">
         <div>
-          <label className="mb-1 block text-xs text-zinc-400">Watchlist Status</label>
+          <label className="mb-1 block text-xs text-zinc-400">
+            Watchlist Status
+          </label>
           <select
             aria-label="Watchlist Status"
             value={status}
@@ -194,7 +217,9 @@ export function LibraryActionsPanel({
         </div>
 
         <div>
-          <label className="mb-1 block text-xs text-zinc-400">Your Personal Rating</label>
+          <label className="mb-1 block text-xs text-zinc-400">
+            Your Personal Rating
+          </label>
           <div className="flex items-center gap-1">
             {[2, 4, 6, 8, 10].map((val) => (
               <button
@@ -212,7 +237,9 @@ export function LibraryActionsPanel({
                     : "border-white/10 bg-zinc-950 text-zinc-400 hover:text-white"
                 }`}
               >
-                <Star className={`h-3 w-3 ${rating >= val ? "fill-current" : ""}`} />
+                <Star
+                  className={`h-3 w-3 ${rating >= val ? "fill-current" : ""}`}
+                />
                 {val}
               </button>
             ))}
@@ -221,7 +248,9 @@ export function LibraryActionsPanel({
       </div>
 
       <div>
-        <label className="mb-1 block text-xs text-zinc-400">Personal Notes</label>
+        <label className="mb-1 block text-xs text-zinc-400">
+          Personal Notes
+        </label>
         <input
           type="text"
           value={notes}

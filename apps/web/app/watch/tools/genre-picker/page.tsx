@@ -17,13 +17,17 @@ const GENRES = [
 ];
 
 export default function GenrePickerPage() {
-  const [picked, setPicked] = useState<{ slug: string; name: string } | null>(null);
+  const [picked, setPicked] = useState<{ slug: string; name: string } | null>(
+    null,
+  );
   const [items, setItems] = useState<TitleCard[]>([]);
 
   async function spin() {
     const g = GENRES[Math.floor(Math.random() * GENRES.length)]!;
     setPicked(g);
-    const res = await fetch(`/api/watch/discover?genre=${encodeURIComponent(g.slug)}&limit=6`);
+    const res = await fetch(
+      `/api/watch/discover?genre=${encodeURIComponent(g.slug)}&limit=6`,
+    );
     if (res.ok) {
       const d = (await res.json()) as { items: TitleCard[] };
       setItems(d.items);
@@ -36,11 +40,17 @@ export default function GenrePickerPage() {
       description="Spin a random genre and immediately see top verified titles in that category."
     >
       <div className="flex flex-wrap items-center gap-4 rounded-2xl border border-white/10 bg-[#151619] p-6">
-        <button type="button" onClick={() => void spin()} className="uw-btn uw-btn-primary">
+        <button
+          type="button"
+          onClick={() => void spin()}
+          className="uw-btn uw-btn-primary"
+        >
           <Shuffle className="h-4 w-4" /> Pick a Random Genre
         </button>
         {picked ? (
-          <span className="text-lg font-bold text-[#c2fb55]">Selected: {picked.name}</span>
+          <span className="text-lg font-bold text-[#c2fb55]">
+            Selected: {picked.name}
+          </span>
         ) : null}
       </div>
 

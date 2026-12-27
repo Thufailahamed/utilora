@@ -6,7 +6,10 @@ import { getCurrentUser } from "@/lib/watch/session";
 export async function POST(req: Request) {
   const user = await getCurrentUser();
   if (!user) {
-    return NextResponse.json({ error: "Sign in to create a custom collection." }, { status: 401 });
+    return NextResponse.json(
+      { error: "Sign in to create a custom collection." },
+      { status: 401 },
+    );
   }
 
   const body = (await req.json().catch(() => ({}))) as {
@@ -16,7 +19,10 @@ export async function POST(req: Request) {
   };
 
   if (!body.title?.trim() || !body.description?.trim()) {
-    return NextResponse.json({ error: "Title and description are required." }, { status: 400 });
+    return NextResponse.json(
+      { error: "Title and description are required." },
+      { status: 400 },
+    );
   }
 
   const slug = `${body.title
@@ -29,17 +35,19 @@ export async function POST(req: Request) {
   await db.run(
     `INSERT INTO collections (id, slug, title, description, collection_type, status)
      VALUES (?, ?, ?, ?, 'editorial', 'published')`,
-    [id, slug, body.title.trim(), body.description.trim()]
+    [id, slug, body.title.trim(), body.description.trim()],
   );
 
   if (Array.isArray(body.titleIds)) {
     for (let i = 0; i < body.titleIds.length; i++) {
       await db.run(
         `INSERT OR IGNORE INTO collection_items (collection_id, title_id, position) VALUES (?, ?, ?)`,
-        [id, body.titleIds[i], i + 1]
+        [id, body.titleIds[i], i + 1],
       );
     }
   }
 
-  return NextResponse.json({ collection: { id, slug, title: body.title.trim() } });
+  return NextResponse.json({
+    collection: { id, slug, title: body.title.trim() },
+  });
 }

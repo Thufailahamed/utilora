@@ -22,7 +22,7 @@ export async function GET(req: Request) {
      JOIN streaming_providers sp ON sp.id = sa.provider_id
      WHERE sa.title_id = ? AND sa.country_code = ?
      ORDER BY sp.display_priority ASC`,
-    [titleId, region]
+    [titleId, region],
   );
   return NextResponse.json({ region, items });
 }

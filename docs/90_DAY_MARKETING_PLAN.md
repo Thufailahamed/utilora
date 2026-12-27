@@ -20,20 +20,20 @@ The canonical registry contains **931 published tools** and **931 example output
 
 ### Selected tools by division
 
-| Division | Registry tools | Selected for launch | Days 1–90 | Reserve |
-| --- | ---: | ---: | ---: | ---: |
-| PDF | 47 | 16 | 8 | 8 |
-| Image | 80 | 20 | 8 | 12 |
-| Text | 71 | 17 | 8 | 9 |
-| Files | 40 | 14 | 7 | 7 |
-| Calculators | 410 | 17 | 8 | 9 |
-| Converters | 17 | 15 | 8 | 7 |
-| Developer | 13 | 13 | 7 | 6 |
-| Generators | 10 | 10 | 7 | 3 |
-| Finance | 100 | 18 | 8 | 10 |
-| Daily | 99 | 16 | 7 | 9 |
-| Video | 19 | 12 | 7 | 5 |
-| Audio | 25 | 14 | 7 | 7 |
+| Division    | Registry tools | Selected for launch | Days 1–90 | Reserve |
+| ----------- | -------------: | ------------------: | --------: | ------: |
+| PDF         |             47 |                  16 |         8 |       8 |
+| Image       |             80 |                  20 |         8 |      12 |
+| Text        |             71 |                  17 |         8 |       9 |
+| Files       |             40 |                  14 |         7 |       7 |
+| Calculators |            410 |                  17 |         8 |       9 |
+| Converters  |             17 |                  15 |         8 |       7 |
+| Developer   |             13 |                  13 |         7 |       6 |
+| Generators  |             10 |                  10 |         7 |       3 |
+| Finance     |            100 |                  18 |         8 |      10 |
+| Daily       |             99 |                  16 |         7 |       9 |
+| Video       |             19 |                  12 |         7 |       5 |
+| Audio       |             25 |                  14 |         7 |       7 |
 
 Selection was weighted by search intent, everyday usefulness and demonstration potential: the first tool in each division leads the launch rotation, and the launch order round-robins across divisions so every division appears in the first week. Nothing unpublished, unregistered or without a schema-valid example output was selected.
 
@@ -47,23 +47,23 @@ Selection was weighted by search intent, everyday usefulness and demonstration p
 
 ### Required coverage map
 
-| Requirement | Selected tool IDs | Status |
-| --- | --- | --- |
-| Compress PDF / merge PDF | `pdf_compress`, `pdf_merge` | Included |
-| JPG ↔ PNG | `jpg_to_png`, `png_to_jpg` | Included |
-| HEIC → JPG | `heic_to_jpg`, `heic_to_png` | Included |
-| Image resize / compress / background remover | `image_resizer`, `image_compressor`, `image_compress_to_size`, `image_remove_background`, `image_change_background` | Included |
-| Word and character count | `word_counter`, `character_counter` | Included |
-| JSON formatter, Base64 | `json_formatter`, `base64_converter` | Included |
-| QR generator | `qr_generator`, `generator_codes` | Included |
-| Percentage / basic / mortgage / loan / investment / retirement calculators | `percentage_calculator`, `basic_calculator`, `mortgage_calculator`, `universal_loan`, `personal_loan`, `auto_loan`, `student_loan`, `investment_growth`, `compound_interest`, `retirement_savings`, `retirement_income`, `fire_calculator` | Included |
-| Unit conversions: inches↔cm, kg→lb, °C→°F, currency | `convert_units` (100 cm to inches), `unit_converter` (reference m→ft plus verified additional examples kg→lb, °C→°F, in→cm), `conversion_table` (°C→°F), `currency_converter` (USD→EUR with fixture rates) | Included |
-| Password and UUID generators | `generator_random`, `uuid_generator` | Included |
-| Invoice / document items | `generator_documents` (invoice, quotation, receipt, letter, proposal and more) | Included |
-| Resume / cover-letter items | No published tool exists in the registry; Career tools are planned only | **Not included — not published; never fabricated** |
-| Daily timers, split bill, unit price | `online_stopwatch`, `countdown_timer`, `alarm_clock`, `pomodoro_timer`, `interval_timer`, `kitchen_timer`, `bill_split`, `unit_price_comparison` | Included |
-| Video trim, subtitles, GIF | `video_trim_planner`, `video_cutter_planner`, `video_subtitle_editor`, `video_to_gif_planner`, `gif_optimizer` | Included |
-| Audio trim, convert, waveform | `audio_trimmer`, `audio_cutter`, `universal_audio_converter`, `audio_waveform_generator` | Included |
+| Requirement                                                                | Selected tool IDs                                                                                                                                                                                                                          | Status                                             |
+| -------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------- |
+| Compress PDF / merge PDF                                                   | `pdf_compress`, `pdf_merge`                                                                                                                                                                                                                | Included                                           |
+| JPG ↔ PNG                                                                  | `jpg_to_png`, `png_to_jpg`                                                                                                                                                                                                                 | Included                                           |
+| HEIC → JPG                                                                 | `heic_to_jpg`, `heic_to_png`                                                                                                                                                                                                               | Included                                           |
+| Image resize / compress / background remover                               | `image_resizer`, `image_compressor`, `image_compress_to_size`, `image_remove_background`, `image_change_background`                                                                                                                        | Included                                           |
+| Word and character count                                                   | `word_counter`, `character_counter`                                                                                                                                                                                                        | Included                                           |
+| JSON formatter, Base64                                                     | `json_formatter`, `base64_converter`                                                                                                                                                                                                       | Included                                           |
+| QR generator                                                               | `qr_generator`, `generator_codes`                                                                                                                                                                                                          | Included                                           |
+| Percentage / basic / mortgage / loan / investment / retirement calculators | `percentage_calculator`, `basic_calculator`, `mortgage_calculator`, `universal_loan`, `personal_loan`, `auto_loan`, `student_loan`, `investment_growth`, `compound_interest`, `retirement_savings`, `retirement_income`, `fire_calculator` | Included                                           |
+| Unit conversions: inches↔cm, kg→lb, °C→°F, currency                        | `convert_units` (100 cm to inches), `unit_converter` (reference m→ft plus verified additional examples kg→lb, °C→°F, in→cm), `conversion_table` (°C→°F), `currency_converter` (USD→EUR with fixture rates)                                 | Included                                           |
+| Password and UUID generators                                               | `generator_random`, `uuid_generator`                                                                                                                                                                                                       | Included                                           |
+| Invoice / document items                                                   | `generator_documents` (invoice, quotation, receipt, letter, proposal and more)                                                                                                                                                             | Included                                           |
+| Resume / cover-letter items                                                | No published tool exists in the registry; Career tools are planned only                                                                                                                                                                    | **Not included — not published; never fabricated** |
+| Daily timers, split bill, unit price                                       | `online_stopwatch`, `countdown_timer`, `alarm_clock`, `pomodoro_timer`, `interval_timer`, `kitchen_timer`, `bill_split`, `unit_price_comparison`                                                                                           | Included                                           |
+| Video trim, subtitles, GIF                                                 | `video_trim_planner`, `video_cutter_planner`, `video_subtitle_editor`, `video_to_gif_planner`, `gif_optimizer`                                                                                                                             | Included                                           |
+| Audio trim, convert, waveform                                              | `audio_trimmer`, `audio_cutter`, `universal_audio_converter`, `audio_waveform_generator`                                                                                                                                                   | Included                                           |
 
 The unit converter stores additional runtime-verified examples for `kg → lb` (1 kg = 2.20462262185 lb), `°C → °F` (25 °C = 77 °F) and `in → cm` (12 in = 30.48 cm) alongside the registry example (1 m = 3.28083989501 ft). The currency converter example deliberately uses fixture rates with a timestamp; it is not a live exchange rate.
 
@@ -71,17 +71,17 @@ The unit converter stores additional runtime-verified examples for `kg → lb` (
 
 Existing marketing sources were inspected read-only. Every reference that could be resolved was checked against the canonical registry and canonical URL; calculator and finance snapshots were compared with `exampleOutputs` where the data model matches 1:1. Existing capability-level scenarios (converter, daily, developer, generator, media) describe capability examples rather than each tool's single registry example and are treated as supporting metadata, not overwritten.
 
-| Source | Entries | References resolved | URL mismatches | Notes |
-| --- | ---: | ---: | ---: | --- |
-| `docs/calculator-marketing.json` | 508 | 508 | 99 | calculator exact snapshot; 507/508 exact snapshot matches |
-| `docs/converter-marketing.json` | 150 | 150 | 0 | capability-level |
-| `docs/daily-marketing.json` | 100 | 100 | 0 | capability-level |
-| `docs/developer-marketing.json` | 120 | 120 | 0 | capability-level |
-| `docs/finance-marketing.json` | 100 | 100 | 0 | finance snapshot; 81/100 exact snapshot matches; 100/100 key-order-insensitive matches |
-| `docs/generator-marketing.json` | 100 | 100 | 0 | capability-level |
-| `docs/media-marketing.json` | 44 | 44 | 0 | media snapshot |
-| `packages/tool-registry/image-marketing.ts` | 80 | 80 | 0 | image scenario metadata |
-| `docs/TEXT_FILE_MARKETING_DEMONSTRATIONS.md` | 0 | 0 | 0 | marketing doc; States that Phase 5 text/file scenario metadata was not prepared; this plan adds text/file tools from the canonical registry instead. |
+| Source                                       | Entries | References resolved | URL mismatches | Notes                                                                                                                                                |
+| -------------------------------------------- | ------: | ------------------: | -------------: | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `docs/calculator-marketing.json`             |     508 |                 508 |             99 | calculator exact snapshot; 507/508 exact snapshot matches                                                                                            |
+| `docs/converter-marketing.json`              |     150 |                 150 |              0 | capability-level                                                                                                                                     |
+| `docs/daily-marketing.json`                  |     100 |                 100 |              0 | capability-level                                                                                                                                     |
+| `docs/developer-marketing.json`              |     120 |                 120 |              0 | capability-level                                                                                                                                     |
+| `docs/finance-marketing.json`                |     100 |                 100 |              0 | finance snapshot; 81/100 exact snapshot matches; 100/100 key-order-insensitive matches                                                               |
+| `docs/generator-marketing.json`              |     100 |                 100 |              0 | capability-level                                                                                                                                     |
+| `docs/media-marketing.json`                  |      44 |                  44 |              0 | media snapshot                                                                                                                                       |
+| `packages/tool-registry/image-marketing.ts`  |      80 |                  80 |              0 | image scenario metadata                                                                                                                              |
+| `docs/TEXT_FILE_MARKETING_DEMONSTRATIONS.md` |       0 |                   0 |              0 | marketing doc; States that Phase 5 text/file scenario metadata was not prepared; this plan adds text/file tools from the canonical registry instead. |
 
 ## 3. Positioning and content pillars
 
@@ -94,124 +94,124 @@ Existing marketing sources were inspected read-only. Every reference that could 
 
 All cadence is a target for manual posting after approval. Nothing in this repository posts automatically.
 
-| Channel | Cadence | Format and spec | UTM `utm_source` / `utm_medium` | Notes |
-| --- | --- | --- | --- | --- |
-| YouTube Shorts | 1/day (7/week) | 9:16 vertical, 1080×1920 upload, 15–45s, hook in first 3s, burned-in or platform captions | `youtube` / `shorts` | Same day's tool; link to canonical tool page in description or pinned comment. |
-| YouTube tutorials | 2/week (Tue + Thu) | 16:9, 1920×1080 60fps master, 2–5 min, chapters optional, real screen recording | `youtube` / `video` | Deep dive on the day's tool or week's anchor tool; reuse the tour-film look if appropriate. |
-| Instagram Reels | 4/week (Mon, Wed, Fri, Sun) | 9:16 vertical, 1080×1920, 15–45s, caption ≤2,200 chars, 3–5 hashtags | `instagram` / `reel` | Repurpose the day's vertical cut; link in bio or Stories sticker; write alt text. |
-| TikTok | 5/week (Mon–Fri) | 9:16 vertical, 1080×1920, 15–45s, native-style hook, 3–5 hashtags | `tiktok` / `short` | Same vertical storyboard; keep claims to the demonstrated example; link in bio. |
-| Facebook Reels | 3/week (Mon, Wed, Sat) | 9:16 vertical, 1080×1920, 15–45s, concise caption | `facebook` / `reel` | Cross-post the day's vertical cut; link in post or first comment. |
-| Pinterest | 3/week (Tue, Thu, Sat) | 1000×1500 (2:3) static pin or 1080×1920 video pin; title ≤100 chars; description ≤500 chars; alt text | `pinterest` / `pin` | Use a real screenshot/preview image and the tool's canonical URL; board per division. |
-| Educational blog | 1/week (Wed) | 900–1500 word article with a real worked example, limitations, internal links to the tool/category, canonical tool link | `blog` / `article` | Link to the canonical tool page with UTM; keep evergreen and factual. |
+| Channel           | Cadence                     | Format and spec                                                                                                         | UTM `utm_source` / `utm_medium` | Notes                                                                                       |
+| ----------------- | --------------------------- | ----------------------------------------------------------------------------------------------------------------------- | ------------------------------- | ------------------------------------------------------------------------------------------- |
+| YouTube Shorts    | 1/day (7/week)              | 9:16 vertical, 1080×1920 upload, 15–45s, hook in first 3s, burned-in or platform captions                               | `youtube` / `shorts`            | Same day's tool; link to canonical tool page in description or pinned comment.              |
+| YouTube tutorials | 2/week (Tue + Thu)          | 16:9, 1920×1080 60fps master, 2–5 min, chapters optional, real screen recording                                         | `youtube` / `video`             | Deep dive on the day's tool or week's anchor tool; reuse the tour-film look if appropriate. |
+| Instagram Reels   | 4/week (Mon, Wed, Fri, Sun) | 9:16 vertical, 1080×1920, 15–45s, caption ≤2,200 chars, 3–5 hashtags                                                    | `instagram` / `reel`            | Repurpose the day's vertical cut; link in bio or Stories sticker; write alt text.           |
+| TikTok            | 5/week (Mon–Fri)            | 9:16 vertical, 1080×1920, 15–45s, native-style hook, 3–5 hashtags                                                       | `tiktok` / `short`              | Same vertical storyboard; keep claims to the demonstrated example; link in bio.             |
+| Facebook Reels    | 3/week (Mon, Wed, Sat)      | 9:16 vertical, 1080×1920, 15–45s, concise caption                                                                       | `facebook` / `reel`             | Cross-post the day's vertical cut; link in post or first comment.                           |
+| Pinterest         | 3/week (Tue, Thu, Sat)      | 1000×1500 (2:3) static pin or 1080×1920 video pin; title ≤100 chars; description ≤500 chars; alt text                   | `pinterest` / `pin`             | Use a real screenshot/preview image and the tool's canonical URL; board per division.       |
+| Educational blog  | 1/week (Wed)                | 900–1500 word article with a real worked example, limitations, internal links to the tool/category, canonical tool link | `blog` / `article`              | Link to the canonical tool page with UTM; keep evergreen and factual.                       |
 
 ### Weekly rhythm
 
-| Weekday | Daily vertical | Extra distribution |
-| --- | --- | --- |
-| Monday | YouTube Short + Instagram Reel + TikTok + Facebook Reel | Start of week tool from the highest-intent rotation. |
-| Tuesday | YouTube Short + TikTok | YouTube 16:9 tutorial + Pinterest pin. |
-| Wednesday | YouTube Short + Instagram Reel + TikTok + Facebook Reel | Educational blog post. |
-| Thursday | YouTube Short + TikTok | YouTube 16:9 tutorial + Pinterest pin. |
-| Friday | YouTube Short + Instagram Reel + TikTok + Facebook Reel | End-of-week recap in Stories/community post if approved. |
-| Saturday | YouTube Short + Pinterest pin | Lightweight repost/roundup. |
-| Sunday | YouTube Short + Instagram Reel | Rest/repost of the week's best-performing real example (no new claims). |
+| Weekday   | Daily vertical                                          | Extra distribution                                                      |
+| --------- | ------------------------------------------------------- | ----------------------------------------------------------------------- |
+| Monday    | YouTube Short + Instagram Reel + TikTok + Facebook Reel | Start of week tool from the highest-intent rotation.                    |
+| Tuesday   | YouTube Short + TikTok                                  | YouTube 16:9 tutorial + Pinterest pin.                                  |
+| Wednesday | YouTube Short + Instagram Reel + TikTok + Facebook Reel | Educational blog post.                                                  |
+| Thursday  | YouTube Short + TikTok                                  | YouTube 16:9 tutorial + Pinterest pin.                                  |
+| Friday    | YouTube Short + Instagram Reel + TikTok + Facebook Reel | End-of-week recap in Stories/community post if approved.                |
+| Saturday  | YouTube Short + Pinterest pin                           | Lightweight repost/roundup.                                             |
+| Sunday    | YouTube Short + Instagram Reel                          | Rest/repost of the week's best-performing real example (no new claims). |
 
 ## 5. 90-day calendar
 
 Days 1–90 map one-to-one to the first 90 entries in priority order. Each day's primary content format is listed. Weekdays assume Day 1 is a Monday; this is a content sequence, not a dated launch commitment. Reserve tools begin at Day 91 and can replace or extend any day without changing the registry.
 
-| Day | Weekday | Tool | Division | Content format(s) | Canonical URL |
-| ---: | --- | --- | --- | --- | --- |
-| 1 | Monday | `pdf_compress` — Compress PDF | PDF | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel | https://utilora.com/pdf/compress |
-| 2 | Tuesday | `image_compressor` — Universal image compressor | Image | YouTube Short (9:16) + YouTube tutorial (16:9, Tue) + TikTok + Pinterest pin | https://utilora.com/image/compress |
-| 3 | Wednesday | `word_counter` — Word and character counter | Text | YouTube Short (9:16) + Instagram Reel + TikTok + Educational blog + Facebook Reel | https://utilora.com/text/word-counter |
-| 4 | Thursday | `percentage_calculator` — Percentage calculator | Calculators | YouTube Short (9:16) + YouTube tutorial (16:9, Thu) + TikTok + Pinterest pin | https://utilora.com/calculators/percentage |
-| 5 | Friday | `unit_converter` — Unit converter | Converters | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel | https://utilora.com/converters/length |
-| 6 | Saturday | `mortgage_calculator` — Mortgage Calculator | Finance | YouTube Short (9:16) + Pinterest pin | https://utilora.com/finance/mortgage |
-| 7 | Sunday | `json_formatter` — JSON formatter and validator | Developer | YouTube Short (9:16) + Instagram Reel | https://utilora.com/developer/json-formatter |
-| 8 | Monday | `qr_generator` — QR code generator | Generators | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel | https://utilora.com/generators/qr-code |
-| 9 | Tuesday | `online_stopwatch` — Online Stopwatch | Daily | YouTube Short (9:16) + YouTube tutorial (16:9, Tue) + TikTok + Pinterest pin | https://utilora.com/daily/online-stopwatch |
-| 10 | Wednesday | `video_trim_planner` — Video Trim Planner | Video | YouTube Short (9:16) + Instagram Reel + TikTok + Educational blog + Facebook Reel | https://utilora.com/video/video-trim-planner |
-| 11 | Thursday | `audio_trimmer` — Audio Trimmer | Audio | YouTube Short (9:16) + YouTube tutorial (16:9, Thu) + TikTok + Pinterest pin | https://utilora.com/audio/audio-trimmer |
-| 12 | Friday | `archive_zip_extractor` — ZIP archive extractor | Files | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel | https://utilora.com/files/extract-zip |
-| 13 | Saturday | `pdf_merge` — Merge PDF | PDF | YouTube Short (9:16) + Pinterest pin | https://utilora.com/pdf/merge |
-| 14 | Sunday | `jpg_to_png` — JPG to PNG converter | Image | YouTube Short (9:16) + Instagram Reel | https://utilora.com/image/jpg-to-png |
-| 15 | Monday | `character_counter` — Character counter | Text | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel | https://utilora.com/text/character-counter |
-| 16 | Tuesday | `basic_calculator` — Basic calculator | Calculators | YouTube Short (9:16) + YouTube tutorial (16:9, Tue) + TikTok + Pinterest pin | https://utilora.com/calculators/basic |
-| 17 | Wednesday | `currency_converter` — Currency converter | Converters | YouTube Short (9:16) + Instagram Reel + TikTok + Educational blog + Facebook Reel | https://utilora.com/converters/currency |
-| 18 | Thursday | `investment_growth` — Investment Growth Calculator | Finance | YouTube Short (9:16) + YouTube tutorial (16:9, Thu) + TikTok + Pinterest pin | https://utilora.com/finance/investment-growth |
-| 19 | Friday | `base64_converter` — Base64 encoder and decoder | Developer | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel | https://utilora.com/developer/base64 |
-| 20 | Saturday | `generator_random` — Password and random generator | Generators | YouTube Short (9:16) + Pinterest pin | https://utilora.com/generators/random |
-| 21 | Sunday | `countdown_timer` — Countdown Timer | Daily | YouTube Short (9:16) + Instagram Reel | https://utilora.com/daily/countdown-timer |
-| 22 | Monday | `video_compressor` — Video Compressor | Video | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel | https://utilora.com/video/video-compressor |
-| 23 | Tuesday | `universal_audio_converter` — Universal Audio Converter | Audio | YouTube Short (9:16) + YouTube tutorial (16:9, Tue) + TikTok + Pinterest pin | https://utilora.com/audio/universal-audio-converter |
-| 24 | Wednesday | `gzip_compressor` — GZIP compressor | Files | YouTube Short (9:16) + Instagram Reel + TikTok + Educational blog + Facebook Reel | https://utilora.com/files/gzip-compress |
-| 25 | Thursday | `pdf_to_jpg` — PDF to JPG | PDF | YouTube Short (9:16) + YouTube tutorial (16:9, Thu) + TikTok + Pinterest pin | https://utilora.com/pdf/to-jpg |
-| 26 | Friday | `png_to_jpg` — PNG to JPG converter | Image | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel | https://utilora.com/image/png-to-jpg |
-| 27 | Saturday | `case_converter` — Universal case converter | Text | YouTube Short (9:16) + Pinterest pin | https://utilora.com/text/case-converter |
-| 28 | Sunday | `scientific_calculator` — Scientific calculator | Calculators | YouTube Short (9:16) + Instagram Reel | https://utilora.com/calculators/scientific |
-| 29 | Monday | `convert_units` — Universal conversion | Converters | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel | https://utilora.com/converters/convert |
-| 30 | Tuesday | `retirement_savings` — Retirement Savings Calculator | Finance | YouTube Short (9:16) + YouTube tutorial (16:9, Tue) + TikTok + Pinterest pin | https://utilora.com/finance/retirement-savings |
-| 31 | Wednesday | `sha256_checksum` — SHA-256 checksum generator | Developer | YouTube Short (9:16) + Instagram Reel + TikTok + Educational blog + Facebook Reel | https://utilora.com/developer/sha256 |
-| 32 | Thursday | `generator_codes` — QR code and barcode generator | Generators | YouTube Short (9:16) + YouTube tutorial (16:9, Thu) + TikTok + Pinterest pin | https://utilora.com/generators/codes |
-| 33 | Friday | `pomodoro_timer` — Pomodoro Timer | Daily | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel | https://utilora.com/daily/pomodoro-timer |
-| 34 | Saturday | `video_to_gif_planner` — Video to GIF Planner | Video | YouTube Short (9:16) + Pinterest pin | https://utilora.com/video/video-to-gif-planner |
-| 35 | Sunday | `audio_waveform_generator` — Audio Waveform Generator | Audio | YouTube Short (9:16) + Instagram Reel | https://utilora.com/audio/audio-waveform-generator |
-| 36 | Monday | `file_checksum` — File checksum generator | Files | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel | https://utilora.com/files/checksum |
-| 37 | Tuesday | `pdf_to_word` — PDF to Word | PDF | YouTube Short (9:16) + YouTube tutorial (16:9, Tue) + TikTok + Pinterest pin | https://utilora.com/pdf/to-word |
-| 38 | Wednesday | `heic_to_jpg` — HEIC to JPG converter | Image | YouTube Short (9:16) + Instagram Reel + TikTok + Educational blog + Facebook Reel | https://utilora.com/image/heic-to-jpg |
-| 39 | Thursday | `remove_duplicate_lines` — Remove duplicate lines | Text | YouTube Short (9:16) + YouTube tutorial (16:9, Thu) + TikTok + Pinterest pin | https://utilora.com/text/remove-duplicate-lines |
-| 40 | Friday | `percentage_increase_calculator` — Percentage increase calculator | Calculators | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel | https://utilora.com/calculators/percentage-increase |
-| 41 | Saturday | `conversion_table` — Conversion table generator | Converters | YouTube Short (9:16) + Pinterest pin | https://utilora.com/converters/table |
-| 42 | Sunday | `universal_loan` — Universal Loan Calculator | Finance | YouTube Short (9:16) + Instagram Reel | https://utilora.com/finance/universal-loan |
-| 43 | Monday | `url_converter` — URL encoder and decoder | Developer | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel | https://utilora.com/developer/url-encoder |
-| 44 | Tuesday | `uuid_generator` — UUID generator | Generators | YouTube Short (9:16) + YouTube tutorial (16:9, Tue) + TikTok + Pinterest pin | https://utilora.com/generators/uuid |
-| 45 | Wednesday | `unit_price_comparison` — Unit Price Comparison | Daily | YouTube Short (9:16) + Instagram Reel + TikTok + Educational blog + Facebook Reel | https://utilora.com/daily/unit-price-comparison |
-| 46 | Thursday | `video_subtitle_editor` — Video Subtitle Editor | Video | YouTube Short (9:16) + YouTube tutorial (16:9, Thu) + TikTok + Pinterest pin | https://utilora.com/video/video-subtitle-editor |
-| 47 | Friday | `silence_remover` — Silence Remover | Audio | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel | https://utilora.com/audio/silence-remover |
-| 48 | Saturday | `file_type_detector` — File type detector | Files | YouTube Short (9:16) + Pinterest pin | https://utilora.com/files/detect-type |
-| 49 | Sunday | `pdf_unlock` — Unlock PDF | PDF | YouTube Short (9:16) + Instagram Reel | https://utilora.com/pdf/unlock |
-| 50 | Monday | `image_resizer` — Image resizer | Image | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel | https://utilora.com/image/resize |
-| 51 | Tuesday | `remove_empty_lines` — Remove empty lines | Text | YouTube Short (9:16) + YouTube tutorial (16:9, Tue) + TikTok + Pinterest pin | https://utilora.com/text/remove-empty-lines |
-| 52 | Wednesday | `percentage_decrease_calculator` — Percentage decrease calculator | Calculators | YouTube Short (9:16) + Instagram Reel + TikTok + Educational blog + Facebook Reel | https://utilora.com/calculators/percentage-decrease |
-| 53 | Thursday | `convert_multiple_units` — Multi-unit converter | Converters | YouTube Short (9:16) + YouTube tutorial (16:9, Thu) + TikTok + Pinterest pin | https://utilora.com/converters/multiple |
-| 54 | Friday | `personal_loan` — Personal Loan Calculator | Finance | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel | https://utilora.com/finance/personal-loan |
-| 55 | Saturday | `developer_json` — JSON developer tools | Developer | YouTube Short (9:16) + Pinterest pin | https://utilora.com/developer/json |
-| 56 | Sunday | `generator_documents` — Document generator | Generators | YouTube Short (9:16) + Instagram Reel | https://utilora.com/generators/documents |
-| 57 | Monday | `alarm_clock` — Online Alarm Clock | Daily | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel | https://utilora.com/daily/alarm-clock |
-| 58 | Tuesday | `compress_video_to_target_size` — Compress Video to Target File Size | Video | YouTube Short (9:16) + YouTube tutorial (16:9, Tue) + TikTok + Pinterest pin | https://utilora.com/video/compress-video-to-target-size |
-| 59 | Wednesday | `audio_merger` — Audio Merger | Audio | YouTube Short (9:16) + Instagram Reel + TikTok + Educational blog + Facebook Reel | https://utilora.com/audio/audio-merger |
-| 60 | Thursday | `duplicate_file_finder` — Duplicate file finder | Files | YouTube Short (9:16) + YouTube tutorial (16:9, Thu) + TikTok + Pinterest pin | https://utilora.com/files/find-duplicates |
-| 61 | Friday | `pdf_split` — Split PDF | PDF | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel | https://utilora.com/pdf/split |
-| 62 | Saturday | `image_remove_background` — Image background remover | Image | YouTube Short (9:16) + Pinterest pin | https://utilora.com/image/remove-background |
-| 63 | Sunday | `text_diff` — Text difference analyzer | Text | YouTube Short (9:16) + Instagram Reel | https://utilora.com/text/text-diff |
-| 64 | Monday | `reverse_percentage_calculator` — Reverse percentage calculator | Calculators | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel | https://utilora.com/calculators/reverse-percentage |
-| 65 | Tuesday | `batch_convert_units` — Batch unit converter | Converters | YouTube Short (9:16) + YouTube tutorial (16:9, Tue) + TikTok + Pinterest pin | https://utilora.com/converters/batch |
-| 66 | Wednesday | `compound_interest` — Compound Interest Calculator | Finance | YouTube Short (9:16) + Instagram Reel + TikTok + Educational blog + Facebook Reel | https://utilora.com/finance/compound-interest |
-| 67 | Thursday | `developer_code` — Code developer tools | Developer | YouTube Short (9:16) + YouTube tutorial (16:9, Thu) + TikTok + Pinterest pin | https://utilora.com/developer/code |
-| 68 | Friday | `generator_data` — Mock data generator | Generators | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel | https://utilora.com/generators/mock-data |
-| 69 | Saturday | `todo_list` — To-Do List | Daily | YouTube Short (9:16) + Pinterest pin | https://utilora.com/daily/to-do-list |
-| 70 | Sunday | `video_cutter_planner` — Video Cutter Planner | Video | YouTube Short (9:16) + Instagram Reel | https://utilora.com/video/video-cutter-planner |
-| 71 | Monday | `audio_fade` — Audio Fade In and Out | Audio | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel | https://utilora.com/audio/audio-fade |
-| 72 | Tuesday | `bulk_file_renamer` — Bulk file renamer | Files | YouTube Short (9:16) + YouTube tutorial (16:9, Tue) + TikTok + Pinterest pin | https://utilora.com/files/bulk-rename |
-| 73 | Wednesday | `pdf_jpg_to_pdf` — JPG to PDF | PDF | YouTube Short (9:16) + Instagram Reel + TikTok + Educational blog + Facebook Reel | https://utilora.com/pdf/jpg-to-pdf |
-| 74 | Thursday | `jpg_to_webp` — JPG to WebP converter | Image | YouTube Short (9:16) + YouTube tutorial (16:9, Thu) + TikTok + Pinterest pin | https://utilora.com/image/jpg-to-webp |
-| 75 | Friday | `remove_special_characters` — Remove special characters | Text | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel | https://utilora.com/text/remove-special-characters |
-| 76 | Saturday | `fraction_calculator` — Fraction calculator | Calculators | YouTube Short (9:16) + Pinterest pin | https://utilora.com/calculators/fractions |
-| 77 | Sunday | `cooking_converter` — Cooking converter | Converters | YouTube Short (9:16) + Instagram Reel | https://utilora.com/converters/cooking |
-| 78 | Monday | `salary_calculator` — Salary Calculator | Finance | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel | https://utilora.com/finance/salary |
-| 79 | Tuesday | `developer_encoding` — Encoding developer tools | Developer | YouTube Short (9:16) + YouTube tutorial (16:9, Tue) + TikTok + Pinterest pin | https://utilora.com/developer/encoding |
-| 80 | Wednesday | `generator_text` — Text and naming generator | Generators | YouTube Short (9:16) + Instagram Reel + TikTok + Educational blog + Facebook Reel | https://utilora.com/generators/naming |
-| 81 | Thursday | `habit_tracker` — Habit Tracker | Daily | YouTube Short (9:16) + YouTube tutorial (16:9, Thu) + TikTok + Pinterest pin | https://utilora.com/daily/habit-tracker |
-| 82 | Friday | `video_merger_planner` — Video Merger Planner | Video | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel | https://utilora.com/video/video-merger-planner |
-| 83 | Saturday | `audio_speed_changer` — Audio Speed Changer | Audio | YouTube Short (9:16) + Pinterest pin | https://utilora.com/audio/audio-speed-changer |
-| 84 | Sunday | `archive_zip_creator` — ZIP archive creator | Files | YouTube Short (9:16) + Instagram Reel | https://utilora.com/files/zip-creator |
-| 85 | Monday | `pdf_to_png` — PDF to PNG | PDF | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel | https://utilora.com/pdf/to-png |
-| 86 | Tuesday | `png_to_webp` — PNG to WebP converter | Image | YouTube Short (9:16) + YouTube tutorial (16:9, Tue) + TikTok + Pinterest pin | https://utilora.com/image/png-to-webp |
-| 87 | Wednesday | `uppercase_converter` — Uppercase converter | Text | YouTube Short (9:16) + Instagram Reel + TikTok + Educational blog + Facebook Reel | https://utilora.com/text/uppercase |
-| 88 | Thursday | `average_calculator` — Average calculator | Calculators | YouTube Short (9:16) + YouTube tutorial (16:9, Thu) + TikTok + Pinterest pin | https://utilora.com/calculators/average |
-| 89 | Friday | `digital_converter` — Digital converter | Converters | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel | https://utilora.com/converters/digital |
-| 90 | Saturday | `income_tax` — Income Tax Calculator | Finance | YouTube Short (9:16) + Pinterest pin | https://utilora.com/finance/income-tax |
+| Day | Weekday   | Tool                                                                 | Division    | Content format(s)                                                                 | Canonical URL                                           |
+| --: | --------- | -------------------------------------------------------------------- | ----------- | --------------------------------------------------------------------------------- | ------------------------------------------------------- |
+|   1 | Monday    | `pdf_compress` — Compress PDF                                        | PDF         | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel                    | https://utilora.com/pdf/compress                        |
+|   2 | Tuesday   | `image_compressor` — Universal image compressor                      | Image       | YouTube Short (9:16) + YouTube tutorial (16:9, Tue) + TikTok + Pinterest pin      | https://utilora.com/image/compress                      |
+|   3 | Wednesday | `word_counter` — Word and character counter                          | Text        | YouTube Short (9:16) + Instagram Reel + TikTok + Educational blog + Facebook Reel | https://utilora.com/text/word-counter                   |
+|   4 | Thursday  | `percentage_calculator` — Percentage calculator                      | Calculators | YouTube Short (9:16) + YouTube tutorial (16:9, Thu) + TikTok + Pinterest pin      | https://utilora.com/calculators/percentage              |
+|   5 | Friday    | `unit_converter` — Unit converter                                    | Converters  | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel                    | https://utilora.com/converters/length                   |
+|   6 | Saturday  | `mortgage_calculator` — Mortgage Calculator                          | Finance     | YouTube Short (9:16) + Pinterest pin                                              | https://utilora.com/finance/mortgage                    |
+|   7 | Sunday    | `json_formatter` — JSON formatter and validator                      | Developer   | YouTube Short (9:16) + Instagram Reel                                             | https://utilora.com/developer/json-formatter            |
+|   8 | Monday    | `qr_generator` — QR code generator                                   | Generators  | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel                    | https://utilora.com/generators/qr-code                  |
+|   9 | Tuesday   | `online_stopwatch` — Online Stopwatch                                | Daily       | YouTube Short (9:16) + YouTube tutorial (16:9, Tue) + TikTok + Pinterest pin      | https://utilora.com/daily/online-stopwatch              |
+|  10 | Wednesday | `video_trim_planner` — Video Trim Planner                            | Video       | YouTube Short (9:16) + Instagram Reel + TikTok + Educational blog + Facebook Reel | https://utilora.com/video/video-trim-planner            |
+|  11 | Thursday  | `audio_trimmer` — Audio Trimmer                                      | Audio       | YouTube Short (9:16) + YouTube tutorial (16:9, Thu) + TikTok + Pinterest pin      | https://utilora.com/audio/audio-trimmer                 |
+|  12 | Friday    | `archive_zip_extractor` — ZIP archive extractor                      | Files       | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel                    | https://utilora.com/files/extract-zip                   |
+|  13 | Saturday  | `pdf_merge` — Merge PDF                                              | PDF         | YouTube Short (9:16) + Pinterest pin                                              | https://utilora.com/pdf/merge                           |
+|  14 | Sunday    | `jpg_to_png` — JPG to PNG converter                                  | Image       | YouTube Short (9:16) + Instagram Reel                                             | https://utilora.com/image/jpg-to-png                    |
+|  15 | Monday    | `character_counter` — Character counter                              | Text        | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel                    | https://utilora.com/text/character-counter              |
+|  16 | Tuesday   | `basic_calculator` — Basic calculator                                | Calculators | YouTube Short (9:16) + YouTube tutorial (16:9, Tue) + TikTok + Pinterest pin      | https://utilora.com/calculators/basic                   |
+|  17 | Wednesday | `currency_converter` — Currency converter                            | Converters  | YouTube Short (9:16) + Instagram Reel + TikTok + Educational blog + Facebook Reel | https://utilora.com/converters/currency                 |
+|  18 | Thursday  | `investment_growth` — Investment Growth Calculator                   | Finance     | YouTube Short (9:16) + YouTube tutorial (16:9, Thu) + TikTok + Pinterest pin      | https://utilora.com/finance/investment-growth           |
+|  19 | Friday    | `base64_converter` — Base64 encoder and decoder                      | Developer   | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel                    | https://utilora.com/developer/base64                    |
+|  20 | Saturday  | `generator_random` — Password and random generator                   | Generators  | YouTube Short (9:16) + Pinterest pin                                              | https://utilora.com/generators/random                   |
+|  21 | Sunday    | `countdown_timer` — Countdown Timer                                  | Daily       | YouTube Short (9:16) + Instagram Reel                                             | https://utilora.com/daily/countdown-timer               |
+|  22 | Monday    | `video_compressor` — Video Compressor                                | Video       | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel                    | https://utilora.com/video/video-compressor              |
+|  23 | Tuesday   | `universal_audio_converter` — Universal Audio Converter              | Audio       | YouTube Short (9:16) + YouTube tutorial (16:9, Tue) + TikTok + Pinterest pin      | https://utilora.com/audio/universal-audio-converter     |
+|  24 | Wednesday | `gzip_compressor` — GZIP compressor                                  | Files       | YouTube Short (9:16) + Instagram Reel + TikTok + Educational blog + Facebook Reel | https://utilora.com/files/gzip-compress                 |
+|  25 | Thursday  | `pdf_to_jpg` — PDF to JPG                                            | PDF         | YouTube Short (9:16) + YouTube tutorial (16:9, Thu) + TikTok + Pinterest pin      | https://utilora.com/pdf/to-jpg                          |
+|  26 | Friday    | `png_to_jpg` — PNG to JPG converter                                  | Image       | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel                    | https://utilora.com/image/png-to-jpg                    |
+|  27 | Saturday  | `case_converter` — Universal case converter                          | Text        | YouTube Short (9:16) + Pinterest pin                                              | https://utilora.com/text/case-converter                 |
+|  28 | Sunday    | `scientific_calculator` — Scientific calculator                      | Calculators | YouTube Short (9:16) + Instagram Reel                                             | https://utilora.com/calculators/scientific              |
+|  29 | Monday    | `convert_units` — Universal conversion                               | Converters  | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel                    | https://utilora.com/converters/convert                  |
+|  30 | Tuesday   | `retirement_savings` — Retirement Savings Calculator                 | Finance     | YouTube Short (9:16) + YouTube tutorial (16:9, Tue) + TikTok + Pinterest pin      | https://utilora.com/finance/retirement-savings          |
+|  31 | Wednesday | `sha256_checksum` — SHA-256 checksum generator                       | Developer   | YouTube Short (9:16) + Instagram Reel + TikTok + Educational blog + Facebook Reel | https://utilora.com/developer/sha256                    |
+|  32 | Thursday  | `generator_codes` — QR code and barcode generator                    | Generators  | YouTube Short (9:16) + YouTube tutorial (16:9, Thu) + TikTok + Pinterest pin      | https://utilora.com/generators/codes                    |
+|  33 | Friday    | `pomodoro_timer` — Pomodoro Timer                                    | Daily       | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel                    | https://utilora.com/daily/pomodoro-timer                |
+|  34 | Saturday  | `video_to_gif_planner` — Video to GIF Planner                        | Video       | YouTube Short (9:16) + Pinterest pin                                              | https://utilora.com/video/video-to-gif-planner          |
+|  35 | Sunday    | `audio_waveform_generator` — Audio Waveform Generator                | Audio       | YouTube Short (9:16) + Instagram Reel                                             | https://utilora.com/audio/audio-waveform-generator      |
+|  36 | Monday    | `file_checksum` — File checksum generator                            | Files       | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel                    | https://utilora.com/files/checksum                      |
+|  37 | Tuesday   | `pdf_to_word` — PDF to Word                                          | PDF         | YouTube Short (9:16) + YouTube tutorial (16:9, Tue) + TikTok + Pinterest pin      | https://utilora.com/pdf/to-word                         |
+|  38 | Wednesday | `heic_to_jpg` — HEIC to JPG converter                                | Image       | YouTube Short (9:16) + Instagram Reel + TikTok + Educational blog + Facebook Reel | https://utilora.com/image/heic-to-jpg                   |
+|  39 | Thursday  | `remove_duplicate_lines` — Remove duplicate lines                    | Text        | YouTube Short (9:16) + YouTube tutorial (16:9, Thu) + TikTok + Pinterest pin      | https://utilora.com/text/remove-duplicate-lines         |
+|  40 | Friday    | `percentage_increase_calculator` — Percentage increase calculator    | Calculators | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel                    | https://utilora.com/calculators/percentage-increase     |
+|  41 | Saturday  | `conversion_table` — Conversion table generator                      | Converters  | YouTube Short (9:16) + Pinterest pin                                              | https://utilora.com/converters/table                    |
+|  42 | Sunday    | `universal_loan` — Universal Loan Calculator                         | Finance     | YouTube Short (9:16) + Instagram Reel                                             | https://utilora.com/finance/universal-loan              |
+|  43 | Monday    | `url_converter` — URL encoder and decoder                            | Developer   | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel                    | https://utilora.com/developer/url-encoder               |
+|  44 | Tuesday   | `uuid_generator` — UUID generator                                    | Generators  | YouTube Short (9:16) + YouTube tutorial (16:9, Tue) + TikTok + Pinterest pin      | https://utilora.com/generators/uuid                     |
+|  45 | Wednesday | `unit_price_comparison` — Unit Price Comparison                      | Daily       | YouTube Short (9:16) + Instagram Reel + TikTok + Educational blog + Facebook Reel | https://utilora.com/daily/unit-price-comparison         |
+|  46 | Thursday  | `video_subtitle_editor` — Video Subtitle Editor                      | Video       | YouTube Short (9:16) + YouTube tutorial (16:9, Thu) + TikTok + Pinterest pin      | https://utilora.com/video/video-subtitle-editor         |
+|  47 | Friday    | `silence_remover` — Silence Remover                                  | Audio       | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel                    | https://utilora.com/audio/silence-remover               |
+|  48 | Saturday  | `file_type_detector` — File type detector                            | Files       | YouTube Short (9:16) + Pinterest pin                                              | https://utilora.com/files/detect-type                   |
+|  49 | Sunday    | `pdf_unlock` — Unlock PDF                                            | PDF         | YouTube Short (9:16) + Instagram Reel                                             | https://utilora.com/pdf/unlock                          |
+|  50 | Monday    | `image_resizer` — Image resizer                                      | Image       | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel                    | https://utilora.com/image/resize                        |
+|  51 | Tuesday   | `remove_empty_lines` — Remove empty lines                            | Text        | YouTube Short (9:16) + YouTube tutorial (16:9, Tue) + TikTok + Pinterest pin      | https://utilora.com/text/remove-empty-lines             |
+|  52 | Wednesday | `percentage_decrease_calculator` — Percentage decrease calculator    | Calculators | YouTube Short (9:16) + Instagram Reel + TikTok + Educational blog + Facebook Reel | https://utilora.com/calculators/percentage-decrease     |
+|  53 | Thursday  | `convert_multiple_units` — Multi-unit converter                      | Converters  | YouTube Short (9:16) + YouTube tutorial (16:9, Thu) + TikTok + Pinterest pin      | https://utilora.com/converters/multiple                 |
+|  54 | Friday    | `personal_loan` — Personal Loan Calculator                           | Finance     | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel                    | https://utilora.com/finance/personal-loan               |
+|  55 | Saturday  | `developer_json` — JSON developer tools                              | Developer   | YouTube Short (9:16) + Pinterest pin                                              | https://utilora.com/developer/json                      |
+|  56 | Sunday    | `generator_documents` — Document generator                           | Generators  | YouTube Short (9:16) + Instagram Reel                                             | https://utilora.com/generators/documents                |
+|  57 | Monday    | `alarm_clock` — Online Alarm Clock                                   | Daily       | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel                    | https://utilora.com/daily/alarm-clock                   |
+|  58 | Tuesday   | `compress_video_to_target_size` — Compress Video to Target File Size | Video       | YouTube Short (9:16) + YouTube tutorial (16:9, Tue) + TikTok + Pinterest pin      | https://utilora.com/video/compress-video-to-target-size |
+|  59 | Wednesday | `audio_merger` — Audio Merger                                        | Audio       | YouTube Short (9:16) + Instagram Reel + TikTok + Educational blog + Facebook Reel | https://utilora.com/audio/audio-merger                  |
+|  60 | Thursday  | `duplicate_file_finder` — Duplicate file finder                      | Files       | YouTube Short (9:16) + YouTube tutorial (16:9, Thu) + TikTok + Pinterest pin      | https://utilora.com/files/find-duplicates               |
+|  61 | Friday    | `pdf_split` — Split PDF                                              | PDF         | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel                    | https://utilora.com/pdf/split                           |
+|  62 | Saturday  | `image_remove_background` — Image background remover                 | Image       | YouTube Short (9:16) + Pinterest pin                                              | https://utilora.com/image/remove-background             |
+|  63 | Sunday    | `text_diff` — Text difference analyzer                               | Text        | YouTube Short (9:16) + Instagram Reel                                             | https://utilora.com/text/text-diff                      |
+|  64 | Monday    | `reverse_percentage_calculator` — Reverse percentage calculator      | Calculators | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel                    | https://utilora.com/calculators/reverse-percentage      |
+|  65 | Tuesday   | `batch_convert_units` — Batch unit converter                         | Converters  | YouTube Short (9:16) + YouTube tutorial (16:9, Tue) + TikTok + Pinterest pin      | https://utilora.com/converters/batch                    |
+|  66 | Wednesday | `compound_interest` — Compound Interest Calculator                   | Finance     | YouTube Short (9:16) + Instagram Reel + TikTok + Educational blog + Facebook Reel | https://utilora.com/finance/compound-interest           |
+|  67 | Thursday  | `developer_code` — Code developer tools                              | Developer   | YouTube Short (9:16) + YouTube tutorial (16:9, Thu) + TikTok + Pinterest pin      | https://utilora.com/developer/code                      |
+|  68 | Friday    | `generator_data` — Mock data generator                               | Generators  | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel                    | https://utilora.com/generators/mock-data                |
+|  69 | Saturday  | `todo_list` — To-Do List                                             | Daily       | YouTube Short (9:16) + Pinterest pin                                              | https://utilora.com/daily/to-do-list                    |
+|  70 | Sunday    | `video_cutter_planner` — Video Cutter Planner                        | Video       | YouTube Short (9:16) + Instagram Reel                                             | https://utilora.com/video/video-cutter-planner          |
+|  71 | Monday    | `audio_fade` — Audio Fade In and Out                                 | Audio       | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel                    | https://utilora.com/audio/audio-fade                    |
+|  72 | Tuesday   | `bulk_file_renamer` — Bulk file renamer                              | Files       | YouTube Short (9:16) + YouTube tutorial (16:9, Tue) + TikTok + Pinterest pin      | https://utilora.com/files/bulk-rename                   |
+|  73 | Wednesday | `pdf_jpg_to_pdf` — JPG to PDF                                        | PDF         | YouTube Short (9:16) + Instagram Reel + TikTok + Educational blog + Facebook Reel | https://utilora.com/pdf/jpg-to-pdf                      |
+|  74 | Thursday  | `jpg_to_webp` — JPG to WebP converter                                | Image       | YouTube Short (9:16) + YouTube tutorial (16:9, Thu) + TikTok + Pinterest pin      | https://utilora.com/image/jpg-to-webp                   |
+|  75 | Friday    | `remove_special_characters` — Remove special characters              | Text        | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel                    | https://utilora.com/text/remove-special-characters      |
+|  76 | Saturday  | `fraction_calculator` — Fraction calculator                          | Calculators | YouTube Short (9:16) + Pinterest pin                                              | https://utilora.com/calculators/fractions               |
+|  77 | Sunday    | `cooking_converter` — Cooking converter                              | Converters  | YouTube Short (9:16) + Instagram Reel                                             | https://utilora.com/converters/cooking                  |
+|  78 | Monday    | `salary_calculator` — Salary Calculator                              | Finance     | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel                    | https://utilora.com/finance/salary                      |
+|  79 | Tuesday   | `developer_encoding` — Encoding developer tools                      | Developer   | YouTube Short (9:16) + YouTube tutorial (16:9, Tue) + TikTok + Pinterest pin      | https://utilora.com/developer/encoding                  |
+|  80 | Wednesday | `generator_text` — Text and naming generator                         | Generators  | YouTube Short (9:16) + Instagram Reel + TikTok + Educational blog + Facebook Reel | https://utilora.com/generators/naming                   |
+|  81 | Thursday  | `habit_tracker` — Habit Tracker                                      | Daily       | YouTube Short (9:16) + YouTube tutorial (16:9, Thu) + TikTok + Pinterest pin      | https://utilora.com/daily/habit-tracker                 |
+|  82 | Friday    | `video_merger_planner` — Video Merger Planner                        | Video       | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel                    | https://utilora.com/video/video-merger-planner          |
+|  83 | Saturday  | `audio_speed_changer` — Audio Speed Changer                          | Audio       | YouTube Short (9:16) + Pinterest pin                                              | https://utilora.com/audio/audio-speed-changer           |
+|  84 | Sunday    | `archive_zip_creator` — ZIP archive creator                          | Files       | YouTube Short (9:16) + Instagram Reel                                             | https://utilora.com/files/zip-creator                   |
+|  85 | Monday    | `pdf_to_png` — PDF to PNG                                            | PDF         | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel                    | https://utilora.com/pdf/to-png                          |
+|  86 | Tuesday   | `png_to_webp` — PNG to WebP converter                                | Image       | YouTube Short (9:16) + YouTube tutorial (16:9, Tue) + TikTok + Pinterest pin      | https://utilora.com/image/png-to-webp                   |
+|  87 | Wednesday | `uppercase_converter` — Uppercase converter                          | Text        | YouTube Short (9:16) + Instagram Reel + TikTok + Educational blog + Facebook Reel | https://utilora.com/text/uppercase                      |
+|  88 | Thursday  | `average_calculator` — Average calculator                            | Calculators | YouTube Short (9:16) + YouTube tutorial (16:9, Thu) + TikTok + Pinterest pin      | https://utilora.com/calculators/average                 |
+|  89 | Friday    | `digital_converter` — Digital converter                              | Converters  | YouTube Short (9:16) + Instagram Reel + TikTok + Facebook Reel                    | https://utilora.com/converters/digital                  |
+|  90 | Saturday  | `income_tax` — Income Tax Calculator                                 | Finance     | YouTube Short (9:16) + Pinterest pin                                              | https://utilora.com/finance/income-tax                  |
 
 ### Reserve tools (days 91+)
 
@@ -224,89 +224,89 @@ Days 1–90 map one-to-one to the first 90 entries in priority order. Each day's
 97. `pdf_protect` (PDF) — https://utilora.com/pdf/protect
 98. `image_cropper` (Image) — https://utilora.com/image/crop
 99. `lowercase_converter` (Text) — https://utilora.com/text/lowercase
-100. `age_calculator` (Calculators) — https://utilora.com/calculators/age
-101. `regional_converter` (Converters) — https://utilora.com/converters/international
-102. `tip_calculator` (Finance) — https://utilora.com/finance/tip
-103. `developer_web` (Developer) — https://utilora.com/developer/web
-104. `generator_education` (Generators) — https://utilora.com/generators/education
-105. `interval_timer` (Daily) — https://utilora.com/daily/interval-timer
-106. `video_aspect_ratio_changer` (Video) — https://utilora.com/video/video-aspect-ratio-changer
-107. `audio_volume_booster` (Audio) — https://utilora.com/audio/audio-volume-booster
-108. `json_to_csv` (Files) — https://utilora.com/files/json-to-csv
-109. `pdf_page_rotator` (PDF) — https://utilora.com/pdf/rotate
-110. `heic_to_png` (Image) — https://utilora.com/image/heic-to-png
-111. `title_case_converter` (Text) — https://utilora.com/text/title-case
-112. `date_difference_calculator` (Calculators) — https://utilora.com/calculators/date-difference
-113. `design_converter` (Converters) — https://utilora.com/converters/design
-114. `bill_split` (Finance) — https://utilora.com/finance/bill-split
-115. `developer_api` (Developer) — https://utilora.com/developer/api
-116. `generator_everyday` (Generators) — https://utilora.com/generators/everyday
-117. `kitchen_timer` (Daily) — https://utilora.com/daily/kitchen-timer
-118. `video_speed_planner` (Video) — https://utilora.com/video/video-speed-planner
-119. `audio_normalizer` (Audio) — https://utilora.com/audio/audio-normalizer
-120. `csv_to_xlsx` (Files) — https://utilora.com/files/csv-to-xlsx
-121. `pdf_page_extractor` (PDF) — https://utilora.com/pdf/extract-pages
-122. `image_converter` (Image) — https://utilora.com/image/convert
-123. `find_replace` (Text) — https://utilora.com/text/find-replace
-124. `days_between_dates_calculator` (Calculators) — https://utilora.com/calculators/days-between-dates
-125. `engineering_converter` (Converters) — https://utilora.com/converters/engineering
-126. `auto_loan` (Finance) — https://utilora.com/finance/auto-loan
-127. `developer_database` (Developer) — https://utilora.com/developer/database
-128. `meal_cost_calculator` (Daily) — https://utilora.com/daily/meal-cost-calculator
-129. `video_thumbnail_generator` (Video) — https://utilora.com/video/video-thumbnail-generator
-130. `audio_metadata_inspector` (Audio) — https://utilora.com/audio/audio-metadata-inspector
-131. `xlsx_to_csv` (Files) — https://utilora.com/files/xlsx-to-csv
-132. `pdf_redact` (PDF) — https://utilora.com/pdf/redact
-133. `image_compress_to_size` (Image) — https://utilora.com/image/compress-to-size
-134. `reading_time` (Text) — https://utilora.com/text/reading-time
-135. `quadratic_equation_solver` (Calculators) — https://utilora.com/calculators/quadratic-equation-solver
-136. `construction_converter` (Converters) — https://utilora.com/converters/construction
-137. `student_loan` (Finance) — https://utilora.com/finance/student-loan
-138. `developer_debugging` (Developer) — https://utilora.com/developer/debugging
-139. `recipe_serving_adjuster` (Daily) — https://utilora.com/daily/recipe-serving-adjuster
-140. `gif_optimizer` (Video) — https://utilora.com/video/gif-optimizer
-141. `audio_cutter` (Audio) — https://utilora.com/audio/audio-cutter
-142. `txt_to_docx` (Files) — https://utilora.com/files/txt-to-docx
-143. `pdf_sign` (PDF) — https://utilora.com/pdf/sign
-144. `image_remove_metadata` (Image) — https://utilora.com/image/remove-metadata
-145. `readability_analyzer` (Text) — https://utilora.com/text/readability
-146. `pythagorean_theorem_calculator` (Calculators) — https://utilora.com/calculators/pythagorean-theorem
-147. `scientific_converter` (Converters) — https://utilora.com/converters/scientific
-148. `credit_card_payoff` (Finance) — https://utilora.com/finance/credit-card-payoff
-149. `developer_devops` (Developer) — https://utilora.com/developer/devops
-150. `discount_comparison` (Daily) — https://utilora.com/daily/discount-comparison
-151. `audio_spectrum_analyzer` (Audio) — https://utilora.com/audio/audio-spectrum-analyzer
-152. `docx_to_txt` (Files) — https://utilora.com/files/docx-to-txt
-153. `pdf_to_text` (PDF) — https://utilora.com/pdf/to-text
-154. `image_upscale` (Image) — https://utilora.com/image/upscale
-155. `keyword_frequency` (Text) — https://utilora.com/text/keyword-frequency
-156. `circle_area_calculator` (Calculators) — https://utilora.com/calculators/circle-area
-157. `aviation_converter` (Converters) — https://utilora.com/converters/aviation
-158. `retirement_income` (Finance) — https://utilora.com/finance/retirement-income
-159. `travel_budget_planner` (Daily) — https://utilora.com/daily/travel-budget-planner
-160. `audio_tone_generator` (Audio) — https://utilora.com/audio/audio-tone-generator
-161. `file_checksum_verifier` (Files) — https://utilora.com/files/verify-checksum
-162. `pdf_ocr` (PDF) — https://utilora.com/pdf/ocr
-163. `image_remove_object` (Image) — https://utilora.com/image/remove-object
-164. `markdown_to_html` (Text) — https://utilora.com/text/markdown-to-html
-165. `gpa_calculator` (Calculators) — https://utilora.com/calculators/gpa
-166. `electronics_converter` (Converters) — https://utilora.com/converters/electronics
-167. `fire_calculator` (Finance) — https://utilora.com/finance/fire
-168. `grocery_list` (Daily) — https://utilora.com/daily/grocery-list
-169. `pdf_png_to_pdf` (PDF) — https://utilora.com/pdf/png-to-pdf
-170. `image_change_background` (Image) — https://utilora.com/image/change-background
-171. `lorem_ipsum_generator` (Text) — https://utilora.com/text/lorem-ipsum
-172. `ohms_law_calculator` (Calculators) — https://utilora.com/calculators/ohms-law
-173. `monthly_budget` (Finance) — https://utilora.com/finance/monthly-budget
-174. `electricity_cost_calculator` (Daily) — https://utilora.com/daily/electricity-cost-calculator
-175. `webp_to_jpg` (Image) — https://utilora.com/image/webp-to-jpg
-176. `text_slug_generator` (Text) — https://utilora.com/text/slug
-177. `standard_deviation_calculator` (Calculators) — https://utilora.com/calculators/standard-deviation
-178. `savings_goal` (Finance) — https://utilora.com/finance/savings-goal
-179. `passport_photo` (Image) — https://utilora.com/image/passport-photo
-180. `debt_snowball` (Finance) — https://utilora.com/finance/debt-snowball
-181. `image_watermark` (Image) — https://utilora.com/image/watermark
-182. `image_ocr` (Image) — https://utilora.com/image/ocr
+100.  `age_calculator` (Calculators) — https://utilora.com/calculators/age
+101.  `regional_converter` (Converters) — https://utilora.com/converters/international
+102.  `tip_calculator` (Finance) — https://utilora.com/finance/tip
+103.  `developer_web` (Developer) — https://utilora.com/developer/web
+104.  `generator_education` (Generators) — https://utilora.com/generators/education
+105.  `interval_timer` (Daily) — https://utilora.com/daily/interval-timer
+106.  `video_aspect_ratio_changer` (Video) — https://utilora.com/video/video-aspect-ratio-changer
+107.  `audio_volume_booster` (Audio) — https://utilora.com/audio/audio-volume-booster
+108.  `json_to_csv` (Files) — https://utilora.com/files/json-to-csv
+109.  `pdf_page_rotator` (PDF) — https://utilora.com/pdf/rotate
+110.  `heic_to_png` (Image) — https://utilora.com/image/heic-to-png
+111.  `title_case_converter` (Text) — https://utilora.com/text/title-case
+112.  `date_difference_calculator` (Calculators) — https://utilora.com/calculators/date-difference
+113.  `design_converter` (Converters) — https://utilora.com/converters/design
+114.  `bill_split` (Finance) — https://utilora.com/finance/bill-split
+115.  `developer_api` (Developer) — https://utilora.com/developer/api
+116.  `generator_everyday` (Generators) — https://utilora.com/generators/everyday
+117.  `kitchen_timer` (Daily) — https://utilora.com/daily/kitchen-timer
+118.  `video_speed_planner` (Video) — https://utilora.com/video/video-speed-planner
+119.  `audio_normalizer` (Audio) — https://utilora.com/audio/audio-normalizer
+120.  `csv_to_xlsx` (Files) — https://utilora.com/files/csv-to-xlsx
+121.  `pdf_page_extractor` (PDF) — https://utilora.com/pdf/extract-pages
+122.  `image_converter` (Image) — https://utilora.com/image/convert
+123.  `find_replace` (Text) — https://utilora.com/text/find-replace
+124.  `days_between_dates_calculator` (Calculators) — https://utilora.com/calculators/days-between-dates
+125.  `engineering_converter` (Converters) — https://utilora.com/converters/engineering
+126.  `auto_loan` (Finance) — https://utilora.com/finance/auto-loan
+127.  `developer_database` (Developer) — https://utilora.com/developer/database
+128.  `meal_cost_calculator` (Daily) — https://utilora.com/daily/meal-cost-calculator
+129.  `video_thumbnail_generator` (Video) — https://utilora.com/video/video-thumbnail-generator
+130.  `audio_metadata_inspector` (Audio) — https://utilora.com/audio/audio-metadata-inspector
+131.  `xlsx_to_csv` (Files) — https://utilora.com/files/xlsx-to-csv
+132.  `pdf_redact` (PDF) — https://utilora.com/pdf/redact
+133.  `image_compress_to_size` (Image) — https://utilora.com/image/compress-to-size
+134.  `reading_time` (Text) — https://utilora.com/text/reading-time
+135.  `quadratic_equation_solver` (Calculators) — https://utilora.com/calculators/quadratic-equation-solver
+136.  `construction_converter` (Converters) — https://utilora.com/converters/construction
+137.  `student_loan` (Finance) — https://utilora.com/finance/student-loan
+138.  `developer_debugging` (Developer) — https://utilora.com/developer/debugging
+139.  `recipe_serving_adjuster` (Daily) — https://utilora.com/daily/recipe-serving-adjuster
+140.  `gif_optimizer` (Video) — https://utilora.com/video/gif-optimizer
+141.  `audio_cutter` (Audio) — https://utilora.com/audio/audio-cutter
+142.  `txt_to_docx` (Files) — https://utilora.com/files/txt-to-docx
+143.  `pdf_sign` (PDF) — https://utilora.com/pdf/sign
+144.  `image_remove_metadata` (Image) — https://utilora.com/image/remove-metadata
+145.  `readability_analyzer` (Text) — https://utilora.com/text/readability
+146.  `pythagorean_theorem_calculator` (Calculators) — https://utilora.com/calculators/pythagorean-theorem
+147.  `scientific_converter` (Converters) — https://utilora.com/converters/scientific
+148.  `credit_card_payoff` (Finance) — https://utilora.com/finance/credit-card-payoff
+149.  `developer_devops` (Developer) — https://utilora.com/developer/devops
+150.  `discount_comparison` (Daily) — https://utilora.com/daily/discount-comparison
+151.  `audio_spectrum_analyzer` (Audio) — https://utilora.com/audio/audio-spectrum-analyzer
+152.  `docx_to_txt` (Files) — https://utilora.com/files/docx-to-txt
+153.  `pdf_to_text` (PDF) — https://utilora.com/pdf/to-text
+154.  `image_upscale` (Image) — https://utilora.com/image/upscale
+155.  `keyword_frequency` (Text) — https://utilora.com/text/keyword-frequency
+156.  `circle_area_calculator` (Calculators) — https://utilora.com/calculators/circle-area
+157.  `aviation_converter` (Converters) — https://utilora.com/converters/aviation
+158.  `retirement_income` (Finance) — https://utilora.com/finance/retirement-income
+159.  `travel_budget_planner` (Daily) — https://utilora.com/daily/travel-budget-planner
+160.  `audio_tone_generator` (Audio) — https://utilora.com/audio/audio-tone-generator
+161.  `file_checksum_verifier` (Files) — https://utilora.com/files/verify-checksum
+162.  `pdf_ocr` (PDF) — https://utilora.com/pdf/ocr
+163.  `image_remove_object` (Image) — https://utilora.com/image/remove-object
+164.  `markdown_to_html` (Text) — https://utilora.com/text/markdown-to-html
+165.  `gpa_calculator` (Calculators) — https://utilora.com/calculators/gpa
+166.  `electronics_converter` (Converters) — https://utilora.com/converters/electronics
+167.  `fire_calculator` (Finance) — https://utilora.com/finance/fire
+168.  `grocery_list` (Daily) — https://utilora.com/daily/grocery-list
+169.  `pdf_png_to_pdf` (PDF) — https://utilora.com/pdf/png-to-pdf
+170.  `image_change_background` (Image) — https://utilora.com/image/change-background
+171.  `lorem_ipsum_generator` (Text) — https://utilora.com/text/lorem-ipsum
+172.  `ohms_law_calculator` (Calculators) — https://utilora.com/calculators/ohms-law
+173.  `monthly_budget` (Finance) — https://utilora.com/finance/monthly-budget
+174.  `electricity_cost_calculator` (Daily) — https://utilora.com/daily/electricity-cost-calculator
+175.  `webp_to_jpg` (Image) — https://utilora.com/image/webp-to-jpg
+176.  `text_slug_generator` (Text) — https://utilora.com/text/slug
+177.  `standard_deviation_calculator` (Calculators) — https://utilora.com/calculators/standard-deviation
+178.  `savings_goal` (Finance) — https://utilora.com/finance/savings-goal
+179.  `passport_photo` (Image) — https://utilora.com/image/passport-photo
+180.  `debt_snowball` (Finance) — https://utilora.com/finance/debt-snowball
+181.  `image_watermark` (Image) — https://utilora.com/image/watermark
+182.  `image_ocr` (Image) — https://utilora.com/image/ocr
 
 ## 6. Demo production workflow
 
@@ -343,15 +343,15 @@ Canonical URLs stay clean (`https://utilora.com/<category>/<slug>`) for canonica
 https://utilora.com/<category>/<slug>?utm_source={platform}&utm_medium={format}&utm_campaign=one-tool-a-day&utm_content=<toolId>
 ```
 
-| Placement | `utm_source` | `utm_medium` |
-| --- | --- | --- |
-| YouTube Shorts description/comment | `youtube` | `shorts` |
-| YouTube long tutorial description | `youtube` | `video` |
-| Instagram Reel link in bio/Stories | `instagram` | `reel` |
-| TikTok link in bio | `tiktok` | `short` |
-| Facebook Reel link | `facebook` | `reel` |
-| Pinterest pin link | `pinterest` | `pin` |
-| Educational blog CTA | `blog` | `article` |
+| Placement                          | `utm_source` | `utm_medium` |
+| ---------------------------------- | ------------ | ------------ |
+| YouTube Shorts description/comment | `youtube`    | `shorts`     |
+| YouTube long tutorial description  | `youtube`    | `video`      |
+| Instagram Reel link in bio/Stories | `instagram`  | `reel`       |
+| TikTok link in bio                 | `tiktok`     | `short`      |
+| Facebook Reel link                 | `facebook`   | `reel`       |
+| Pinterest pin link                 | `pinterest`  | `pin`        |
+| Educational blog CTA               | `blog`       | `article`    |
 
 Example for day 1 (`pdf_compress`) on YouTube Shorts: `https://utilora.com/pdf/compress?utm_source=youtube&utm_medium=shorts&utm_campaign=one-tool-a-day&utm_content=pdf_compress`. Always link to the canonical tool page with the matching `utm_content=<toolId>`; do not use URL shorteners unless separately approved, because they hide destination and attribution.
 
@@ -361,15 +361,15 @@ Example for day 1 (`pdf_compress`) on YouTube Shorts: `https://utilora.com/pdf/c
 
 The generated `caption` and `videoHook` fields are starting copy. They are unique per tool and grounded in the tool's real example; adapt them to each platform while keeping the facts.
 
-| Platform | Caption/title rules | Hashtags & links |
-| --- | --- | --- |
-| YouTube Shorts | Title ≤100 chars; first line is the hook; state it is an example if showing fixture data; avoid misleading claims | 2–4 relevant tags; canonical UTM link in description/pinned comment |
-| YouTube tutorials | Title ≤100 chars; description includes what is shown, limitations and chapters where useful | 3–5 tags; canonical UTM link first in description |
-| Instagram Reels | Caption ≤2,200 chars; lead with the concrete example; 1 clear CTA; alt text on media | 3–5 hashtags; link in bio/Stories (UTM per placement); no fake engagement |
-| TikTok | Short hook first line; conversational and specific; disclose example/fixture values | 3–5 hashtags; link in bio; no misleading “free money”/guarantee framing |
-| Facebook Reels | Concise, plain-language; repeat the concrete input → output; link in post/comment | 2–4 hashtags; canonical UTM link |
-| Pinterest | Pin title ≤100 chars with searchable tool name; description ≤500 chars describing the real use case; alt text required | 3–5 keyword hashtags where natural; direct canonical UTM link |
-| Educational blog | SEO title/meta describing the task; show a real example and limitations; link to canonical tool and category | Internal links; disclosure if calculator outputs are hypothetical; no doorway/thin pages |
+| Platform          | Caption/title rules                                                                                                    | Hashtags & links                                                                         |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| YouTube Shorts    | Title ≤100 chars; first line is the hook; state it is an example if showing fixture data; avoid misleading claims      | 2–4 relevant tags; canonical UTM link in description/pinned comment                      |
+| YouTube tutorials | Title ≤100 chars; description includes what is shown, limitations and chapters where useful                            | 3–5 tags; canonical UTM link first in description                                        |
+| Instagram Reels   | Caption ≤2,200 chars; lead with the concrete example; 1 clear CTA; alt text on media                                   | 3–5 hashtags; link in bio/Stories (UTM per placement); no fake engagement                |
+| TikTok            | Short hook first line; conversational and specific; disclose example/fixture values                                    | 3–5 hashtags; link in bio; no misleading “free money”/guarantee framing                  |
+| Facebook Reels    | Concise, plain-language; repeat the concrete input → output; link in post/comment                                      | 2–4 hashtags; canonical UTM link                                                         |
+| Pinterest         | Pin title ≤100 chars with searchable tool name; description ≤500 chars describing the real use case; alt text required | 3–5 keyword hashtags where natural; direct canonical UTM link                            |
+| Educational blog  | SEO title/meta describing the task; show a real example and limitations; link to canonical tool and category           | Internal links; disclosure if calculator outputs are hypothetical; no doorway/thin pages |
 
 Universal caption rules: use the tool's real name and example values; never invent ratings, reviews, testimonials, user counts, accuracy percentages, speed claims or “best” claims; mark hypothetical finance/tax/investment outputs as estimates, not advice; mark currency rates as example/fixture data; mark passport photos as formatting help, not official compliance; mark OCR/background-removal results as best-effort with the documented model/fallback limits.
 
@@ -387,13 +387,13 @@ Universal caption rules: use the tool's real name and example values; never inve
 
 Measure these only from real configured sources:
 
-| Signal | Source | Status today |
-| --- | --- | --- |
-| Views, watch time, retention, saves, shares, profile/link clicks | Native YouTube/Instagram/TikTok/Facebook/Pinterest dashboards | Available only after accounts are configured and posts are published; not collected by this repo |
-| Referrals, pageviews, sessions, device/country aggregates | Cloudflare Web Analytics when `NEXT_PUBLIC_CF_WEB_ANALYTICS_TOKEN` is configured with consent | Not configured here; dashboard data not ingested/fabricated |
-| Coarse tool views/completions and route-level aggregates | Existing first-party collector when enabled with consent | Inactive in this environment; allowlisted aggregate fields only; route path excludes query so UTM parameters are not stored |
-| Landing-page completions per tool (where instrumented) | First-party collector / future privacy-reviewed event | Sparse for custom workspaces; mark unavailable rather than guessing |
-| Revenue/ads | AdSense reporting API only if credentials are separately approved and configured | Inactive; no revenue data exists for this campaign |
+| Signal                                                           | Source                                                                                        | Status today                                                                                                                |
+| ---------------------------------------------------------------- | --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| Views, watch time, retention, saves, shares, profile/link clicks | Native YouTube/Instagram/TikTok/Facebook/Pinterest dashboards                                 | Available only after accounts are configured and posts are published; not collected by this repo                            |
+| Referrals, pageviews, sessions, device/country aggregates        | Cloudflare Web Analytics when `NEXT_PUBLIC_CF_WEB_ANALYTICS_TOKEN` is configured with consent | Not configured here; dashboard data not ingested/fabricated                                                                 |
+| Coarse tool views/completions and route-level aggregates         | Existing first-party collector when enabled with consent                                      | Inactive in this environment; allowlisted aggregate fields only; route path excludes query so UTM parameters are not stored |
+| Landing-page completions per tool (where instrumented)           | First-party collector / future privacy-reviewed event                                         | Sparse for custom workspaces; mark unavailable rather than guessing                                                         |
+| Revenue/ads                                                      | AdSense reporting API only if credentials are separately approved and configured              | Inactive; no revenue data exists for this campaign                                                                          |
 
 Weekly review process (once real data exists): compare each format's meaningful actions (retained views/watch time per post, link clicks where reported, and consented tool views/completions if enabled), identify which example-style hooks earn attention, and iterate captions or formats. Track campaign links with `utm_campaign=one-tool-a-day` and `utm_content=<toolId>`; treat UTM results from native/external analytics as the source until first-party query attribution is explicitly implemented. Never back-fill missing metrics or present estimates as measurements.
 

@@ -37,7 +37,10 @@ export default function WeekendPlannerPage() {
           { label: "Saturday Evening", value: saturday, set: setSaturday },
           { label: "Sunday Matinee", value: sunday, set: setSunday },
         ].map((slot) => (
-          <div key={slot.label} className="rounded-2xl border border-white/10 bg-[#151619] p-5 space-y-2">
+          <div
+            key={slot.label}
+            className="rounded-2xl border border-white/10 bg-[#151619] p-5 space-y-2"
+          >
             <label className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#c2fb55]">
               <Calendar className="h-3.5 w-3.5" /> {slot.label}
             </label>
@@ -57,7 +60,11 @@ export default function WeekendPlannerPage() {
       </div>
 
       <div className="rounded-2xl border border-[#c2fb55]/30 bg-[#151619] p-5 text-sm text-white">
-        Total Weekend Watch Time: <strong className="text-[#c2fb55]">{(totalMinutes / 60).toFixed(1)} hours</strong> ({totalMinutes} min)
+        Total Weekend Watch Time:{" "}
+        <strong className="text-[#c2fb55]">
+          {(totalMinutes / 60).toFixed(1)} hours
+        </strong>{" "}
+        ({totalMinutes} min)
       </div>
     </ToolShell>
   );

@@ -15,7 +15,7 @@ export default function FamilyFinderPage() {
   async function find() {
     setSearched(true);
     const res = await fetch(
-      `/api/watch/discover?certification=${encodeURIComponent(cert)}&maxRuntime=${maxRuntime}&limit=12`
+      `/api/watch/discover?certification=${encodeURIComponent(cert)}&maxRuntime=${maxRuntime}&limit=12`,
     );
     if (res.ok) {
       const d = (await res.json()) as { items: TitleCard[] };
@@ -30,7 +30,9 @@ export default function FamilyFinderPage() {
     >
       <div className="flex flex-wrap items-end gap-4 rounded-2xl border border-white/10 bg-[#151619] p-6">
         <div>
-          <label className="mb-1.5 block text-xs text-[#acadb1]">Age Classification</label>
+          <label className="mb-1.5 block text-xs text-[#acadb1]">
+            Age Classification
+          </label>
           <select
             value={cert}
             onChange={(e) => setCert(e.target.value)}
@@ -42,7 +44,9 @@ export default function FamilyFinderPage() {
           </select>
         </div>
         <div>
-          <label className="mb-1.5 block text-xs text-[#acadb1]">Max Runtime</label>
+          <label className="mb-1.5 block text-xs text-[#acadb1]">
+            Max Runtime
+          </label>
           <select
             value={maxRuntime}
             onChange={(e) => setMaxRuntime(Number(e.target.value))}
@@ -53,13 +57,19 @@ export default function FamilyFinderPage() {
             <option value={150}>Under 2.5 hours</option>
           </select>
         </div>
-        <button type="button" onClick={() => void find()} className="uw-btn uw-btn-primary">
+        <button
+          type="button"
+          onClick={() => void find()}
+          className="uw-btn uw-btn-primary"
+        >
           <ShieldCheck className="h-4 w-4" /> Find Family Titles
         </button>
       </div>
 
       {searched && items.length === 0 ? (
-        <p className="text-sm text-[#acadb1]">No titles found for this certification &amp; runtime combination.</p>
+        <p className="text-sm text-[#acadb1]">
+          No titles found for this certification &amp; runtime combination.
+        </p>
       ) : (
         <div className="grid grid-cols-2 gap-5 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
           {items.map((item) => (

@@ -20,7 +20,11 @@ export default function DailyQuizPage() {
   }, []);
 
   if (!target) {
-    return <div className="p-8 text-sm text-zinc-400">Loading today&apos;s movie challenge...</div>;
+    return (
+      <div className="p-8 text-sm text-zinc-400">
+        Loading today&apos;s movie challenge...
+      </div>
+    );
   }
 
   return (
@@ -55,8 +59,12 @@ export default function DailyQuizPage() {
               }`}
             >
               <span>{opt.title}</span>
-              {guess !== null && isCorrect ? <CheckCircle2 className="h-4 w-4" /> : null}
-              {guess !== null && picked && !isCorrect ? <XCircle className="h-4 w-4" /> : null}
+              {guess !== null && isCorrect ? (
+                <CheckCircle2 className="h-4 w-4" />
+              ) : null}
+              {guess !== null && picked && !isCorrect ? (
+                <XCircle className="h-4 w-4" />
+              ) : null}
             </button>
           );
         })}

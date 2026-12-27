@@ -12,13 +12,22 @@ export async function POST(req: Request) {
   };
 
   if (!body.targetType || !body.targetId || !body.reason?.trim()) {
-    return NextResponse.json({ error: "targetType, targetId, and reason are required." }, { status: 400 });
+    return NextResponse.json(
+      { error: "targetType, targetId, and reason are required." },
+      { status: 400 },
+    );
   }
 
   const db = await getWatchDb();
   await db.run(
     `INSERT INTO reports (id, reporter_user_id, target_type, target_id, reason) VALUES (?, ?, ?, ?, ?)`,
-    [`rep_${crypto.randomUUID()}`, user?.id ?? null, body.targetType, body.targetId, body.reason.trim().slice(0, 500)]
+    [
+      `rep_${crypto.randomUUID()}`,
+      user?.id ?? null,
+      body.targetType,
+      body.targetId,
+      body.reason.trim().slice(0, 500),
+    ],
   );
 
   return NextResponse.json({ ok: true });

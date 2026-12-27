@@ -27,7 +27,9 @@ export function ToolShell({
         >
           <ArrowLeft className="h-3.5 w-3.5" /> All 20 Watch Tools
         </Link>
-        <h1 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">{title}</h1>
+        <h1 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
+          {title}
+        </h1>
         <p className="mt-1.5 max-w-2xl text-sm text-[#acadb1]">{description}</p>
       </div>
 

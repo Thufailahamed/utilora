@@ -1,4 +1,8 @@
-import type { ProviderAdapter, ProviderPageResult, NormalizedTitle } from "../types.js";
+import type {
+  ProviderAdapter,
+  ProviderPageResult,
+  NormalizedTitle,
+} from "../types.js";
 
 /**
  * TMDB Provider Adapter
@@ -15,7 +19,7 @@ export class TmdbAdapter implements ProviderAdapter {
   async fetchPage(cursor?: string | null): Promise<ProviderPageResult> {
     if (!this.apiKey) {
       throw new Error(
-        "TMDB_API_KEY is not configured. Obtain a commercial TMDB API key before enabling live TMDB ingestion."
+        "TMDB_API_KEY is not configured. Obtain a commercial TMDB API key before enabling live TMDB ingestion.",
       );
     }
     const page = cursor ? Number(cursor) : 1;
@@ -38,10 +42,14 @@ export class TmdbAdapter implements ProviderAdapter {
     const items: NormalizedTitle[] = data.results.map((r) => {
       const id = String(r.id);
       const title = String(r.title ?? r.name ?? "Untitled");
-      const releaseDate = typeof r.release_date === "string" ? r.release_date : undefined;
+      const releaseDate =
+        typeof r.release_date === "string" ? r.release_date : undefined;
       return {
         externalId: id,
-        slug: `${title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}-${id}`,
+        slug: `${title
+          .toLowerCase()
+          .replace(/[^a-z0-9]+/g, "-")
+          .replace(/^-|-$/g, "")}-${id}`,
         mediaType: "movie",
         title,
         originalTitle: String(r.original_title ?? title),
@@ -50,8 +58,14 @@ export class TmdbAdapter implements ProviderAdapter {
         releaseYear: releaseDate ? Number(releaseDate.slice(0, 4)) : undefined,
         originalLanguage: String(r.original_language ?? "en"),
         productionCountries: [],
-        posterPath: typeof r.poster_path === "string" ? `https://image.tmdb.org/t/p/w500${r.poster_path}` : undefined,
-        backdropPath: typeof r.backdrop_path === "string" ? `https://image.tmdb.org/t/p/w1280${r.backdrop_path}` : undefined,
+        posterPath:
+          typeof r.poster_path === "string"
+            ? `https://image.tmdb.org/t/p/w500${r.poster_path}`
+            : undefined,
+        backdropPath:
+          typeof r.backdrop_path === "string"
+            ? `https://image.tmdb.org/t/p/w1280${r.backdrop_path}`
+            : undefined,
         ratings: [
           {
             source: "TMDB",

@@ -70,7 +70,7 @@ const CARD_COLUMNS = `
 export async function searchTitlesFts(
   db: DbAdapter,
   query: string,
-  limit = 20
+  limit = 20,
 ): Promise<TitleCard[]> {
   const clean = query.trim().replace(/['"*()]/g, " ");
   if (!clean) return [];
@@ -87,14 +87,19 @@ export async function searchTitlesFts(
      WHERE titles_fts MATCH ?
      ORDER BY t.popularity_score DESC
      LIMIT ?`,
-    [ftsQuery, limit]
+    [ftsQuery, limit],
   );
 }
 
 export async function discoverTitles(
   db: DbAdapter,
-  filters: DiscoverFilters
-): Promise<{ items: TitleCard[]; total: number; page: number; totalPages: number }> {
+  filters: DiscoverFilters,
+): Promise<{
+  items: TitleCard[];
+  total: number;
+  page: number;
+  totalPages: number;
+}> {
   const where: string[] = ["1=1"];
   const params: unknown[] = [];
   let joins = "";
@@ -220,7 +225,7 @@ export async function discoverTitles(
   const whereSql = where.join(" AND ");
   const countRow = await db.get<{ cnt: number }>(
     `SELECT COUNT(DISTINCT t.id) as cnt FROM titles t ${joins} WHERE ${whereSql}`,
-    params
+    params,
   );
   const total = countRow?.cnt ?? 0;
 
@@ -231,7 +236,7 @@ export async function discoverTitles(
      WHERE ${whereSql}
      ORDER BY ${orderBy}
      LIMIT ? OFFSET ?`,
-    [...params, limit, offset]
+    [...params, limit, offset],
   );
 
   return {
@@ -260,46 +265,61 @@ export async function getHomePageData(db: DbAdapter) {
     popularPeople,
   ] = await Promise.all([
     db.all<TitleCard>(
-      `SELECT ${CARD_COLUMNS} FROM titles t WHERE t.is_featured = 1 ORDER BY t.popularity_score DESC LIMIT 5`
+      `SELECT ${CARD_COLUMNS} FROM titles t WHERE t.is_featured = 1 ORDER BY t.popularity_score DESC LIMIT 5`,
     ),
     db.all<TitleCard>(
-      `SELECT ${CARD_COLUMNS} FROM titles t ORDER BY t.popularity_score DESC LIMIT 12`
+      `SELECT ${CARD_COLUMNS} FROM titles t ORDER BY t.popularity_score DESC LIMIT 12`,
     ),
     db.all<TitleCard>(
-      `SELECT ${CARD_COLUMNS} FROM titles t WHERE t.media_type = 'movie' ORDER BY t.popularity_score DESC LIMIT 12`
+      `SELECT ${CARD_COLUMNS} FROM titles t WHERE t.media_type = 'movie' ORDER BY t.popularity_score DESC LIMIT 12`,
     ),
     db.all<TitleCard>(
-      `SELECT ${CARD_COLUMNS} FROM titles t WHERE t.media_type IN ('tv', 'miniseries') ORDER BY t.popularity_score DESC LIMIT 12`
+      `SELECT ${CARD_COLUMNS} FROM titles t WHERE t.media_type IN ('tv', 'miniseries') ORDER BY t.popularity_score DESC LIMIT 12`,
     ),
     db.all<TitleCard>(
-      `SELECT ${CARD_COLUMNS} FROM titles t WHERE t.vote_count > 0 ORDER BY t.vote_average DESC LIMIT 12`
+      `SELECT ${CARD_COLUMNS} FROM titles t WHERE t.vote_count > 0 ORDER BY t.vote_average DESC LIMIT 12`,
     ),
     db.all<TitleCard>(
-      `SELECT ${CARD_COLUMNS} FROM titles t WHERE t.is_hidden_gem = 1 ORDER BY t.vote_average DESC LIMIT 12`
+      `SELECT ${CARD_COLUMNS} FROM titles t WHERE t.is_hidden_gem = 1 ORDER BY t.vote_average DESC LIMIT 12`,
     ),
     db.all<TitleCard>(
-      `SELECT ${CARD_COLUMNS} FROM titles t WHERE t.media_type = 'anime' ORDER BY t.popularity_score DESC LIMIT 12`
+      `SELECT ${CARD_COLUMNS} FROM titles t WHERE t.media_type = 'anime' ORDER BY t.popularity_score DESC LIMIT 12`,
     ),
     db.all<TitleCard>(
-      `SELECT ${CARD_COLUMNS} FROM titles t WHERE t.media_type = 'documentary' ORDER BY t.popularity_score DESC LIMIT 12`
+      `SELECT ${CARD_COLUMNS} FROM titles t WHERE t.media_type = 'documentary' ORDER BY t.popularity_score DESC LIMIT 12`,
     ),
     db.all<TitleCard>(
-      `SELECT ${CARD_COLUMNS} FROM titles t WHERE t.is_award_winner = 1 ORDER BY t.vote_average DESC LIMIT 12`
+      `SELECT ${CARD_COLUMNS} FROM titles t WHERE t.is_award_winner = 1 ORDER BY t.vote_average DESC LIMIT 12`,
     ),
     db.all<TitleCard>(
-      `SELECT ${CARD_COLUMNS} FROM titles t WHERE t.original_language != 'en' ORDER BY t.popularity_score DESC LIMIT 12`
+      `SELECT ${CARD_COLUMNS} FROM titles t WHERE t.original_language != 'en' ORDER BY t.popularity_score DESC LIMIT 12`,
     ),
     db.all<TitleCard>(
-      `SELECT ${CARD_COLUMNS} FROM titles t WHERE t.release_date >= date('now') OR t.release_year >= 2027 ORDER BY t.release_date ASC LIMIT 12`
+      `SELECT ${CARD_COLUMNS} FROM titles t WHERE t.release_date >= date('now') OR t.release_year >= 2027 ORDER BY t.release_date ASC LIMIT 12`,
     ),
-    db.all<{ id: string; slug: string; title: string; description: string; collection_type: string }>(
-      `SELECT id, slug, title, description, collection_type FROM collections WHERE status = 'published' ORDER BY display_order ASC LIMIT 8`
+    db.all<{
+      id: string;
+      slug: string;
+      title: string;
+      description: string;
+      collection_type: string;
+    }>(
+      `SELECT id, slug, title, description, collection_type FROM collections WHERE status = 'published' ORDER BY display_order ASC LIMIT 8`,
     ),
-    db.all<{ id: string; slug: string; name: string; description: string | null }>(
-      `SELECT id, slug, name, description FROM moods ORDER BY name ASC`
-    ),
-    db.all<{ id: string; slug: string; name: string; known_for_department: string | null; popularity_score: number }>(
-      `SELECT id, slug, name, known_for_department, popularity_score FROM people ORDER BY popularity_score DESC LIMIT 10`
+    db.all<{
+      id: string;
+      slug: string;
+      name: string;
+      description: string | null;
+    }>(`SELECT id, slug, name, description FROM moods ORDER BY name ASC`),
+    db.all<{
+      id: string;
+      slug: string;
+      name: string;
+      known_for_department: string | null;
+      popularity_score: number;
+    }>(
+      `SELECT id, slug, name, known_for_department, popularity_score FROM people ORDER BY popularity_score DESC LIMIT 10`,
     ),
   ]);
 
@@ -321,97 +341,117 @@ export async function getHomePageData(db: DbAdapter) {
   };
 }
 
-export async function getTitleDetail(db: DbAdapter, slug: string, region = "US") {
+export async function getTitleDetail(
+  db: DbAdapter,
+  slug: string,
+  region = "US",
+) {
   const title = await db.get<Record<string, unknown>>(
     `SELECT * FROM titles WHERE slug = ? LIMIT 1`,
-    [slug]
+    [slug],
   );
   if (!title) return null;
 
   const titleId = String(title.id);
-  const [genres, moods, credits, seasons, episodes, availability, collections, franchises, reviews] =
-    await Promise.all([
-      db.all<{ id: string; slug: string; name: string }>(
-        `SELECT g.id, g.slug, g.name FROM genres g JOIN title_genres tg ON tg.genre_id = g.id WHERE tg.title_id = ?`,
-        [titleId]
-      ),
-      db.all<{ id: string; slug: string; name: string; weight: number }>(
-        `SELECT m.id, m.slug, m.name, tm.weight FROM moods m JOIN title_moods tm ON tm.mood_id = m.id WHERE tm.title_id = ? ORDER BY tm.weight DESC`,
-        [titleId]
-      ),
-      db.all<{
-        person_id: string;
-        slug: string;
-        name: string;
-        role_type: string;
-        character_name: string | null;
-        job_title: string | null;
-        billing_order: number;
-      }>(
-        `SELECT p.id as person_id, p.slug, p.name, c.role_type, c.character_name, c.job_title, c.billing_order
+  const [
+    genres,
+    moods,
+    credits,
+    seasons,
+    episodes,
+    availability,
+    collections,
+    franchises,
+    reviews,
+  ] = await Promise.all([
+    db.all<{ id: string; slug: string; name: string }>(
+      `SELECT g.id, g.slug, g.name FROM genres g JOIN title_genres tg ON tg.genre_id = g.id WHERE tg.title_id = ?`,
+      [titleId],
+    ),
+    db.all<{ id: string; slug: string; name: string; weight: number }>(
+      `SELECT m.id, m.slug, m.name, tm.weight FROM moods m JOIN title_moods tm ON tm.mood_id = m.id WHERE tm.title_id = ? ORDER BY tm.weight DESC`,
+      [titleId],
+    ),
+    db.all<{
+      person_id: string;
+      slug: string;
+      name: string;
+      role_type: string;
+      character_name: string | null;
+      job_title: string | null;
+      billing_order: number;
+    }>(
+      `SELECT p.id as person_id, p.slug, p.name, c.role_type, c.character_name, c.job_title, c.billing_order
          FROM credits c JOIN people p ON p.id = c.person_id
          WHERE c.title_id = ? ORDER BY c.role_type, c.billing_order ASC`,
-        [titleId]
-      ),
-      db.all<{ id: string; season_number: number; name: string; overview: string | null; air_date: string | null; episode_count: number }>(
-        `SELECT id, season_number, name, overview, air_date, episode_count FROM seasons WHERE title_id = ? ORDER BY season_number ASC`,
-        [titleId]
-      ),
-      db.all<{
-        id: string;
-        season_number: number;
-        episode_number: number;
-        name: string;
-        overview: string | null;
-        air_date: string | null;
-        runtime_minutes: number | null;
-        vote_average: number;
-      }>(
-        `SELECT id, season_number, episode_number, name, overview, air_date, runtime_minutes, vote_average
+      [titleId],
+    ),
+    db.all<{
+      id: string;
+      season_number: number;
+      name: string;
+      overview: string | null;
+      air_date: string | null;
+      episode_count: number;
+    }>(
+      `SELECT id, season_number, name, overview, air_date, episode_count FROM seasons WHERE title_id = ? ORDER BY season_number ASC`,
+      [titleId],
+    ),
+    db.all<{
+      id: string;
+      season_number: number;
+      episode_number: number;
+      name: string;
+      overview: string | null;
+      air_date: string | null;
+      runtime_minutes: number | null;
+      vote_average: number;
+    }>(
+      `SELECT id, season_number, episode_number, name, overview, air_date, runtime_minutes, vote_average
          FROM episodes WHERE title_id = ? ORDER BY season_number ASC, episode_number ASC`,
-        [titleId]
-      ),
-      db.all<{
-        provider_slug: string;
-        provider_name: string;
-        monetization_type: string;
-        deep_link: string;
-        is_affiliate: number;
-        verified_at: string;
-      }>(
-        `SELECT sp.slug as provider_slug, sp.name as provider_name, sa.monetization_type, sa.deep_link, sa.is_affiliate, sa.verified_at
+      [titleId],
+    ),
+    db.all<{
+      provider_slug: string;
+      provider_name: string;
+      monetization_type: string;
+      deep_link: string;
+      is_affiliate: number;
+      verified_at: string;
+    }>(
+      `SELECT sp.slug as provider_slug, sp.name as provider_name, sa.monetization_type, sa.deep_link, sa.is_affiliate, sa.verified_at
          FROM streaming_availability sa
          JOIN streaming_providers sp ON sp.id = sa.provider_id
          WHERE sa.title_id = ? AND sa.country_code = ?
          ORDER BY sp.display_priority ASC`,
-        [titleId, region.toUpperCase()]
-      ),
-      db.all<{ id: string; slug: string; title: string }>(
-        `SELECT c.id, c.slug, c.title FROM collections c JOIN collection_items ci ON ci.collection_id = c.id WHERE ci.title_id = ? AND c.status = 'published'`,
-        [titleId]
-      ),
-      db.all<{ id: string; slug: string; name: string }>(
-        `SELECT f.id, f.slug, f.name FROM franchises f JOIN franchise_items fi ON fi.franchise_id = f.id WHERE fi.title_id = ?`,
-        [titleId]
-      ),
-      db.all<{
-        id: string;
-        rating: number;
-        headline: string | null;
-        body: string;
-        contains_spoilers: number;
-        likes_count: number;
-        created_at: string;
-        username: string;
-        display_name: string;
-      }>(
-        `SELECT r.id, r.rating, r.headline, r.body, r.contains_spoilers, r.likes_count, r.created_at, u.username, u.display_name
+      [titleId, region.toUpperCase()],
+    ),
+    db.all<{ id: string; slug: string; title: string }>(
+      `SELECT c.id, c.slug, c.title FROM collections c JOIN collection_items ci ON ci.collection_id = c.id WHERE ci.title_id = ? AND c.status = 'published'`,
+      [titleId],
+    ),
+    db.all<{ id: string; slug: string; name: string }>(
+      `SELECT f.id, f.slug, f.name FROM franchises f JOIN franchise_items fi ON fi.franchise_id = f.id WHERE fi.title_id = ?`,
+      [titleId],
+    ),
+    db.all<{
+      id: string;
+      rating: number;
+      headline: string | null;
+      body: string;
+      contains_spoilers: number;
+      likes_count: number;
+      created_at: string;
+      username: string;
+      display_name: string;
+    }>(
+      `SELECT r.id, r.rating, r.headline, r.body, r.contains_spoilers, r.likes_count, r.created_at, u.username, u.display_name
          FROM reviews r JOIN users u ON u.id = r.user_id
          WHERE r.title_id = ? AND r.status = 'published'
          ORDER BY r.created_at DESC LIMIT 20`,
-        [titleId]
-      ),
-    ]);
+      [titleId],
+    ),
+  ]);
 
   // Similar titles by shared genres
   const similar = await db.all<TitleCard>(
@@ -422,7 +462,7 @@ export async function getTitleDetail(db: DbAdapter, slug: string, region = "US")
        AND t.id != ?
      ORDER BY t.popularity_score DESC
      LIMIT 6`,
-    [titleId, titleId]
+    [titleId, titleId],
   );
 
   return {
@@ -443,17 +483,23 @@ export async function getTitleDetail(db: DbAdapter, slug: string, region = "US")
 export async function getPersonDetail(db: DbAdapter, slug: string) {
   const person = await db.get<Record<string, unknown>>(
     `SELECT * FROM people WHERE slug = ? LIMIT 1`,
-    [slug]
+    [slug],
   );
   if (!person) return null;
 
-  const filmography = await db.all<TitleCard & { role_type: string; character_name: string | null; job_title: string | null }>(
+  const filmography = await db.all<
+    TitleCard & {
+      role_type: string;
+      character_name: string | null;
+      job_title: string | null;
+    }
+  >(
     `SELECT ${CARD_COLUMNS}, c.role_type, c.character_name, c.job_title
      FROM credits c
      JOIN titles t ON t.id = c.title_id
      WHERE c.person_id = ?
      ORDER BY t.release_year DESC, t.popularity_score DESC`,
-    [String(person.id)]
+    [String(person.id)],
   );
 
   return { person, filmography };
@@ -462,7 +508,7 @@ export async function getPersonDetail(db: DbAdapter, slug: string) {
 export async function getCollectionDetail(db: DbAdapter, slug: string) {
   const collection = await db.get<Record<string, unknown>>(
     `SELECT * FROM collections WHERE slug = ? AND status = 'published' LIMIT 1`,
-    [slug]
+    [slug],
   );
   if (!collection) return null;
 
@@ -472,7 +518,7 @@ export async function getCollectionDetail(db: DbAdapter, slug: string) {
      JOIN titles t ON t.id = ci.title_id
      WHERE ci.collection_id = ?
      ORDER BY ci.position ASC`,
-    [String(collection.id)]
+    [String(collection.id)],
   );
 
   return { collection, items };

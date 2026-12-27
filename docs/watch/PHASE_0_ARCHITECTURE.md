@@ -45,16 +45,16 @@
 
 ## 2. Technology Stack & Cloudflare Compatibility
 
-| Layer | Technology | Rationale |
-| :--- | :--- | :--- |
-| **Frontend** | Next.js (App Router), React 19, TypeScript, Tailwind CSS | Server-rendered indexable SEO pages, streaming SSR, zero-runtime CSS overhead, `@opennextjs/cloudflare` compatible. |
-| **Shared UI** | `packages/ui` | Reusable cinematic components (poster cards, landscape cards, cast cards, rating badges, provider badges, hero carousel) usable across Utilora. |
-| **Backend API** | Hono on Cloudflare Workers (`apps/api`) | Ultra-low latency edge routing, TypeScript-first, Zod validation, rate limiting, and clean separation from Next.js UI. |
-| **Relational DB** | Cloudflare D1 (SQLite) + FTS5 | Serverless SQL at the edge with zero idle cost; FTS5 virtual tables for sub-50ms full-text search across titles, original titles, and people. |
-| **Local Dev DB** | `better-sqlite3` / D1 local SQLite | Allows full offline/local development, migrations, FTS5 queries, and automated testing without requiring live Cloudflare credentials. |
-| **Hot Cache** | Cloudflare KV | Caches homepage carousels, trending lists, genre counts, and provider availability lookups (respecting provider TTL rules). |
-| **Object Storage** | Cloudflare R2 | Stores bulk import snapshots, audit exports, and permitted static assets without egress fees. |
-| **Background Jobs** | Cloudflare Queues + Cron Triggers | Asynchronous paginated ingestion, incremental syncs, and scheduled release-calendar updates with exponential backoff. |
+| Layer               | Technology                                               | Rationale                                                                                                                                       |
+| :------------------ | :------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Frontend**        | Next.js (App Router), React 19, TypeScript, Tailwind CSS | Server-rendered indexable SEO pages, streaming SSR, zero-runtime CSS overhead, `@opennextjs/cloudflare` compatible.                             |
+| **Shared UI**       | `packages/ui`                                            | Reusable cinematic components (poster cards, landscape cards, cast cards, rating badges, provider badges, hero carousel) usable across Utilora. |
+| **Backend API**     | Hono on Cloudflare Workers (`apps/api`)                  | Ultra-low latency edge routing, TypeScript-first, Zod validation, rate limiting, and clean separation from Next.js UI.                          |
+| **Relational DB**   | Cloudflare D1 (SQLite) + FTS5                            | Serverless SQL at the edge with zero idle cost; FTS5 virtual tables for sub-50ms full-text search across titles, original titles, and people.   |
+| **Local Dev DB**    | `better-sqlite3` / D1 local SQLite                       | Allows full offline/local development, migrations, FTS5 queries, and automated testing without requiring live Cloudflare credentials.           |
+| **Hot Cache**       | Cloudflare KV                                            | Caches homepage carousels, trending lists, genre counts, and provider availability lookups (respecting provider TTL rules).                     |
+| **Object Storage**  | Cloudflare R2                                            | Stores bulk import snapshots, audit exports, and permitted static assets without egress fees.                                                   |
+| **Background Jobs** | Cloudflare Queues + Cron Triggers                        | Asynchronous paginated ingestion, incremental syncs, and scheduled release-calendar updates with exponential backoff.                           |
 
 ---
 
@@ -63,6 +63,7 @@
 Cloudflare D1's current per-database storage limit is **10 GB** (and Workers Paid allows multiple D1 databases if sharding is ever needed).
 
 ### Storage Budget Estimation (1,000,000 Titles)
+
 - `titles` core row (~600 bytes avg): ~600 MB
 - `title_genres`, `title_keywords`, `title_moods` (~8 rows/title × 40 bytes): ~320 MB
 - `credits` (top 15 cast/crew per title × 64 bytes): ~960 MB
@@ -74,6 +75,7 @@ Cloudflare D1's current per-database storage limit is **10 GB** (and Workers Pai
 - **Total Estimated Footprint for 1M titles**: **~5.4 GB** — comfortably within a single 10 GB D1 database, with clean horizontal sharding options (e.g., separating `episodes` or `audit_logs` into a secondary D1 binding) if needed later.
 
 ### Query & Cost Guardrails
+
 1. **Never call external metadata APIs on user page views.** All public pages read from D1 + KV edge cache.
 2. **Cursor-based pagination** (`WHERE (popularity_score, id) < (?, ?)`) for deep discovery lists instead of expensive `OFFSET` scans.
 3. **Covering & composite indexes** on `(media_type, status, popularity_score DESC)`, `(media_type, release_year DESC, vote_average DESC)`, and `slug` (UNIQUE).

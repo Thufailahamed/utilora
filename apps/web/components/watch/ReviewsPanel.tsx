@@ -41,7 +41,13 @@ export function ReviewsPanel({
       const res = await fetch("/api/watch/reviews", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ titleId, rating, headline, body, containsSpoilers }),
+        body: JSON.stringify({
+          titleId,
+          rating,
+          headline,
+          body,
+          containsSpoilers,
+        }),
       });
       const data = await res.json();
       if (!res.ok) {
@@ -68,7 +74,10 @@ export function ReviewsPanel({
         </p>
       </div>
 
-      <form onSubmit={submitReview} className="space-y-3 rounded-lg border border-white/10 bg-black/30 p-4">
+      <form
+        onSubmit={submitReview}
+        className="space-y-3 rounded-lg border border-white/10 bg-black/30 p-4"
+      >
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-2 text-xs text-zinc-300">
             <label htmlFor="rev-rating">Rating (1–10):</label>
@@ -120,30 +129,45 @@ export function ReviewsPanel({
       </form>
 
       {reviews.length === 0 ? (
-        <p className="text-xs text-zinc-400">No community reviews yet. Be the first to review.</p>
+        <p className="text-xs text-zinc-400">
+          No community reviews yet. Be the first to review.
+        </p>
       ) : (
         <div className="space-y-4">
           {reviews.map((rev) => {
-            const isSpoilerHidden = rev.contains_spoilers === 1 && !revealedIds.includes(rev.id);
+            const isSpoilerHidden =
+              rev.contains_spoilers === 1 && !revealedIds.includes(rev.id);
             return (
               <article key={rev.id} className="border-t border-white/10 pt-3">
                 <div className="flex items-center justify-between text-xs text-zinc-400">
-                  <Link href={`/watch/u/${rev.username}`} className="font-semibold text-white hover:text-[#c2fb55]">
+                  <Link
+                    href={`/watch/u/${rev.username}`}
+                    className="font-semibold text-white hover:text-[#c2fb55]"
+                  >
                     {rev.display_name}
                   </Link>
                   <div className="flex items-center gap-2">
                     <button
                       type="button"
                       onClick={async () => {
-                        const r = await fetch(`/api/watch/reviews/${rev.id}/like`, { method: "POST" });
+                        const r = await fetch(
+                          `/api/watch/reviews/${rev.id}/like`,
+                          { method: "POST" },
+                        );
                         if (r.ok) {
                           const d = (await r.json()) as { liked: boolean };
                           setReviews((prev) =>
                             prev.map((x) =>
                               x.id === rev.id
-                                ? { ...x, likes_count: Math.max(0, x.likes_count + (d.liked ? 1 : -1)) }
-                                : x
-                            )
+                                ? {
+                                    ...x,
+                                    likes_count: Math.max(
+                                      0,
+                                      x.likes_count + (d.liked ? 1 : -1),
+                                    ),
+                                  }
+                                : x,
+                            ),
                           );
                         }
                       }}
@@ -173,7 +197,9 @@ export function ReviewsPanel({
                   </div>
                 </div>
                 {rev.headline ? (
-                  <h3 className="mt-1 text-sm font-semibold text-zinc-200">{rev.headline}</h3>
+                  <h3 className="mt-1 text-sm font-semibold text-zinc-200">
+                    {rev.headline}
+                  </h3>
                 ) : null}
                 {isSpoilerHidden ? (
                   <button
@@ -181,7 +207,8 @@ export function ReviewsPanel({
                     onClick={() => setRevealedIds((p) => [...p, rev.id])}
                     className="mt-2 inline-flex items-center gap-1.5 rounded bg-white/5 px-3 py-1.5 text-xs text-amber-300 hover:bg-white/10"
                   >
-                    <Eye className="h-3.5 w-3.5" /> Spoiler warning — click to reveal
+                    <Eye className="h-3.5 w-3.5" /> Spoiler warning — click to
+                    reveal
                   </button>
                 ) : (
                   <div className="mt-1 space-y-1">
@@ -189,7 +216,9 @@ export function ReviewsPanel({
                     {rev.contains_spoilers === 1 ? (
                       <button
                         type="button"
-                        onClick={() => setRevealedIds((p) => p.filter((x) => x !== rev.id))}
+                        onClick={() =>
+                          setRevealedIds((p) => p.filter((x) => x !== rev.id))
+                        }
                         className="inline-flex items-center gap-1 text-[11px] text-zinc-500 hover:text-zinc-300"
                       >
                         <EyeOff className="h-3 w-3" /> Hide spoilers

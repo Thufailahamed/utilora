@@ -26,7 +26,10 @@ export async function GET(req: Request) {
 export async function POST(req: Request) {
   const user = await getCurrentUser();
   if (!user) {
-    return NextResponse.json({ error: "Sign in to manage recommendation history." }, { status: 401 });
+    return NextResponse.json(
+      { error: "Sign in to manage recommendation history." },
+      { status: 401 },
+    );
   }
 
   const body = (await req.json().catch(() => ({}))) as {

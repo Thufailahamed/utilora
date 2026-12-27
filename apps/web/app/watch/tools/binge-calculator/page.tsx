@@ -19,13 +19,16 @@ export default function BingeCalculatorPage() {
           <Clock className="h-7 w-7 text-amber-400" /> Binge Time Calculator
         </h1>
         <p className="mt-1 text-sm text-zinc-400">
-          Calculate exactly how long it takes to finish a television or anime series.
+          Calculate exactly how long it takes to finish a television or anime
+          series.
         </p>
       </div>
 
       <div className="grid gap-4 rounded-xl border border-white/10 bg-zinc-900/60 p-6 sm:grid-cols-3">
         <div>
-          <label className="mb-1 block text-xs text-zinc-400">Total Episodes</label>
+          <label className="mb-1 block text-xs text-zinc-400">
+            Total Episodes
+          </label>
           <input
             type="number"
             min={1}
@@ -35,7 +38,9 @@ export default function BingeCalculatorPage() {
           />
         </div>
         <div>
-          <label className="mb-1 block text-xs text-zinc-400">Avg Minutes / Ep</label>
+          <label className="mb-1 block text-xs text-zinc-400">
+            Avg Minutes / Ep
+          </label>
           <input
             type="number"
             min={1}
@@ -45,7 +50,9 @@ export default function BingeCalculatorPage() {
           />
         </div>
         <div>
-          <label className="mb-1 block text-xs text-zinc-400">Watch Hours / Day</label>
+          <label className="mb-1 block text-xs text-zinc-400">
+            Watch Hours / Day
+          </label>
           <input
             type="number"
             min={0.5}
@@ -59,7 +66,9 @@ export default function BingeCalculatorPage() {
 
       <div className="grid gap-4 sm:grid-cols-3">
         <div className="rounded-xl border border-amber-400/30 bg-amber-400/10 p-5">
-          <p className="text-2xl font-bold text-white">{totalHours.toFixed(1)} hrs</p>
+          <p className="text-2xl font-bold text-white">
+            {totalHours.toFixed(1)} hrs
+          </p>
           <p className="text-xs text-amber-300">Total Watch Time</p>
         </div>
         <div className="rounded-xl border border-white/10 bg-zinc-900/60 p-5">
@@ -67,7 +76,9 @@ export default function BingeCalculatorPage() {
           <p className="text-xs text-zinc-400">Total Minutes</p>
         </div>
         <div className="rounded-xl border border-white/10 bg-zinc-900/60 p-5">
-          <p className="text-2xl font-bold text-white">{Math.ceil(days)} days</p>
+          <p className="text-2xl font-bold text-white">
+            {Math.ceil(days)} days
+          </p>
           <p className="text-xs text-zinc-400">At {hoursPerDay}h/day pace</p>
         </div>
       </div>

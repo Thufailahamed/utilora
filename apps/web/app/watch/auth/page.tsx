@@ -20,7 +20,12 @@ function getAnonymousLibraryItems() {
     if (!raw) return [];
     const obj = JSON.parse(raw) as Record<
       string,
-      { titleId: string; status: string; personalRating?: number; personalNotes?: string }
+      {
+        titleId: string;
+        status: string;
+        personalRating?: number;
+        personalNotes?: string;
+      }
     >;
     return Object.values(obj);
   } catch {
@@ -63,7 +68,8 @@ export default function AuthPage() {
 
     try {
       const anonymousItems = getAnonymousLibraryItems();
-      const endpoint = mode === "login" ? "/api/auth/login" : "/api/auth/register";
+      const endpoint =
+        mode === "login" ? "/api/auth/login" : "/api/auth/register";
       const payload =
         mode === "login"
           ? { identifier, password, anonymousItems }
@@ -91,7 +97,9 @@ export default function AuthPage() {
       setUser(data.user);
       if (data.migratedCount > 0) {
         localStorage.removeItem("utilora_library");
-        setNotice(`Signed in and migrated ${data.migratedCount} watchlist items to your account.`);
+        setNotice(
+          `Signed in and migrated ${data.migratedCount} watchlist items to your account.`,
+        );
       } else {
         setNotice("Signed in successfully.");
       }
@@ -113,7 +121,10 @@ export default function AuthPage() {
     const res = await fetch("/api/auth/me", {
       method: "PATCH",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ preferredCountry: country, preferredLanguage: language }),
+      body: JSON.stringify({
+        preferredCountry: country,
+        preferredLanguage: language,
+      }),
     });
     if (res.ok) {
       const d = await res.json();
@@ -130,7 +141,9 @@ export default function AuthPage() {
             <span className="text-[11px] font-semibold uppercase tracking-widest text-amber-400">
               ZappyKit Account
             </span>
-            <h1 className="mt-1 font-serif text-2xl font-bold text-white">{user.display_name}</h1>
+            <h1 className="mt-1 font-serif text-2xl font-bold text-white">
+              {user.display_name}
+            </h1>
             <p className="text-xs text-zinc-400">
               @{user.username} · {user.email} · Role: {user.role}
             </p>
@@ -151,13 +164,19 @@ export default function AuthPage() {
           </div>
         ) : null}
 
-        <form onSubmit={handleSavePrefs} className="space-y-4 border-t border-white/10 pt-5">
+        <form
+          onSubmit={handleSavePrefs}
+          className="space-y-4 border-t border-white/10 pt-5"
+        >
           <h2 className="flex items-center gap-2 text-sm font-semibold text-white">
-            <Globe className="h-4 w-4 text-amber-400" /> Regional & Language Preferences
+            <Globe className="h-4 w-4 text-amber-400" /> Regional & Language
+            Preferences
           </h2>
           <div className="grid gap-3 sm:grid-cols-2">
             <div>
-              <label className="mb-1 block text-xs text-zinc-400">Streaming Country</label>
+              <label className="mb-1 block text-xs text-zinc-400">
+                Streaming Country
+              </label>
               <select
                 value={country}
                 onChange={(e) => setCountry(e.target.value)}
@@ -172,7 +191,9 @@ export default function AuthPage() {
               </select>
             </div>
             <div>
-              <label className="mb-1 block text-xs text-zinc-400">Preferred Language</label>
+              <label className="mb-1 block text-xs text-zinc-400">
+                Preferred Language
+              </label>
               <select
                 value={language}
                 onChange={(e) => setLanguage(e.target.value)}
@@ -206,7 +227,9 @@ export default function AuthPage() {
           type="button"
           onClick={() => setMode("login")}
           className={`flex flex-1 items-center justify-center gap-1.5 rounded-md py-2 text-xs font-semibold transition ${
-            mode === "login" ? "bg-amber-400 text-zinc-950" : "text-zinc-400 hover:text-white"
+            mode === "login"
+              ? "bg-amber-400 text-zinc-950"
+              : "text-zinc-400 hover:text-white"
           }`}
         >
           <LogIn className="h-3.5 w-3.5" /> Sign In
@@ -215,7 +238,9 @@ export default function AuthPage() {
           type="button"
           onClick={() => setMode("register")}
           className={`flex flex-1 items-center justify-center gap-1.5 rounded-md py-2 text-xs font-semibold transition ${
-            mode === "register" ? "bg-amber-400 text-zinc-950" : "text-zinc-400 hover:text-white"
+            mode === "register"
+              ? "bg-amber-400 text-zinc-950"
+              : "text-zinc-400 hover:text-white"
           }`}
         >
           <UserPlus className="h-3.5 w-3.5" /> Create Account
@@ -224,11 +249,13 @@ export default function AuthPage() {
 
       <div>
         <h1 className="font-serif text-2xl font-bold text-white">
-          {mode === "login" ? "Welcome back to ZappyKit Watch" : "Create your ZappyKit account"}
+          {mode === "login"
+            ? "Welcome back to ZappyKit Watch"
+            : "Create your ZappyKit account"}
         </h1>
         <p className="mt-1 text-xs text-zinc-400">
-          Sync your watchlist, episode progress, and ratings across devices. Any local watchlist
-          items will migrate automatically.
+          Sync your watchlist, episode progress, and ratings across devices. Any
+          local watchlist items will migrate automatically.
         </p>
       </div>
 
@@ -241,7 +268,9 @@ export default function AuthPage() {
       <form onSubmit={handleSubmit} className="space-y-4">
         {mode === "login" ? (
           <div>
-            <label className="mb-1 block text-xs text-zinc-300">Email or Username</label>
+            <label className="mb-1 block text-xs text-zinc-300">
+              Email or Username
+            </label>
             <input
               type="text"
               required
@@ -263,7 +292,9 @@ export default function AuthPage() {
               />
             </div>
             <div>
-              <label className="mb-1 block text-xs text-zinc-300">Username</label>
+              <label className="mb-1 block text-xs text-zinc-300">
+                Username
+              </label>
               <input
                 type="text"
                 required
@@ -273,7 +304,9 @@ export default function AuthPage() {
               />
             </div>
             <div>
-              <label className="mb-1 block text-xs text-zinc-300">Display Name</label>
+              <label className="mb-1 block text-xs text-zinc-300">
+                Display Name
+              </label>
               <input
                 type="text"
                 value={displayName}
@@ -285,7 +318,9 @@ export default function AuthPage() {
         )}
 
         <div>
-          <label className="mb-1 block text-xs text-zinc-300">Password (min 6 chars)</label>
+          <label className="mb-1 block text-xs text-zinc-300">
+            Password (min 6 chars)
+          </label>
           <input
             type="password"
             required

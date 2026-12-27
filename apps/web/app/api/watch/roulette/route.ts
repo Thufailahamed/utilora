@@ -9,8 +9,12 @@ export async function GET(req: Request) {
     mediaType: searchParams.get("mediaType") ?? undefined,
     genre: searchParams.get("genre") ?? undefined,
     mood: searchParams.get("mood") ?? undefined,
-    maxRuntime: searchParams.get("maxRuntime") ? Number(searchParams.get("maxRuntime")) : undefined,
-    minRating: searchParams.get("minRating") ? Number(searchParams.get("minRating")) : undefined,
+    maxRuntime: searchParams.get("maxRuntime")
+      ? Number(searchParams.get("maxRuntime"))
+      : undefined,
+    minRating: searchParams.get("minRating")
+      ? Number(searchParams.get("minRating"))
+      : undefined,
     sort: "random",
     limit: 1,
   });

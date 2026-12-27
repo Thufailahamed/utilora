@@ -13,8 +13,15 @@ export async function GET() {
   const db = await getWatchDb();
   const [jobs, logs, counts] = await Promise.all([
     db.all(`SELECT * FROM ingestion_jobs ORDER BY started_at DESC LIMIT 15`),
-    db.all(`SELECT * FROM ingestion_audit_logs ORDER BY created_at DESC LIMIT 20`),
-    db.get<{ total: number; wikidata: number; tvmaze: number; dev_fixture: number }>(`
+    db.all(
+      `SELECT * FROM ingestion_audit_logs ORDER BY created_at DESC LIMIT 20`,
+    ),
+    db.get<{
+      total: number;
+      wikidata: number;
+      tvmaze: number;
+      dev_fixture: number;
+    }>(`
       SELECT
         COUNT(*) as total,
         SUM(CASE WHEN provenance_source = 'wikidata' THEN 1 ELSE 0 END) as wikidata,
@@ -30,12 +37,15 @@ export async function POST(req: Request) {
   const user = await getCurrentUser();
   const db = await getWatchDb();
   const adminCount = await db.get<{ cnt: number }>(
-    `SELECT COUNT(*) as cnt FROM users WHERE role = 'admin'`
+    `SELECT COUNT(*) as cnt FROM users WHERE role = 'admin'`,
   );
 
   // Enforce admin RBAC once an admin account exists; allow local dev bootstrap if 0 admins exist
   if ((adminCount?.cnt ?? 0) > 0 && user?.role !== "admin") {
-    return NextResponse.json({ error: "Admin authorization required." }, { status: 403 });
+    return NextResponse.json(
+      { error: "Admin authorization required." },
+      { status: 403 },
+    );
   }
 
   const body = (await req.json().catch(() => ({}))) as {

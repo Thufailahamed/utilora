@@ -89,7 +89,10 @@ html.light .uw-scope {
   height: clamp(76px, 6.25vw, 104px);
   padding: 0 var(--pad);
   gap: clamp(32px, 4.5vw, 96px);
-  transition: background 0.35s, height 0.35s, backdrop-filter 0.35s;
+  transition:
+    background 0.35s,
+    height 0.35s,
+    backdrop-filter 0.35s;
   background: linear-gradient(#08090b78, transparent);
 }
 .uw-header.uw-stuck,
@@ -228,7 +231,10 @@ html.light .uw-header.uw-inner {
   opacity: 0;
   object-fit: cover;
   object-position: 68% 0%;
-  transition: opacity 0.8s var(--ease), scale 1.35s var(--ease), translate 1.2s var(--ease);
+  transition:
+    opacity 0.8s var(--ease),
+    scale 1.35s var(--ease),
+    translate 1.2s var(--ease);
   scale: 1.08;
   translate: var(--pan, 0px) 0;
 }
@@ -239,8 +245,20 @@ html.light .uw-header.uw-inner {
 .uw-scenes::after {
   content: "";
   background:
-    linear-gradient(0deg, var(--ink) 0%, rgba(9, 10, 12, 0.88) 5%, rgba(9, 10, 12, 0.37) 24%, transparent 49%),
-    linear-gradient(90deg, #050606e6 0%, #080807a3 26%, #08080730 50%, transparent 72%),
+    linear-gradient(
+      0deg,
+      var(--ink) 0%,
+      rgba(9, 10, 12, 0.88) 5%,
+      rgba(9, 10, 12, 0.37) 24%,
+      transparent 49%
+    ),
+    linear-gradient(
+      90deg,
+      #050606e6 0%,
+      #080807a3 26%,
+      #08080730 50%,
+      transparent 72%
+    ),
     linear-gradient(180deg, #050506b3 0%, #08080835 15%, transparent 36%);
 }
 
@@ -276,7 +294,9 @@ html.light .uw-header.uw-inner {
   font-weight: 400;
 }
 .uw-hero-title-italic {
-  font: italic 500 clamp(2.8rem, 5.2vw, 7rem) / 1.07 Georgia, serif;
+  font:
+    italic 500 clamp(2.8rem, 5.2vw, 7rem) / 1.07 Georgia,
+    serif;
 }
 .uw-hero-title-bold {
   text-transform: uppercase;
@@ -348,7 +368,11 @@ html.light .uw-header.uw-inner {
   min-height: clamp(46px, 3.6vw, 58px);
   border-radius: 100px;
   white-space: nowrap;
-  transition: transform 0.25s var(--ease), background 0.2s, border-color 0.2s, color 0.2s;
+  transition:
+    transform 0.25s var(--ease),
+    background 0.2s,
+    border-color 0.2s,
+    color 0.2s;
 }
 .uw-btn-primary {
   color: #0a1002;
@@ -388,7 +412,9 @@ html.light .uw-header.uw-inner {
   border-radius: 8px;
   opacity: 0.63;
   overflow: hidden;
-  transition: opacity 0.25s, transform 0.25s var(--ease);
+  transition:
+    opacity 0.25s,
+    transform 0.25s var(--ease);
 }
 .uw-thumb img {
   width: 100%;
@@ -427,7 +453,9 @@ html.light .uw-header.uw-inner {
 .uw-rail {
   display: grid;
   grid-auto-flow: column;
-  grid-auto-columns: calc((100% - (var(--cols) - 1) * var(--gap)) / var(--cols));
+  grid-auto-columns: calc(
+    (100% - (var(--cols) - 1) * var(--gap)) / var(--cols)
+  );
   gap: var(--gap);
   overflow: auto hidden;
   scrollbar-width: none;
@@ -509,7 +537,9 @@ html.light .uw-header.uw-inner {
   border-radius: 50%;
   color: #fff;
   box-shadow: 0 1px 8px #0002;
-  transition: background 0.2s, transform 0.2s var(--ease);
+  transition:
+    background 0.2s,
+    transform 0.2s var(--ease);
 }
 .uw-quick:hover {
   background: var(--ink);
@@ -615,7 +645,9 @@ html.light .uw-header.uw-inner {
   border-radius: 12px;
   overflow: hidden;
   box-shadow: 0 6px 35px #0009;
-  transition: transform 0.6s var(--ease), translate 0.4s;
+  transition:
+    transform 0.6s var(--ease),
+    translate 0.4s;
 }
 .uw-fanart:first-child {
   transform: translateX(-51%) rotate(-15deg);
@@ -714,7 +746,13 @@ html.light .uw-header.uw-inner {
   }
   .uw-scenes::after {
     background:
-      linear-gradient(0deg, var(--ink) 0%, rgba(9, 10, 12, 0.88) 16%, rgba(9, 10, 12, 0.39) 39%, transparent 63%),
+      linear-gradient(
+        0deg,
+        var(--ink) 0%,
+        rgba(9, 10, 12, 0.88) 16%,
+        rgba(9, 10, 12, 0.39) 39%,
+        transparent 63%
+      ),
       linear-gradient(180deg, #000a, transparent 30%),
       linear-gradient(90deg, #0004, transparent 56%);
   }

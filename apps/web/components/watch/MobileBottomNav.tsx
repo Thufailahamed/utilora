@@ -26,9 +26,13 @@ export function MobileBottomNav() {
 
       <Link
         href="/watch/discover"
-        aria-current={pathname.startsWith("/watch/discover") ? "page" : undefined}
+        aria-current={
+          pathname.startsWith("/watch/discover") ? "page" : undefined
+        }
         className={`flex flex-1 flex-col items-center gap-1 text-[11px] font-medium ${
-          pathname.startsWith("/watch/discover") ? "text-[#c2fb55]" : "text-[#b9babe]"
+          pathname.startsWith("/watch/discover")
+            ? "text-[#c2fb55]"
+            : "text-[#b9babe]"
         }`}
       >
         <Compass className="h-5 w-5" />
@@ -46,9 +50,13 @@ export function MobileBottomNav() {
 
       <Link
         href="/watch/library"
-        aria-current={pathname.startsWith("/watch/library") ? "page" : undefined}
+        aria-current={
+          pathname.startsWith("/watch/library") ? "page" : undefined
+        }
         className={`flex flex-1 flex-col items-center gap-1 text-[11px] font-medium ${
-          pathname.startsWith("/watch/library") ? "text-[#c2fb55]" : "text-[#b9babe]"
+          pathname.startsWith("/watch/library")
+            ? "text-[#c2fb55]"
+            : "text-[#b9babe]"
         }`}
       >
         <Bookmark className="h-5 w-5" />

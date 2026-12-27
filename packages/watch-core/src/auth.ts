@@ -23,7 +23,10 @@ export async function hashPassword(password: string): Promise<string> {
   return `pbkdf2$${salt}$${derived.toString("hex")}`;
 }
 
-export async function verifyPassword(password: string, storedHash: string): Promise<boolean> {
+export async function verifyPassword(
+  password: string,
+  storedHash: string,
+): Promise<boolean> {
   const parts = storedHash.split("$");
   if (parts.length !== 3 || parts[0] !== "pbkdf2") return false;
   const [, salt, expectedHex] = parts;
@@ -37,24 +40,32 @@ export async function verifyPassword(password: string, storedHash: string): Prom
   return crypto.timingSafeEqual(Buffer.from(expectedHex, "hex"), derived);
 }
 
-export async function createSession(db: DbAdapter, userId: string): Promise<string> {
+export async function createSession(
+  db: DbAdapter,
+  userId: string,
+): Promise<string> {
   const sessionId = `sess_${crypto.randomBytes(24).toString("hex")}`;
-  const expiresAt = new Date(Date.now() + 1000 * 60 * 60 * 24 * 30).toISOString();
+  const expiresAt = new Date(
+    Date.now() + 1000 * 60 * 60 * 24 * 30,
+  ).toISOString();
   await db.run(
     `INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)`,
-    [sessionId, userId, expiresAt]
+    [sessionId, userId, expiresAt],
   );
   return sessionId;
 }
 
-export async function getSessionUser(db: DbAdapter, sessionId: string | undefined): Promise<SessionUser | null> {
+export async function getSessionUser(
+  db: DbAdapter,
+  sessionId: string | undefined,
+): Promise<SessionUser | null> {
   if (!sessionId) return null;
   const row = await db.get<SessionUser & { expires_at: string }>(
     `SELECT u.id, u.email, u.username, u.display_name, u.role, u.preferred_country, u.preferred_language, u.is_ad_free, s.expires_at
      FROM sessions s
      JOIN users u ON u.id = s.user_id
      WHERE s.id = ? LIMIT 1`,
-    [sessionId]
+    [sessionId],
   );
   if (!row) return null;
   if (new Date(row.expires_at).getTime() < Date.now()) {
@@ -73,16 +84,19 @@ export async function getSessionUser(db: DbAdapter, sessionId: string | undefine
   };
 }
 
-export async function ensureDefaultWatchlist(db: DbAdapter, userId: string): Promise<string> {
+export async function ensureDefaultWatchlist(
+  db: DbAdapter,
+  userId: string,
+): Promise<string> {
   const existing = await db.get<{ id: string }>(
     `SELECT id FROM watchlists WHERE user_id = ? AND slug = 'library' LIMIT 1`,
-    [userId]
+    [userId],
   );
   if (existing) return existing.id;
   const wlId = `wl_${crypto.randomUUID()}`;
   await db.run(
     `INSERT INTO watchlists (id, user_id, name, slug, is_system) VALUES (?, ?, 'My Library', 'library', 1)`,
-    [wlId, userId]
+    [wlId, userId],
   );
   return wlId;
 }
@@ -90,13 +104,27 @@ export async function ensureDefaultWatchlist(db: DbAdapter, userId: string): Pro
 export async function migrateAnonymousWatchlist(
   db: DbAdapter,
   userId: string,
-  items: Array<{ titleId: string; status: string; personalRating?: number; personalNotes?: string }>
+  items: Array<{
+    titleId: string;
+    status: string;
+    personalRating?: number;
+    personalNotes?: string;
+  }>,
 ): Promise<number> {
   const wlId = await ensureDefaultWatchlist(db, userId);
   let migrated = 0;
   for (const item of items) {
-    const validStatuses = new Set(["want_to_watch", "watching", "completed", "favorites", "on_hold", "dropped"]);
-    const status = validStatuses.has(item.status) ? item.status : "want_to_watch";
+    const validStatuses = new Set([
+      "want_to_watch",
+      "watching",
+      "completed",
+      "favorites",
+      "on_hold",
+      "dropped",
+    ]);
+    const status = validStatuses.has(item.status)
+      ? item.status
+      : "want_to_watch";
     const res = await db.run(
       `INSERT OR IGNORE INTO watchlist_items (id, watchlist_id, user_id, title_id, status, personal_rating, personal_notes)
        VALUES (?, ?, ?, ?, ?, ?, ?)`,
@@ -108,7 +136,7 @@ export async function migrateAnonymousWatchlist(
         status,
         item.personalRating ?? null,
         item.personalNotes ?? null,
-      ]
+      ],
     );
     migrated += res.changes;
   }

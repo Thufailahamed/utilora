@@ -7,7 +7,8 @@ import { DiscoverFiltersBar } from "@/components/watch/DiscoverFiltersBar";
 
 export const metadata: Metadata = {
   title: "Movies",
-  description: "Browse feature films, animated movies, and documentaries on ZappyKit Watch.",
+  description:
+    "Browse feature films, animated movies, and documentaries on ZappyKit Watch.",
 };
 
 export const dynamic = "force-dynamic";
@@ -30,9 +31,15 @@ export default async function MoviesPage({
       mood: sp.mood,
       sort: (sp.sort as "popular") ?? "popular",
     }),
-    db.all<{ slug: string; name: string }>(`SELECT slug, name FROM genres ORDER BY name ASC`),
-    db.all<{ slug: string; name: string }>(`SELECT slug, name FROM moods ORDER BY name ASC`),
-    db.all<{ slug: string; name: string }>(`SELECT slug, name FROM streaming_providers ORDER BY name ASC`),
+    db.all<{ slug: string; name: string }>(
+      `SELECT slug, name FROM genres ORDER BY name ASC`,
+    ),
+    db.all<{ slug: string; name: string }>(
+      `SELECT slug, name FROM moods ORDER BY name ASC`,
+    ),
+    db.all<{ slug: string; name: string }>(
+      `SELECT slug, name FROM streaming_providers ORDER BY name ASC`,
+    ),
   ]);
 
   return (

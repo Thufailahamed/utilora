@@ -7,7 +7,8 @@ import { DiscoverFiltersBar } from "@/components/watch/DiscoverFiltersBar";
 
 export const metadata: Metadata = {
   title: "Television Series",
-  description: "Explore television series, miniseries, and anime with full episode guides on ZappyKit Watch.",
+  description:
+    "Explore television series, miniseries, and anime with full episode guides on ZappyKit Watch.",
 };
 
 export const dynamic = "force-dynamic";
@@ -29,22 +30,35 @@ export default async function TvPage({
       mood: sp.mood,
       sort: (sp.sort as "popular") ?? "popular",
     }),
-    db.all<{ slug: string; name: string }>(`SELECT slug, name FROM genres ORDER BY name ASC`),
-    db.all<{ slug: string; name: string }>(`SELECT slug, name FROM moods ORDER BY name ASC`),
-    db.all<{ slug: string; name: string }>(`SELECT slug, name FROM streaming_providers ORDER BY name ASC`),
+    db.all<{ slug: string; name: string }>(
+      `SELECT slug, name FROM genres ORDER BY name ASC`,
+    ),
+    db.all<{ slug: string; name: string }>(
+      `SELECT slug, name FROM moods ORDER BY name ASC`,
+    ),
+    db.all<{ slug: string; name: string }>(
+      `SELECT slug, name FROM streaming_providers ORDER BY name ASC`,
+    ),
   ]);
 
   return (
     <div className="space-y-8">
       <div>
-        <h1 className="font-serif text-3xl font-bold text-white">Television Series</h1>
+        <h1 className="font-serif text-3xl font-bold text-white">
+          Television Series
+        </h1>
         <p className="mt-1 text-sm text-zinc-400">
-          Series, limited miniseries, and anime with episode guides and binge calculators.
+          Series, limited miniseries, and anime with episode guides and binge
+          calculators.
         </p>
       </div>
 
       <Suspense fallback={null}>
-        <DiscoverFiltersBar options={{ genres, moods, providers }} basePath="/watch/tv" hideMediaType />
+        <DiscoverFiltersBar
+          options={{ genres, moods, providers }}
+          basePath="/watch/tv"
+          hideMediaType
+        />
       </Suspense>
 
       <div className="grid grid-cols-2 gap-5 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">

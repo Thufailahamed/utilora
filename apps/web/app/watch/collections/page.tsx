@@ -4,7 +4,8 @@ import { getWatchDb } from "@/lib/watch/db";
 
 export const metadata: Metadata = {
   title: "Editorial Collections",
-  description: "Curated cinema collections, regional spotlights, and dynamic watchlists.",
+  description:
+    "Curated cinema collections, regional spotlights, and dynamic watchlists.",
 };
 
 export const dynamic = "force-dynamic";
@@ -17,14 +18,19 @@ export default async function CollectionsPage() {
     title: string;
     description: string;
     collection_type: string;
-  }>(`SELECT id, slug, title, description, collection_type FROM collections WHERE status = 'published' ORDER BY display_order ASC`);
+  }>(
+    `SELECT id, slug, title, description, collection_type FROM collections WHERE status = 'published' ORDER BY display_order ASC`,
+  );
 
   return (
     <div className="space-y-8">
       <div>
-        <h1 className="font-serif text-3xl font-bold text-white">Editorial Collections</h1>
+        <h1 className="font-serif text-3xl font-bold text-white">
+          Editorial Collections
+        </h1>
         <p className="mt-1 text-sm text-zinc-400">
-          Curated guides across psychological thrillers, regional cinema, anime, and quick watches.
+          Curated guides across psychological thrillers, regional cinema, anime,
+          and quick watches.
         </p>
       </div>
 
@@ -42,9 +48,13 @@ export default async function CollectionsPage() {
               <h2 className="mt-2 text-lg font-semibold text-white group-hover:text-amber-300">
                 {col.title}
               </h2>
-              <p className="mt-2 text-sm leading-relaxed text-zinc-400">{col.description}</p>
+              <p className="mt-2 text-sm leading-relaxed text-zinc-400">
+                {col.description}
+              </p>
             </div>
-            <span className="mt-5 text-xs font-semibold text-amber-400">Explore collection →</span>
+            <span className="mt-5 text-xs font-semibold text-amber-400">
+              Explore collection →
+            </span>
           </Link>
         ))}
       </div>

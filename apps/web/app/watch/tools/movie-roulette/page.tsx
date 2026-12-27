@@ -30,7 +30,9 @@ export default function MovieRoulettePage() {
   return (
     <div className="mx-auto max-w-3xl space-y-8">
       <div className="rounded-2xl border border-white/10 bg-zinc-900/60 p-8 text-center space-y-5">
-        <h1 className="font-serif text-3xl font-bold text-white">Movie Roulette</h1>
+        <h1 className="font-serif text-3xl font-bold text-white">
+          Movie Roulette
+        </h1>
         <p className="text-sm text-zinc-400">
           Set optional constraints and let fate pick your next watch.
         </p>
@@ -66,7 +68,8 @@ export default function MovieRoulettePage() {
           disabled={loading}
           className="inline-flex items-center gap-2 rounded-lg bg-amber-400 px-6 py-3 text-sm font-semibold text-zinc-950 transition hover:bg-amber-300"
         >
-          <Shuffle className="h-4 w-4" /> {loading ? "Spinning..." : "Spin the Wheel"}
+          <Shuffle className="h-4 w-4" />{" "}
+          {loading ? "Spinning..." : "Spin the Wheel"}
         </button>
       </div>
 

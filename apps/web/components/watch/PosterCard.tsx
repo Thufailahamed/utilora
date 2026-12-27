@@ -6,14 +6,28 @@ import { Bookmark, Check, Info, Star } from "lucide-react";
 import type { TitleCard } from "@utilora/watch-core";
 import { getAuthorizedPoster } from "@/lib/watch/artwork";
 
-export function titleHref(item: Pick<TitleCard, "media_type" | "slug">): string {
-  const isTv = item.media_type === "tv" || item.media_type === "miniseries" || item.media_type === "anime";
+export function titleHref(
+  item: Pick<TitleCard, "media_type" | "slug">,
+): string {
+  const isTv =
+    item.media_type === "tv" ||
+    item.media_type === "miniseries" ||
+    item.media_type === "anime";
   return isTv ? `/watch/tv/${item.slug}` : `/watch/movie/${item.slug}`;
 }
 
-export function PosterCard({ item, priority = false }: { item: TitleCard; priority?: boolean }) {
+export function PosterCard({
+  item,
+  priority = false,
+}: {
+  item: TitleCard;
+  priority?: boolean;
+}) {
   const href = titleHref(item);
-  const authorizedPoster = getAuthorizedPoster(item.title, item.provenance_source);
+  const authorizedPoster = getAuthorizedPoster(
+    item.title,
+    item.provenance_source,
+  );
   const [saved, setSaved] = useState(false);
 
   useEffect(() => {
@@ -68,7 +82,11 @@ export function PosterCard({ item, priority = false }: { item: TitleCard; priori
 
   return (
     <article className="uw-card">
-      <Link href={href} className="uw-poster" aria-label={`Details for ${item.title}`}>
+      <Link
+        href={href}
+        className="uw-poster"
+        aria-label={`Details for ${item.title}`}
+      >
         {authorizedPoster ? (
           <img
             src={authorizedPoster}
@@ -85,7 +103,9 @@ export function PosterCard({ item, priority = false }: { item: TitleCard; priori
               <p className="line-clamp-4 font-serif text-base font-semibold leading-snug text-zinc-100">
                 {item.title}
               </p>
-              <p className="mt-1.5 text-[11px] text-zinc-500">{item.release_year ?? "TBA"}</p>
+              <p className="mt-1.5 text-[11px] text-zinc-500">
+                {item.release_year ?? "TBA"}
+              </p>
             </div>
             <span className="text-[10px] uppercase tracking-wider text-zinc-600">
               {item.provenance_source ?? "archive"}
@@ -100,11 +120,19 @@ export function PosterCard({ item, priority = false }: { item: TitleCard; priori
       <button
         type="button"
         onClick={toggleBookmark}
-        aria-label={saved ? `Remove ${item.title} from watchlist` : `Add ${item.title} to watchlist`}
+        aria-label={
+          saved
+            ? `Remove ${item.title} from watchlist`
+            : `Add ${item.title} to watchlist`
+        }
         title={saved ? "Remove from watchlist" : "Add to watchlist"}
         className={`uw-quick ${saved ? "uw-saved" : ""}`}
       >
-        {saved ? <Check className="h-[17px] w-[17px]" /> : <Bookmark className="h-[17px] w-[17px]" />}
+        {saved ? (
+          <Check className="h-[17px] w-[17px]" />
+        ) : (
+          <Bookmark className="h-[17px] w-[17px]" />
+        )}
       </button>
 
       <Link href={href} className="uw-caption">
@@ -115,7 +143,8 @@ export function PosterCard({ item, priority = false }: { item: TitleCard; priori
           </span>
           {item.vote_average > 0 ? (
             <em>
-              <Star className="h-3 w-3 fill-current" /> {item.vote_average.toFixed(1)}
+              <Star className="h-3 w-3 fill-current" />{" "}
+              {item.vote_average.toFixed(1)}
             </em>
           ) : null}
         </span>

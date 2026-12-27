@@ -29,9 +29,15 @@ export function RatingBadge({
         size === "md" ? "px-2.5 py-1 text-sm" : "px-1.5 py-0.5 text-xs"
       }`}
     >
-      <Star className={size === "md" ? "h-3.5 w-3.5 fill-current" : "h-3 w-3 fill-current"} />
+      <Star
+        className={
+          size === "md" ? "h-3.5 w-3.5 fill-current" : "h-3 w-3 fill-current"
+        }
+      />
       <span>{score.toFixed(1)}</span>
-      {source ? <span className="text-[11px] font-normal opacity-80">· {source}</span> : null}
+      {source ? (
+        <span className="text-[11px] font-normal opacity-80">· {source}</span>
+      ) : null}
     </span>
   );
 }

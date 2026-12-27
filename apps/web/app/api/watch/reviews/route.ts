@@ -6,7 +6,10 @@ import { getCurrentUser } from "@/lib/watch/session";
 export async function POST(req: Request) {
   const user = await getCurrentUser();
   if (!user) {
-    return NextResponse.json({ error: "Sign in to post a review." }, { status: 401 });
+    return NextResponse.json(
+      { error: "Sign in to post a review." },
+      { status: 401 },
+    );
   }
 
   const body = (await req.json().catch(() => ({}))) as {
@@ -18,7 +21,10 @@ export async function POST(req: Request) {
   };
 
   if (!body.titleId || !body.body?.trim() || typeof body.rating !== "number") {
-    return NextResponse.json({ error: "titleId, rating, and review body are required." }, { status: 400 });
+    return NextResponse.json(
+      { error: "titleId, rating, and review body are required." },
+      { status: 400 },
+    );
   }
 
   const rating = Math.min(10, Math.max(0.5, body.rating));
@@ -36,7 +42,7 @@ export async function POST(req: Request) {
       body.headline?.trim() || null,
       body.body.trim(),
       body.containsSpoilers ? 1 : 0,
-    ]
+    ],
   );
 
   return NextResponse.json({

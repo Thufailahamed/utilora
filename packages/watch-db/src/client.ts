@@ -12,8 +12,14 @@ export interface DbQueryResult<T = Record<string, unknown>> {
 }
 
 export interface DbAdapter {
-  all<T = Record<string, unknown>>(sql: string, params?: unknown[]): Promise<T[]>;
-  get<T = Record<string, unknown>>(sql: string, params?: unknown[]): Promise<T | undefined>;
+  all<T = Record<string, unknown>>(
+    sql: string,
+    params?: unknown[],
+  ): Promise<T[]>;
+  get<T = Record<string, unknown>>(
+    sql: string,
+    params?: unknown[],
+  ): Promise<T | undefined>;
   run(sql: string, params?: unknown[]): Promise<{ changes: number }>;
   exec(sql: string): Promise<void>;
 }
@@ -39,21 +45,33 @@ export class SqliteDbAdapter implements DbAdapter {
     this.db.exec("PRAGMA foreign_keys = ON;");
   }
 
-  async all<T = Record<string, unknown>>(sql: string, params: unknown[] = []): Promise<T[]> {
+  async all<T = Record<string, unknown>>(
+    sql: string,
+    params: unknown[] = [],
+  ): Promise<T[]> {
     const stmt = this.db.prepare(sql);
-    const rows = stmt.all(...(params as Array<string | number | bigint | Uint8Array | null>)) as T[];
+    const rows = stmt.all(
+      ...(params as Array<string | number | bigint | Uint8Array | null>),
+    ) as T[];
     return rows.map((r) => (r && typeof r === "object" ? { ...r } : r));
   }
 
-  async get<T = Record<string, unknown>>(sql: string, params: unknown[] = []): Promise<T | undefined> {
+  async get<T = Record<string, unknown>>(
+    sql: string,
+    params: unknown[] = [],
+  ): Promise<T | undefined> {
     const stmt = this.db.prepare(sql);
-    const row = stmt.get(...(params as Array<string | number | bigint | Uint8Array | null>)) as T | undefined;
+    const row = stmt.get(
+      ...(params as Array<string | number | bigint | Uint8Array | null>),
+    ) as T | undefined;
     return row && typeof row === "object" ? { ...row } : row;
   }
 
   async run(sql: string, params: unknown[] = []): Promise<{ changes: number }> {
     const stmt = this.db.prepare(sql);
-    const info = stmt.run(...(params as Array<string | number | bigint | Uint8Array | null>));
+    const info = stmt.run(
+      ...(params as Array<string | number | bigint | Uint8Array | null>),
+    );
     return { changes: Number(info.changes ?? 0) };
   }
 
@@ -83,18 +101,33 @@ export interface D1DatabaseLike {
 export class D1DbAdapter implements DbAdapter {
   constructor(private readonly d1: D1DatabaseLike) {}
 
-  async all<T = Record<string, unknown>>(sql: string, params: unknown[] = []): Promise<T[]> {
-    const res = await this.d1.prepare(sql).bind(...params).all<T>();
+  async all<T = Record<string, unknown>>(
+    sql: string,
+    params: unknown[] = [],
+  ): Promise<T[]> {
+    const res = await this.d1
+      .prepare(sql)
+      .bind(...params)
+      .all<T>();
     return res.results;
   }
 
-  async get<T = Record<string, unknown>>(sql: string, params: unknown[] = []): Promise<T | undefined> {
-    const res = await this.d1.prepare(sql).bind(...params).first<T>();
+  async get<T = Record<string, unknown>>(
+    sql: string,
+    params: unknown[] = [],
+  ): Promise<T | undefined> {
+    const res = await this.d1
+      .prepare(sql)
+      .bind(...params)
+      .first<T>();
     return res ?? undefined;
   }
 
   async run(sql: string, params: unknown[] = []): Promise<{ changes: number }> {
-    const res = await this.d1.prepare(sql).bind(...params).run();
+    const res = await this.d1
+      .prepare(sql)
+      .bind(...params)
+      .run();
     return { changes: res.meta?.changes ?? 0 };
   }
 

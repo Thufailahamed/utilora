@@ -16,11 +16,16 @@ export default function MarathonPlannerPage() {
   }, []);
 
   function toggle(id: string) {
-    setSelected((prev) => (prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id]));
+    setSelected((prev) =>
+      prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id],
+    );
   }
 
   const chosen = titles.filter((t) => selected.includes(t.id));
-  const totalRuntime = chosen.reduce((s, t) => s + (t.runtime_minutes ?? 120), 0);
+  const totalRuntime = chosen.reduce(
+    (s, t) => s + (t.runtime_minutes ?? 120),
+    0,
+  );
   const totalBreaks = Math.max(0, chosen.length - 1) * breakMinutes;
   const totalAll = totalRuntime + totalBreaks;
 
@@ -28,15 +33,19 @@ export default function MarathonPlannerPage() {
     <div className="space-y-8">
       <div>
         <h1 className="flex items-center gap-2 font-serif text-3xl font-bold text-white">
-          <CalendarClock className="h-7 w-7 text-amber-400" /> Movie Marathon Planner
+          <CalendarClock className="h-7 w-7 text-amber-400" /> Movie Marathon
+          Planner
         </h1>
         <p className="mt-1 text-sm text-zinc-400">
-          Select films and intermission length to calculate your marathon schedule.
+          Select films and intermission length to calculate your marathon
+          schedule.
         </p>
       </div>
 
       <div className="flex items-center gap-3 text-sm">
-        <label className="text-zinc-300">Intermission between films (minutes):</label>
+        <label className="text-zinc-300">
+          Intermission between films (minutes):
+        </label>
         <input
           type="number"
           min={0}
@@ -62,7 +71,9 @@ export default function MarathonPlannerPage() {
               }`}
             >
               <p className="font-semibold text-white">{t.title}</p>
-              <p className="text-xs text-zinc-400">{t.runtime_minutes ?? 120} min</p>
+              <p className="text-xs text-zinc-400">
+                {t.runtime_minutes ?? 120} min
+              </p>
             </button>
           );
         })}
@@ -71,8 +82,8 @@ export default function MarathonPlannerPage() {
       <div className="rounded-xl border border-amber-400/30 bg-zinc-900/80 p-6">
         <p className="text-sm text-zinc-300">
           Selected <strong>{chosen.length}</strong> films · Total runtime:{" "}
-          <strong>{(totalAll / 60).toFixed(1)} hours</strong> ({totalAll} minutes including{" "}
-          {totalBreaks}m breaks)
+          <strong>{(totalAll / 60).toFixed(1)} hours</strong> ({totalAll}{" "}
+          minutes including {totalBreaks}m breaks)
         </p>
       </div>
     </div>

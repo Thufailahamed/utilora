@@ -6,9 +6,12 @@ export const dynamic = "force-dynamic";
 
 export default async function FranchiseOrderPage() {
   const db = await getWatchDb();
-  const franchises = await db.all<{ id: string; slug: string; name: string; description: string | null }>(
-    `SELECT id, slug, name, description FROM franchises`
-  );
+  const franchises = await db.all<{
+    id: string;
+    slug: string;
+    name: string;
+    description: string | null;
+  }>(`SELECT id, slug, name, description FROM franchises`);
   const items = await db.all<{
     franchise_id: string;
     slug: string;
@@ -22,13 +25,15 @@ export default async function FranchiseOrderPage() {
     `SELECT fi.franchise_id, t.slug, t.title, t.media_type, t.release_year, fi.release_order, fi.chronological_order, fi.notes
      FROM franchise_items fi
      JOIN titles t ON t.id = fi.title_id
-     ORDER BY fi.chronological_order ASC`
+     ORDER BY fi.chronological_order ASC`,
   );
 
   return (
     <div className="space-y-8">
       <div>
-        <h1 className="font-serif text-3xl font-bold text-white">Franchise Watch Order</h1>
+        <h1 className="font-serif text-3xl font-bold text-white">
+          Franchise Watch Order
+        </h1>
         <p className="mt-1 text-sm text-zinc-400">
           Verified chronological and release-order viewing guides.
         </p>
@@ -37,10 +42,15 @@ export default async function FranchiseOrderPage() {
       {franchises.map((f) => {
         const entries = items.filter((i) => i.franchise_id === f.id);
         return (
-          <section key={f.id} className="space-y-4 rounded-2xl border border-white/10 bg-zinc-900/60 p-6">
+          <section
+            key={f.id}
+            className="space-y-4 rounded-2xl border border-white/10 bg-zinc-900/60 p-6"
+          >
             <div>
               <h2 className="text-xl font-semibold text-white">{f.name}</h2>
-              {f.description ? <p className="mt-1 text-sm text-zinc-400">{f.description}</p> : null}
+              {f.description ? (
+                <p className="mt-1 text-sm text-zinc-400">{f.description}</p>
+              ) : null}
             </div>
             <div className="space-y-3">
               {entries.map((e) => (
@@ -51,12 +61,15 @@ export default async function FranchiseOrderPage() {
                 >
                   <div>
                     <span className="text-xs font-semibold uppercase tracking-wider text-amber-400">
-                      Order #{e.chronological_order} (Release #{e.release_order})
+                      Order #{e.chronological_order} (Release #{e.release_order}
+                      )
                     </span>
                     <p className="mt-0.5 text-base font-semibold text-white">
                       {e.title} ({e.release_year ?? "TBA"})
                     </p>
-                    {e.notes ? <p className="mt-0.5 text-xs text-zinc-400">{e.notes}</p> : null}
+                    {e.notes ? (
+                      <p className="mt-0.5 text-xs text-zinc-400">{e.notes}</p>
+                    ) : null}
                   </div>
                   <span className="text-xs text-amber-400">View →</span>
                 </Link>

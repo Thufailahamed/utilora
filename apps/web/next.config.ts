@@ -63,7 +63,9 @@ const config: NextConfig = {
       ".mjs": [".mts", ".mjs"],
     };
     if (isServer) {
-      const externals = Array.isArray(config.externals) ? config.externals : [config.externals].filter(Boolean);
+      const externals = Array.isArray(config.externals)
+        ? config.externals
+        : [config.externals].filter(Boolean);
       config.externals = [...externals, "node:sqlite"];
     }
     if (isServer && !dev) {

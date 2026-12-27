@@ -1,4 +1,8 @@
-import type { ProviderAdapter, ProviderPageResult, NormalizedTitle } from "../types.js";
+import type {
+  ProviderAdapter,
+  ProviderPageResult,
+  NormalizedTitle,
+} from "../types.js";
 
 /**
  * TVmaze Provider Adapter
@@ -23,28 +27,54 @@ export class TvmazeAdapter implements ProviderAdapter {
     const items: NormalizedTitle[] = shows.map((s) => {
       const id = String(s.id);
       const name = String(s.name ?? "Untitled");
-      const premiered = typeof s.premiered === "string" ? s.premiered : undefined;
+      const premiered =
+        typeof s.premiered === "string" ? s.premiered : undefined;
       const ratingObj = s.rating as { average?: number | null } | undefined;
       const score = Number(ratingObj?.average ?? 0);
       return {
         externalId: id,
-        slug: `${name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}-tv-${id}`,
+        slug: `${name
+          .toLowerCase()
+          .replace(/[^a-z0-9]+/g, "-")
+          .replace(/^-|-$/g, "")}-tv-${id}`,
         mediaType: "tv",
         title: name,
         originalTitle: name,
-        synopsis: typeof s.summary === "string" ? s.summary.replace(/<[^>]+>/g, "") : undefined,
+        synopsis:
+          typeof s.summary === "string"
+            ? s.summary.replace(/<[^>]+>/g, "")
+            : undefined,
         releaseDate: premiered,
         releaseYear: premiered ? Number(premiered.slice(0, 4)) : undefined,
-        originalLanguage: typeof s.language === "string" ? s.language.slice(0, 2).toLowerCase() : "en",
+        originalLanguage:
+          typeof s.language === "string"
+            ? s.language.slice(0, 2).toLowerCase()
+            : "en",
         productionCountries: [],
-        runtimeMinutes: typeof s.averageRuntime === "number" ? s.averageRuntime : undefined,
-        ratings: score > 0 ? [{ source: "TVmaze", value: `${score}/10`, normalizedScore: score }] : [],
+        runtimeMinutes:
+          typeof s.averageRuntime === "number" ? s.averageRuntime : undefined,
+        ratings:
+          score > 0
+            ? [
+                {
+                  source: "TVmaze",
+                  value: `${score}/10`,
+                  normalizedScore: score,
+                },
+              ]
+            : [],
         voteAverage: score,
         voteCount: 0,
         popularityScore: Number(s.weight ?? 0),
-        officialWebsite: typeof s.officialSite === "string" ? s.officialSite : undefined,
+        officialWebsite:
+          typeof s.officialSite === "string" ? s.officialSite : undefined,
         externalIds: { tvmaze: id },
-        seriesStatus: s.status === "Ended" ? "ended" : s.status === "Running" ? "returning" : "planned",
+        seriesStatus:
+          s.status === "Ended"
+            ? "ended"
+            : s.status === "Running"
+              ? "returning"
+              : "planned",
         genres: Array.isArray(s.genres) ? s.genres.map((g) => String(g)) : [],
         keywords: [],
         moods: [],

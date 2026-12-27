@@ -21,7 +21,11 @@ export async function generateMetadata({
   };
 }
 
-export default async function TvDetailPage({ params }: { params: Promise<{ slug: string }> }) {
+export default async function TvDetailPage({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
   const { slug } = await params;
   const db = await getWatchDb();
   const detail = await getTitleDetail(db, slug);

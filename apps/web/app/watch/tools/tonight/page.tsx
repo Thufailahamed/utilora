@@ -9,7 +9,9 @@ import { PosterCard } from "@/components/watch/PosterCard";
 export default function WatchTonightPage() {
   const [mood, setMood] = useState("suspenseful");
   const [maxMinutes, setMaxMinutes] = useState(120);
-  const [company, setCompany] = useState<"alone" | "friends" | "family">("alone");
+  const [company, setCompany] = useState<"alone" | "friends" | "family">(
+    "alone",
+  );
   const [results, setResults] = useState<RecommendedTitle[]>([]);
   const [loading, setLoading] = useState(false);
 
@@ -37,7 +39,9 @@ export default function WatchTonightPage() {
     >
       <div className="grid gap-4 rounded-2xl border border-white/10 bg-[#151619] p-6 sm:grid-cols-3">
         <div>
-          <label className="mb-1.5 block text-xs text-[#acadb1]">Tonight&apos;s Vibe</label>
+          <label className="mb-1.5 block text-xs text-[#acadb1]">
+            Tonight&apos;s Vibe
+          </label>
           <select
             value={mood}
             onChange={(e) => setMood(e.target.value)}
@@ -52,7 +56,9 @@ export default function WatchTonightPage() {
           </select>
         </div>
         <div>
-          <label className="mb-1.5 block text-xs text-[#acadb1]">Time Available</label>
+          <label className="mb-1.5 block text-xs text-[#acadb1]">
+            Time Available
+          </label>
           <select
             value={maxMinutes}
             onChange={(e) => setMaxMinutes(Number(e.target.value))}
@@ -64,10 +70,14 @@ export default function WatchTonightPage() {
           </select>
         </div>
         <div>
-          <label className="mb-1.5 block text-xs text-[#acadb1]">Watching With</label>
+          <label className="mb-1.5 block text-xs text-[#acadb1]">
+            Watching With
+          </label>
           <select
             value={company}
-            onChange={(e) => setCompany(e.target.value as "alone" | "friends" | "family")}
+            onChange={(e) =>
+              setCompany(e.target.value as "alone" | "friends" | "family")
+            }
             className="w-full rounded-lg border border-white/15 bg-[#090a0c] px-3 py-2 text-sm text-white"
           >
             <option value="alone">Solo</option>
@@ -84,7 +94,8 @@ export default function WatchTonightPage() {
           disabled={loading}
           className="uw-btn uw-btn-primary"
         >
-          <Sparkles className="h-4 w-4" /> {loading ? "Finding picks..." : "Get Tonight's Picks"}
+          <Sparkles className="h-4 w-4" />{" "}
+          {loading ? "Finding picks..." : "Get Tonight's Picks"}
         </button>
         {results.length > 0 ? (
           <button

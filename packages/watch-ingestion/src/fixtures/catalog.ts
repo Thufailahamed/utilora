@@ -24,12 +24,18 @@ export const DEV_FIXTURE_TITLES: NormalizedTitle[] = [
     backdropPath: "/api/artwork/backdrop/chronicle-of-the-silent-orbit",
     certification: "PG-13",
     ratings: [
-      { source: "Utilora Fixture Critic", value: "8.7/10", normalizedScore: 8.7, voteCount: 4820 },
+      {
+        source: "Utilora Fixture Critic",
+        value: "8.7/10",
+        normalizedScore: 8.7,
+        voteCount: 4820,
+      },
     ],
     voteAverage: 8.7,
     voteCount: 4820,
     popularityScore: 98.4,
-    officialTrailerUrl: "https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?autoplay=0",
+    officialTrailerUrl:
+      "https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?autoplay=0",
     externalIds: { dev_fixture: "fix-001" },
     isAwardWinner: true,
     isFeatured: true,
@@ -50,7 +56,8 @@ export const DEV_FIXTURE_TITLES: NormalizedTitle[] = [
         billingOrder: 1,
         knownForDepartment: "Acting",
         popularityScore: 94,
-        biography: "Acclaimed dramatic actor known for atmospheric science-fiction and independent cinema.",
+        biography:
+          "Acclaimed dramatic actor known for atmospheric science-fiction and independent cinema.",
         awards: ["Best Actress — Indie Film Guild 2026"],
       },
       {
@@ -62,7 +69,8 @@ export const DEV_FIXTURE_TITLES: NormalizedTitle[] = [
         billingOrder: 1,
         knownForDepartment: "Directing",
         popularityScore: 89,
-        biography: "Director celebrated for tactile sci-fi world-building and minimalist tension.",
+        biography:
+          "Director celebrated for tactile sci-fi world-building and minimalist tension.",
       },
     ],
     availability: [
@@ -113,7 +121,14 @@ export const DEV_FIXTURE_TITLES: NormalizedTitle[] = [
     posterPath: "/api/artwork/poster/harbor-of-ash",
     backdropPath: "/api/artwork/backdrop/harbor-of-ash",
     certification: "R",
-    ratings: [{ source: "Utilora Fixture Critic", value: "8.5/10", normalizedScore: 8.5, voteCount: 3190 }],
+    ratings: [
+      {
+        source: "Utilora Fixture Critic",
+        value: "8.5/10",
+        normalizedScore: 8.5,
+        voteCount: 3190,
+      },
+    ],
     voteAverage: 8.5,
     voteCount: 3190,
     popularityScore: 93.1,
@@ -187,7 +202,14 @@ export const DEV_FIXTURE_TITLES: NormalizedTitle[] = [
     posterPath: "/api/artwork/poster/glass-meridian",
     backdropPath: "/api/artwork/backdrop/glass-meridian",
     certification: "TV-MA",
-    ratings: [{ source: "Utilora Fixture Critic", value: "8.8/10", normalizedScore: 8.8, voteCount: 6410 }],
+    ratings: [
+      {
+        source: "Utilora Fixture Critic",
+        value: "8.8/10",
+        normalizedScore: 8.8,
+        voteCount: 6410,
+      },
+    ],
     voteAverage: 8.8,
     voteCount: 6410,
     popularityScore: 96.2,
@@ -225,7 +247,8 @@ export const DEV_FIXTURE_TITLES: NormalizedTitle[] = [
             seasonNumber: 1,
             episodeNumber: 1,
             name: "Zero Margin",
-            overview: "A midnight grid dip in Hamburg triggers an emergency audit.",
+            overview:
+              "A midnight grid dip in Hamburg triggers an emergency audit.",
             airDate: "2025-11-05",
             runtimeMinutes: 56,
             voteAverage: 8.4,
@@ -234,7 +257,8 @@ export const DEV_FIXTURE_TITLES: NormalizedTitle[] = [
             seasonNumber: 1,
             episodeNumber: 2,
             name: "The Clearing House",
-            overview: "Sora traces the ghost bids to a dormant Zurich subsidiary.",
+            overview:
+              "Sora traces the ghost bids to a dormant Zurich subsidiary.",
             airDate: "2025-11-12",
             runtimeMinutes: 52,
             voteAverage: 8.7,
@@ -243,7 +267,8 @@ export const DEV_FIXTURE_TITLES: NormalizedTitle[] = [
             seasonNumber: 1,
             episodeNumber: 3,
             name: "Substation Nine",
-            overview: "Whistleblowers inside the Brussels office vanish from internal logs.",
+            overview:
+              "Whistleblowers inside the Brussels office vanish from internal logs.",
             airDate: "2025-11-19",
             runtimeMinutes: 54,
             voteAverage: 8.9,
@@ -259,7 +284,8 @@ export const DEV_FIXTURE_TITLES: NormalizedTitle[] = [
             seasonNumber: 2,
             episodeNumber: 1,
             name: "Blackout Protocol",
-            overview: "Season 2 premiere: the consortium faces parliamentary hearings.",
+            overview:
+              "Season 2 premiere: the consortium faces parliamentary hearings.",
             airDate: "2027-01-15",
             runtimeMinutes: 58,
             voteAverage: 0,
@@ -297,7 +323,14 @@ export const DEV_FIXTURE_TITLES: NormalizedTitle[] = [
     posterPath: "/api/artwork/poster/lanterns-of-kyoto",
     backdropPath: "/api/artwork/backdrop/lanterns-of-kyoto",
     certification: "TV-PG",
-    ratings: [{ source: "Utilora Fixture Critic", value: "8.9/10", normalizedScore: 8.9, voteCount: 5400 }],
+    ratings: [
+      {
+        source: "Utilora Fixture Critic",
+        value: "8.9/10",
+        normalizedScore: 8.9,
+        voteCount: 5400,
+      },
+    ],
     voteAverage: 8.9,
     voteCount: 5400,
     popularityScore: 95.0,
@@ -335,7 +368,8 @@ export const DEV_FIXTURE_TITLES: NormalizedTitle[] = [
             seasonNumber: 1,
             episodeNumber: 1,
             name: "Ink on Cedar",
-            overview: "A rain-soaked scroll arrives at the workshop without a sender.",
+            overview:
+              "A rain-soaked scroll arrives at the workshop without a sender.",
             airDate: "2026-01-14",
             runtimeMinutes: 24,
             voteAverage: 8.8,
@@ -344,7 +378,8 @@ export const DEV_FIXTURE_TITLES: NormalizedTitle[] = [
             seasonNumber: 1,
             episodeNumber: 2,
             name: "The Last Tram",
-            overview: "A lantern-maker searches for a melody forgotten since 1964.",
+            overview:
+              "A lantern-maker searches for a melody forgotten since 1964.",
             airDate: "2026-01-21",
             runtimeMinutes: 24,
             voteAverage: 9.0,
@@ -380,7 +415,8 @@ export const DEV_FIXTURE_TITLES: NormalizedTitle[] = [
     mediaType: "movie",
     title: "Monsoon Tracks",
     originalTitle: "മൺസൂൺ ട്രാക്കുകൾ",
-    tagline: "A single railway junction. Seven strangers. One unforgettable night.",
+    tagline:
+      "A single railway junction. Seven strangers. One unforgettable night.",
     synopsis:
       "When heavy monsoon rains halt an overnight express in rural Kerala, passengers from wildly different walks of life share stories that reshape their journeys.",
     releaseDate: "2025-08-22",
@@ -391,7 +427,14 @@ export const DEV_FIXTURE_TITLES: NormalizedTitle[] = [
     posterPath: "/api/artwork/poster/monsoon-tracks",
     backdropPath: "/api/artwork/backdrop/monsoon-tracks",
     certification: "PG",
-    ratings: [{ source: "Utilora Fixture Critic", value: "8.6/10", normalizedScore: 8.6, voteCount: 2890 }],
+    ratings: [
+      {
+        source: "Utilora Fixture Critic",
+        value: "8.6/10",
+        normalizedScore: 8.6,
+        voteCount: 2890,
+      },
+    ],
     voteAverage: 8.6,
     voteCount: 2890,
     popularityScore: 86.5,
@@ -447,7 +490,14 @@ export const DEV_FIXTURE_TITLES: NormalizedTitle[] = [
     posterPath: "/api/artwork/poster/kaveri-echoes",
     backdropPath: "/api/artwork/backdrop/kaveri-echoes",
     certification: "PG-13",
-    ratings: [{ source: "Utilora Fixture Critic", value: "8.4/10", normalizedScore: 8.4, voteCount: 2410 }],
+    ratings: [
+      {
+        source: "Utilora Fixture Critic",
+        value: "8.4/10",
+        normalizedScore: 8.4,
+        voteCount: 2410,
+      },
+    ],
     voteAverage: 8.4,
     voteCount: 2410,
     popularityScore: 84.2,
@@ -501,7 +551,14 @@ export const DEV_FIXTURE_TITLES: NormalizedTitle[] = [
     posterPath: "/api/artwork/poster/beneath-the-pack-ice",
     backdropPath: "/api/artwork/backdrop/beneath-the-pack-ice",
     certification: "G",
-    ratings: [{ source: "Utilora Fixture Critic", value: "8.3/10", normalizedScore: 8.3, voteCount: 1620 }],
+    ratings: [
+      {
+        source: "Utilora Fixture Critic",
+        value: "8.3/10",
+        normalizedScore: 8.3,
+        voteCount: 1620,
+      },
+    ],
     voteAverage: 8.3,
     voteCount: 1620,
     popularityScore: 79.5,
@@ -544,7 +601,14 @@ export const DEV_FIXTURE_TITLES: NormalizedTitle[] = [
     posterPath: "/api/artwork/poster/clockwork-baker",
     backdropPath: "/api/artwork/backdrop/clockwork-baker",
     certification: "G",
-    ratings: [{ source: "Utilora Fixture Critic", value: "8.1/10", normalizedScore: 8.1, voteCount: 2150 }],
+    ratings: [
+      {
+        source: "Utilora Fixture Critic",
+        value: "8.1/10",
+        normalizedScore: 8.1,
+        voteCount: 2150,
+      },
+    ],
     voteAverage: 8.1,
     voteCount: 2150,
     popularityScore: 82.0,
@@ -587,7 +651,14 @@ export const DEV_FIXTURE_TITLES: NormalizedTitle[] = [
     posterPath: "/api/artwork/poster/velvet-static",
     backdropPath: "/api/artwork/backdrop/velvet-static",
     certification: "TV-14",
-    ratings: [{ source: "Utilora Fixture Critic", value: "8.2/10", normalizedScore: 8.2, voteCount: 1490 }],
+    ratings: [
+      {
+        source: "Utilora Fixture Critic",
+        value: "8.2/10",
+        normalizedScore: 8.2,
+        voteCount: 1490,
+      },
+    ],
     voteAverage: 8.2,
     voteCount: 1490,
     popularityScore: 76.4,
@@ -675,7 +746,14 @@ export const DEV_FIXTURE_TITLES: NormalizedTitle[] = [
     posterPath: "/api/artwork/poster/midnight-at-the-conservatory",
     backdropPath: "/api/artwork/backdrop/midnight-at-the-conservatory",
     certification: "PG",
-    ratings: [{ source: "Utilora Fixture Critic", value: "8.0/10", normalizedScore: 8.0, voteCount: 640 }],
+    ratings: [
+      {
+        source: "Utilora Fixture Critic",
+        value: "8.0/10",
+        normalizedScore: 8.0,
+        voteCount: 640,
+      },
+    ],
     voteAverage: 8.0,
     voteCount: 640,
     popularityScore: 68.5,
@@ -718,7 +796,14 @@ export const DEV_FIXTURE_TITLES: NormalizedTitle[] = [
     posterPath: "/api/artwork/poster/the-ledger-of-steel",
     backdropPath: "/api/artwork/backdrop/the-ledger-of-steel",
     certification: "R",
-    ratings: [{ source: "Utilora Fixture Critic", value: "7.9/10", normalizedScore: 7.9, voteCount: 1980 }],
+    ratings: [
+      {
+        source: "Utilora Fixture Critic",
+        value: "7.9/10",
+        normalizedScore: 7.9,
+        voteCount: 1980,
+      },
+    ],
     voteAverage: 7.9,
     voteCount: 1980,
     popularityScore: 74.0,

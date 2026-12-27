@@ -13,7 +13,9 @@ export class OmdbAdapter implements ProviderAdapter {
 
   async fetchPage(): Promise<ProviderPageResult> {
     if (!this.apiKey) {
-      throw new Error("OMDB_API_KEY is not configured. Configure a commercial OMDb API key.");
+      throw new Error(
+        "OMDB_API_KEY is not configured. Configure a commercial OMDb API key.",
+      );
     }
     return { items: [], nextCursor: null, hasMore: false };
   }

@@ -54,8 +54,14 @@ export default function BracketPage() {
       {champion ? (
         <div className="space-y-4 rounded-2xl border border-[#c2fb55]/40 bg-[#151619] p-8 text-center">
           <Trophy className="mx-auto h-10 w-10 text-[#c2fb55]" />
-          <h2 className="text-2xl font-bold text-white">Tournament Champion: {champion.title}</h2>
-          <button type="button" onClick={reset} className="uw-btn uw-btn-primary">
+          <h2 className="text-2xl font-bold text-white">
+            Tournament Champion: {champion.title}
+          </h2>
+          <button
+            type="button"
+            onClick={reset}
+            className="uw-btn uw-btn-primary"
+          >
             <RotateCcw className="h-4 w-4" /> Play Again
           </button>
         </div>
@@ -72,9 +78,13 @@ export default function BracketPage() {
                 onClick={() => pick(c)}
                 className="rounded-2xl border border-white/15 bg-[#151619] p-6 text-left transition hover:border-[#c2fb55]"
               >
-                <span className="text-xs uppercase text-[#c2fb55]">{c.media_type} · {c.release_year ?? "TBA"}</span>
+                <span className="text-xs uppercase text-[#c2fb55]">
+                  {c.media_type} · {c.release_year ?? "TBA"}
+                </span>
                 <h3 className="mt-1 text-xl font-bold text-white">{c.title}</h3>
-                {c.tagline ? <p className="mt-2 text-xs text-[#acadb1]">{c.tagline}</p> : null}
+                {c.tagline ? (
+                  <p className="mt-2 text-xs text-[#acadb1]">{c.tagline}</p>
+                ) : null}
               </button>
             ))}
           </div>

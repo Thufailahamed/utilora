@@ -57,7 +57,11 @@ export function WatchHeader() {
       } else if (
         e.key === "/" &&
         !searchOpen &&
-        !(e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement || e.target instanceof HTMLSelectElement)
+        !(
+          e.target instanceof HTMLInputElement ||
+          e.target instanceof HTMLTextAreaElement ||
+          e.target instanceof HTMLSelectElement
+        )
       ) {
         e.preventDefault();
         setSearchOpen(true);
@@ -92,7 +96,11 @@ export function WatchHeader() {
       <header
         className={`uw-header ${stuck ? "uw-stuck" : ""} ${!isHome ? "uw-inner" : ""}`}
       >
-        <Link href="/watch" className="uw-brand" aria-label="ZappyKit Watch home">
+        <Link
+          href="/watch"
+          className="uw-brand"
+          aria-label="ZappyKit Watch home"
+        >
           <img alt="" width={30} height={30} src="/watch-ui/mark.svg" />
           <b>zappykit</b>
           <span>watch</span>
@@ -101,7 +109,9 @@ export function WatchHeader() {
         <nav className="uw-nav" aria-label="Main">
           {PRIMARY_NAV.map((item) => {
             const active =
-              item.href === "/watch" ? pathname === "/watch" : pathname.startsWith(item.href);
+              item.href === "/watch"
+                ? pathname === "/watch"
+                : pathname.startsWith(item.href);
             return (
               <Link
                 key={item.href}
@@ -135,7 +145,9 @@ export function WatchHeader() {
 
           <Link
             href="/watch/library"
-            aria-current={pathname.startsWith("/watch/library") ? "page" : undefined}
+            aria-current={
+              pathname.startsWith("/watch/library") ? "page" : undefined
+            }
             className="hidden items-center gap-2 text-sm font-medium text-zinc-200 transition hover:text-[#c2fb55] sm:inline-flex"
           >
             <Bookmark className="h-4 w-4" />
@@ -148,12 +160,20 @@ export function WatchHeader() {
             aria-label="Toggle color theme"
             className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/15 bg-white/5 text-zinc-200 transition hover:border-[#c2fb55] hover:text-[#c2fb55]"
           >
-            {isLight ? <Moon className="h-4 w-4" /> : <Sun className="h-4 w-4" />}
+            {isLight ? (
+              <Moon className="h-4 w-4" />
+            ) : (
+              <Sun className="h-4 w-4" />
+            )}
           </button>
 
           <Link
             href="/watch/auth"
-            aria-label={username ? `Account @${username}` : "Sign in or viewing preferences"}
+            aria-label={
+              username
+                ? `Account @${username}`
+                : "Sign in or viewing preferences"
+            }
             title={username ? `@${username}` : "Sign in / Account"}
             className="uw-avatar text-zinc-200"
           >
@@ -188,14 +208,17 @@ export function WatchHeader() {
             >
               <X className="h-4 w-4" />
             </button>
-            <h2 className="mb-6 text-2xl font-semibold tracking-tight">Explore</h2>
+            <h2 className="mb-6 text-2xl font-semibold tracking-tight">
+              Explore
+            </h2>
             <nav className="grid divide-y divide-white/10 text-sm font-medium">
               <Link
                 href="/watch/recommendations"
                 onClick={() => setMoreOpen(false)}
                 className="flex items-center gap-3 py-4 transition hover:text-[#c2fb55]"
               >
-                <Sparkles className="h-4 w-4 text-[#c2fb55]" /> For you (Recommendations)
+                <Sparkles className="h-4 w-4 text-[#c2fb55]" /> For you
+                (Recommendations)
               </Link>
               <Link
                 href="/watch/mood"

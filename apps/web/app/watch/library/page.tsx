@@ -2,7 +2,15 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { Bookmark, Download, Trash2, Search, Globe, Lock, RefreshCw } from "lucide-react";
+import {
+  Bookmark,
+  Download,
+  Trash2,
+  Search,
+  Globe,
+  Lock,
+  RefreshCw,
+} from "lucide-react";
 
 interface LibraryEntry {
   titleId: string;
@@ -30,7 +38,9 @@ export default function LibraryPage() {
   async function loadLibrary() {
     try {
       const meRes = await fetch("/api/auth/me");
-      const meData = (await meRes.json()) as { user?: { username: string } | null };
+      const meData = (await meRes.json()) as {
+        user?: { username: string } | null;
+      };
       if (meData.user?.username) setUsername(meData.user.username);
 
       const res = await fetch("/api/watch/library");
@@ -64,7 +74,7 @@ export default function LibraryPage() {
             personalNotes: i.personal_notes,
             rewatchCount: i.rewatch_count ?? 0,
             updatedAt: i.updated_at,
-          }))
+          })),
         );
         return;
       }
@@ -84,7 +94,9 @@ export default function LibraryPage() {
 
   async function removeItem(titleId: string) {
     if (isAuthed) {
-      await fetch(`/api/watch/library?titleId=${encodeURIComponent(titleId)}`, { method: "DELETE" });
+      await fetch(`/api/watch/library?titleId=${encodeURIComponent(titleId)}`, {
+        method: "DELETE",
+      });
       setEntries((prev) => prev.filter((e) => e.titleId !== titleId));
     } else {
       const raw = localStorage.getItem("utilora_library");
@@ -137,7 +149,9 @@ export default function LibraryPage() {
   }
 
   function exportJson() {
-    const blob = new Blob([JSON.stringify(entries, null, 2)], { type: "application/json" });
+    const blob = new Blob([JSON.stringify(entries, null, 2)], {
+      type: "application/json",
+    });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
@@ -147,7 +161,8 @@ export default function LibraryPage() {
   }
 
   function exportCsv() {
-    const header = "Title,MediaType,Status,PersonalRating,Rewatches,UpdatedAt\n";
+    const header =
+      "Title,MediaType,Status,PersonalRating,Rewatches,UpdatedAt\n";
     const rows = entries
       .map((e) =>
         [
@@ -157,7 +172,7 @@ export default function LibraryPage() {
           e.personalRating ?? "",
           e.rewatchCount ?? 0,
           e.updatedAt,
-        ].join(",")
+        ].join(","),
       )
       .join("\n");
     const blob = new Blob([header + rows], { type: "text/csv;charset=utf-8;" });
@@ -172,12 +187,14 @@ export default function LibraryPage() {
   const visible = entries
     .filter((e) => {
       if (filter !== "all" && e.status !== filter) return false;
-      if (query.trim() && !e.title.toLowerCase().includes(query.toLowerCase())) return false;
+      if (query.trim() && !e.title.toLowerCase().includes(query.toLowerCase()))
+        return false;
       return true;
     })
     .sort((a, b) => {
       if (sortBy === "title") return a.title.localeCompare(b.title);
-      if (sortBy === "rating") return (b.personalRating ?? 0) - (a.personalRating ?? 0);
+      if (sortBy === "rating")
+        return (b.personalRating ?? 0) - (a.personalRating ?? 0);
       return b.updatedAt.localeCompare(a.updatedAt);
     });
 
@@ -201,7 +218,11 @@ export default function LibraryPage() {
               onClick={() => void togglePublic()}
               className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/5 px-3.5 py-2 text-xs font-medium text-white hover:border-[#c2fb55]"
             >
-              {isPublic ? <Globe className="h-3.5 w-3.5 text-[#c2fb55]" /> : <Lock className="h-3.5 w-3.5" />}
+              {isPublic ? (
+                <Globe className="h-3.5 w-3.5 text-[#c2fb55]" />
+              ) : (
+                <Lock className="h-3.5 w-3.5" />
+              )}
               {isPublic ? "Public Watchlist" : "Private Watchlist"}
             </button>
           ) : null}
@@ -227,7 +248,10 @@ export default function LibraryPage() {
           >
             <Download className="h-3.5 w-3.5" /> JSON
           </button>
-          <Link href="/watch/stats" className="uw-btn uw-btn-primary !min-h-[38px] !px-4 !text-xs">
+          <Link
+            href="/watch/stats"
+            className="uw-btn uw-btn-primary !min-h-[38px] !px-4 !text-xs"
+          >
             View Stats
           </Link>
         </div>
@@ -235,7 +259,15 @@ export default function LibraryPage() {
 
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="flex flex-wrap gap-2">
-          {["all", "want_to_watch", "watching", "completed", "favorites", "on_hold", "dropped"].map((st) => (
+          {[
+            "all",
+            "want_to_watch",
+            "watching",
+            "completed",
+            "favorites",
+            "on_hold",
+            "dropped",
+          ].map((st) => (
             <button
               key={st}
               type="button"
@@ -255,7 +287,9 @@ export default function LibraryPage() {
           <select
             aria-label="Sort library"
             value={sortBy}
-            onChange={(e) => setSortBy(e.target.value as "recent" | "title" | "rating")}
+            onChange={(e) =>
+              setSortBy(e.target.value as "recent" | "title" | "rating")
+            }
             className="rounded-lg border border-white/15 bg-[#151619] px-3 py-1.5 text-xs text-white"
           >
             <option value="recent">Recently Updated</option>
@@ -278,14 +312,28 @@ export default function LibraryPage() {
 
       {selectedIds.length > 0 ? (
         <div className="flex flex-wrap items-center gap-3 rounded-xl border border-[#c2fb55]/40 bg-[#151619] p-3 text-xs">
-          <span className="font-semibold text-[#c2fb55]">{selectedIds.length} selected</span>
-          <button type="button" onClick={() => void bulkUpdateStatus("completed")} className="rounded bg-[#c2fb55] px-2.5 py-1 font-semibold text-[#0a1002]">
+          <span className="font-semibold text-[#c2fb55]">
+            {selectedIds.length} selected
+          </span>
+          <button
+            type="button"
+            onClick={() => void bulkUpdateStatus("completed")}
+            className="rounded bg-[#c2fb55] px-2.5 py-1 font-semibold text-[#0a1002]"
+          >
             Mark Completed
           </button>
-          <button type="button" onClick={() => void bulkUpdateStatus("want_to_watch")} className="rounded border border-white/15 px-2.5 py-1 text-white">
+          <button
+            type="button"
+            onClick={() => void bulkUpdateStatus("want_to_watch")}
+            className="rounded border border-white/15 px-2.5 py-1 text-white"
+          >
             Move to Want to Watch
           </button>
-          <button type="button" onClick={() => setSelectedIds([])} className="ml-auto text-[#acadb1] hover:text-white">
+          <button
+            type="button"
+            onClick={() => setSelectedIds([])}
+            className="ml-auto text-[#acadb1] hover:text-white"
+          >
             Clear selection
           </button>
         </div>
@@ -293,8 +341,13 @@ export default function LibraryPage() {
 
       {visible.length === 0 ? (
         <div className="rounded-2xl border border-white/10 bg-[#151619] p-12 text-center">
-          <p className="text-sm text-zinc-300">Your library is empty for this filter.</p>
-          <Link href="/watch/discover" className="mt-4 inline-flex uw-btn uw-btn-primary">
+          <p className="text-sm text-zinc-300">
+            Your library is empty for this filter.
+          </p>
+          <Link
+            href="/watch/discover"
+            className="mt-4 inline-flex uw-btn uw-btn-primary"
+          >
             Browse titles
           </Link>
         </div>
@@ -304,7 +357,10 @@ export default function LibraryPage() {
             const isTv = ["tv", "miniseries", "anime"].includes(item.mediaType);
             const checked = selectedIds.includes(item.titleId);
             return (
-              <div key={item.titleId} className="flex items-center justify-between gap-4 p-4">
+              <div
+                key={item.titleId}
+                className="flex items-center justify-between gap-4 p-4"
+              >
                 <div className="flex items-center gap-3">
                   <input
                     type="checkbox"
@@ -312,22 +368,35 @@ export default function LibraryPage() {
                     checked={checked}
                     onChange={() =>
                       setSelectedIds((prev) =>
-                        checked ? prev.filter((x) => x !== item.titleId) : [...prev, item.titleId]
+                        checked
+                          ? prev.filter((x) => x !== item.titleId)
+                          : [...prev, item.titleId],
                       )
                     }
                     className="h-4 w-4 accent-[#c2fb55]"
                   />
                   <div>
                     <Link
-                      href={isTv ? `/watch/tv/${item.slug}` : `/watch/movie/${item.slug}`}
+                      href={
+                        isTv
+                          ? `/watch/tv/${item.slug}`
+                          : `/watch/movie/${item.slug}`
+                      }
                       className="text-sm font-semibold text-white hover:text-[#c2fb55]"
                     >
                       {item.title}
                     </Link>
                     <p className="mt-0.5 text-xs text-[#acadb1]">
-                      Status: <span className="capitalize text-[#c2fb55]">{item.status.replace(/_/g, " ")}</span>
-                      {item.personalRating ? ` · Rating: ${item.personalRating}/10` : ""}
-                      {item.rewatchCount ? ` · Rewatched ${item.rewatchCount}×` : ""}
+                      Status:{" "}
+                      <span className="capitalize text-[#c2fb55]">
+                        {item.status.replace(/_/g, " ")}
+                      </span>
+                      {item.personalRating
+                        ? ` · Rating: ${item.personalRating}/10`
+                        : ""}
+                      {item.rewatchCount
+                        ? ` · Rewatched ${item.rewatchCount}×`
+                        : ""}
                       {item.personalNotes ? ` · "${item.personalNotes}"` : ""}
                     </p>
                   </div>

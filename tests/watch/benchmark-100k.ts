@@ -28,7 +28,7 @@ async function runBenchmark() {
         score,
         100 + (i % 5000),
         (i % 100) + 0.5,
-      ]
+      ],
     );
   }
   await db.exec("COMMIT;");
@@ -49,9 +49,15 @@ async function runBenchmark() {
   const discMs = Date.now() - d0;
 
   console.log("=== 100,000-RECORD BENCHMARK REPORT (ISOLATED :memory: DB) ===");
-  console.log(`Inserted ${TOTAL.toLocaleString()} titles (+ FTS5 triggers) in ${insertMs} ms`);
-  console.log(`FTS5 Search latency: ${ftsMs} ms (returned ${ftsRes.length} rows)`);
-  console.log(`Combinable Discovery Filter latency: ${discMs} ms (matched ${discRes.total.toLocaleString()} rows)`);
+  console.log(
+    `Inserted ${TOTAL.toLocaleString()} titles (+ FTS5 triggers) in ${insertMs} ms`,
+  );
+  console.log(
+    `FTS5 Search latency: ${ftsMs} ms (returned ${ftsRes.length} rows)`,
+  );
+  console.log(
+    `Combinable Discovery Filter latency: ${discMs} ms (matched ${discRes.total.toLocaleString()} rows)`,
+  );
 }
 
 runBenchmark().catch((err) => {

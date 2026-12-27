@@ -1,5 +1,9 @@
 import { NextResponse } from "next/server";
-import { createSession, migrateAnonymousWatchlist, verifyPassword } from "@utilora/watch-core";
+import {
+  createSession,
+  migrateAnonymousWatchlist,
+  verifyPassword,
+} from "@utilora/watch-core";
 import { getWatchDb } from "@/lib/watch/db";
 import { SESSION_COOKIE_NAME } from "@/lib/watch/session";
 
@@ -18,7 +22,10 @@ export async function POST(req: Request) {
   const identifier = body.identifier?.trim().toLowerCase();
   const password = body.password ?? "";
   if (!identifier || !password) {
-    return NextResponse.json({ error: "Email/username and password are required." }, { status: 400 });
+    return NextResponse.json(
+      { error: "Email/username and password are required." },
+      { status: 400 },
+    );
   }
 
   const db = await getWatchDb();
@@ -34,16 +41,23 @@ export async function POST(req: Request) {
   }>(
     `SELECT id, email, username, display_name, password_hash, role, preferred_country, preferred_language
      FROM users WHERE email = ? OR username = ? LIMIT 1`,
-    [identifier, identifier]
+    [identifier, identifier],
   );
 
   if (!user || !(await verifyPassword(password, user.password_hash))) {
-    return NextResponse.json({ error: "Invalid credentials." }, { status: 401 });
+    return NextResponse.json(
+      { error: "Invalid credentials." },
+      { status: 401 },
+    );
   }
 
   let migratedCount = 0;
   if (Array.isArray(body.anonymousItems) && body.anonymousItems.length > 0) {
-    migratedCount = await migrateAnonymousWatchlist(db, user.id, body.anonymousItems);
+    migratedCount = await migrateAnonymousWatchlist(
+      db,
+      user.id,
+      body.anonymousItems,
+    );
   }
 
   const sessionId = await createSession(db, user.id);

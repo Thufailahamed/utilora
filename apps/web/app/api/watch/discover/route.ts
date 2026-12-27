@@ -9,10 +9,18 @@ export async function GET(req: Request) {
     q: searchParams.get("q") ?? undefined,
     mediaType: searchParams.get("mediaType") ?? undefined,
     genre: searchParams.get("genre") ?? undefined,
-    year: searchParams.get("year") ? Number(searchParams.get("year")) : undefined,
-    decade: searchParams.get("decade") ? Number(searchParams.get("decade")) : undefined,
-    maxRuntime: searchParams.get("maxRuntime") ? Number(searchParams.get("maxRuntime")) : undefined,
-    minRating: searchParams.get("minRating") ? Number(searchParams.get("minRating")) : undefined,
+    year: searchParams.get("year")
+      ? Number(searchParams.get("year"))
+      : undefined,
+    decade: searchParams.get("decade")
+      ? Number(searchParams.get("decade"))
+      : undefined,
+    maxRuntime: searchParams.get("maxRuntime")
+      ? Number(searchParams.get("maxRuntime"))
+      : undefined,
+    minRating: searchParams.get("minRating")
+      ? Number(searchParams.get("minRating"))
+      : undefined,
     language: searchParams.get("language") ?? undefined,
     provider: searchParams.get("provider") ?? undefined,
     region: searchParams.get("region") ?? "US",

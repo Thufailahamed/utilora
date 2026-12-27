@@ -2,7 +2,10 @@
 
 import { useEffect, useState } from "react";
 import { Sparkles, EyeOff, RotateCcw } from "lucide-react";
-import type { PersonalizedShelves, RecommendedTitle } from "@utilora/watch-core";
+import type {
+  PersonalizedShelves,
+  RecommendedTitle,
+} from "@utilora/watch-core";
 import { PosterCard } from "@/components/watch/PosterCard";
 
 export default function RecommendationsPage() {
@@ -10,7 +13,9 @@ export default function RecommendationsPage() {
   const [hideWatched, setHideWatched] = useState(true);
 
   async function load() {
-    const res = await fetch(`/api/watch/recommendations?hideWatched=${hideWatched}`);
+    const res = await fetch(
+      `/api/watch/recommendations?hideWatched=${hideWatched}`,
+    );
     if (res.ok) setShelves(await res.json());
   }
 
@@ -45,7 +50,9 @@ export default function RecommendationsPage() {
           {items.map((item) => (
             <div key={item.id} className="space-y-2">
               <PosterCard item={item} />
-              <p className="line-clamp-2 text-[11px] text-[#c2fb55]">{item.reasons[0]}</p>
+              <p className="line-clamp-2 text-[11px] text-[#c2fb55]">
+                {item.reasons[0]}
+              </p>
               <button
                 type="button"
                 onClick={() => void dismiss(item.id)}
@@ -68,7 +75,8 @@ export default function RecommendationsPage() {
             <Sparkles className="h-7 w-7 text-[#c2fb55]" /> For you
           </h1>
           <p className="mt-1 text-sm text-[#acadb1]">
-            Deterministic recommendations explained by your ratings, genres, languages, and library.
+            Deterministic recommendations explained by your ratings, genres,
+            languages, and library.
           </p>
         </div>
 
@@ -77,10 +85,13 @@ export default function RecommendationsPage() {
             type="button"
             onClick={() => setHideWatched((v) => !v)}
             className={`inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-xs font-semibold ${
-              hideWatched ? "bg-[#c2fb55] text-[#0a1002]" : "border border-white/15 text-white"
+              hideWatched
+                ? "bg-[#c2fb55] text-[#0a1002]"
+                : "border border-white/15 text-white"
             }`}
           >
-            <EyeOff className="h-3.5 w-3.5" /> {hideWatched ? "Hiding Watched" : "Showing Watched"}
+            <EyeOff className="h-3.5 w-3.5" />{" "}
+            {hideWatched ? "Hiding Watched" : "Showing Watched"}
           </button>
           <button
             type="button"
@@ -101,7 +112,10 @@ export default function RecommendationsPage() {
           {renderShelf("Because you watched", shelves.becauseYouWatched)}
           {renderShelf("Because you liked", shelves.becauseYouLiked)}
           {renderShelf("Hidden gems for you", shelves.hiddenGems)}
-          {renderShelf("Discover something different", shelves.discoverDifferent)}
+          {renderShelf(
+            "Discover something different",
+            shelves.discoverDifferent,
+          )}
         </div>
       )}
     </div>

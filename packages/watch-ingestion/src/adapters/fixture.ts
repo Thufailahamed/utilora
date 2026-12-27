@@ -11,7 +11,10 @@ export class DevFixtureAdapter implements ProviderAdapter {
   readonly requiresCommercialLicense = false;
   readonly rateLimitPerSecond = 1000;
 
-  async fetchPage(cursor?: string | null, limit = 25): Promise<ProviderPageResult> {
+  async fetchPage(
+    cursor?: string | null,
+    limit = 25,
+  ): Promise<ProviderPageResult> {
     const offset = cursor ? Number(cursor) : 0;
     const slice = DEV_FIXTURE_TITLES.slice(offset, offset + limit);
     const nextOffset = offset + slice.length;

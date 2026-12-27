@@ -34,7 +34,9 @@ export async function getWatchDb(): Promise<DbAdapter> {
         path.resolve(process.cwd(), "../../.data/utilora-watch.db");
       const db = getLocalDb(dbPath);
       await runMigrations(db);
-      const count = await db.get<{ cnt: number }>(`SELECT COUNT(*) as cnt FROM titles`);
+      const count = await db.get<{ cnt: number }>(
+        `SELECT COUNT(*) as cnt FROM titles`,
+      );
       if (!count || count.cnt === 0) {
         await seedDatabase(db);
       }

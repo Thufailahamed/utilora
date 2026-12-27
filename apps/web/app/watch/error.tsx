@@ -12,7 +12,9 @@ export default function WatchError({
   return (
     <div className="mx-auto max-w-lg rounded-2xl border border-white/10 bg-[#151619] p-10 text-center space-y-4">
       <h1 className="text-2xl font-bold text-white">Something went wrong</h1>
-      <p className="text-sm text-[#acadb1]">{error.message || "Unexpected rendering error."}</p>
+      <p className="text-sm text-[#acadb1]">
+        {error.message || "Unexpected rendering error."}
+      </p>
       <div className="flex justify-center gap-3 pt-2">
         <button type="button" onClick={reset} className="uw-btn uw-btn-primary">
           Try again

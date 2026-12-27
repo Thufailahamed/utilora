@@ -21,9 +21,9 @@ export async function runMigrations(db: DbAdapter): Promise<string[]> {
     .sort();
 
   const applied = new Set(
-    (await db.all<{ version: string }>("SELECT version FROM schema_migrations")).map(
-      (r) => r.version
-    )
+    (
+      await db.all<{ version: string }>("SELECT version FROM schema_migrations")
+    ).map((r) => r.version),
   );
 
   const newlyApplied: string[] = [];
@@ -37,14 +37,17 @@ export async function runMigrations(db: DbAdapter): Promise<string[]> {
   return newlyApplied;
 }
 
-if (import.meta.url === `file://${process.argv[1]}` || process.argv[1]?.endsWith("migrate.ts")) {
+if (
+  import.meta.url === `file://${process.argv[1]}` ||
+  process.argv[1]?.endsWith("migrate.ts")
+) {
   const db = getLocalDb();
   runMigrations(db)
     .then((applied) => {
       console.log(
         applied.length > 0
           ? `Applied migrations: ${applied.join(", ")}`
-          : "Database schema is already up to date."
+          : "Database schema is already up to date.",
       );
       process.exit(0);
     })

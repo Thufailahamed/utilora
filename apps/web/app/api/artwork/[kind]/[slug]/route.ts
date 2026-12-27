@@ -28,7 +28,7 @@ function escapeXml(str: string): string {
 
 export async function GET(
   _req: Request,
-  context: { params: Promise<{ kind: string; slug: string }> }
+  context: { params: Promise<{ kind: string; slug: string }> },
 ) {
   const { kind, slug } = await context.params;
   const db = await getWatchDb();
@@ -37,9 +37,10 @@ export async function GET(
     release_year: number | null;
     media_type: string;
     original_language: string;
-  }>(`SELECT title, release_year, media_type, original_language FROM titles WHERE slug = ? LIMIT 1`, [
-    slug,
-  ]);
+  }>(
+    `SELECT title, release_year, media_type, original_language FROM titles WHERE slug = ? LIMIT 1`,
+    [slug],
+  );
 
   const title = row?.title ?? slug.replace(/-/g, " ").toUpperCase();
   const year = row?.release_year ? String(row.release_year) : "2026";
@@ -88,7 +89,7 @@ export async function GET(
     .slice(0, 4)
     .map(
       (line, idx) =>
-        `<text x="36" y="${520 + idx * 42}" fill="#f8fafc" font-family="Georgia, serif" font-size="34" font-weight="700">${escapeXml(line)}</text>`
+        `<text x="36" y="${520 + idx * 42}" fill="#f8fafc" font-family="Georgia, serif" font-size="34" font-weight="700">${escapeXml(line)}</text>`,
     )
     .join("\n  ")}
   <text x="36" y="${h - 32}" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="12" letter-spacing="2">ZAPPYKIT WATCH ARCHIVE</text>`

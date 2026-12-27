@@ -241,9 +241,11 @@ The local snapshot now has 2,060 repositories and 100 guides. The [verification 
 ## Discover · December 2026
 
 The website header, universal search and workspace link to /discover. The reviewed resource registry drives static profiles, local filters, curated collections and REST and MCP discovery. See [Discover](DISCOVER.md) for the source registry, publication instructions and outstanding work.
+
 ## Discover gallery refresh
 
 The directory uses a three-column gallery with a compact filter bar, responsive grid, masonry and list views. Editorial subjects can overlap. The original resource categories remain available in Filters. Three entries have sourced project previews and the other 71 use illustrated covers. The [Discover report](DISCOVER.md) records the preview credits, licensing and remaining work.
+
 ## Discover homepage thumbnails
 
 The local review server shows 59 homepage screenshots in place of the illustrated covers. Fifteen destinations returned HTTP errors and now show a domain label with a visit link. The [Discover report](DISCOVER.md) lists the affected sites and how to add reviewed captures. The files remain private pending publication permission.

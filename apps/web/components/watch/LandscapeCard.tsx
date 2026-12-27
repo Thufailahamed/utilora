@@ -3,9 +3,16 @@ import type { TitleCard } from "@utilora/watch-core";
 import { titleHref } from "./PosterCard";
 import { RatingBadge } from "./RatingBadge";
 
-export function LandscapeCard({ item, subtitle }: { item: TitleCard; subtitle?: string }) {
+export function LandscapeCard({
+  item,
+  subtitle,
+}: {
+  item: TitleCard;
+  subtitle?: string;
+}) {
   const href = titleHref(item);
-  const backdropSrc = item.backdrop_path || `/api/artwork/backdrop/${item.slug}`;
+  const backdropSrc =
+    item.backdrop_path || `/api/artwork/backdrop/${item.slug}`;
 
   return (
     <Link href={href} className="group flex flex-col gap-2 focus:outline-none">
@@ -25,7 +32,9 @@ export function LandscapeCard({ item, subtitle }: { item: TitleCard; subtitle?: 
             <h3 className="line-clamp-1 text-base font-semibold text-white group-hover:text-amber-300">
               {item.title}
             </h3>
-            {subtitle ? <p className="line-clamp-1 text-xs text-zinc-300">{subtitle}</p> : null}
+            {subtitle ? (
+              <p className="line-clamp-1 text-xs text-zinc-300">{subtitle}</p>
+            ) : null}
           </div>
           <RatingBadge score={item.vote_average} />
         </div>

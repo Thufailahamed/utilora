@@ -25,9 +25,13 @@ export async function PATCH(req: Request) {
       body.preferredCountry ? body.preferredCountry.toUpperCase() : null,
       body.preferredLanguage ? body.preferredLanguage.toLowerCase() : null,
       body.displayName ? body.displayName.trim() : null,
-      typeof body.isPublicProfile === "boolean" ? (body.isPublicProfile ? 1 : 0) : null,
+      typeof body.isPublicProfile === "boolean"
+        ? body.isPublicProfile
+          ? 1
+          : 0
+        : null,
       user.id,
-    ]
+    ],
   );
   const updated = await getCurrentUser();
   return NextResponse.json({ user: updated });

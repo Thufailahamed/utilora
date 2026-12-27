@@ -28,9 +28,11 @@ test.describe("Utilora Watch — Phase 12 Visual & E2E Verification", () => {
       await page.goto("/watch", { waitUntil: "networkidle" });
 
       const hasOverflow = await page.evaluate(
-        () => document.documentElement.scrollWidth > window.innerWidth + 2
+        () => document.documentElement.scrollWidth > window.innerWidth + 2,
       );
-      expect(hasOverflow, `Horizontal overflow detected at ${vp.name}`).toBe(false);
+      expect(hasOverflow, `Horizontal overflow detected at ${vp.name}`).toBe(
+        false,
+      );
 
       const brokenImages = await page.evaluate(() => {
         return Array.from(document.querySelectorAll("img"))
@@ -65,16 +67,22 @@ test.describe("Utilora Watch — Phase 12 Visual & E2E Verification", () => {
     // Keyboard search shortcut (Ctrl+K) + Escape
     await page.goto("/watch");
     await page.keyboard.press("Control+k");
-    await expect(page.getByRole("dialog", { name: "Search titles" })).toBeVisible();
+    await expect(
+      page.getByRole("dialog", { name: "Search titles" }),
+    ).toBeVisible();
     await page.keyboard.press("Escape");
 
     // 1. Search for a movie via Discovery
     await page.goto("/watch/discover?q=Silent+Orbit");
-    await expect(page.getByText("Chronicle of the Silent Orbit").first()).toBeVisible();
+    await expect(
+      page.getByText("Chronicle of the Silent Orbit").first(),
+    ).toBeVisible();
 
     // 2. Open movie details + browser back check
     await page.getByText("Chronicle of the Silent Orbit").first().click();
-    await expect(page).toHaveURL(/\/watch\/movie\/chronicle-of-the-silent-orbit/);
+    await expect(page).toHaveURL(
+      /\/watch\/movie\/chronicle-of-the-silent-orbit/,
+    );
     await page.goBack();
     await expect(page).toHaveURL(/\/watch\/discover/);
     await page.goForward();
@@ -85,16 +93,22 @@ test.describe("Utilora Watch — Phase 12 Visual & E2E Verification", () => {
 
     // 4. Refresh and verify persistence
     await page.reload();
-    await expect(page.getByLabel("Watchlist Status")).toHaveValue("want_to_watch");
+    await expect(page.getByLabel("Watchlist Status")).toHaveValue(
+      "want_to_watch",
+    );
 
     // 5. Register an account & 6. Migrate anonymous watchlist
     await page.goto("/watch/auth");
     await page.getByRole("button", { name: "Create Account" }).click();
-    await page.locator('input[type="email"]').fill(`user_${unique}@utilora.dev`);
+    await page
+      .locator('input[type="email"]')
+      .fill(`user_${unique}@utilora.dev`);
     await page.locator('input[type="text"]').nth(0).fill(`user_${unique}`);
     await page.locator('input[type="text"]').nth(1).fill(`User ${unique}`);
     await page.locator('input[type="password"]').fill("securepass123");
-    await page.getByRole("button", { name: /Create Account & Migrate Watchlist/i }).click();
+    await page
+      .getByRole("button", { name: /Create Account & Migrate Watchlist/i })
+      .click();
     await expect(page.getByText(`@user_${unique}`)).toBeVisible();
 
     // Verify migrated item appears in DB-backed library
@@ -106,7 +120,9 @@ test.describe("Utilora Watch — Phase 12 Visual & E2E Verification", () => {
     await page.getByLabel("Watchlist Status").selectOption("completed");
     await page.waitForTimeout(300);
     await page.goto("/watch/stats");
-    await expect(page.getByText("Completed Titles", { exact: true })).toBeVisible();
+    await expect(
+      page.getByText("Completed Titles", { exact: true }),
+    ).toBeVisible();
     await expect(page.getByText("1", { exact: true }).first()).toBeVisible();
 
     // 9. Personalized recommendations (/watch/recommendations) & Mood (/watch/mood)
@@ -122,7 +138,9 @@ test.describe("Utilora Watch — Phase 12 Visual & E2E Verification", () => {
 
     // 11. Track a television episode
     await page.goto("/watch/tv/glass-meridian");
-    await page.getByRole("button", { name: /Mark Zero Margin as watched/i }).click();
+    await page
+      .getByRole("button", { name: /Mark Zero Margin as watched/i })
+      .click();
     await expect(page.getByText(/1 \/ 4 episodes watched/)).toBeVisible();
 
     // Verify key new interactive tools render & compute

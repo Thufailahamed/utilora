@@ -60,7 +60,11 @@ export function CarouselRow({
           <h2 className="text-[clamp(1.4rem,2.05vw,2.35rem)] font-semibold tracking-[-0.045em] text-white">
             {title}
           </h2>
-          {subtitle ? <p className="mt-0.5 text-xs text-[#acadb1] sm:text-sm">{subtitle}</p> : null}
+          {subtitle ? (
+            <p className="mt-0.5 text-xs text-[#acadb1] sm:text-sm">
+              {subtitle}
+            </p>
+          ) : null}
         </div>
 
         <div className="flex items-center gap-2.5">
@@ -95,7 +99,11 @@ export function CarouselRow({
 
       <div ref={railRef} className="uw-rail">
         {items.map((item, idx) => (
-          <PosterCard key={item.id} item={item} priority={priority && idx < 6} />
+          <PosterCard
+            key={item.id}
+            item={item}
+            priority={priority && idx < 6}
+          />
         ))}
       </div>
     </section>

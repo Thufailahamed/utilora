@@ -29,7 +29,8 @@ export default function ComparePage() {
           <Scale className="h-7 w-7 text-amber-400" /> Movie & Series Comparison
         </h1>
         <p className="mt-1 text-sm text-zinc-400">
-          Compare two titles side-by-side on ratings, runtime, language, and format.
+          Compare two titles side-by-side on ratings, runtime, language, and
+          format.
         </p>
       </div>
 
@@ -40,7 +41,9 @@ export default function ComparePage() {
           className="rounded-lg border border-white/10 bg-zinc-950 px-3 py-2.5 text-sm text-white"
         >
           {titles.map((t) => (
-            <option key={t.id} value={t.slug}>{t.title}</option>
+            <option key={t.id} value={t.slug}>
+              {t.title}
+            </option>
           ))}
         </select>
         <select
@@ -49,7 +52,9 @@ export default function ComparePage() {
           className="rounded-lg border border-white/10 bg-zinc-950 px-3 py-2.5 text-sm text-white"
         >
           {titles.map((t) => (
-            <option key={t.id} value={t.slug}>{t.title}</option>
+            <option key={t.id} value={t.slug}>
+              {t.title}
+            </option>
           ))}
         </select>
       </div>
@@ -65,11 +70,39 @@ export default function ComparePage() {
               </tr>
             </thead>
             <tbody className="divide-y divide-white/10 text-zinc-300">
-              <tr><td className="p-4 text-zinc-400">Format</td><td className="p-4 uppercase">{left.media_type}</td><td className="p-4 uppercase">{right.media_type}</td></tr>
-              <tr><td className="p-4 text-zinc-400">Release Year</td><td className="p-4">{left.release_year ?? "TBA"}</td><td className="p-4">{right.release_year ?? "TBA"}</td></tr>
-              <tr><td className="p-4 text-zinc-400">Rating</td><td className="p-4 text-amber-400 font-semibold">{left.vote_average.toFixed(1)}/10</td><td className="p-4 text-amber-400 font-semibold">{right.vote_average.toFixed(1)}/10</td></tr>
-              <tr><td className="p-4 text-zinc-400">Runtime</td><td className="p-4">{left.runtime_minutes ? `${left.runtime_minutes} min` : "—"}</td><td className="p-4">{right.runtime_minutes ? `${right.runtime_minutes} min` : "—"}</td></tr>
-              <tr><td className="p-4 text-zinc-400">Language</td><td className="p-4 uppercase">{left.original_language}</td><td className="p-4 uppercase">{right.original_language}</td></tr>
+              <tr>
+                <td className="p-4 text-zinc-400">Format</td>
+                <td className="p-4 uppercase">{left.media_type}</td>
+                <td className="p-4 uppercase">{right.media_type}</td>
+              </tr>
+              <tr>
+                <td className="p-4 text-zinc-400">Release Year</td>
+                <td className="p-4">{left.release_year ?? "TBA"}</td>
+                <td className="p-4">{right.release_year ?? "TBA"}</td>
+              </tr>
+              <tr>
+                <td className="p-4 text-zinc-400">Rating</td>
+                <td className="p-4 text-amber-400 font-semibold">
+                  {left.vote_average.toFixed(1)}/10
+                </td>
+                <td className="p-4 text-amber-400 font-semibold">
+                  {right.vote_average.toFixed(1)}/10
+                </td>
+              </tr>
+              <tr>
+                <td className="p-4 text-zinc-400">Runtime</td>
+                <td className="p-4">
+                  {left.runtime_minutes ? `${left.runtime_minutes} min` : "—"}
+                </td>
+                <td className="p-4">
+                  {right.runtime_minutes ? `${right.runtime_minutes} min` : "—"}
+                </td>
+              </tr>
+              <tr>
+                <td className="p-4 text-zinc-400">Language</td>
+                <td className="p-4 uppercase">{left.original_language}</td>
+                <td className="p-4 uppercase">{right.original_language}</td>
+              </tr>
             </tbody>
           </table>
         </div>

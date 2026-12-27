@@ -42,7 +42,7 @@ export function WhereToWatchPanel({
     setLoading(true);
     try {
       const res = await fetch(
-        `/api/watch/availability?titleId=${encodeURIComponent(titleId)}&region=${encodeURIComponent(nextRegion)}`
+        `/api/watch/availability?titleId=${encodeURIComponent(titleId)}&region=${encodeURIComponent(nextRegion)}`,
       );
       if (res.ok) {
         const data = (await res.json()) as { items: AvailabilityItem[] };
@@ -61,7 +61,8 @@ export function WhereToWatchPanel({
             <Globe className="h-4 w-4 text-amber-400" /> Where to Watch
           </h2>
           <p className="text-xs text-zinc-400">
-            Verified legal streaming, rental, and purchase availability by country.
+            Verified legal streaming, rental, and purchase availability by
+            country.
           </p>
         </div>
 
@@ -83,8 +84,9 @@ export function WhereToWatchPanel({
         <div className="h-14 animate-pulse rounded-lg bg-white/5" />
       ) : items.length === 0 ? (
         <div className="rounded-lg border border-dashed border-white/10 bg-black/20 p-4 text-xs text-zinc-400">
-          No verified streaming availability recorded for <strong>{region}</strong> yet. ZappyKit
-          Watch never assumes global availability or fabricates streaming links.
+          No verified streaming availability recorded for{" "}
+          <strong>{region}</strong> yet. ZappyKit Watch never assumes global
+          availability or fabricates streaming links.
         </div>
       ) : (
         <div className="space-y-3">
@@ -106,7 +108,8 @@ export function WhereToWatchPanel({
             ))}
           </div>
           <p className="flex items-center gap-1.5 text-[11px] text-zinc-500">
-            <Clock className="h-3 w-3" /> Last verified: {items[0]?.verified_at.slice(0, 10)}
+            <Clock className="h-3 w-3" /> Last verified:{" "}
+            {items[0]?.verified_at.slice(0, 10)}
           </p>
         </div>
       )}

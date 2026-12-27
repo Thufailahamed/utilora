@@ -7,7 +7,10 @@ import { TvEpisodeBrowser } from "./TvEpisodeBrowser";
 import { PosterCard } from "./PosterCard";
 import { AdSlot } from "./AdSlot";
 import { ReviewsPanel } from "./ReviewsPanel";
-import { getAuthorizedBackdrop, getAuthorizedPoster } from "@/lib/watch/artwork";
+import {
+  getAuthorizedBackdrop,
+  getAuthorizedPoster,
+} from "@/lib/watch/artwork";
 
 type TitleDetail = NonNullable<Awaited<ReturnType<typeof getTitleDetail>>>;
 
@@ -27,7 +30,8 @@ export function TitleDetailView({ detail }: { detail: TitleDetail }) {
     normalizedScore: number;
   }>;
 
-  const isTv = mediaType === "tv" || mediaType === "miniseries" || mediaType === "anime";
+  const isTv =
+    mediaType === "tv" || mediaType === "miniseries" || mediaType === "anime";
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": isTv ? "TVSeries" : "Movie",
@@ -48,7 +52,11 @@ export function TitleDetailView({ detail }: { detail: TitleDetail }) {
       <section className="relative overflow-hidden rounded-2xl border border-white/10 bg-[#111216]">
         {backdropSrc ? (
           <div className="absolute inset-0">
-            <img src={backdropSrc} alt="" className="h-full w-full object-cover opacity-35" />
+            <img
+              src={backdropSrc}
+              alt=""
+              className="h-full w-full object-cover opacity-35"
+            />
             <div className="absolute inset-0 bg-gradient-to-t from-[#090a0c] via-[#090a0c]/80 to-transparent" />
           </div>
         ) : null}
@@ -56,14 +64,22 @@ export function TitleDetailView({ detail }: { detail: TitleDetail }) {
         <div className="relative grid gap-8 p-6 sm:p-10 md:grid-cols-[220px_1fr]">
           <div className="aspect-[2/3] w-44 overflow-hidden rounded-xl border border-white/15 bg-[#15161b] shadow-2xl sm:w-full">
             {posterSrc ? (
-              <img src={posterSrc} alt={title} className="h-full w-full object-cover" />
+              <img
+                src={posterSrc}
+                alt={title}
+                className="h-full w-full object-cover"
+              />
             ) : (
               <div className="flex h-full w-full flex-col justify-between p-5">
                 <span className="text-[11px] font-semibold uppercase tracking-widest text-[#acadb1]">
                   {mediaType} · {String(t.original_language).toUpperCase()}
                 </span>
-                <p className="font-serif text-xl font-semibold text-white">{title}</p>
-                <span className="text-xs text-zinc-500">{String(t.release_year ?? "TBA")}</span>
+                <p className="font-serif text-xl font-semibold text-white">
+                  {title}
+                </p>
+                <span className="text-xs text-zinc-500">
+                  {String(t.release_year ?? "TBA")}
+                </span>
               </div>
             )}
           </div>
@@ -72,7 +88,9 @@ export function TitleDetailView({ detail }: { detail: TitleDetail }) {
             <div className="flex flex-wrap items-center gap-2 text-xs font-semibold uppercase tracking-wider text-amber-400">
               <span>{mediaType}</span>
               {t.release_year ? <span>· {String(t.release_year)}</span> : null}
-              {t.runtime_minutes ? <span>· {String(t.runtime_minutes)} min</span> : null}
+              {t.runtime_minutes ? (
+                <span>· {String(t.runtime_minutes)} min</span>
+              ) : null}
               {t.certification ? (
                 <span className="rounded border border-white/20 px-1.5 py-0.5 text-[10px] text-zinc-200">
                   {String(t.certification)}
@@ -81,17 +99,30 @@ export function TitleDetailView({ detail }: { detail: TitleDetail }) {
             </div>
 
             <div>
-              <h1 className="font-serif text-3xl font-bold text-white sm:text-5xl">{title}</h1>
+              <h1 className="font-serif text-3xl font-bold text-white sm:text-5xl">
+                {title}
+              </h1>
               {originalTitle !== title ? (
-                <p className="mt-1 text-sm text-zinc-400">Original title: {originalTitle}</p>
+                <p className="mt-1 text-sm text-zinc-400">
+                  Original title: {originalTitle}
+                </p>
               ) : null}
             </div>
 
-            {t.tagline ? <p className="text-base italic text-zinc-300">&ldquo;{String(t.tagline)}&rdquo;</p> : null}
+            {t.tagline ? (
+              <p className="text-base italic text-zinc-300">
+                &ldquo;{String(t.tagline)}&rdquo;
+              </p>
+            ) : null}
 
             <div className="flex flex-wrap items-center gap-2.5">
               {ratings.map((r) => (
-                <RatingBadge key={r.source} score={r.normalizedScore} source={r.source} size="md" />
+                <RatingBadge
+                  key={r.source}
+                  score={r.normalizedScore}
+                  source={r.source}
+                  size="md"
+                />
               ))}
               {detail.genres.map((g) => (
                 <Link
@@ -140,7 +171,9 @@ export function TitleDetailView({ detail }: { detail: TitleDetail }) {
 
           {t.official_trailer_url ? (
             <section className="space-y-3">
-              <h2 className="text-lg font-semibold text-white">Official Trailer</h2>
+              <h2 className="text-lg font-semibold text-white">
+                Official Trailer
+              </h2>
               <div className="aspect-video overflow-hidden rounded-xl border border-white/10 bg-black">
                 <iframe
                   src={String(t.official_trailer_url)}
@@ -165,9 +198,13 @@ export function TitleDetailView({ detail }: { detail: TitleDetail }) {
                     className="flex items-center justify-between rounded-xl border border-white/10 bg-zinc-900/50 p-3.5 transition hover:border-amber-400/40"
                   >
                     <div>
-                      <p className="text-sm font-semibold text-white">{c.name}</p>
+                      <p className="text-sm font-semibold text-white">
+                        {c.name}
+                      </p>
                       <p className="text-xs text-zinc-400">
-                        {c.character_name ? `as ${c.character_name}` : c.job_title ?? c.role_type}
+                        {c.character_name
+                          ? `as ${c.character_name}`
+                          : (c.job_title ?? c.role_type)}
                       </p>
                     </div>
                     <span className="text-xs uppercase tracking-wider text-amber-400">
@@ -179,40 +216,55 @@ export function TitleDetailView({ detail }: { detail: TitleDetail }) {
             </section>
           ) : null}
 
-          <ReviewsPanel titleId={String(t.id)} initialReviews={detail.reviews} />
+          <ReviewsPanel
+            titleId={String(t.id)}
+            initialReviews={detail.reviews}
+          />
         </div>
 
         {/* Sidebar */}
         <aside className="space-y-6">
           <div className="rounded-xl border border-white/10 bg-zinc-900/60 p-5 space-y-3 text-xs">
-            <h3 className="text-sm font-semibold text-white">Metadata & Provenance</h3>
+            <h3 className="text-sm font-semibold text-white">
+              Metadata & Provenance
+            </h3>
             <dl className="space-y-2 text-zinc-400">
               <div className="flex justify-between">
                 <dt>Original Language</dt>
-                <dd className="font-medium uppercase text-zinc-200">{String(t.original_language)}</dd>
+                <dd className="font-medium uppercase text-zinc-200">
+                  {String(t.original_language)}
+                </dd>
               </div>
               {t.network ? (
                 <div className="flex justify-between">
                   <dt>Network</dt>
-                  <dd className="font-medium text-zinc-200">{String(t.network)}</dd>
+                  <dd className="font-medium text-zinc-200">
+                    {String(t.network)}
+                  </dd>
                 </div>
               ) : null}
               {t.series_status ? (
                 <div className="flex justify-between">
                   <dt>Series Status</dt>
-                  <dd className="font-medium capitalize text-zinc-200">{String(t.series_status)}</dd>
+                  <dd className="font-medium capitalize text-zinc-200">
+                    {String(t.series_status)}
+                  </dd>
                 </div>
               ) : null}
               <div className="flex justify-between">
                 <dt>Data Provenance</dt>
-                <dd className="font-mono text-amber-400">{String(t.provenance_source)}</dd>
+                <dd className="font-mono text-amber-400">
+                  {String(t.provenance_source)}
+                </dd>
               </div>
             </dl>
           </div>
 
           {detail.collections.length > 0 ? (
             <div className="rounded-xl border border-white/10 bg-zinc-900/60 p-5 space-y-3">
-              <h3 className="text-sm font-semibold text-white">Featured in Collections</h3>
+              <h3 className="text-sm font-semibold text-white">
+                Featured in Collections
+              </h3>
               <ul className="space-y-2 text-xs">
                 {detail.collections.map((col) => (
                   <li key={col.id}>
@@ -230,7 +282,9 @@ export function TitleDetailView({ detail }: { detail: TitleDetail }) {
 
           {detail.franchises.length > 0 ? (
             <div className="rounded-xl border border-white/10 bg-zinc-900/60 p-5 space-y-2">
-              <h3 className="text-sm font-semibold text-white">Franchise Watch Order</h3>
+              <h3 className="text-sm font-semibold text-white">
+                Franchise Watch Order
+              </h3>
               {detail.franchises.map((f) => (
                 <Link
                   key={f.id}

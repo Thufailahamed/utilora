@@ -14,7 +14,9 @@ export default function RatingGuessPage() {
   useEffect(() => {
     fetch("/api/watch/discover?limit=12")
       .then((r) => r.json())
-      .then((d: { items: TitleCard[] }) => setPool(d.items.filter((t) => t.vote_average > 0)));
+      .then((d: { items: TitleCard[] }) =>
+        setPool(d.items.filter((t) => t.vote_average > 0)),
+      );
   }, []);
 
   const current = pool[idx];
@@ -36,7 +38,10 @@ export default function RatingGuessPage() {
 
           <div className="space-y-2">
             <label className="block text-sm text-[#acadb1]">
-              Your guess: <strong className="text-[#c2fb55]">{guess.toFixed(1)} / 10</strong>
+              Your guess:{" "}
+              <strong className="text-[#c2fb55]">
+                {guess.toFixed(1)} / 10
+              </strong>
             </label>
             <input
               type="range"
@@ -53,11 +58,13 @@ export default function RatingGuessPage() {
           {submitted ? (
             <div className="rounded-xl bg-black/30 p-4 text-sm">
               <p className="flex items-center gap-2 font-semibold text-white">
-                <Star className="h-4 w-4 text-[#c2fb55] fill-current" /> Actual Rating:{" "}
-                {current.vote_average.toFixed(1)} / 10
+                <Star className="h-4 w-4 text-[#c2fb55] fill-current" /> Actual
+                Rating: {current.vote_average.toFixed(1)} / 10
               </p>
               <p className="mt-1 text-xs text-[#acadb1]">
-                {diff <= 0.5 ? "Bullseye! Within ±0.5." : `Off by ${diff.toFixed(1)}.`}
+                {diff <= 0.5
+                  ? "Bullseye! Within ±0.5."
+                  : `Off by ${diff.toFixed(1)}.`}
               </p>
             </div>
           ) : null}

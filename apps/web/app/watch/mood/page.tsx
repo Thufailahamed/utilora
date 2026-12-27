@@ -6,9 +6,22 @@ import type { RecommendedTitle } from "@utilora/watch-core";
 import { PosterCard } from "@/components/watch/PosterCard";
 
 const MOODS = [
-  "happy", "relaxed", "romantic", "emotional", "excited", "adventurous",
-  "thought-provoking", "inspirational", "nostalgic", "suspenseful",
-  "comforting", "mind-bending", "funny", "scary", "motivational", "family-friendly",
+  "happy",
+  "relaxed",
+  "romantic",
+  "emotional",
+  "excited",
+  "adventurous",
+  "thought-provoking",
+  "inspirational",
+  "nostalgic",
+  "suspenseful",
+  "comforting",
+  "mind-bending",
+  "funny",
+  "scary",
+  "motivational",
+  "family-friendly",
 ];
 
 const PROVIDERS = [
@@ -22,9 +35,13 @@ const PROVIDERS = [
 ];
 
 export default function MoodDiscoveryPage() {
-  const [selectedMoods, setSelectedMoods] = useState<string[]>(["thought-provoking"]);
+  const [selectedMoods, setSelectedMoods] = useState<string[]>([
+    "thought-provoking",
+  ]);
   const [maxMinutes, setMaxMinutes] = useState<number>(150);
-  const [company, setCompany] = useState<"alone" | "friends" | "family">("alone");
+  const [company, setCompany] = useState<"alone" | "friends" | "family">(
+    "alone",
+  );
   const [languages, setLanguages] = useState<string[]>([]);
   const [providers, setProviders] = useState<string[]>([]);
   const [results, setResults] = useState<RecommendedTitle[]>([]);
@@ -32,8 +49,14 @@ export default function MoodDiscoveryPage() {
   const [hasSearched, setHasSearched] = useState(false);
   const [excluded, setExcluded] = useState<string[]>([]);
 
-  function toggleItem(list: string[], setList: (v: string[]) => void, item: string) {
-    setList(list.includes(item) ? list.filter((x) => x !== item) : [...list, item]);
+  function toggleItem(
+    list: string[],
+    setList: (v: string[]) => void,
+    item: string,
+  ) {
+    setList(
+      list.includes(item) ? list.filter((x) => x !== item) : [...list, item],
+    );
   }
 
   async function findMatches(extraExcluded: string[] = excluded) {
@@ -71,13 +94,16 @@ export default function MoodDiscoveryPage() {
           Find Your Next Watch
         </h1>
         <p className="mt-2 max-w-2xl text-sm text-zinc-400">
-          Tell us how you&apos;re feeling, how much time you have, and who&apos;s watching. Zero paid LLM
-          latency — instant, explainable recommendations.
+          Tell us how you&apos;re feeling, how much time you have, and
+          who&apos;s watching. Zero paid LLM latency — instant, explainable
+          recommendations.
         </p>
 
         <div className="mt-8 space-y-6">
           <div>
-            <h2 className="mb-2.5 text-sm font-semibold text-white">1. How are you feeling today?</h2>
+            <h2 className="mb-2.5 text-sm font-semibold text-white">
+              1. How are you feeling today?
+            </h2>
             <div className="flex flex-wrap gap-2">
               {MOODS.map((m) => {
                 const active = selectedMoods.includes(m);
@@ -85,7 +111,9 @@ export default function MoodDiscoveryPage() {
                   <button
                     key={m}
                     type="button"
-                    onClick={() => toggleItem(selectedMoods, setSelectedMoods, m)}
+                    onClick={() =>
+                      toggleItem(selectedMoods, setSelectedMoods, m)
+                    }
                     className={`rounded-full px-3.5 py-1.5 text-xs font-medium capitalize transition ${
                       active
                         ? "bg-amber-400 text-zinc-950"
@@ -101,7 +129,9 @@ export default function MoodDiscoveryPage() {
 
           <div className="grid gap-6 sm:grid-cols-3">
             <div>
-              <h2 className="mb-2 text-sm font-semibold text-white">2. How much time do you have?</h2>
+              <h2 className="mb-2 text-sm font-semibold text-white">
+                2. How much time do you have?
+              </h2>
               <select
                 value={maxMinutes}
                 onChange={(e) => setMaxMinutes(Number(e.target.value))}
@@ -116,7 +146,9 @@ export default function MoodDiscoveryPage() {
             </div>
 
             <div>
-              <h2 className="mb-2 text-sm font-semibold text-white">3. Who are you watching with?</h2>
+              <h2 className="mb-2 text-sm font-semibold text-white">
+                3. Who are you watching with?
+              </h2>
               <div className="flex gap-2">
                 {(["alone", "friends", "family"] as const).map((c) => (
                   <button
@@ -136,7 +168,9 @@ export default function MoodDiscoveryPage() {
             </div>
 
             <div>
-              <h2 className="mb-2 text-sm font-semibold text-white">4. Preferred languages</h2>
+              <h2 className="mb-2 text-sm font-semibold text-white">
+                4. Preferred languages
+              </h2>
               <div className="flex flex-wrap gap-1.5">
                 {["en", "ko", "ja", "ta", "ml", "fr"].map((lang) => (
                   <button
@@ -157,7 +191,9 @@ export default function MoodDiscoveryPage() {
           </div>
 
           <div>
-            <h2 className="mb-2 text-sm font-semibold text-white">5. Your streaming subscriptions (optional)</h2>
+            <h2 className="mb-2 text-sm font-semibold text-white">
+              5. Your streaming subscriptions (optional)
+            </h2>
             <div className="flex flex-wrap gap-2">
               {PROVIDERS.map((p) => (
                 <button
@@ -189,7 +225,9 @@ export default function MoodDiscoveryPage() {
 
       {hasSearched ? (
         <section className="space-y-4">
-          <h2 className="text-xl font-semibold text-white">Recommended For You</h2>
+          <h2 className="text-xl font-semibold text-white">
+            Recommended For You
+          </h2>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {results.map((item) => (
               <div

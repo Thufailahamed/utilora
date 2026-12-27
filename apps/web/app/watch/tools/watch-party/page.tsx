@@ -18,7 +18,9 @@ export default function WatchPartyPage() {
     setVotes((prev) => ({ ...prev, [id]: (prev[id] ?? 0) + 1 }));
   }
 
-  const sorted = [...candidates].sort((a, b) => (votes[b.id] ?? 0) - (votes[a.id] ?? 0));
+  const sorted = [...candidates].sort(
+    (a, b) => (votes[b.id] ?? 0) - (votes[a.id] ?? 0),
+  );
   const leader = sorted[0];
 
   return (
@@ -28,7 +30,8 @@ export default function WatchPartyPage() {
           <Users className="h-7 w-7 text-amber-400" /> Watch Party Picker
         </h1>
         <p className="mt-1 text-sm text-zinc-400">
-          Pass the device or share your screen so everyone can vote on tonight&apos;s shortlist.
+          Pass the device or share your screen so everyone can vote on
+          tonight&apos;s shortlist.
         </p>
       </div>
 
@@ -36,7 +39,8 @@ export default function WatchPartyPage() {
         <div className="flex items-center gap-3 rounded-xl border border-amber-400/40 bg-amber-400/10 p-4 text-sm text-amber-200">
           <Trophy className="h-5 w-5 text-amber-400" />
           <span>
-            Current Leader: <strong>{leader.title}</strong> ({votes[leader.id]} votes)
+            Current Leader: <strong>{leader.title}</strong> ({votes[leader.id]}{" "}
+            votes)
           </span>
         </div>
       ) : null}

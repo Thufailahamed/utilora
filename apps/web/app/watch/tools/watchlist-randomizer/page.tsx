@@ -22,7 +22,13 @@ export default function WatchlistRandomizerPage() {
       .then(async (res) => {
         if (res.ok) {
           const d = (await res.json()) as {
-            items: Array<{ title_id: string; slug: string; title: string; media_type: string; status: string }>;
+            items: Array<{
+              title_id: string;
+              slug: string;
+              title: string;
+              media_type: string;
+              status: string;
+            }>;
           };
           setPool(
             d.items
@@ -33,14 +39,16 @@ export default function WatchlistRandomizerPage() {
                 title: i.title,
                 mediaType: i.media_type,
                 status: i.status,
-              }))
+              })),
           );
           return;
         }
         const raw = localStorage.getItem("utilora_library");
         if (raw) {
           const obj = JSON.parse(raw) as Record<string, LibItem>;
-          setPool(Object.values(obj).filter((i) => i.status === "want_to_watch"));
+          setPool(
+            Object.values(obj).filter((i) => i.status === "want_to_watch"),
+          );
         }
       })
       .catch(() => {});
@@ -58,14 +66,19 @@ export default function WatchlistRandomizerPage() {
     >
       <div className="space-y-4 rounded-2xl border border-white/10 bg-[#151619] p-6">
         <p className="text-sm text-[#acadb1]">
-          {pool.length} {pool.length === 1 ? "title" : "titles"} in your Want to Watch queue.
+          {pool.length} {pool.length === 1 ? "title" : "titles"} in your Want to
+          Watch queue.
         </p>
         {pool.length === 0 ? (
           <Link href="/watch/discover" className="uw-btn uw-btn-primary">
             Add titles to your Watchlist first
           </Link>
         ) : (
-          <button type="button" onClick={roll} className="uw-btn uw-btn-primary">
+          <button
+            type="button"
+            onClick={roll}
+            className="uw-btn uw-btn-primary"
+          >
             <Shuffle className="h-4 w-4" /> Pick from My Watchlist
           </button>
         )}
@@ -78,7 +91,11 @@ export default function WatchlistRandomizerPage() {
           </span>
           <h2 className="mt-1 text-2xl font-bold text-white">{pick.title}</h2>
           <Link
-            href={["tv", "miniseries", "anime"].includes(pick.mediaType) ? `/watch/tv/${pick.slug}` : `/watch/movie/${pick.slug}`}
+            href={
+              ["tv", "miniseries", "anime"].includes(pick.mediaType)
+                ? `/watch/tv/${pick.slug}`
+                : `/watch/movie/${pick.slug}`
+            }
             className="mt-4 inline-flex text-sm font-semibold text-[#c2fb55] hover:underline"
           >
             Open title details →

@@ -5,13 +5,19 @@ import { PosterCard } from "@/components/watch/PosterCard";
 
 export const dynamic = "force-dynamic";
 
-export default async function PersonDetailPage({ params }: { params: Promise<{ slug: string }> }) {
+export default async function PersonDetailPage({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
   const { slug } = await params;
   const db = await getWatchDb();
   const detail = await getPersonDetail(db, slug);
   if (!detail) notFound();
 
-  const awards = JSON.parse(String(detail.person.awards_json || "[]")) as string[];
+  const awards = JSON.parse(
+    String(detail.person.awards_json || "[]"),
+  ) as string[];
 
   return (
     <div className="space-y-10">

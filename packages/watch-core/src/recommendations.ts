@@ -20,7 +20,7 @@ export interface RecommendedTitle extends TitleCard {
 export async function recommendForMood(
   db: DbAdapter,
   input: MoodQuizInput,
-  limit = 12
+  limit = 12,
 ): Promise<RecommendedTitle[]> {
   const candidates = await db.all<
     TitleCard & {
@@ -46,13 +46,17 @@ export async function recommendForMood(
      LEFT JOIN streaming_availability sa ON sa.title_id = t.id AND sa.country_code = ?
      LEFT JOIN streaming_providers sp ON sp.id = sa.provider_id
      GROUP BY t.id`,
-    [(input.country ?? "US").toUpperCase()]
+    [(input.country ?? "US").toUpperCase()],
   );
 
   const excluded = new Set(input.excludeTitleIds ?? []);
   const wantedMoods = new Set(input.moods.map((m) => m.toLowerCase()));
-  const wantedLangs = new Set((input.languages ?? []).map((l) => l.toLowerCase()));
-  const wantedProviders = new Set((input.providers ?? []).map((p) => p.toLowerCase()));
+  const wantedLangs = new Set(
+    (input.languages ?? []).map((l) => l.toLowerCase()),
+  );
+  const wantedProviders = new Set(
+    (input.providers ?? []).map((p) => p.toLowerCase()),
+  );
 
   const scored: RecommendedTitle[] = [];
 
@@ -60,7 +64,10 @@ export async function recommendForMood(
     if (excluded.has(row.id)) continue;
 
     // Family-safe filter if watching with family
-    if (input.company === "family" && (row.certification === "R" || row.certification === "TV-MA")) {
+    if (
+      input.company === "family" &&
+      (row.certification === "R" || row.certification === "TV-MA")
+    ) {
       continue;
     }
 
@@ -76,37 +83,59 @@ export async function recommendForMood(
       }
     }
     if (moodHits > 0) {
-      reasons.push(`Matches your ${titleMoods.filter((m) => wantedMoods.has(m)).join(", ")} mood`);
+      reasons.push(
+        `Matches your ${titleMoods.filter((m) => wantedMoods.has(m)).join(", ")} mood`,
+      );
     }
 
     if (input.maxMinutes && row.runtime_minutes) {
       if (row.runtime_minutes <= input.maxMinutes) {
         score += 18;
-        reasons.push(`Fits your ${input.maxMinutes}m time window (${row.runtime_minutes}m)`);
+        reasons.push(
+          `Fits your ${input.maxMinutes}m time window (${row.runtime_minutes}m)`,
+        );
       } else {
         score -= 25;
       }
     }
 
-    if (wantedLangs.size > 0 && wantedLangs.has(row.original_language.toLowerCase())) {
+    if (
+      wantedLangs.size > 0 &&
+      wantedLangs.has(row.original_language.toLowerCase())
+    ) {
       score += 15;
-      reasons.push(`In your preferred language (${row.original_language.toUpperCase()})`);
+      reasons.push(
+        `In your preferred language (${row.original_language.toUpperCase()})`,
+      );
     }
 
-    const titleProviders = (row.provider_slugs ?? "").split(",").filter(Boolean);
-    const matchedProviders = titleProviders.filter((p) => wantedProviders.has(p));
+    const titleProviders = (row.provider_slugs ?? "")
+      .split(",")
+      .filter(Boolean);
+    const matchedProviders = titleProviders.filter((p) =>
+      wantedProviders.has(p),
+    );
     if (matchedProviders.length > 0) {
       score += 20;
       reasons.push(`Available on ${matchedProviders.join(", ")}`);
     }
 
-    if (input.company === "family" && (row.certification === "G" || row.certification === "PG" || row.certification === "TV-PG")) {
+    if (
+      input.company === "family" &&
+      (row.certification === "G" ||
+        row.certification === "PG" ||
+        row.certification === "TV-PG")
+    ) {
       score += 12;
       reasons.push("Family-friendly certification");
     }
 
     if (reasons.length === 0) {
-      reasons.push(row.vote_average >= 8.0 ? `Critically acclaimed (${row.vote_average.toFixed(1)}/10)` : "Popular discovery pick");
+      reasons.push(
+        row.vote_average >= 8.0
+          ? `Critically acclaimed (${row.vote_average.toFixed(1)}/10)`
+          : "Popular discovery pick",
+      );
     }
 
     scored.push({
@@ -124,19 +153,21 @@ export async function recommendForMood(
 export async function dismissRecommendation(
   db: DbAdapter,
   userId: string,
-  titleId: string
+  titleId: string,
 ): Promise<void> {
   await db.run(
     `INSERT OR IGNORE INTO dismissed_recommendations (user_id, title_id) VALUES (?, ?)`,
-    [userId, titleId]
+    [userId, titleId],
   );
 }
 
 export async function resetRecommendationHistory(
   db: DbAdapter,
-  userId: string
+  userId: string,
 ): Promise<void> {
-  await db.run(`DELETE FROM dismissed_recommendations WHERE user_id = ?`, [userId]);
+  await db.run(`DELETE FROM dismissed_recommendations WHERE user_id = ?`, [
+    userId,
+  ]);
 }
 
 export interface PersonalizedShelves {
@@ -151,7 +182,7 @@ export interface PersonalizedShelves {
 export async function getPersonalizedRecommendations(
   db: DbAdapter,
   userId: string | null,
-  options: { hideWatched?: boolean; mood?: string; country?: string } = {}
+  options: { hideWatched?: boolean; mood?: string; country?: string } = {},
 ): Promise<PersonalizedShelves> {
   const country = (options.country ?? "US").toUpperCase();
 
@@ -167,34 +198,38 @@ export async function getPersonalizedRecommendations(
          FROM watchlist_items wi
          JOIN titles t ON t.id = wi.title_id
          WHERE wi.user_id = ?`,
-        [userId]
+        [userId],
       )
     : [];
 
   const dismissedRows = userId
     ? await db.all<{ title_id: string }>(
         `SELECT title_id FROM dismissed_recommendations WHERE user_id = ?`,
-        [userId]
+        [userId],
       )
     : [];
 
   const dismissedSet = new Set(dismissedRows.map((d) => d.title_id));
   const watchedSet = new Set(
-    watchedRows.filter((w) => w.status === "completed").map((w) => w.title_id)
+    watchedRows.filter((w) => w.status === "completed").map((w) => w.title_id),
   );
-  const likedRows = watchedRows.filter((w) => (w.personal_rating ?? 0) >= 8 || w.status === "favorites");
+  const likedRows = watchedRows.filter(
+    (w) => (w.personal_rating ?? 0) >= 8 || w.status === "favorites",
+  );
   const watchingSet = new Set(
-    watchedRows.filter((w) => w.status === "watching").map((w) => w.title_id)
+    watchedRows.filter((w) => w.status === "watching").map((w) => w.title_id),
   );
 
   // Favorite genres from user history
-  const seedIds = [...new Set([...likedRows.map((l) => l.title_id), ...watchedSet])];
+  const seedIds = [
+    ...new Set([...likedRows.map((l) => l.title_id), ...watchedSet]),
+  ];
   const favGenres = new Set<string>();
   if (seedIds.length > 0) {
     const placeholders = seedIds.map(() => "?").join(",");
     const genreRows = await db.all<{ name: string }>(
       `SELECT DISTINCT g.name FROM title_genres tg JOIN genres g ON g.id = tg.genre_id WHERE tg.title_id IN (${placeholders})`,
-      seedIds
+      seedIds,
     );
     for (const g of genreRows) favGenres.add(g.name);
   }
@@ -218,7 +253,7 @@ export async function getPersonalizedRecommendations(
      LEFT JOIN moods m ON m.id = tm.mood_id
      GROUP BY t.id
      ORDER BY t.popularity_score DESC, t.vote_average DESC
-     LIMIT 120`
+     LIMIT 120`,
   );
 
   const continueWatching: RecommendedTitle[] = [];
@@ -244,11 +279,15 @@ export async function getPersonalizedRecommendations(
 
     if (sharedGenres.length > 0) {
       score += sharedGenres.length * 22;
-      reasons.push(`Matches your taste in ${sharedGenres.slice(0, 2).join(" & ")}`);
+      reasons.push(
+        `Matches your taste in ${sharedGenres.slice(0, 2).join(" & ")}`,
+      );
     }
     if (preferredLangs.has(row.original_language)) {
       score += 12;
-      reasons.push(`In ${row.original_language.toUpperCase()} from your viewing history`);
+      reasons.push(
+        `In ${row.original_language.toUpperCase()} from your viewing history`,
+      );
     }
     if (options.mood && (row.mood_slugs ?? "").includes(options.mood)) {
       score += 25;
@@ -258,20 +297,34 @@ export async function getPersonalizedRecommendations(
       reasons.push(
         row.vote_average >= 8.0
           ? `Critically acclaimed (${row.vote_average.toFixed(1)}/10)`
-          : `Popular ${row.media_type} pick (${country})`
+          : `Popular ${row.media_type} pick (${country})`,
       );
     }
 
-    const rec: RecommendedTitle = { ...row, matchScore: Math.round(score), reasons };
+    const rec: RecommendedTitle = {
+      ...row,
+      matchScore: Math.round(score),
+      reasons,
+    };
     scored.push(rec);
 
-    if (row.is_hidden_gem === 1 || (row.vote_average >= 7.8 && row.vote_count < 3000)) {
+    if (
+      row.is_hidden_gem === 1 ||
+      (row.vote_average >= 7.8 && row.vote_count < 3000)
+    ) {
       hiddenGems.push({
         ...rec,
-        reasons: ["Hidden gem with strong critical reception", ...reasons.slice(0, 1)],
+        reasons: [
+          "Hidden gem with strong critical reception",
+          ...reasons.slice(0, 1),
+        ],
       });
     }
-    if (favGenres.size > 0 && sharedGenres.length === 0 && !watchedSet.has(row.id)) {
+    if (
+      favGenres.size > 0 &&
+      sharedGenres.length === 0 &&
+      !watchedSet.has(row.id)
+    ) {
       discoverDifferent.push({
         ...rec,
         reasons: ["Outside your usual genres for fresh discovery"],
@@ -286,15 +339,22 @@ export async function getPersonalizedRecommendations(
   return {
     becauseYouWatched: scored.slice(0, 6).map((item) => ({
       ...item,
-      reasons: lastWatched ? [`Because you watched ${lastWatched}`, ...item.reasons] : item.reasons,
+      reasons: lastWatched
+        ? [`Because you watched ${lastWatched}`, ...item.reasons]
+        : item.reasons,
     })),
     becauseYouLiked: scored.slice(2, 8).map((item) => ({
       ...item,
-      reasons: lastLiked ? [`Because you liked ${lastLiked}`, ...item.reasons] : item.reasons,
+      reasons: lastLiked
+        ? [`Because you liked ${lastLiked}`, ...item.reasons]
+        : item.reasons,
     })),
     hiddenGems: hiddenGems.slice(0, 6),
     recommendedTonight: scored.slice(0, 6),
-    discoverDifferent: (discoverDifferent.length > 0 ? discoverDifferent : scored.slice(-6)).slice(0, 6),
+    discoverDifferent: (discoverDifferent.length > 0
+      ? discoverDifferent
+      : scored.slice(-6)
+    ).slice(0, 6),
     continueWatching,
   };
 }

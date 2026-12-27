@@ -20,7 +20,7 @@ export interface EntertainmentStats {
 
 export async function getUserEntertainmentStats(
   db: DbAdapter,
-  userId: string
+  userId: string,
 ): Promise<EntertainmentStats> {
   const items = await db.all<{
     title_id: string;
@@ -39,7 +39,7 @@ export async function getUserEntertainmentStats(
      FROM watchlist_items wi
      JOIN titles t ON t.id = wi.title_id
      WHERE wi.user_id = ?`,
-    [userId]
+    [userId],
   );
 
   const epRow = await db.get<{ cnt: number; mins: number | null }>(
@@ -47,32 +47,36 @@ export async function getUserEntertainmentStats(
      FROM episode_progress ep
      JOIN episodes e ON e.id = ep.episode_id
      WHERE ep.user_id = ?`,
-    [userId]
+    [userId],
   );
 
   const completed = items.filter((i) => i.status === "completed");
   const moviesWatched = completed.filter(
-    (i) => !["tv", "miniseries", "anime"].includes(i.media_type)
+    (i) => !["tv", "miniseries", "anime"].includes(i.media_type),
   ).length;
   const seriesWatched = completed.filter((i) =>
-    ["tv", "miniseries", "anime"].includes(i.media_type)
+    ["tv", "miniseries", "anime"].includes(i.media_type),
   ).length;
   const episodesWatched = epRow?.cnt ?? 0;
 
   let totalMinutes = epRow?.mins ?? 0;
   for (const item of completed) {
     if (!["tv", "miniseries", "anime"].includes(item.media_type)) {
-      totalMinutes += (item.runtime_minutes ?? 110) * (1 + (item.rewatch_count ?? 0));
+      totalMinutes +=
+        (item.runtime_minutes ?? 110) * (1 + (item.rewatch_count ?? 0));
     }
   }
 
-  const rated = items.filter((i) => typeof i.personal_rating === "number" && i.personal_rating > 0);
+  const rated = items.filter(
+    (i) => typeof i.personal_rating === "number" && i.personal_rating > 0,
+  );
   const averageRating =
     rated.length > 0
       ? Number(
           (
-            rated.reduce((sum, i) => sum + (i.personal_rating ?? 0), 0) / rated.length
-          ).toFixed(1)
+            rated.reduce((sum, i) => sum + (i.personal_rating ?? 0), 0) /
+            rated.length
+          ).toFixed(1),
         )
       : null;
 
@@ -95,10 +99,12 @@ export async function getUserEntertainmentStats(
   for (const item of completed) {
     langMap.set(
       item.original_language.toUpperCase(),
-      (langMap.get(item.original_language.toUpperCase()) ?? 0) + 1
+      (langMap.get(item.original_language.toUpperCase()) ?? 0) + 1,
     );
     try {
-      const countries = JSON.parse(item.production_countries_json || "[]") as string[];
+      const countries = JSON.parse(
+        item.production_countries_json || "[]",
+      ) as string[];
       for (const c of countries) {
         countryMap.set(c, (countryMap.get(c) ?? 0) + 1);
       }
@@ -126,7 +132,7 @@ export async function getUserEntertainmentStats(
        JOIN genres g ON g.id = tg.genre_id
        WHERE tg.title_id IN (${placeholders})
        GROUP BY g.id ORDER BY count DESC LIMIT 6`,
-      completedIds
+      completedIds,
     );
     topActors = await db.all<{ name: string; slug: string; count: number }>(
       `SELECT p.name, p.slug, COUNT(*) as count
@@ -134,7 +140,7 @@ export async function getUserEntertainmentStats(
        JOIN people p ON p.id = c.person_id
        WHERE c.title_id IN (${placeholders}) AND c.role_type = 'cast'
        GROUP BY p.id ORDER BY count DESC LIMIT 5`,
-      completedIds
+      completedIds,
     );
     topDirectors = await db.all<{ name: string; slug: string; count: number }>(
       `SELECT p.name, p.slug, COUNT(*) as count
@@ -142,7 +148,7 @@ export async function getUserEntertainmentStats(
        JOIN people p ON p.id = c.person_id
        WHERE c.title_id IN (${placeholders}) AND c.role_type = 'director'
        GROUP BY p.id ORDER BY count DESC LIMIT 5`,
-      completedIds
+      completedIds,
     );
   }
 

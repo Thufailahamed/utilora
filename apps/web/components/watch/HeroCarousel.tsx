@@ -2,7 +2,14 @@
 
 import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
-import { ChevronLeft, ChevronRight, Info, Plus, Check, Star } from "lucide-react";
+import {
+  ChevronLeft,
+  ChevronRight,
+  Info,
+  Plus,
+  Check,
+  Star,
+} from "lucide-react";
 import type { TitleCard } from "@utilora/watch-core";
 import { titleHref } from "./PosterCard";
 import { getAuthorizedBackdrop } from "@/lib/watch/artwork";
@@ -44,7 +51,8 @@ function LaurelIcon({ flipped = false }: { flipped?: boolean }) {
 export function HeroCarousel({ items }: { items: TitleCard[] }) {
   // Only feature titles that have authorized hero backdrops
   const heroItems = items.filter(
-    (item) => getAuthorizedBackdrop(item.title, item.provenance_source) !== null
+    (item) =>
+      getAuthorizedBackdrop(item.title, item.provenance_source) !== null,
   );
   const [index, setIndex] = useState(0);
   const [savedIds, setSavedIds] = useState<string[]>([]);
@@ -67,11 +75,18 @@ export function HeroCarousel({ items }: { items: TitleCard[] }) {
     const onKeyDown = (e: KeyboardEvent) => {
       if (
         window.scrollY < 120 &&
-        !(e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement) &&
+        !(
+          e.target instanceof HTMLInputElement ||
+          e.target instanceof HTMLSelectElement
+        ) &&
         (e.key === "ArrowRight" || e.key === "ArrowLeft")
       ) {
         e.preventDefault();
-        setIndex((prev) => (prev + (e.key === "ArrowLeft" ? -1 : 1) + heroItems.length) % heroItems.length);
+        setIndex(
+          (prev) =>
+            (prev + (e.key === "ArrowLeft" ? -1 : 1) + heroItems.length) %
+            heroItems.length,
+        );
       }
     };
     window.addEventListener("keydown", onKeyDown);
@@ -124,12 +139,18 @@ export function HeroCarousel({ items }: { items: TitleCard[] }) {
         const dx = t.clientX - touchStart.current.x;
         const dy = t.clientY - touchStart.current.y;
         if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.6) {
-          setIndex((prev) => (prev + (dx > 0 ? -1 : 1) + heroItems.length) % heroItems.length);
+          setIndex(
+            (prev) =>
+              (prev + (dx > 0 ? -1 : 1) + heroItems.length) % heroItems.length,
+          );
         }
       }}
       onPointerMove={(e) => {
         if (e.pointerType === "mouse" && heroRef.current) {
-          heroRef.current.style.setProperty("--pan", `${(e.clientX / window.innerWidth - 0.5) * 12}px`);
+          heroRef.current.style.setProperty(
+            "--pan",
+            `${(e.clientX / window.innerWidth - 0.5) * 12}px`,
+          );
         }
       }}
       onPointerLeave={() => {
@@ -145,7 +166,11 @@ export function HeroCarousel({ items }: { items: TitleCard[] }) {
               key={item.id}
               alt=""
               src={art.src}
-              style={art.objectPosition ? { objectPosition: art.objectPosition } : undefined}
+              style={
+                art.objectPosition
+                  ? { objectPosition: art.objectPosition }
+                  : undefined
+              }
               fetchPriority={i === index ? "high" : "low"}
               className={`uw-scene ${i === index ? "active" : ""}`}
             />
@@ -178,23 +203,31 @@ export function HeroCarousel({ items }: { items: TitleCard[] }) {
           <div className="uw-meta">
             <b>
               <Star className="h-[17px] w-[17px] fill-current" />{" "}
-              {current.vote_average > 0 ? current.vote_average.toFixed(1) : "NR"}
+              {current.vote_average > 0
+                ? current.vote_average.toFixed(1)
+                : "NR"}
             </b>
             <span>{current.release_year ?? "TBA"}</span>
             {current.runtime_minutes ? (
               <span>
                 {current.runtime_minutes >= 60
                   ? `${Math.floor(current.runtime_minutes / 60)}h ${
-                      current.runtime_minutes % 60 ? `${current.runtime_minutes % 60}m` : ""
+                      current.runtime_minutes % 60
+                        ? `${current.runtime_minutes % 60}m`
+                        : ""
                     }`
                   : `${current.runtime_minutes}m`}
               </span>
             ) : null}
             <span>{current.media_type.toUpperCase()}</span>
-            {current.certification ? <small>{current.certification}</small> : null}
+            {current.certification ? (
+              <small>{current.certification}</small>
+            ) : null}
           </div>
 
-          {current.tagline ? <p className="uw-hero-synopsis">{current.tagline}</p> : null}
+          {current.tagline ? (
+            <p className="uw-hero-synopsis">{current.tagline}</p>
+          ) : null}
 
           <div className="flex flex-wrap items-center gap-3">
             <Link href={titleHref(current)} className="uw-btn uw-btn-primary">
@@ -205,7 +238,11 @@ export function HeroCarousel({ items }: { items: TitleCard[] }) {
               onClick={() => toggleWatchlist(current)}
               className={`uw-btn uw-btn-ghost ${isSaved ? "uw-saved" : ""}`}
             >
-              {isSaved ? <Check className="h-5 w-5" /> : <Plus className="h-5 w-5" />}
+              {isSaved ? (
+                <Check className="h-5 w-5" />
+              ) : (
+                <Plus className="h-5 w-5" />
+              )}
               {isSaved ? "In watchlist" : "Watchlist"}
             </button>
           </div>
@@ -217,13 +254,20 @@ export function HeroCarousel({ items }: { items: TitleCard[] }) {
           <button
             type="button"
             aria-label="Previous feature"
-            onClick={() => setIndex((prev) => (prev - 1 + heroItems.length) % heroItems.length)}
+            onClick={() =>
+              setIndex(
+                (prev) => (prev - 1 + heroItems.length) % heroItems.length,
+              )
+            }
             className="hidden h-10 w-7 items-center justify-center rounded-md text-zinc-300 transition hover:bg-white/10 hover:text-white sm:inline-flex"
           >
             <ChevronLeft className="h-5 w-5" />
           </button>
           {heroItems.map((item, i) => {
-            const art = getAuthorizedBackdrop(item.title, item.provenance_source);
+            const art = getAuthorizedBackdrop(
+              item.title,
+              item.provenance_source,
+            );
             if (!art) return null;
             return (
               <button

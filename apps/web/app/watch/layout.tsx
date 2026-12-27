@@ -14,7 +14,11 @@ export const metadata: Metadata = {
     "Discover movies, television series, anime, and documentaries by mood, language, runtime, and legal streaming availability.",
 };
 
-export default function WatchLayout({ children }: { children: React.ReactNode }) {
+export default function WatchLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
   return (
     <div className="uw-scope">
       <a href="#watch-main" className="uw-skip">

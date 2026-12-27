@@ -26,24 +26,30 @@ export async function POST(req: Request) {
   };
 
   const email = body.email?.trim().toLowerCase();
-  const username = body.username?.trim().toLowerCase().replace(/[^a-z0-9_-]/g, "");
+  const username = body.username
+    ?.trim()
+    .toLowerCase()
+    .replace(/[^a-z0-9_-]/g, "");
   const password = body.password ?? "";
   const displayName = body.displayName?.trim() || username || "Cinephile";
 
   if (!email || !username || password.length < 6) {
     return NextResponse.json(
       { error: "Valid email, username, and password (6+ chars) are required." },
-      { status: 400 }
+      { status: 400 },
     );
   }
 
   const db = await getWatchDb();
   const existing = await db.get<{ id: string }>(
     `SELECT id FROM users WHERE email = ? OR username = ? LIMIT 1`,
-    [email, username]
+    [email, username],
   );
   if (existing) {
-    return NextResponse.json({ error: "Email or username already registered." }, { status: 409 });
+    return NextResponse.json(
+      { error: "Email or username already registered." },
+      { status: 409 },
+    );
   }
 
   const userId = `usr_${crypto.randomUUID()}`;
@@ -60,14 +66,18 @@ export async function POST(req: Request) {
       passwordHash,
       (body.preferredCountry ?? "US").toUpperCase(),
       (body.preferredLanguage ?? "en").toLowerCase(),
-    ]
+    ],
   );
 
   await ensureDefaultWatchlist(db, userId);
 
   let migratedCount = 0;
   if (Array.isArray(body.anonymousItems) && body.anonymousItems.length > 0) {
-    migratedCount = await migrateAnonymousWatchlist(db, userId, body.anonymousItems);
+    migratedCount = await migrateAnonymousWatchlist(
+      db,
+      userId,
+      body.anonymousItems,
+    );
   }
 
   const sessionId = await createSession(db, userId);

@@ -28,14 +28,17 @@ async function main() {
         pageSize: 40,
       });
       console.log(
-        `  -> processed=${summary.processedCount}, created=${summary.createdCount}, updated=${summary.updatedCount}, failed=${summary.failedCount}`
+        `  -> processed=${summary.processedCount}, created=${summary.createdCount}, updated=${summary.updatedCount}, failed=${summary.failedCount}`,
       );
       totalProcessed += summary.processedCount;
       totalCreated += summary.createdCount;
       totalUpdated += summary.updatedCount;
       totalFailed += summary.failedCount;
     } catch (err) {
-      console.warn(`  -> Slice warning (${slice.label}):`, err instanceof Error ? err.message : err);
+      console.warn(
+        `  -> Slice warning (${slice.label}):`,
+        err instanceof Error ? err.message : err,
+      );
     }
   }
 
@@ -48,17 +51,22 @@ async function main() {
       pageSize: 100,
     });
     console.log(
-      `  -> processed=${tvSummary.processedCount}, created=${tvSummary.createdCount}, updated=${tvSummary.updatedCount}, failed=${tvSummary.failedCount}`
+      `  -> processed=${tvSummary.processedCount}, created=${tvSummary.createdCount}, updated=${tvSummary.updatedCount}, failed=${tvSummary.failedCount}`,
     );
     totalProcessed += tvSummary.processedCount;
     totalCreated += tvSummary.createdCount;
     totalUpdated += tvSummary.updatedCount;
     totalFailed += tvSummary.failedCount;
   } catch (err) {
-    console.warn(`  -> TVmaze warning:`, err instanceof Error ? err.message : err);
+    console.warn(
+      `  -> TVmaze warning:`,
+      err instanceof Error ? err.message : err,
+    );
   }
 
-  const countRow = await db.get<{ cnt: number }>(`SELECT COUNT(*) as cnt FROM titles`);
+  const countRow = await db.get<{ cnt: number }>(
+    `SELECT COUNT(*) as cnt FROM titles`,
+  );
   const completenessRow = await db.get<{
     with_year: number;
     with_synopsis: number;
@@ -80,11 +88,19 @@ async function main() {
 
   console.log("\n=== REAL INGESTION REPORT ===");
   console.log(`Duration: ${elapsedSec}s`);
-  console.log(`Session Processed: ${totalProcessed} (created=${totalCreated}, updated=${totalUpdated}, failed=${totalFailed})`);
+  console.log(
+    `Session Processed: ${totalProcessed} (created=${totalCreated}, updated=${totalUpdated}, failed=${totalFailed})`,
+  );
   console.log(`Total DB Titles: ${countRow?.cnt ?? 0}`);
-  console.log(`Provenance Breakdown: wikidata=${completenessRow?.wikidata_cnt ?? 0}, tvmaze=${completenessRow?.tvmaze_cnt ?? 0}`);
-  console.log(`Completeness: with_year=${completenessRow?.with_year ?? 0}, with_synopsis=${completenessRow?.with_synopsis ?? 0}, with_runtime=${completenessRow?.with_runtime ?? 0}`);
-  console.log(`Database Size: ${(dbSizeBytes / 1024).toFixed(1)} KB (${dbPath})`);
+  console.log(
+    `Provenance Breakdown: wikidata=${completenessRow?.wikidata_cnt ?? 0}, tvmaze=${completenessRow?.tvmaze_cnt ?? 0}`,
+  );
+  console.log(
+    `Completeness: with_year=${completenessRow?.with_year ?? 0}, with_synopsis=${completenessRow?.with_synopsis ?? 0}, with_runtime=${completenessRow?.with_runtime ?? 0}`,
+  );
+  console.log(
+    `Database Size: ${(dbSizeBytes / 1024).toFixed(1)} KB (${dbPath})`,
+  );
 }
 
 main().catch((err) => {
