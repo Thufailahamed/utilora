@@ -1,6 +1,13 @@
 import { describe, it, expect, beforeEach } from "vitest";
-import { SqliteDbAdapter, runMigrations } from "@utilora/watch-db";
-import { DevFixtureAdapter, runIngestionPipeline, seedDatabase } from "@utilora/watch-ingestion";
+import {
+  SqliteDbAdapter,
+  runMigrations,
+} from "../../packages/watch-db/src/index";
+import {
+  DevFixtureAdapter,
+  runIngestionPipeline,
+  seedDatabase,
+} from "../../packages/watch-ingestion/src/index";
 import {
   discoverTitles,
   getHomePageData,
@@ -16,7 +23,7 @@ import {
   createSession,
   getSessionUser,
   migrateAnonymousWatchlist,
-} from "@utilora/watch-core";
+} from "../../packages/watch-core/src/index";
 
 describe("Utilora Watch — Phase 12 Comprehensive Test Suite", () => {
   let db: SqliteDbAdapter;
@@ -47,11 +54,15 @@ describe("Utilora Watch — Phase 12 Comprehensive Test Suite", () => {
   });
 
   it("supports dry-run ingestion without mutating catalog", async () => {
-    const before = await db.get<{ cnt: number }>(`SELECT COUNT(*) as cnt FROM titles`);
+    const before = await db.get<{ cnt: number }>(
+      `SELECT COUNT(*) as cnt FROM titles`,
+    );
     const summary = await runIngestionPipeline(db, new DevFixtureAdapter(), {
       mode: "dry_run",
     });
-    const after = await db.get<{ cnt: number }>(`SELECT COUNT(*) as cnt FROM titles`);
+    const after = await db.get<{ cnt: number }>(
+      `SELECT COUNT(*) as cnt FROM titles`,
+    );
     expect(summary.processedCount).toBe(before?.cnt);
     expect(summary.createdCount).toBe(0);
     expect(after?.cnt).toBe(before?.cnt);
@@ -59,7 +70,9 @@ describe("Utilora Watch — Phase 12 Comprehensive Test Suite", () => {
 
   it("performs FTS5 universal search across titles and taglines", async () => {
     const orbit = await searchTitlesFts(db, "Silent Orbit");
-    expect(orbit.some((t) => t.slug === "chronicle-of-the-silent-orbit")).toBe(true);
+    expect(orbit.some((t) => t.slug === "chronicle-of-the-silent-orbit")).toBe(
+      true,
+    );
 
     const kyoto = await searchTitlesFts(db, "Kyoto");
     expect(kyoto.some((t) => t.slug === "lanterns-of-kyoto")).toBe(true);
@@ -80,7 +93,9 @@ describe("Utilora Watch — Phase 12 Comprehensive Test Suite", () => {
       language: "ko",
       genre: "thriller",
     });
-    expect(koreanThrillers.items.some((t) => t.slug === "harbor-of-ash")).toBe(true);
+    expect(koreanThrillers.items.some((t) => t.slug === "harbor-of-ash")).toBe(
+      true,
+    );
   });
 
   it("loads homepage carousels and TV episode details", async () => {
@@ -102,9 +117,11 @@ describe("Utilora Watch — Phase 12 Comprehensive Test Suite", () => {
       maxMinutes: 120,
     });
     expect(familyPicks.length).toBeGreaterThan(0);
-    expect(familyPicks.every((p) => p.certification !== "R" && p.certification !== "TV-MA")).toBe(
-      true
-    );
+    expect(
+      familyPicks.every(
+        (p) => p.certification !== "R" && p.certification !== "TV-MA",
+      ),
+    ).toBe(true);
     expect(familyPicks[0]?.reasons.length).toBeGreaterThan(0);
   });
 
@@ -115,7 +132,7 @@ describe("Utilora Watch — Phase 12 Comprehensive Test Suite", () => {
 
     await db.run(
       `INSERT INTO users (id, email, username, display_name, password_hash) VALUES ('usr_1', 'test@utilora.dev', 'cinephile', 'Cinephile', ?)`,
-      [hash]
+      [hash],
     );
     const sessId = await createSession(db, "usr_1");
     const user = await getSessionUser(db, sessId);
@@ -131,24 +148,44 @@ describe("Utilora Watch — Phase 12 Comprehensive Test Suite", () => {
     const hash = await hashPassword("pass1234");
     await db.run(
       `INSERT INTO users (id, email, username, display_name, password_hash) VALUES ('usr_rec', 'rec@utilora.dev', 'recuser', 'Rec User', ?)`,
-      [hash]
+      [hash],
     );
     await migrateAnonymousWatchlist(db, "usr_rec", [
-      { titleId: "ttl_chronicle-of-the-silent-orbit", status: "completed", personalRating: 9 },
+      {
+        titleId: "ttl_chronicle-of-the-silent-orbit",
+        status: "completed",
+        personalRating: 9,
+      },
       { titleId: "ttl_glass-meridian", status: "watching" },
     ]);
 
-    const shelves = await getPersonalizedRecommendations(db, "usr_rec", { hideWatched: true });
-    expect(shelves.continueWatching.some((t) => t.id === "ttl_glass-meridian")).toBe(true);
-    expect(shelves.becauseYouWatched.every((t) => t.id !== "ttl_chronicle-of-the-silent-orbit")).toBe(true);
-    expect(shelves.becauseYouWatched[0]?.reasons[0]).toContain("Because you watched");
+    const shelves = await getPersonalizedRecommendations(db, "usr_rec", {
+      hideWatched: true,
+    });
+    expect(
+      shelves.continueWatching.some((t) => t.id === "ttl_glass-meridian"),
+    ).toBe(true);
+    expect(
+      shelves.becauseYouWatched.every(
+        (t) => t.id !== "ttl_chronicle-of-the-silent-orbit",
+      ),
+    ).toBe(true);
+    expect(shelves.becauseYouWatched[0]?.reasons[0]).toContain(
+      "Because you watched",
+    );
 
     await dismissRecommendation(db, "usr_rec", "ttl_harbor-of-ash");
-    const afterDismiss = await getPersonalizedRecommendations(db, "usr_rec", { hideWatched: true });
-    expect(afterDismiss.recommendedTonight.some((t) => t.id === "ttl_harbor-of-ash")).toBe(false);
+    const afterDismiss = await getPersonalizedRecommendations(db, "usr_rec", {
+      hideWatched: true,
+    });
+    expect(
+      afterDismiss.recommendedTonight.some((t) => t.id === "ttl_harbor-of-ash"),
+    ).toBe(false);
 
     await resetRecommendationHistory(db, "usr_rec");
-    const dismissedRows = await db.all(`SELECT * FROM dismissed_recommendations WHERE user_id = 'usr_rec'`);
+    const dismissedRows = await db.all(
+      `SELECT * FROM dismissed_recommendations WHERE user_id = 'usr_rec'`,
+    );
     expect(dismissedRows.length).toBe(0);
   });
 
@@ -156,10 +193,14 @@ describe("Utilora Watch — Phase 12 Comprehensive Test Suite", () => {
     const hash = await hashPassword("pass1234");
     await db.run(
       `INSERT INTO users (id, email, username, display_name, password_hash) VALUES ('usr_stats', 'stats@utilora.dev', 'statsuser', 'Stats User', ?)`,
-      [hash]
+      [hash],
     );
     await migrateAnonymousWatchlist(db, "usr_stats", [
-      { titleId: "ttl_chronicle-of-the-silent-orbit", status: "completed", personalRating: 9 },
+      {
+        titleId: "ttl_chronicle-of-the-silent-orbit",
+        status: "completed",
+        personalRating: 9,
+      },
       { titleId: "ttl_harbor-of-ash", status: "completed", personalRating: 8 },
     ]);
 
@@ -176,12 +217,18 @@ describe("Utilora Watch — Phase 12 Comprehensive Test Suite", () => {
     const hash = await hashPassword("pass1234");
     await db.run(
       `INSERT INTO users (id, email, username, display_name, password_hash) VALUES ('usr_a', 'a@utilora.dev', 'usera', 'A', ?), ('usr_b', 'b@utilora.dev', 'userb', 'B', ?)`,
-      [hash, hash]
+      [hash, hash],
     );
-    await db.run(`INSERT INTO user_blocks (blocker_user_id, blocked_user_id) VALUES ('usr_a', 'usr_b')`);
-    await db.run(`INSERT INTO reports (id, reporter_user_id, target_type, target_id, reason) VALUES ('rep_1', 'usr_a', 'user', 'usr_b', 'Spam')`);
+    await db.run(
+      `INSERT INTO user_blocks (blocker_user_id, blocked_user_id) VALUES ('usr_a', 'usr_b')`,
+    );
+    await db.run(
+      `INSERT INTO reports (id, reporter_user_id, target_type, target_id, reason) VALUES ('rep_1', 'usr_a', 'user', 'usr_b', 'Spam')`,
+    );
 
-    const blocks = await db.all(`SELECT * FROM user_blocks WHERE blocker_user_id = 'usr_a'`);
+    const blocks = await db.all(
+      `SELECT * FROM user_blocks WHERE blocker_user_id = 'usr_a'`,
+    );
     const reports = await db.all(`SELECT * FROM reports WHERE id = 'rep_1'`);
     expect(blocks.length).toBe(1);
     expect(reports.length).toBe(1);

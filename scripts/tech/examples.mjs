@@ -48,7 +48,9 @@ const folder = (d) =>
 
 // Example photos.
 const examples = {};
-for (const { category, commons, ...p } of picks.examples) {
+for (const { category, ...p } of picks.examples) {
+  // Where the photo came from is not part of the published list.
+  delete p.commons;
   const file = `/tech/photos/kind/${p.id}.webp`;
   const size = await convert(p.id, file.slice(1), 800);
   if (!size) {
