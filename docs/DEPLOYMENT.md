@@ -1,5 +1,17 @@
 # Deployment
 
+## Production release (2026-12-27, authorized — merged converter pages and tighter crawler limits)
+
+`/heic-to-jpg` and `/jpg-to-png` redirect permanently (308) to their `/image` tool pages, which now carry the useful text. Claude-SearchBot and ExaSearchBot are limited to 10 requests a minute each, and `robots.txt` disallows GoogleOther (see [SECURITY.md](SECURITY.md)).
+
+| Worker                   | Version                                | Version before                         |
+| ------------------------ | -------------------------------------- | -------------------------------------- |
+| `utilora-web-production` | `2bd0eaa7-4d44-4404-9ce4-9df4386c1417` | `9c4b3228-72a1-4ae2-b18f-434e728f94ec` |
+
+- New build `G86OWjvV0G9s-kA7WJyWM`. Built from a copy without Watch; `/watch` answers 404. The upload needs the working `pnpm` on `PATH`; without it the page upload stops with `wrangler login failed`.
+- Live checks: both redirects, a JPG converted on desktop and phone sizes, sitemap 54 files and 16,142 pages without the old addresses. Of 30 quick requests, ExaSearchBot got 11 and Claude-SearchBot 12 before `429`; Googlebot got all 30.
+- Browser tests before the release: 36 passed, 4 failed (`e2e/phase2.spec.ts` media inspector and batch processing, on desktop and mobile, both known).
+
 ## Production release (2026-12-27, authorized — Tools SEO and the Play menu)
 
 Search titles, descriptions and related links for all 935 public tools and the 12 tool categories (`packages/tool-registry/tool-seo.ts`, `related.ts`). On phones, the cookie notice no longer covers the lower menu of Play.
@@ -11,7 +23,7 @@ Search titles, descriptions and related links for all 935 public tools and the 1
 - New build `l1p5KIg_JLUFXhXkaelm0`: 12,525 pages uploaded in 639 s. Built from a copy without Watch; `/watch` answers 404.
 - Live checks: 59 sampled tools show their new title, a text tool runs, the Play menu is free, sitemap 54 files and 16,144 pages. Two Tech products failed once during the sitemap check and answered 200 on three rechecks each.
 - Browser tests before the release: 638 passed, 42 failed; 40 of these failed before this work, the other 2 were one test that is corrected.
-- Still open: `/heic-to-jpg` and `/image/heic-to-jpg`, and the two JPG to PNG pages, compete for the same searches.
+- The duplicate HEIC and JPG to PNG pages were merged in the release above.
 
 ## Production release (2026-12-27, authorized — compare bar clear of the cookie notice)
 
