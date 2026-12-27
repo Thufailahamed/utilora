@@ -19,7 +19,7 @@ const DESCRIPTION = `Make QR codes, passwords, palettes, names, invoices, puzzle
 
 export const metadata = hubMetadata(
   "generators",
-  "Generators: QR codes, passwords, palettes, invoices and more",
+  "Free Online Generators — QR Codes, Passwords",
   DESCRIPTION,
 );
 

@@ -20,6 +20,7 @@ import {
   type EditorialCollection,
 } from "./collections.ts";
 import { exampleOutputs } from "./examples.ts";
+import { rankRelatedTools } from "./related.ts";
 import { createPdfTools } from "./pdf-tools.ts";
 import { createImageTools } from "./image-tools/index.ts";
 import { createMediaTools } from "./media-tools/index.ts";
@@ -1538,15 +1539,46 @@ export function getSubcategoryRoutes(): SubcategoryRoute[] {
 }
 /** Canonical title/description pair for a category page (used by web metadata and admin audits). */
 export function categorySeo(category: CategoryDefinition) {
-  return {
-    title: category.published
-      ? `${category.name} tools`
-      : `${category.name} — in development`,
-    description: category.published
-      ? `${category.summary} ${category.description}`.slice(0, 158)
-      : `${category.name} tools are in development. No tools are published in this division yet.`,
-  };
+  if (!category.published)
+    return {
+      title: `${category.name} — in development`,
+      description: `${category.name} tools are in development. No tools are published in this division yet.`,
+    };
+  const text = `${category.summary} ${category.description}`;
+  return (
+    CATEGORY_SEO[category.id] ?? {
+      title: `Free Online ${category.name} Tools`,
+      description:
+        text.length > 158
+          ? `${text.slice(0, 157).replace(/[\s,;:]+\S*$/, "")}…`
+          : text,
+    }
+  );
 }
+const CATEGORY_SEO: Partial<
+  Record<string, { title: string; description: string }>
+> = {
+  calculators: {
+    title: "Free Online Calculators — Math, Science, Building",
+    description:
+      "Free calculators for math, statistics, physics, chemistry, building, dates and everyday sums. Each one shows its formula and a worked example.",
+  },
+  finance: {
+    title: "Free Finance Calculators — Loans, Savings, Tax",
+    description:
+      "Work out loans, mortgages, savings, investments, salary and tax with free calculators that show their formulas. Your numbers stay on your device.",
+  },
+  daily: {
+    title: "Free Daily Tools — Timers, Planners and Lists",
+    description:
+      "Timers, clocks, planners, shopping lists, travel and household tools for every day. Free, with no sign-up, and your entries stay on your device.",
+  },
+  converters: {
+    title: "Free Unit Converters — Length, Weight, Currency",
+    description:
+      "Convert length, weight, temperature, volume, cooking measures, data sizes and currency. Free, accurate and quick, with no sign-up.",
+  },
+};
 /** Canonical title/description pair for a populated subcategory page. */
 export function subcategorySeo({
   category,
@@ -1571,24 +1603,9 @@ export function getRelatedTools(
   tool: RegisteredTool,
   limit = 4,
 ): RegisteredTool[] {
-  const explicit = (tool.related ?? [])
-    .map((id) => registry.find((candidate) => candidate.id === id))
-    .filter((candidate): candidate is RegisteredTool => Boolean(candidate));
-  const sameCategory = registry.filter(
-    (candidate) =>
-      candidate.id !== tool.id && candidate.category === tool.category,
-  );
-  const sharedTopics = registry.filter(
-    (candidate) =>
-      candidate.id !== tool.id &&
-      candidate.category !== tool.category &&
-      candidate.topics.some((topic) => tool.topics.includes(topic)),
-  );
-  const rest = registry.filter((candidate) => candidate.id !== tool.id);
-  return [
-    ...new Set([...explicit, ...sameCategory, ...sharedTopics, ...rest]),
-  ].slice(0, limit);
+  return rankRelatedTools(registry, tool, limit);
 }
+export { toolSeo } from "./tool-seo.ts";
 export function searchTools(query: string, platform?: Platform) {
   return searchToolList(registry, categories, query, platform);
 }

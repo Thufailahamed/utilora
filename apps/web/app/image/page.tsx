@@ -22,9 +22,9 @@ import { breadcrumbJsonLd, collectionPageJsonLd } from "@/lib/seo";
 import { OG_IMAGE } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "Image tools — convert, compress, resize, edit and inspect images",
+  title: "Free Online Image Tools — Compress, Resize, Edit",
   description:
-    "80 local-first image tools: convert formats, compress to a target size, resize, crop, edit, create collages, passport photos, favicons, OCR and metadata removal.",
+    "Convert, compress, resize and crop images, remove backgrounds and make passport photos or collages. Free, with no sign-up and no upload.",
   alternates: { canonical: "/image" },
   openGraph: {
     title: "ZappyKit Image — complete local-first image toolkit",

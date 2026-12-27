@@ -8,7 +8,7 @@ const DESCRIPTION =
 
 export const metadata = hubMetadata(
   "files",
-  "File tools: identify, unpack, convert and check files",
+  "Free Online File Tools — Unzip, Convert, Check",
   DESCRIPTION,
 );
 

@@ -21,7 +21,7 @@ const DESCRIPTION =
   "Drop a recording and trim, clean, level, convert or join it. Hear every edit live and export M4A, Ogg or WAV, locally in your browser. No upload.";
 
 export const metadata: Metadata = {
-  title: "Audio editor and tools — trim, clean, louder, convert, join",
+  title: "Free Online Audio Editor — Trim, Join, Clean Up",
   description: DESCRIPTION,
   alternates: { canonical: "/audio" },
   openGraph: {

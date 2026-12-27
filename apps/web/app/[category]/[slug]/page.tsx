@@ -18,6 +18,7 @@ import {
   getToolByRoute,
   metadata as toolMetadata,
   registry,
+  toolSeo,
   type RegisteredTool,
 } from "@utilora/tool-registry";
 import {
@@ -92,21 +93,22 @@ export async function generateMetadata({
   const { category, slug } = await params;
   const tool = getToolByRoute(category, slug);
   if (!tool) return {};
+  const { title, description } = toolSeo(tool);
   return {
-    title: tool.name,
-    description: tool.description,
+    title,
+    description,
     alternates: { canonical: `/${tool.category}/${tool.slug}` },
     openGraph: {
-      title: `${tool.name} | ZappyKit`,
-      description: tool.description,
+      title: `${title} | ZappyKit`,
+      description,
       url: `/${tool.category}/${tool.slug}`,
       type: "website",
       images: [OG_IMAGE],
     },
     twitter: {
       card: "summary_large_image",
-      title: `${tool.name} | ZappyKit`,
-      description: tool.description,
+      title: `${title} | ZappyKit`,
+      description,
       images: [OG_IMAGE.url],
     },
     robots: { index: true, follow: true },
@@ -166,7 +168,7 @@ export default async function ToolPage({
   const topic = finance ? topicOf(tool.topics, tool.category) : "";
   const group = calculators ? groupOf(tool) : "";
   const Icon = finance ? topicLook(topic).Icon : getToolIcon(tool.id);
-  const nearby = getRelatedTools(tool, finance ? registry.length : 4);
+  const nearby = getRelatedTools(tool, registry.length);
   // These two have many topics, so suggestions stay in the topic of the page.
   const related = (
     finance
@@ -178,6 +180,10 @@ export default async function ToolPage({
         )
       : nearby
   ).slice(0, 4);
+  // The cards show the closest four; the chips above them lead further.
+  const alsoUseful = nearby
+    .filter((item) => !related.includes(item))
+    .slice(0, 6);
   const landingLinks = getLandingPagesForTool(tool.id);
   const inputFields = schemaPropertyNames(meta.inputSchema);
   const outputFields = schemaPropertyNames(meta.outputSchema);
@@ -593,7 +599,7 @@ UTILORA_API_URL=${apiBase} UTILORA_API_KEY=... \\
                 </div>
               )}
               <div className="related-chips" style={{ marginBottom: 16 }}>
-                {related.map((item) => (
+                {alsoUseful.map((item) => (
                   <Link
                     key={item.id}
                     href={toolHref(item)}

@@ -14,7 +14,7 @@ const DESCRIPTION = `Paste JSON, a JWT, cURL, cron, a stack trace or Base64. The
 
 export const metadata = hubMetadata(
   "developer",
-  "Developer tools: decode, format, convert and inspect",
+  "Free Developer Tools — JSON, Base64, Regex, SQL",
   DESCRIPTION,
 );
 

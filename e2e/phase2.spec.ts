@@ -169,7 +169,9 @@ test("result transfer opens a compatible tool and requires explicit apply", asyn
   await expect(page.locator(".processing-file-card")).toContainText(
     "resized-image.png",
   );
-  await page.getByRole("button", { name: "Compress image" }).click();
+  await page
+    .getByRole("button", { name: "Compress image", exact: true })
+    .click();
   await expect(page.locator(".processing-result-summary")).toContainText(
     "compressed-image",
   );

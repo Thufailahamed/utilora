@@ -16,9 +16,9 @@ import { breadcrumbJsonLd, collectionPageJsonLd } from "@/lib/seo";
 import { OG_IMAGE } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "PDF tools — merge, split, compress, convert, sign and OCR PDFs",
+  title: "Free Online PDF Tools — Merge, Split, Compress",
   description:
-    "47 local-first PDF tools: merge, split, organize, compress to a target size, convert PDFs and images, edit, sign, fill forms, redact, OCR and compare.",
+    "Merge, split, compress, convert, edit and sign PDFs for free. No sign-up and no upload: your files stay on your device.",
   alternates: { canonical: "/pdf" },
   openGraph: {
     title: "ZappyKit PDF — complete local-first PDF toolkit",

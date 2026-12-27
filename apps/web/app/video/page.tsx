@@ -20,7 +20,7 @@ const DESCRIPTION =
   "Drop a video and trim, compress, crop, caption, convert or turn it into a GIF. Stack edits and export once, locally in your browser. No upload.";
 
 export const metadata: Metadata = {
-  title: "Video editor and tools — trim, compress, crop, convert, GIF",
+  title: "Free Online Video Editor — Trim, Compress, Crop",
   description: DESCRIPTION,
   alternates: { canonical: "/video" },
   openGraph: {

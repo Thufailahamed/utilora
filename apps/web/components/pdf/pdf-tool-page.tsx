@@ -46,9 +46,9 @@ export function PdfToolPage({
   const siblings = registry
     .filter((item) => item.category === "pdf")
     .map(({ id, name, slug }) => ({ id, name, slug }));
-  const related = getRelatedTools(tool, 8)
+  const related = getRelatedTools(tool, registry.length)
     .filter((item) => item.category === "pdf")
-    .slice(0, 4);
+    .slice(0, 8);
   const landingLinks = getLandingPagesForTool(tool.id);
   const ad = {
     pageType: toolPageTypeForCategory(tool.category),

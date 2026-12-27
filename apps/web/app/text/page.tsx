@@ -10,7 +10,7 @@ const DESCRIPTION =
 
 export const metadata = hubMetadata(
   "text",
-  "Text tools: clean, count, compare and convert text",
+  "Free Online Text Tools — Count, Clean, Compare",
   DESCRIPTION,
 );
 

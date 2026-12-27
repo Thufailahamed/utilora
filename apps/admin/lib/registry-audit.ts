@@ -6,6 +6,7 @@ import {
   metadata,
   productCategories,
   registry,
+  toolSeo,
   subcategorySeo,
   type RegisteredTool,
 } from "@utilora/tool-registry";
@@ -87,12 +88,13 @@ export function buildSeoAudit(): SeoAudit {
   >[] = [];
 
   for (const tool of registry) {
+    const seo = toolSeo(tool);
     raw.push({
       kind: "tool",
       label: tool.name,
       path: `/${tool.category}/${tool.slug}`,
-      title: `${tool.name} | Utilora`,
-      description: tool.description,
+      title: `${seo.title} | ZappyKit`,
+      description: seo.description,
     });
   }
   for (const category of productCategories.filter((item) => item.published)) {
