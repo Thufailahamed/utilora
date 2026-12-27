@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
@@ -22,13 +23,36 @@ export const metadata: Metadata = {
   },
 };
 
-function Block({
-  section,
+type Collections = NonNullable<Section["collections"]>;
+function Sets({
+  collections,
   covers,
 }: {
-  section: Section;
-  covers: Map<string, DealCard[]>;
+  collections: Collections;
+  covers?: Map<string, DealCard[]>;
 }) {
+  return (
+    <ul className="dl-sets">
+      {collections.map((c) => (
+        <SetTile
+          key={c.slug}
+          href={`/deals/collection/${c.slug}`}
+          name={c.name}
+          text={c.description}
+          count={c.deals}
+          covers={pick(covers?.get(c.slug) ?? [], 3)}
+        />
+      ))}
+    </ul>
+  );
+}
+/** One request per collection, so the page does not wait for the covers. */
+async function CoveredSets({ collections }: { collections: Collections }) {
+  const covers = await getCovers(collections.map((c) => c.slug));
+  return <Sets collections={collections} covers={covers} />;
+}
+
+function Block({ section }: { section: Section }) {
   const { items = [], stores, collections } = section;
   return (
     <section
@@ -57,18 +81,9 @@ function Block({
           ))}
         </ul>
       ) : collections ? (
-        <ul className="dl-sets">
-          {collections.map((c) => (
-            <SetTile
-              key={c.slug}
-              href={`/deals/collection/${c.slug}`}
-              name={c.name}
-              text={c.description}
-              count={c.deals}
-              covers={pick(covers.get(c.slug) ?? [], 3)}
-            />
-          ))}
-        </ul>
+        <Suspense fallback={<Sets collections={collections} />}>
+          <CoveredSets collections={collections} />
+        </Suspense>
       ) : section.layout === "list" ? (
         <div className="dl-list">
           {items.map((d) => (
@@ -111,9 +126,6 @@ export default async function DealsHome({
     ),
   ]);
   const data = home!;
-  const covers = await getCovers(
-    data.sections.flatMap((s) => (s.collections ?? []).map((c) => c.slug)),
-  );
   const offers = data.sections.flatMap((s) => s.items ?? []);
   const pictures = pick(
     [...offers, ...(games?.items ?? [])].filter((d) => d.image),
@@ -182,7 +194,7 @@ export default async function DealsHome({
       <Sponsored deals={data.sponsored} />
       {data.sections.map((s, i) => (
         <div key={s.id}>
-          <Block section={s} covers={covers} />
+          <Block section={s} />
           {i === 2 && (
             <AdSlot placement="category_infeed" pageType="directory" />
           )}

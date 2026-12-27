@@ -37,7 +37,7 @@ export function ConsentBanner() {
             ? "Your browser sent a Global Privacy Control signal. Optional analytics and advertising are off. "
             : config.enabled
               ? "ZappyKit can show ads from Google AdSense and measure aggregate usage to keep tools free. Optional scripts load only after you choose. "
-              : "ZappyKit offers optional privacy choices for analytics and advertising. Optional scripts load only after you choose. "}
+              : "Analytics and advertising scripts load only if you allow them. "}
           <Link href="/privacy-choices">Manage preferences</Link> ·{" "}
           <Link href="/cookies">Cookies</Link> ·{" "}
           <Link href="/privacy">Privacy</Link>

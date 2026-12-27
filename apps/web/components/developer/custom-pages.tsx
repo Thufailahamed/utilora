@@ -22,6 +22,7 @@ import {
   PageHeader,
 } from "@/components/ui/primitives";
 import { CodeBlock } from "@/components/ui/code-block";
+import { exampleText } from "@/lib/example-text";
 import { DocsShell, DocHeader, type TocItem } from "./docs-shell";
 import { ApiPlayground } from "./api-playground";
 import { ToolEndpoints } from "./tool-endpoints";
@@ -122,20 +123,16 @@ export function ToolContractView({ tool }: { tool: RegisteredTool }) {
   const curl = `curl -X POST "${API_BASE}/api/v1/tools/${tool.id}/execute" \\
   -H "Authorization: Bearer $UTILORA_API_KEY" \\
   -H "Content-Type: application/json" \\
-  -d '${JSON.stringify(tool.example)}'`;
+  -d '${exampleText(tool.example)}'`;
   const ts = `const result = await client.executeTyped(
   "${tool.id}",
-  ${JSON.stringify(tool.example)},
+  ${exampleText(tool.example)},
 );`;
   const python = `result = client.execute(
     "${tool.id}",
-    ${JSON.stringify(tool.example).replaceAll("true", "True").replaceAll("false", "False").replaceAll("null", "None")},
+    ${exampleText(tool.example).replaceAll("true", "True").replaceAll("false", "False").replaceAll("null", "None")},
 )`;
-  const mcp = JSON.stringify(
-    { name: tool.id, arguments: tool.example },
-    null,
-    2,
-  );
+  const mcp = exampleText({ name: tool.id, arguments: tool.example }, 2);
   return (
     <DocsShell slug={`tools/${tool.id}`} toc={toc}>
       <Breadcrumbs
@@ -195,13 +192,13 @@ export function ToolContractView({ tool }: { tool: RegisteredTool }) {
         <h2>Examples</h2>
         <h3>Example input</h3>
         <CodeBlock
-          code={JSON.stringify(tool.example, null, 2)}
+          code={exampleText(tool.example, 2)}
           language="json"
           title="input.json"
         />
         <h3>Example output</h3>
         <CodeBlock
-          code={JSON.stringify(meta.exampleOutput, null, 2)}
+          code={exampleText(meta.exampleOutput, 2)}
           language="json"
           title="output.json"
         />

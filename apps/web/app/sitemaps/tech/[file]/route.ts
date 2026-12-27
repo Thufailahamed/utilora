@@ -12,7 +12,7 @@ import {
 } from "@/lib/tech/data";
 import { TERMS } from "@/lib/tech/glossary";
 import { GUIDES } from "@/lib/tech/guides";
-import { indexable, photoPath, productPath } from "@/lib/tech/links";
+import { photoPath, productPath, sitemapRows } from "@/lib/tech/links";
 import { pairs } from "@/lib/tech/pairs";
 import { SPECIAL_TOOLS } from "@/lib/tech/special-tools";
 
@@ -97,12 +97,10 @@ export async function GET(
     name === "pages"
       ? await pages()
       : techCategory(name)
-        ? (await rowsOf(name))
-            .filter((r) => indexable(r.c))
-            .map((r): SitemapEntry => ({
-              path: productPath(r.s),
-              ...(r.p && { image: photoPath(r.s) }),
-            }))
+        ? sitemapRows(await rowsOf(name)).map((r): SitemapEntry => ({
+            path: productPath(r.s),
+            ...(r.p && { image: photoPath(r.s) }),
+          }))
         : null;
   if (!entries) return new Response("Not found\n", { status: 404 });
   return new Response(renderUrlset(entries), {

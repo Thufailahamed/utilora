@@ -22,6 +22,7 @@ import {
   MEDIA_WORKFLOWS,
 } from "@utilora/workflow-engine";
 import { TECH_CATEGORIES } from "@utilora/tech-engine/categories";
+import techSummary from "@utilora/tech-engine/data/summary.json";
 import { developerNav } from "@/lib/developer-nav";
 import { agentPages } from "@/lib/agent-content";
 import { blogPosts, helpArticles } from "@/lib/site-content";
@@ -34,10 +35,16 @@ import {
   gamesOrigin,
 } from "@/lib/play/games";
 
+const techCounts: Record<string, { count: number } | undefined> =
+  techSummary.categories;
+
 // One file for the pages of Tech, and one for the products of each category.
+// Categories with a handful of products are noindex and have nothing to list.
 export const TECH_SITEMAPS = [
   "pages",
-  ...TECH_CATEGORIES.map((c) => c.slug),
+  ...TECH_CATEGORIES.filter((c) => (techCounts[c.slug]?.count ?? 0) > 20).map(
+    (c) => c.slug,
+  ),
 ].map((name) => `tech/${name}.xml`);
 
 const noIndexDeveloperSlugs = new Set([
@@ -260,14 +267,13 @@ function templateEntries(): SitemapEntry[] {
   ];
 }
 
-/** Filled by designSitemap() in lib/design-data.ts. */
+/** Filled by designSitemap() in lib/design-data.ts, which finds no texture or
+    mockup with enough text to list. */
 export const DESIGN_SITEMAPS = [
   "design.xml",
   "design-effects.xml",
   "design-fonts.xml",
-  "design-textures.xml",
   "design-patterns.xml",
-  "design-mockups.xml",
   "design-wallpapers.xml",
 ];
 

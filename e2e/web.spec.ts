@@ -262,3 +262,68 @@ test("primary menus stay within the viewport and return focus on Escape", async 
   const scan = await new AxeBuilder({ page }).include(".site-header").analyze();
   expect(scan.violations).toEqual([]);
 });
+
+test("examples describe file contents instead of printing them", async ({
+  page,
+  request,
+}) => {
+  for (const path of [
+    "/developers/tools/video_trim_planner",
+    "/agents/tools/video_trim_planner",
+    "/video/video-trim-planner",
+  ]) {
+    const response = await request.get(path);
+    expect(response.status(), path).toBe(200);
+    expect((await response.body()).length, path).toBeLessThan(600_000);
+  }
+  await page.goto("/developers/tools/video_trim_planner");
+  await expect(
+    page.getByText("file contents as a list of numbers").first(),
+  ).toBeVisible();
+});
+
+test("the homepage blur stays below the cookie notice", async ({ page }) => {
+  await page.goto("/");
+  const notice = page.getByRole("region", { name: "Privacy consent" });
+  await expect(notice).toBeVisible();
+  // The blur ignores the pointer. Let it take part, to see which is on top.
+  await page.addStyleTag({
+    content: ".hm-melt, .hm-melt i { pointer-events: auto !important; }",
+  });
+  const covered = await notice.evaluate((element) =>
+    [...element.querySelectorAll("a, button")]
+      .filter((control) => {
+        const box = control.getBoundingClientRect();
+        const hit = document.elementFromPoint(
+          box.left + box.width / 2,
+          box.top + box.height / 2,
+        );
+        return !control.contains(hit);
+      })
+      .map((control) => control.textContent),
+  );
+  expect(covered).toEqual([]);
+});
+
+test("the cookie notice leaves the lower menu of Play free", async ({
+  page,
+}) => {
+  await page.goto("/play");
+  const notice = page.getByRole("region", { name: "Privacy consent" });
+  await expect(notice).toBeVisible();
+  const menu = page.getByRole("navigation", { name: "Play shortcuts" });
+  for (const [width, height] of [
+    [320, 568],
+    [412, 839],
+    [820, 1180],
+  ] as const) {
+    await page.setViewportSize({ width, height });
+    await expect(menu).toBeInViewport({ ratio: 1 });
+    const [above, below] = [
+      await notice.boundingBox(),
+      await menu.boundingBox(),
+    ];
+    expect(above!.y).toBeGreaterThan(0);
+    expect(above!.y + above!.height).toBeLessThan(below!.y);
+  }
+});

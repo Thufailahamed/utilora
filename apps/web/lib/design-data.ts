@@ -48,7 +48,10 @@ export async function getListed(
   return Object.hasOwn(shard, id) ? shard[id] : undefined;
 }
 
-/** Sitemap rows; pages without enough detail stay out. */
+/**
+ * Sitemap rows. Only the featured items of a large category are listed: most of
+ * the others are one of thousands of similar pages. They stay reachable.
+ */
 export async function designSitemap(file: string) {
   if (file === "design.xml")
     return [
@@ -69,9 +72,10 @@ export async function designSitemap(file: string) {
       readDesign<Record<string, ListedResource>>(`items/${category}/${i}.json`),
     ),
   );
+  const best = new Set(featured[category].map((r) => r.id));
   return shards
     .flatMap((s) => Object.values(s))
-    .filter(isIndexable)
+    .filter((r) => best.has(r.id) && isIndexable(r))
     .map((r) => ({
       path: `/design/${category}/${r.id}`,
       image:

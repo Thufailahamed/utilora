@@ -29,12 +29,22 @@
       "bucket_name": "utilora-page-cache"
     }
   ],
-  "d1_databases": [
+  "ratelimits": [
     {
-      "binding": "WATCH_DB",
-      "database_name": "utilora-watch",
-      "database_id": "91d0f2f8-23d5-4c9a-ae88-185811e8b38b",
-      "migrations_dir": "../../packages/watch-db/migrations"
+      "name": "AI_ASSISTANT_RATE_LIMIT",
+      "namespace_id": "32002",
+      "simple": {
+        "limit": 120,
+        "period": 60
+      }
+    },
+    {
+      "name": "AI_SEARCH_RATE_LIMIT",
+      "namespace_id": "32003",
+      "simple": {
+        "limit": 20,
+        "period": 60
+      }
     }
   ],
   "env": {
@@ -60,6 +70,27 @@
           "bucket_name": "utilora-page-cache"
         }
       ],
+      "cache": {
+        "enabled": true
+      },
+      "ratelimits": [
+        {
+          "name": "AI_ASSISTANT_RATE_LIMIT",
+          "namespace_id": "32012",
+          "simple": {
+            "limit": 120,
+            "period": 60
+          }
+        },
+        {
+          "name": "AI_SEARCH_RATE_LIMIT",
+          "namespace_id": "32013",
+          "simple": {
+            "limit": 20,
+            "period": 60
+          }
+        }
+      ],
       "d1_databases": [
         {
           "binding": "WATCH_DB",
@@ -67,10 +98,7 @@
           "database_id": "91d0f2f8-23d5-4c9a-ae88-185811e8b38b",
           "migrations_dir": "../../packages/watch-db/migrations"
         }
-      ],
-      "cache": {
-        "enabled": true
-      }
+      ]
     },
     "production": {
       "name": "utilora-web-production",
@@ -80,6 +108,7 @@
         "NEXT_PUBLIC_API_URL": "https://utilora-api-production.thufailahamed627.workers.dev",
         "UTILORA_API_URL": "https://utilora-api-production.thufailahamed627.workers.dev",
         "NEXT_PUBLIC_ADSENSE_CLIENT": "ca-pub-6701356322329716",
+        "NEXT_PUBLIC_CF_WEB_ANALYTICS_TOKEN": "25690797ce2c4b36835a1c953d6c3e17",
         "NEXT_INC_CACHE_R2_PREFIX": "production"
       },
       "services": [
@@ -102,6 +131,24 @@
           "bucket_name": "utilora-page-cache"
         }
       ],
+      "ratelimits": [
+        {
+          "name": "AI_ASSISTANT_RATE_LIMIT",
+          "namespace_id": "32022",
+          "simple": {
+            "limit": 120,
+            "period": 60
+          }
+        },
+        {
+          "name": "AI_SEARCH_RATE_LIMIT",
+          "namespace_id": "32023",
+          "simple": {
+            "limit": 20,
+            "period": 60
+          }
+        }
+      ],
       "d1_databases": [
         {
           "binding": "WATCH_DB",
@@ -111,5 +158,13 @@
         }
       ]
     }
-  }
+  },
+  "d1_databases": [
+    {
+      "binding": "WATCH_DB",
+      "database_name": "utilora-watch",
+      "database_id": "91d0f2f8-23d5-4c9a-ae88-185811e8b38b",
+      "migrations_dir": "../../packages/watch-db/migrations"
+    }
+  ]
 }

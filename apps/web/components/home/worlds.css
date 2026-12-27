@@ -476,6 +476,10 @@
   background: #b9a88c;
   isolation: isolate;
 }
+/* Not downloaded until the room comes close to the screen. */
+.rm[data-far] :is(.rm-wall, .rm-floor, .rm-pick button) {
+  background-image: none !important;
+}
 .rm-wall {
   position: absolute;
   inset: 0 0 25%;

@@ -71,6 +71,7 @@ import { getToolIcon } from "@/lib/tool-icons";
 import { subcategoryHref, toolAvailability, toolHref } from "@/lib/format";
 import { breadcrumbJsonLd, OG_IMAGE, toolJsonLd } from "@/lib/seo";
 import { getLandingPagesForTool, landingPagePath } from "@/lib/landing-pages";
+import { exampleText } from "@/lib/example-text";
 import { getToolUi, type ToolUiConfig } from "@/lib/tool-ui";
 import type { ClientTool } from "@/lib/client-tool";
 
@@ -81,14 +82,6 @@ export function generateStaticParams() {
     category: tool.category,
     slug: tool.slug,
   }));
-}
-
-function pretty(value: unknown) {
-  return JSON.stringify(value, null, 2);
-}
-
-function exampleOneLine(value: unknown) {
-  return JSON.stringify(value);
 }
 
 export async function generateMetadata({
@@ -192,11 +185,8 @@ export default async function ToolPage({
   const curl = `curl -X POST "${apiBase}/api/v1/tools/${tool.id}/execute" \\
   -H "Authorization: Bearer $UTILORA_API_KEY" \\
   -H "Content-Type: application/json" \\
-  -d '${exampleOneLine(tool.example)}'`;
-  const mcpCall = pretty({
-    name: tool.id,
-    arguments: tool.example,
-  });
+  -d '${exampleText(tool.example)}'`;
+  const mcpCall = exampleText({ name: tool.id, arguments: tool.example }, 2);
   const sdkExample = `import { UtiloraClient } from "@utilora/sdk-typescript";
 
 const client = new UtiloraClient(
@@ -206,7 +196,7 @@ const client = new UtiloraClient(
 
 const result = await client.executeTyped(
   "${tool.id}",
-  ${exampleOneLine(tool.example)},
+  ${exampleText(tool.example)},
 );`;
   const cliExample = `# Local execution (JSON input via --input or stdin)
 node packages/cli/index.ts tools execute ${tool.id} --input input.json
@@ -445,7 +435,7 @@ UTILORA_API_URL=${apiBase} UTILORA_API_KEY=... \\
                     Example input
                   </p>
                   <CodeBlock
-                    code={pretty(tool.example)}
+                    code={exampleText(tool.example, 2)}
                     language="json"
                     title="input.json"
                   />
@@ -455,7 +445,7 @@ UTILORA_API_URL=${apiBase} UTILORA_API_KEY=... \\
                     Example output
                   </p>
                   <CodeBlock
-                    code={pretty(meta.exampleOutput)}
+                    code={exampleText(meta.exampleOutput, 2)}
                     language="json"
                     title="output.json"
                   />

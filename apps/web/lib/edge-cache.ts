@@ -1,6 +1,7 @@
 // Rules for Cloudflare's Workers cache, which sits in front of this Worker
 // (the "cache" setting in wrangler.json). It stores any answer that does not
 // forbid it, so everything that is not clearly public is marked "no-store".
+import { limitAiAgent, type CrawlerEnv } from "./ai-crawlers";
 import {
   designFileKey,
   designFileResponse,
@@ -8,10 +9,11 @@ import {
 } from "./design-media";
 import { bucketReader, homeFileResponse, type HomeBucket } from "./home-media";
 
-export type EdgeEnv = {
+export type EdgeEnv = CrawlerEnv & {
   HOME_LIBRARY?: HomeBucket;
   DESIGN_LIBRARY?: DesignBucket;
   UTILORA_NOINDEX?: string;
+  NEXT_PUBLIC_SITE_URL?: string;
 };
 type Handler = (request: Request) => Promise<Response>;
 
@@ -74,7 +76,36 @@ export function sharedTechPage(request: Request, response: Response) {
   return /^\/tech(?:\/(?:deals|best\/.*))?$/.test(path) ? 120 : 3600;
 }
 
+/**
+ * Production also answers at its workers.dev address. Crawlers read that copy
+ * as a second website, so its pages lead to the real address.
+ */
+export function mainAddress(request: Request, env: EdgeEnv) {
+  const url = new URL(request.url);
+  if (
+    !/^(GET|HEAD)$/.test(request.method) ||
+    !url.hostname.endsWith(".workers.dev") ||
+    !env.NEXT_PUBLIC_SITE_URL ||
+    env.UTILORA_NOINDEX === "true"
+  )
+    return null;
+  const site = new URL(env.NEXT_PUBLIC_SITE_URL);
+  if (site.hostname.endsWith(".workers.dev")) return null;
+  return new Response(null, {
+    status: 301,
+    headers: {
+      // Joined as text: a path such as //example.com must not change the host.
+      Location: `${site.origin}${url.pathname}${url.search}`,
+      "Cache-Control": "public, max-age=3600",
+    },
+  });
+}
+
 export async function answer(request: Request, env: EdgeEnv, app: Handler) {
+  const moved = mainAddress(request, env);
+  if (moved) return moved;
+  const limited = await limitAiAgent(request, env);
+  if (limited) return limited;
   const { pathname } = new URL(request.url);
   const media = /^\/home-library\/([^/]+\/[^/]+\.(?:webp|glb))$/.exec(
     pathname,

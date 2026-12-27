@@ -23,6 +23,12 @@
   position: relative;
 }
 
+/* Keeps the layers of the hero, such as the blur at its lower edge, below the
+   cookie notice and everything else that floats over the page. */
+.hm-top {
+  isolation: isolate;
+}
+
 /* ---------- Cursor ---------- */
 .hm-cursor {
   position: fixed;
@@ -417,6 +423,19 @@ html[data-hm-cursor] * {
     scale: 0;
     rotate: -14deg;
     translate: 0 calc(90 * var(--b));
+  }
+}
+/* On phones this picture is the main content: show it at once. */
+@media (max-width: 767px) {
+  .hm-card[data-poster] {
+    animation-name: hm-settle;
+    animation-delay: 0s;
+  }
+}
+@keyframes hm-settle {
+  from {
+    scale: 0.94;
+    rotate: -5deg;
   }
 }
 /* One card is a printed poster in a paper frame. */

@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, type CSSProperties } from "react";
+import { useEffect, useRef, useState, type CSSProperties } from "react";
 import Link from "next/link";
 import { ArrowRight, Lamp, LampDesk } from "lucide-react";
 import { WeightText } from "./weight-text";
@@ -75,6 +75,17 @@ export function HomeRoom({ total }: { total: number }) {
   const [floor, setFloor] = useState(0);
   const [sofa, setSofa] = useState(0);
   const [night, setNight] = useState(false);
+  const root = useRef<HTMLElement>(null);
+  const [near, setNear] = useState(false);
+  // The surfaces are large pictures: fetch them when the room comes close.
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => entry?.isIntersecting && setNear(true),
+      { rootMargin: "800px" },
+    );
+    observer.observe(root.current!);
+    return () => observer.disconnect();
+  }, []);
   const surface = (items: Surface[]) =>
     items.map(({ id, name }) => ({
       name,
@@ -82,7 +93,12 @@ export function HomeRoom({ total }: { total: number }) {
     }));
 
   return (
-    <section className="wd rm" aria-labelledby="room-title">
+    <section
+      ref={root}
+      className="wd rm"
+      data-far={near ? undefined : ""}
+      aria-labelledby="room-title"
+    >
       <header className="ut-head">
         <h2 id="room-title">
           <WeightText>Redo the room.</WeightText>

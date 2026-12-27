@@ -32,9 +32,9 @@ import { JsonLd } from "@/components/seo/json-ld";
 import { websiteJsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "Tools, games, design and more. One place.",
+  title: { absolute: "ZappyKit: Free Online PDF, Image & Calculator Tools" },
   description:
-    "Free browser tools, games, design resources, templates, home ideas, tech comparisons and deals, with an API and MCP for developers. No account needed.",
+    "Free online tools to edit PDFs, convert and compress images, and calculate anything in your browser. Plus games, templates and deals. No account needed.",
   alternates: { canonical: "/" },
 };
 

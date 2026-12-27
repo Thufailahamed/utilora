@@ -1086,6 +1086,11 @@
   box-shadow: 0 24px 60px -18px rgb(20 20 40 / 0.5);
   translate: -50% 0;
 }
+/* The cookie notice covers the lower edge of the window until it is answered. */
+body:has(.ad-consent-banner) .tc-tray {
+  top: 92px;
+  bottom: auto;
+}
 .tc-tray ul {
   display: flex;
   gap: 6px;

@@ -593,3 +593,60 @@ test("privacy choices and monetization surfaces have no automatically detected a
     .analyze();
   expect(toolAdResults.violations).toEqual([]);
 });
+
+test("Cloudflare Web Analytics loads only after analytics consent", async ({
+  page,
+}) => {
+  const beacon = "https://static.cloudflareinsights.com/beacon.min.js";
+  let requests = 0;
+  await page.route("**/*", async (route) => {
+    const request = route.request();
+    if (request.url() === beacon) {
+      requests += 1;
+      return route.fulfill({
+        contentType: "text/javascript",
+        headers: { "Access-Control-Allow-Origin": "*" },
+        body: "window.__beacon = document.querySelector('script[data-cf-beacon]')?.dataset.cfBeacon;",
+      });
+    }
+    if (request.url().includes("/api/monetization/config")) {
+      const config = makeConfig();
+      config.enabled = false;
+      config.analytics.cloudflareWebAnalyticsToken = "test_token_1234" as never;
+      return route.fulfill({
+        json: { config, region: "global", managed: true, runtimeEnabled: true },
+      });
+    }
+    if (request.resourceType() === "document") {
+      const response = await route.fetch();
+      const headers = { ...response.headers() };
+      headers["content-security-policy"] = headers[
+        "content-security-policy"
+      ]!.replace(
+        "script-src 'self'",
+        "script-src 'self' https://static.cloudflareinsights.com",
+      );
+      return route.fulfill({ response, headers });
+    }
+    return route.continue();
+  });
+  const banner = page.getByRole("region", { name: "Privacy consent" });
+  await page.goto("/about");
+  await expect(banner).toBeVisible();
+  expect(requests).toBe(0);
+  await banner.getByRole("button", { name: "Reject non-essential" }).click();
+  await expect(banner).toBeHidden();
+  await page.reload();
+  await page.waitForLoadState("networkidle");
+  expect(requests).toBe(0);
+
+  await page.evaluate(() => localStorage.clear());
+  await page.reload();
+  await banner.getByRole("button", { name: "Accept all" }).click();
+  await expect
+    .poll(() =>
+      page.evaluate(() => (window as never as { __beacon?: string }).__beacon),
+    )
+    .toBe('{"token":"test_token_1234"}');
+  expect(requests).toBe(1);
+});

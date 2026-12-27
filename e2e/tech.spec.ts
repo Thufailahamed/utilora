@@ -198,3 +198,45 @@ test("the embed has no script and names its source", async ({ request }) => {
   expect(html).not.toContain("<script");
   expect(html).toContain("/tech/products/");
 });
+test("the sitemap leaves out categories with a handful of products", async ({
+  request,
+}) => {
+  const index = await (await request.get("/sitemap.xml")).text();
+  expect(index).toContain("/sitemaps/tech/cpus.xml");
+  expect(index).not.toContain("/sitemaps/tech/smartwatches.xml");
+});
+test("the first text of Calculators is never hidden", async ({ page }) => {
+  await page.goto("/calculators");
+  const hidden = await page
+    .locator(".fin-hero-text > p")
+    .evaluate((text) =>
+      text
+        .getAnimations()
+        .some((a) =>
+          (a.effect as KeyframeEffect)
+            .getKeyframes()
+            .some((frame) => frame.opacity === "0"),
+        ),
+    );
+  expect(hidden).toBe(false);
+});
+test("the comparison bar moves back down once the cookie notice is answered", async ({
+  page,
+}) => {
+  await open(page, "/tech/cpus");
+  await page
+    .getByRole("button", { name: /^add .+ to comparison/i })
+    .first()
+    .click();
+  const bar = page.getByRole("complementary", { name: "Comparison" });
+  const notice = page.getByRole("region", { name: "Privacy consent" });
+  await expect(bar).toBeInViewport({ ratio: 1 });
+  if (await notice.isVisible()) {
+    const [low, high] = [await bar.boundingBox(), await notice.boundingBox()];
+    expect(low!.y + low!.height).toBeLessThan(high!.y);
+    await page.getByRole("button", { name: "Reject non-essential" }).click();
+    await expect(notice).toBeHidden();
+  }
+  const box = (await bar.boundingBox())!;
+  expect(box.y).toBeGreaterThan(page.viewportSize()!.height / 2);
+});

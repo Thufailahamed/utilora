@@ -16,6 +16,7 @@ import { CodeBlock } from "@/components/ui/code-block";
 import { ContentSections } from "@/components/developer/doc-page";
 import { DocHeader } from "@/components/developer/docs-shell";
 import { agentPages } from "@/lib/agent-content";
+import { exampleText } from "@/lib/example-text";
 import { getToolUi } from "@/lib/tool-ui";
 import { AgentShell } from "./agent-shell";
 
@@ -44,19 +45,14 @@ export function AgentToolDetailView({ tool }: { tool: RegisteredTool }) {
   const remoteCapable = tool.platforms.includes("api");
   const remoteMcp = tool.platforms.includes("remote-mcp");
   const ui = getToolUi(tool.id);
-  const request = JSON.stringify(
-    { name: tool.id, arguments: tool.example },
-    null,
-    2,
-  );
-  const response = JSON.stringify(
+  const request = exampleText({ name: tool.id, arguments: tool.example }, 2);
+  const response = exampleText(
     {
       id: "execution-uuid",
       state: "completed",
       output: meta.exampleOutput,
       durationMs: 1,
     },
-    null,
     2,
   );
   return (

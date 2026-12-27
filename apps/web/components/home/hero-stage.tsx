@@ -7,6 +7,7 @@ import {
   type CSSProperties,
   type RefObject,
 } from "react";
+import { preload } from "react-dom";
 import Link from "next/link";
 import { ArrowDown, Asterisk, Pause, Play, Search } from "lucide-react";
 import { openCommandPalette } from "@/components/ui/search-trigger";
@@ -138,6 +139,9 @@ function Card({
   }, [field]);
 
   const [desk, phone] = SLOTS[slot]!;
+  // The largest picture on a phone. Ask for it before the scripts.
+  if (slot === POSTER)
+    preload(shown.art, { as: "image", fetchPriority: "high" });
   const [x, y, w, h, r, depth] = desk;
   const [px, py, pw, ph, pr] = phone ?? [];
   return (
@@ -173,7 +177,14 @@ function Card({
           <LoopVideo key={shown.clip} src={shown.clip} poster={shown.art} />
         ) : (
           // Fixed-size local artwork inside a CSS-sized card.
-          <img src={shown.art} alt="" draggable={false} decoding="async" />
+          <img
+            src={shown.art}
+            alt=""
+            draggable={false}
+            decoding="async"
+            // Hidden on phones, where a lazy picture is never downloaded.
+            loading={phone ? undefined : "lazy"}
+          />
         )}
         {slot === POSTER && (
           <span className="hm-print" aria-hidden="true">
@@ -249,9 +260,13 @@ export function HeroStage({
   // Have the other pictures ready, so a change runs through without gaps.
   useEffect(() => {
     if (motionOff()) return;
+    const wide = window.matchMedia("(min-width: 768px)").matches;
     const timer = window.setTimeout(() => {
       for (const { shots } of sets.slice(1))
-        for (const { art } of shots) new Image().src = art;
+        shots.forEach(({ art }, slot) => {
+          // Phones leave out the cards without a second position.
+          if (wide || SLOTS[slot]?.[1]) new Image().src = art;
+        });
     }, 2500);
     return () => window.clearTimeout(timer);
   }, [sets]);

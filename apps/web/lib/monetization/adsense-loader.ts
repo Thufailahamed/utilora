@@ -123,7 +123,8 @@ export function loadCloudflareWebAnalytics(token: string): Promise<void> {
   }
   return new Promise<void>((resolve) => {
     const script = document.createElement("script");
-    script.defer = true;
+    // Cloudflare publishes the beacon as a module.
+    script.type = "module";
     script.src = "https://static.cloudflareinsights.com/beacon.min.js";
     script.dataset.utiloraCfAnalytics = "true";
     script.dataset.cfBeacon = JSON.stringify({ token });

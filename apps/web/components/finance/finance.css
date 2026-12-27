@@ -1299,8 +1299,9 @@ a.fin-link:hover svg {
 /* ---------- Entrances ---------- */
 @media (prefers-reduced-motion: no-preference) {
   html:not([data-reduce-motion="true"]) {
+    /* Never hidden: this text is the first thing a phone shows. */
     & .fin-hero-text > :is(p, a) {
-      animation: fin-rise 0.9s var(--out) 0.35s backwards;
+      animation: fin-settle 0.9s var(--out) backwards;
     }
     & .fin-live {
       animation: fin-rise 1s var(--out) 0.15s backwards;
@@ -1344,6 +1345,11 @@ a.fin-link:hover svg {
   from {
     opacity: 0;
     translate: 0 36px;
+  }
+}
+@keyframes fin-settle {
+  from {
+    translate: 0 24px;
   }
 }
 @keyframes fin-draw {

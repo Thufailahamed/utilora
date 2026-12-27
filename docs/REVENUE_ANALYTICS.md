@@ -51,6 +51,10 @@ Tool inputs, file bytes/names, OCR/extracted text, passwords, signatures, financ
 
 Optional reuse of existing Cloudflare infrastructure: `NEXT_PUBLIC_CF_WEB_ANALYTICS_TOKEN` loads `https://static.cloudflareinsights.com/beacon.min.js` only after analytics consent, with CSP origins added only when configured. Cloudflare Web Analytics supplies its own dashboard metrics (pageviews, sessions, referrers, countries, devices) when enabled; this repository does not fetch or fabricate those dashboard values. No paid provider is provisioned.
 
+- The site token is public: it is part of every page that uses it. Production keeps it in `apps/web/wrangler.json`, and the build needs the same value because the CSP is fixed at build time.
+- In the Cloudflare dashboard the `zappykit.com` site must be set to **Enable with JS Snippet installation**. The automatic setup adds the script to every page before anybody has chosen, which would break the consent promise as soon as the CSP allows the script, and it would count visits twice.
+- Only visitors who allow analytics are counted, so the numbers are lower than the real number of visitors.
+
 ## 3. Google AdSense Reporting API integration
 
 Implemented in `apps/api/monetization.ts` (`GET /api/v1/admin/monetization/revenue`):
