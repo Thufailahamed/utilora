@@ -1,5 +1,18 @@
 # Deployment
 
+## Production release (2026-12-27, authorized — Tools SEO and the Play menu)
+
+Search titles, descriptions and related links for all 935 public tools and the 12 tool categories (`packages/tool-registry/tool-seo.ts`, `related.ts`). On phones, the cookie notice no longer covers the lower menu of Play.
+
+| Worker                   | Version                                | Version before                         |
+| ------------------------ | -------------------------------------- | -------------------------------------- |
+| `utilora-web-production` | `9c4b3228-72a1-4ae2-b18f-434e728f94ec` | `7ae8de1d-3ebd-4a34-96ad-103b462c0a2f` |
+
+- New build `l1p5KIg_JLUFXhXkaelm0`: 12,525 pages uploaded in 639 s. Built from a copy without Watch; `/watch` answers 404.
+- Live checks: 59 sampled tools show their new title, a text tool runs, the Play menu is free, sitemap 54 files and 16,144 pages. Two Tech products failed once during the sitemap check and answered 200 on three rechecks each.
+- Browser tests before the release: 638 passed, 42 failed; 40 of these failed before this work, the other 2 were one test that is corrected.
+- Still open: `/heic-to-jpg` and `/image/heic-to-jpg`, and the two JPG to PNG pages, compete for the same searches.
+
 ## Production release (2026-12-27, authorized — compare bar clear of the cookie notice)
 
 The cookie notice covered the compare bar of Tech until it was answered. While the notice is open, the bar now sits below the site menu (`apps/web/app/tech/tech.css`). Tests are in `e2e/tech.spec.ts`.
