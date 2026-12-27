@@ -208,131 +208,7 @@ export const LANDING_PAGES: readonly LandingPage[] = [
       "image_compressor",
       "heic_to_jpg",
     ],
-    relatedSlugs: [
-      "compress-pdf-to-100kb",
-      "compress-pdf-to-200kb",
-      "heic-to-jpg",
-    ],
-  },
-  {
-    slug: "jpg-to-png",
-    toolId: "jpg_to_png",
-    preset: {},
-    title: "JPG to PNG Converter — Lossless, Local, Free",
-    description:
-      "Convert a JPG or JPEG photo to a lossless PNG locally in your browser. Keep dimensions, bake in EXIF orientation and download the PNG instantly.",
-    eyebrow: "Image format converter",
-    h1: "Convert JPG to PNG",
-    lede: "Turn a JPEG into a lossless PNG for editing, screenshots, design mockups or workflows that require PNG. The conversion runs entirely in your browser and preserves the original pixel dimensions.",
-    steps: [
-      "Select or drop a JPG/JPEG file up to 16 MB.",
-      "Optional: set an output filename; leave it blank to use the automatic name.",
-      "Convert to PNG, preview the result and download the lossless image.",
-    ],
-    useCases: [
-      {
-        title: "Editing without repeated JPEG loss",
-        body: "PNG stores pixels losslessly, so repeated edits and saves in design tools do not add new JPEG artifacts.",
-      },
-      {
-        title: "Tools that only accept PNG",
-        body: "Some upload pipelines, OCR steps and favicon workflows require PNG input even when the source is a JPEG.",
-      },
-      {
-        title: "Clean screenshots and diagrams",
-        body: "Sharp text edges and flat UI colors often stay crisper in PNG than in compressed JPEG.",
-      },
-    ],
-    detailsTitle: "What changes when JPG becomes PNG",
-    details: [
-      "JPEG is lossy; PNG is lossless. Converting decodes the JPEG pixels and encodes them as PNG without adding another lossy generation, but it cannot recover detail already lost in the original JPEG.",
-      "PNG files are usually much larger than the JPEG source. If you need a small file, keep the JPG or compress the image toward a target size instead.",
-      "EXIF orientation is applied to pixels so the PNG appears upright in viewers that ignore EXIF. Transparent areas are not invented because JPEG has no alpha channel.",
-      "Maximum input is 16 MB and 16 megapixels; very large or unusual CMYK JPEGs may be normalised to RGB.",
-    ],
-    privacy:
-      "The JPEG is decoded and encoded to PNG locally in your browser. No image data or metadata leaves this device.",
-    faqs: [
-      {
-        q: "Is JPG to PNG conversion lossless?",
-        a: "The PNG output is a lossless representation of the pixels decoded from the JPEG. It cannot restore detail that the original JPEG compression discarded.",
-      },
-      {
-        q: "Why is my PNG file bigger than the JPG?",
-        a: "PNG uses lossless compression designed for graphics and screenshots. Photographs generally stay smaller as JPG or WebP; use the image compressor if size matters.",
-      },
-      {
-        q: "Can I convert PNG back to JPG?",
-        a: "Yes. Use the PNG to JPG tool when you need a smaller photo and can accept lossy compression or flatten transparency.",
-      },
-    ],
-    relatedToolIds: [
-      "jpg_to_png",
-      "png_to_jpg",
-      "image_converter",
-      "heic_to_jpg",
-    ],
-    relatedSlugs: ["heic-to-jpg", "compress-image-to-100kb"],
-  },
-  {
-    slug: "heic-to-jpg",
-    toolId: "heic_to_jpg",
-    preset: { quality: 90, background: "#ffffff" },
-    title: "HEIC to JPG Converter — Local iPhone Photo Convert",
-    description:
-      "Convert iPhone HEIC or HEIF photos to JPG locally in your browser using libheif WebAssembly. Adjust quality and background; no photo upload.",
-    eyebrow: "HEIC image converter",
-    h1: "Convert HEIC to JPG",
-    lede: "Make iPhone HEIC/HEIF photos open on Windows, Android, older editors and upload forms that only accept JPG. Decoding happens locally with libheif WebAssembly; your photos are not uploaded.",
-    steps: [
-      "Choose a HEIC or HEIF photo (up to 16 MB). Safari, Chrome, Edge and Firefox are supported with WebAssembly.",
-      "Set JPG quality (90 is a good balance) and a background color for any transparent or auxiliary regions.",
-      "Convert to JPG, check the preview and download the compatible photo.",
-    ],
-    useCases: [
-      {
-        title: "Sharing iPhone photos with Windows or Android",
-        body: "JPG opens in every photo viewer and messaging app, avoiding HEIC compatibility gaps on older devices.",
-      },
-      {
-        title: "Upload forms that reject HEIC",
-        body: "Convert before attaching to job portals, insurance claims or school forms that only accept JPG or PNG.",
-      },
-      {
-        title: "Preparing photos for a CMS",
-        body: "Convert iPhone shots to JPG and optionally compress them toward a target size before uploading.",
-      },
-    ],
-    detailsTitle: "HEIC decoding details and limits",
-    details: [
-      "Decoding uses the approved LGPL-3.0 libheif/libde265 WebAssembly build shipped with ZappyKit. HEIC files containing HEVC image sequences or unusual auxiliary images may fail with a clear message.",
-      "HEIC encoding is not provided, and HDR gain maps are not authored. The output is a standard 8-bit JPG with the requested quality.",
-      "The converted JPG is usually larger than the original HEIC because HEVC is more efficient than JPEG; compress to a target size afterwards if needed.",
-      "Maximum input is 16 MB; images above the 16 MP cap are rejected rather than exhausting device memory.",
-    ],
-    privacy:
-      "HEIC bytes stay in your browser. The libheif WebAssembly decoder is loaded from the same origin; no photos, EXIF or location metadata are transmitted.",
-    faqs: [
-      {
-        q: "Why won't my HEIC file open?",
-        a: "Some HEIC variants use features not covered by the bundled libheif/libde265 build, or the file may be damaged. Try exporting a standard HEIC from your iPhone or convert to PNG if the photo has transparency.",
-      },
-      {
-        q: "Does converting HEIC to JPG preserve location metadata?",
-        a: "The converter focuses on image pixels and orientation rather than copying all EXIF fields. Use the image metadata remover if you want to be certain GPS data is stripped before sharing.",
-      },
-      {
-        q: "Is this safe for private photos?",
-        a: "Your photos are decoded locally and never uploaded. The page can work offline after the decoder is cached.",
-      },
-    ],
-    relatedToolIds: [
-      "heic_to_jpg",
-      "heic_to_png",
-      "image_compressor",
-      "image_remove_metadata",
-    ],
-    relatedSlugs: ["jpg-to-png", "compress-image-to-100kb"],
+    relatedSlugs: ["compress-pdf-to-100kb", "compress-pdf-to-200kb"],
   },
   {
     slug: "remove-image-background",
@@ -396,7 +272,7 @@ export const LANDING_PAGES: readonly LandingPage[] = [
       "image_change_background",
       "image_make_transparent",
     ],
-    relatedSlugs: ["compress-image-to-100kb", "jpg-to-png"],
+    relatedSlugs: ["compress-image-to-100kb"],
   },
   {
     slug: "wifi-qr-code-generator",

@@ -42,7 +42,7 @@
       "name": "AI_SEARCH_RATE_LIMIT",
       "namespace_id": "32003",
       "simple": {
-        "limit": 20,
+        "limit": 10,
         "period": 60
       }
     }
@@ -86,7 +86,7 @@
           "name": "AI_SEARCH_RATE_LIMIT",
           "namespace_id": "32013",
           "simple": {
-            "limit": 20,
+            "limit": 10,
             "period": 60
           }
         }
@@ -144,7 +144,7 @@
           "name": "AI_SEARCH_RATE_LIMIT",
           "namespace_id": "32023",
           "simple": {
-            "limit": 20,
+            "limit": 10,
             "period": 60
           }
         }

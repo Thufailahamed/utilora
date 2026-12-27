@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { AI_CRAWLERS, AI_SLOW_AGENT, AI_SLOW_DELAY } from "../lib/ai-crawlers";
+import { AI_CRAWLERS, AI_SLOW_AGENTS, AI_SLOW_DELAY } from "../lib/ai-crawlers";
 
 // A rule matches the start of an address. Offers sit directly below /deals, so
 // "/deals/desk" would also close "/deals/desktop-…". These close one page each.
@@ -62,8 +62,14 @@ export default function robots(): MetadataRoute.Robots {
         disallow: "/",
       },
       {
+        // Google's crawler for research, not for Search. Only this file may
+        // stop it: refusing it in the Worker would slow Googlebot down too.
+        userAgent: "GoogleOther",
+        disallow: "/",
+      },
+      {
         // A crawler with its own group ignores the first group.
-        userAgent: AI_SLOW_AGENT,
+        userAgent: AI_SLOW_AGENTS,
         allow: "/",
         disallow: DISALLOW,
         crawlDelay: AI_SLOW_DELAY,

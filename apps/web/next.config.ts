@@ -188,6 +188,17 @@ const config: NextConfig = {
         destination: "/image/metadata",
         permanent: true,
       },
+      // One page per conversion: these two repeated the tool pages.
+      {
+        source: "/heic-to-jpg",
+        destination: "/image/heic-to-jpg",
+        permanent: true,
+      },
+      {
+        source: "/jpg-to-png",
+        destination: "/image/jpg-to-png",
+        permanent: true,
+      },
     ];
   },
   async rewrites() {

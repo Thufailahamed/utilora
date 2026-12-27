@@ -228,6 +228,8 @@ UTILORA_API_URL=${apiBase} UTILORA_API_KEY=... \\
     config.privacy,
     ...config.howTo,
     ...config.limitations,
+    ...(config.guide?.details ?? []),
+    ...(config.guide?.uses ?? []).map((use) => use.body),
     ...config.faqs.flatMap((faq) => [faq.q, faq.a]),
   ]
     .join(" ")
@@ -426,6 +428,37 @@ UTILORA_API_URL=${apiBase} UTILORA_API_KEY=... \\
                 </p>
               </div>
             </section>
+
+            {config.guide && (
+              <section aria-labelledby="guide-heading">
+                <SectionHeading
+                  id="guide-heading"
+                  eyebrow="Practical uses"
+                  title={`When to use the ${tool.name}`}
+                />
+                <div className="support-grid">
+                  {config.guide.uses.map((use) => (
+                    <div key={use.title} className="panel panel-flat">
+                      <h3 style={{ fontSize: 18 }}>{use.title}</h3>
+                      <p className="muted" style={{ marginTop: 8 }}>
+                        {use.body}
+                      </p>
+                    </div>
+                  ))}
+                  <div className="panel panel-flat">
+                    <h3 style={{ fontSize: 18 }}>{config.guide.title}</h3>
+                    <ul
+                      className="check-list"
+                      style={{ gridTemplateColumns: "1fr", marginTop: 14 }}
+                    >
+                      {config.guide.details.map((detail) => (
+                        <li key={detail}>{detail}</li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+              </section>
+            )}
 
             <details className="dev-access">
               <summary>

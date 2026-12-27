@@ -125,10 +125,10 @@ test("PDF target-size landing page compresses a real PDF and resets", async ({
   await expect(page.locator(".processing-file-card")).toContainText(/example/i);
 });
 
-test("JPG to PNG landing page converts a real JPEG and downloads a PNG", async ({
+test("JPG to PNG page converts a real JPEG and downloads a PNG", async ({
   page,
 }) => {
-  await page.goto("/jpg-to-png");
+  await page.goto("/image/jpg-to-png");
   await expect(page.locator("html")).toHaveAttribute(
     "data-tool-warmed",
     "true",
@@ -302,5 +302,22 @@ test("landing pages pass automated accessibility checks in light and dark themes
         ]),
       ).toEqual([]);
     }
+  }
+});
+
+test("the old HEIC and JPG pages lead to the tool pages", async ({
+  page,
+  request,
+}) => {
+  for (const slug of ["heic-to-jpg", "jpg-to-png"]) {
+    const old = await request.get(`/${slug}`, { maxRedirects: 0 });
+    expect(old.status()).toBe(308);
+    expect(old.headers().location).toBe(`/image/${slug}`);
+    await page.goto(`/${slug}`);
+    await expect(page).toHaveURL(new RegExp(`/image/${slug}$`));
+    await expect(
+      page.getByRole("heading", { name: /^When to use/ }),
+    ).toBeVisible();
+    await expect(page.locator(`a[href="/${slug}"]`)).toHaveCount(0);
   }
 });

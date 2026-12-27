@@ -4,7 +4,7 @@ import robots from "../apps/web/app/robots";
 import {
   AI_ASSISTANTS,
   AI_CRAWLERS,
-  AI_SLOW_AGENT,
+  AI_SLOW_AGENTS,
   AI_SLOW_DELAY,
   findAiAgent,
 } from "../apps/web/lib/ai-crawlers";
@@ -42,6 +42,7 @@ describe("AI crawler limits", () => {
       "",
       "Mozilla/5.0 (Macintosh) AppleWebKit/537.36 Chrome/143.0 Safari/537.36",
       "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",
+      "Mozilla/5.0 (Linux; Android 6.0.1) Mobile Safari/537.36 (compatible; GoogleOther)",
       "Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)",
       "facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)",
     ])
@@ -79,14 +80,16 @@ describe("AI crawler limits", () => {
     expect(env.AI_ASSISTANT_RATE_LIMIT.limit).toHaveBeenCalledTimes(3);
   });
 
-  it("gives the busiest search crawler its own lower limit", async () => {
+  it("gives the busiest search crawlers their own lower limit", async () => {
     const env = {
       AI_ASSISTANT_RATE_LIMIT: counter(9),
       AI_SEARCH_RATE_LIMIT: counter(1),
     };
-    const agent = `${AI_SLOW_AGENT}/1.0`;
-    expect((await visit(agent, env)).response.status).toBe(200);
-    expect((await visit(agent, env)).response.status).toBe(429);
+    for (const name of AI_SLOW_AGENTS) {
+      const agent = `Mozilla/5.0 (compatible; ${name}/1.0)`;
+      expect((await visit(agent, env)).response.status).toBe(200);
+      expect((await visit(agent, env)).response.status).toBe(429);
+    }
     expect((await visit("Claude-User/1.0", env)).response.status).toBe(200);
     expect(env.AI_ASSISTANT_RATE_LIMIT.limit).toHaveBeenCalledTimes(1);
   });
@@ -126,7 +129,7 @@ describe("AI crawler limits", () => {
   });
 
   it("closes the site to training crawlers only in robots.txt", () => {
-    const [all, ai, slow] = robots().rules as {
+    const [all, ai, other, slow] = robots().rules as {
       userAgent: string | string[];
       allow?: string;
       disallow: string | string[];
@@ -135,9 +138,10 @@ describe("AI crawler limits", () => {
     expect(all).toMatchObject({ userAgent: "*", allow: "/" });
     expect(all.disallow).not.toContain("/");
     expect(ai).toEqual({ userAgent: AI_CRAWLERS, disallow: "/" });
+    expect(other).toEqual({ userAgent: "GoogleOther", disallow: "/" });
     expect(slow).toEqual({
       ...all,
-      userAgent: AI_SLOW_AGENT,
+      userAgent: AI_SLOW_AGENTS,
       crawlDelay: AI_SLOW_DELAY,
     });
     expect(all.disallow).toContain("/tech/compare/*?");

@@ -51,6 +51,12 @@ export type ToolUiConfig = {
   limitations: string[];
   privacy: string;
   faqs: { q: string; a: string }[];
+  /** When people use the tool and what to expect, below the steps. */
+  guide?: {
+    title: string;
+    details: string[];
+    uses: { title: string; body: string }[];
+  };
   visual?: ToolVisual;
   hideFields?: string[];
   calculator?: {

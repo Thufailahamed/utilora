@@ -76,6 +76,7 @@ function buildConfig(tool: RegisteredTool, entry: ImageUiEntry): ToolUiConfig {
     limitations: entry.limitations,
     privacy: entry.privacy,
     faqs: entry.faqs,
+    ...(entry.guide ? { guide: entry.guide } : {}),
     visual: "image-workspace",
   };
 }

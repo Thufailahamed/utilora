@@ -10,13 +10,13 @@ The website Worker refuses or limits AI agents by the name in their user agent (
 | ------------------------------------------------------- | ------------------------- | ------------ |
 | Bulk and training crawlers (GPTBot, ClaudeBot, CCBot …) | None                      | Always `403` |
 | Search and assistants (OAI-SearchBot, ChatGPT-User …)   | `AI_ASSISTANT_RATE_LIMIT` | 120 a minute |
-| Claude-SearchBot                                        | `AI_SEARCH_RATE_LIMIT`    | 20 a minute  |
+| Claude-SearchBot, ExaSearchBot                          | `AI_SEARCH_RATE_LIMIT`    | 10 a minute  |
 
 - Over the limit the answer is `429` with `Retry-After: 60`. Neither answer is ever cached. `/robots.txt` is always readable and disallows everything for training crawlers.
 - A refused request still counts as a Worker request, but costs almost no CPU time.
 - `Google-Extended` is not listed in `robots.txt`, because it also decides whether Gemini may use pages in its answers.
-- Google, Bing, link previews and people are not limited here.
-- `robots.txt` keeps crawlers out of `/tech/compare/*?`, which only shows a comparison in another way, and asks Claude-SearchBot for `Crawl-delay: 3`.
+- Google, Bing, link previews and people are not limited here. GoogleOther, which does not serve Google Search, is only disallowed in `robots.txt` and never refused by the Worker: many `429` answers to any Google crawler make Google crawl the whole website more slowly.
+- `robots.txt` keeps crawlers out of `/tech/compare/*?`, which only shows a comparison in another way, and asks Claude-SearchBot and ExaSearchBot for `Crawl-delay: 6`.
 - In production, pages at the `workers.dev` address redirect to `NEXT_PUBLIC_SITE_URL`, so crawlers do not read the website twice. Static files there do not pass through the Worker and are not redirected.
 - Cloudflare counts in each location separately and approximately, so the worldwide total can be higher and a short burst over many connections can pass.
 - Static assets and cached pages are answered without the Worker, so they are not counted.

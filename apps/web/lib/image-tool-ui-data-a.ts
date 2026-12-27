@@ -44,14 +44,48 @@ export const imageUiEntriesA: Record<string, ImageUiEntry> = {
       "EXIF camera and GPS metadata are not copied into the PNG.",
     ],
     privacy: "The JPG is decoded locally in your browser and never uploaded.",
+    guide: {
+      title: "What changes when JPG becomes PNG",
+      details: [
+        "The PNG keeps every pixel of the JPG and adds no new loss. It cannot bring back detail the JPG had already lost.",
+        "A PNG of a photo is usually much larger than the JPG. Keep the JPG or compress it when you need a small file.",
+        "The background stays as it is, because a JPG has no see-through areas. Use the background remover for that.",
+      ],
+      uses: [
+        {
+          title: "Editing a photo many times",
+          body: "Saving a JPG again and again can lower its quality a little each time. A PNG stays the same however often you save it.",
+        },
+        {
+          title: "Websites and apps that only take PNG",
+          body: "Some upload forms and icon makers ask for PNG even when your picture is a JPG.",
+        },
+        {
+          title: "Screenshots, logos and diagrams",
+          body: "Text and flat colors do not get worse when you edit and save a PNG again.",
+        },
+      ],
+    },
     faqs: [
       {
-        q: "Will PNG be smaller than JPG?",
-        a: "Usually not for photos. PNG is lossless and suits graphics; use JPG or WebP compression for smaller photos.",
+        q: "Does converting JPG to PNG improve the quality?",
+        a: "No. The PNG looks like the JPG. It only stops further loss when you edit and save the picture again.",
+      },
+      {
+        q: "Why is the PNG bigger than the JPG?",
+        a: "PNG stores every pixel without loss, which takes more space for photos. Use JPG or WebP when you need a small file.",
+      },
+      {
+        q: "Will the PNG have a transparent background?",
+        a: "No. A JPG has no see-through areas, so the background stays. Use the image background remover for that.",
       },
       {
         q: "What happens to rotated phone photos?",
-        a: "The EXIF orientation is baked into the PNG pixels so it looks upright in every viewer.",
+        a: "The photo is turned the right way up, so the PNG looks upright in every viewer.",
+      },
+      {
+        q: "Can I convert PNG back to JPG?",
+        a: "Yes, with the PNG to JPG converter. It fills see-through areas with a color you choose and usually makes photos smaller.",
       },
     ],
   },
@@ -445,18 +479,48 @@ export const imageUiEntriesA: Record<string, ImageUiEntry> = {
     ],
     privacy:
       "HEIC decoding and JPEG encoding happen locally in your browser with same-origin WebAssembly; photos are never uploaded.",
+    guide: {
+      title: "What changes when HEIC becomes JPG",
+      details: [
+        "The JPG is usually larger than the HEIC, because HEIC stores photos more tightly. Compress the JPG afterwards if it is too big.",
+        "A quality of 90 is a good balance between looks and size.",
+        "Location, date and camera details are not copied into the JPG.",
+      ],
+      uses: [
+        {
+          title: "Opening iPhone photos on Windows or Android",
+          body: "Some computers, phones and older programs cannot open HEIC. A JPG opens almost everywhere.",
+        },
+        {
+          title: "Upload forms that refuse HEIC",
+          body: "Job portals, insurance claims and school forms often accept only JPG or PNG. Convert the photo before you attach it.",
+        },
+        {
+          title: "Photos for a website",
+          body: "Turn iPhone photos into JPG first, then compress them so that your pages load quickly.",
+        },
+      ],
+    },
     faqs: [
       {
-        q: "Why did my iPhone photo fail to convert?",
-        a: "The file may be corrupted/truncated, exceed the 16 MB or 16 MP limits, or not be a HEIC/HEIF HEVC container. Check the error message and try an original HEIC export.",
+        q: "How do I open a HEIC file on Windows?",
+        a: "Convert it to JPG here and open the JPG in any photo app. You do not need to install anything.",
       },
       {
-        q: "Is metadata removed?",
-        a: "Yes. Conversion outputs pixels only; EXIF/GPS is not copied. Use HEIC to PNG for a lossless output.",
+        q: "Why did my iPhone photo fail to convert?",
+        a: "The file may be damaged, larger than 16 MB or 16 megapixels, or not a real HEIC photo. Try the original photo from your iPhone.",
+      },
+      {
+        q: "Does the JPG keep the location and date?",
+        a: "No. Only the picture is converted. Location, date and camera details are not copied.",
+      },
+      {
+        q: "Are my photos uploaded?",
+        a: "No. The photo is opened and converted in your browser and never leaves your device.",
       },
       {
         q: "Does this work offline?",
-        a: "The decoder runs locally, but its WebAssembly asset must be available from this site (or cached by your browser) on first use.",
+        a: "The converter runs on your device, but it must load once from this site. After that your browser may keep it.",
       },
     ],
   },

@@ -1,7 +1,9 @@
 // Refuses crawlers that collect pages for AI training, and limits the AI agents
 // that answer people's questions. The limit counts per agent and not per
 // address, because they use many.
-// Regular search engines and link previews are not on these lists.
+// Regular search engines and link previews are not on these lists. Never add a
+// Google crawler, not even GoogleOther: many 429 answers to one of them make
+// Google crawl the whole website more slowly, Search included.
 
 export type RateLimit = {
   limit(options: { key: string }): Promise<{ success: boolean }>;
@@ -36,6 +38,7 @@ export const AI_ASSISTANTS = [
   "OAI-SearchBot",
   "ChatGPT-User",
   "Claude-SearchBot",
+  "ExaSearchBot",
   "Claude-User",
   "PerplexityBot",
   "Perplexity-User",
@@ -48,10 +51,10 @@ export const AI_ASSISTANTS = [
   "TikTokSpider",
 ];
 
-/** Reads whole sections without a pause, so it gets a lower limit. */
-export const AI_SLOW_AGENT = "Claude-SearchBot";
-/** Seconds between its pages. Matches 20 requests a minute in wrangler.json. */
-export const AI_SLOW_DELAY = 3;
+/** Read whole sections without a pause, so each gets a lower limit. */
+export const AI_SLOW_AGENTS = ["Claude-SearchBot", "ExaSearchBot"];
+/** Seconds between pages. Matches 10 requests a minute in wrangler.json. */
+export const AI_SLOW_DELAY = 6;
 
 export function findAiAgent(userAgent: string | null) {
   const text = userAgent?.toLowerCase();
@@ -82,10 +85,9 @@ export async function limitAiAgent(request: Request, env: CrawlerEnv) {
   if (!agent || new URL(request.url).pathname === "/robots.txt") return null;
   if (agent.bulk)
     return refuse(403, "AI training crawlers are not allowed here.\n");
-  const limiter =
-    agent.name === AI_SLOW_AGENT
-      ? env.AI_SEARCH_RATE_LIMIT
-      : env.AI_ASSISTANT_RATE_LIMIT;
+  const limiter = AI_SLOW_AGENTS.includes(agent.name)
+    ? env.AI_SEARCH_RATE_LIMIT
+    : env.AI_ASSISTANT_RATE_LIMIT;
   if (!limiter) return null;
   try {
     if ((await limiter.limit({ key: agent.name })).success) return null;

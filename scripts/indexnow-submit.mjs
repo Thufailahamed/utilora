@@ -10,7 +10,7 @@
  *   INDEXNOW_KEY=... SITE_URL=https://utilora.com \
  *     node scripts/indexnow-submit.mjs --sitemap --submit
  *   INDEXNOW_KEY=... SITE_URL=https://utilora.com \
- *     node scripts/indexnow-submit.mjs --url /jpg-to-png --url /heic-to-jpg --submit
+ *     node scripts/indexnow-submit.mjs --url /image/jpg-to-png --url /image/heic-to-jpg --submit
  *
  * --write-key writes apps/web/public/<key>.txt (required by IndexNow at
  * https://<host>/<key>.txt). Only use --submit after deploying the key file and
