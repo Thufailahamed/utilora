@@ -14,6 +14,7 @@ export type EdgeEnv = CrawlerEnv & {
   DESIGN_LIBRARY?: DesignBucket;
   UTILORA_NOINDEX?: string;
   NEXT_PUBLIC_SITE_URL?: string;
+  INDEXNOW_KEY?: string;
 };
 type Handler = (request: Request) => Promise<Response>;
 
@@ -101,9 +102,26 @@ export function mainAddress(request: Request, env: EdgeEnv) {
   });
 }
 
+export function indexNowKeyResponse(request: Request, env: EdgeEnv) {
+  if (!/^(GET|HEAD)$/.test(request.method)) return null;
+  const key = (env.INDEXNOW_KEY ?? "").trim();
+  if (!/^[a-zA-Z0-9-]{8,128}$/.test(key)) return null;
+  const { pathname } = new URL(request.url);
+  if (pathname !== `/${key}.txt`) return null;
+  return new Response(key, {
+    status: 200,
+    headers: {
+      "Content-Type": "text/plain; charset=utf-8",
+      "Cache-Control": "public, max-age=300",
+    },
+  });
+}
+
 export async function answer(request: Request, env: EdgeEnv, app: Handler) {
   const moved = mainAddress(request, env);
   if (moved) return moved;
+  const keyProof = indexNowKeyResponse(request, env);
+  if (keyProof) return keyProof;
   const limited = await limitAiAgent(request, env);
   if (limited) return limited;
   const { pathname } = new URL(request.url);
