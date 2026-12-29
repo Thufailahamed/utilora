@@ -9,7 +9,7 @@ import { MonetizationProvider } from "@/components/ads/monetization-provider";
 import { parsePublisherId } from "@/lib/ads";
 import { initialWebMonetizationConfig } from "@/lib/monetization/server";
 import { JsonLd } from "@/components/seo/json-ld";
-import { OG_IMAGE, organizationJsonLd } from "@/lib/seo";
+import { OG_IMAGE, organizationJsonLd, siteOrigin } from "@/lib/seo";
 import { OfflineFoundation } from "./components/offline";
 import { HideOnWatch } from "@/components/watch/hide-on-watch";
 import "./globals.css";
@@ -22,7 +22,7 @@ const geist = localFont({
   variable: "--font-geist",
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+const siteUrl = siteOrigin();
 const initialAdConfig = initialWebMonetizationConfig();
 // Emit the ownership meta tag whenever a valid publisher ID is configured,
 // even while ad serving itself remains disabled pending review and consent.
@@ -65,6 +65,7 @@ export const metadata: Metadata = {
   },
   verification: {
     google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || undefined,
+    yandex: process.env.NEXT_PUBLIC_YANDEX_SITE_VERIFICATION || undefined,
     other: process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION
       ? { "msvalidate.01": process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION }
       : undefined,

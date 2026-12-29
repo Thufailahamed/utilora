@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { AI_CRAWLERS, AI_SLOW_AGENTS, AI_SLOW_DELAY } from "../lib/ai-crawlers";
+import { siteOrigin } from "../lib/seo";
 
 // A rule matches the start of an address. Offers sit directly below /deals, so
 // "/deals/desk" would also close "/deals/desktop-…". These close one page each.
@@ -46,9 +47,7 @@ const DISALLOW = [
 ];
 
 export default function robots(): MetadataRoute.Robots {
-  const base = (
-    process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"
-  ).replace(/\/$/, "");
+  const base = siteOrigin();
   return {
     rules: [
       {

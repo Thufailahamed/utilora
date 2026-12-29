@@ -421,7 +421,7 @@ export const developerPages: Record<string, DeveloperDocPage> = {
   },
   tools: {
     title: "Tool catalog",
-    lead: "Twelve validated tool contracts are published. Each contract page includes input and output schemas, examples, limits and callable interfaces.",
+    lead: "Published and validated tool contracts from the ZappyKit registry. Each contract page includes input and output schemas, examples, limits and callable interfaces.",
     sections: [],
   },
   "api-reference": {
