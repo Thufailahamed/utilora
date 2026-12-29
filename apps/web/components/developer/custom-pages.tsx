@@ -1,8 +1,6 @@
 import Link from "next/link";
 import {
-  ArrowUpRight,
   Bot,
-  Braces,
   Code2,
   KeyRound,
   Layers,
@@ -24,6 +22,7 @@ import {
 import { CodeBlock } from "@/components/ui/code-block";
 import { exampleText } from "@/lib/example-text";
 import { DocsShell, DocHeader, type TocItem } from "./docs-shell";
+import { DeveloperToolsGrid } from "./developer-tools-grid";
 import { ApiPlayground } from "./api-playground";
 import { ToolEndpoints } from "./tool-endpoints";
 import {
@@ -72,35 +71,17 @@ export function DeveloperToolsCatalog() {
           local-only on their contract pages and never listed as remote
           endpoints.
         </p>
-        <div className="docs-overview-grid" style={{ marginTop: 16 }}>
-          {registry.map((tool) => {
-            const meta = toolMetadata(tool);
-            return (
-              <Link
-                key={tool.id}
-                href={`/developers/tools/${tool.id}`}
-                className="docs-card"
-              >
-                <div className="row-between">
-                  <span className="badge badge-neutral">
-                    {getCategory(tool.category)?.name ?? tool.category}
-                  </span>
-                  <Badge tone="outline">v{tool.version}</Badge>
-                </div>
-                <h2>{tool.name}</h2>
-                <p>{tool.description}</p>
-                <p className="mono" style={{ fontSize: 11.5 }}>
-                  {schemaFieldSummary(tool)}
-                </p>
-                <span className="docs-card-link">
-                  <Braces size={13} aria-hidden="true" />
-                  {meta.inputSchema ? "View contract" : "View tool"}
-                  <ArrowUpRight size={14} aria-hidden="true" />
-                </span>
-              </Link>
-            );
-          })}
-        </div>
+        <DeveloperToolsGrid
+          tools={registry.map((tool) => ({
+            id: tool.id,
+            categoryName: getCategory(tool.category)?.name ?? tool.category,
+            version: tool.version,
+            name: tool.name,
+            description: tool.description,
+            fieldsSummary: schemaFieldSummary(tool),
+            hasInputSchema: Boolean(toolMetadata(tool).inputSchema),
+          }))}
+        />
       </section>
     </DocsShell>
   );
