@@ -24,6 +24,7 @@ import {
 import { TECH_CATEGORIES } from "@utilora/tech-engine/categories";
 import techSummary from "@utilora/tech-engine/data/summary.json";
 import { developerNav } from "@/lib/developer-nav";
+import { siteOrigin } from "@/lib/seo";
 import { agentPages } from "@/lib/agent-content";
 import { blogPosts, helpArticles } from "@/lib/site-content";
 import { CONVERTER_PAIRS } from "@/lib/converter-pairs";
@@ -58,17 +59,18 @@ const noIndexDeveloperSlugs = new Set([
 
 export type SitemapEntry = {
   path: string;
+  lastModified?: string;
   changeFrequency?:
     "always" | "hourly" | "daily" | "weekly" | "monthly" | "yearly" | "never";
   priority?: number;
   image?: string;
 };
 
+const SITEMAP_LASTMOD =
+  process.env.NEXT_PUBLIC_BUILD_DATE ?? new Date().toISOString().slice(0, 10);
+
 export function sitemapBaseUrl() {
-  return (process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000").replace(
-    /\/$/,
-    "",
-  );
+  return siteOrigin();
 }
 
 function coreEntries(): SitemapEntry[] {
@@ -347,7 +349,9 @@ export function renderUrlset(entries: SitemapEntry[]) {
   const urls = entries
     .map((entry) => {
       const loc = `${base}${entry.path === "/" ? "/" : entry.path}`;
+      const lastmod = entry.lastModified ?? SITEMAP_LASTMOD;
       const extras = [
+        lastmod ? `<lastmod>${escapeXml(lastmod)}</lastmod>` : "",
         entry.changeFrequency
           ? `<changefreq>${entry.changeFrequency}</changefreq>`
           : "",
@@ -371,7 +375,7 @@ export function renderSitemapIndex() {
   const items = files
     .map(
       (file) =>
-        `<sitemap><loc>${escapeXml(`${base}/sitemaps/${file}`)}</loc></sitemap>`,
+        `<sitemap><loc>${escapeXml(`${base}/sitemaps/${file}`)}</loc><lastmod>${escapeXml(SITEMAP_LASTMOD)}</lastmod></sitemap>`,
     )
     .join("");
   return `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${items}</sitemapindex>\n`;
