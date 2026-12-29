@@ -29,10 +29,11 @@ export function organizationJsonLd() {
 }
 
 export function siteOrigin() {
-  return (process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000").replace(
-    /\/$/,
-    "",
-  );
+  const fallback =
+    process.env.NODE_ENV === "production"
+      ? "https://zappykit.com"
+      : "http://localhost:3000";
+  return (process.env.NEXT_PUBLIC_SITE_URL ?? fallback).replace(/\/$/, "");
 }
 
 export function absoluteUrl(path: string) {
@@ -94,6 +95,12 @@ export function toolJsonLd({
       operatingSystem: "Any (web browser)",
       browserRequirements: "Requires JavaScript. Runs locally in the browser.",
       isAccessibleForFree: true,
+      inLanguage: "en",
+      offers: {
+        "@type": "Offer",
+        price: "0",
+        priceCurrency: "USD",
+      },
       softwareVersion: tool.version,
       publisher: {
         "@type": "Organization",
@@ -173,6 +180,7 @@ export function collectionPageJsonLd({
     name,
     description,
     url: absoluteUrl(path),
+    inLanguage: "en",
     isPartOf: { "@type": "WebSite", name: "ZappyKit", url: absoluteUrl("/") },
     mainEntity: {
       "@type": "ItemList",
