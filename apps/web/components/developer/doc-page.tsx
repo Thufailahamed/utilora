@@ -81,9 +81,9 @@ export function ContentSections({ sections }: { sections: ContentSection[] }) {
           )}
           {section.links && (
             <div className="docs-overview-grid" style={{ marginTop: 16 }}>
-              {section.links.map((link) => (
+              {section.links.map((link, index) => (
                 <Link
-                  key={link.href + link.label}
+                  key={`doc-link:${index}:${link.label}`}
                   href={link.href}
                   className="docs-card"
                 >

@@ -46,6 +46,21 @@ const summary = (category: string, r: ListedResource) =>
         .replace(/\s+/g, " ")
         .slice(0, 158);
 
+function designItemTitle(name: string, kind: string) {
+  const full = `${name}, free ${kind}`;
+  if (full.length <= 58) return full;
+  const clean = name.replace(
+    /^\d{4}-\d{2}-\d{2}(?:[ _-]\d{2}-\d{2}-\d{2})?\s+/,
+    "",
+  );
+  const label = kind[0]!.toUpperCase() + kind.slice(1);
+  const short = `${clean} ${label}`;
+  if (short.length <= 58) return short;
+  const cut = clean.slice(0, Math.max(12, 58 - label.length - 1));
+  const space = cut.lastIndexOf(" ");
+  return `${(space > 12 ? cut.slice(0, space) : cut).trim()} ${label}`;
+}
+
 export async function generateMetadata(props: Props): Promise<Metadata> {
   const found = await find(props);
   if (found.set) {
@@ -57,8 +72,9 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
     };
   }
   const { item, category } = found;
+  const kind = "file" in item ? "font" : category.slice(0, -1);
   return {
-    title: `${item.name}, free ${"file" in item ? "font" : category.slice(0, -1)}`,
+    title: designItemTitle(item.name, kind),
     description: summary(category, item),
     alternates: { canonical: `/design/${category}/${item.id}` },
     robots: isIndexable(item) ? undefined : { index: false, follow: true },

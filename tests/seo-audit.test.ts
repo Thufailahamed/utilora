@@ -1,6 +1,9 @@
+import { readFileSync } from "node:fs";
 import { describe, expect, it, vi } from "vitest";
 import { siteOrigin, toolJsonLd } from "../apps/web/lib/seo";
 import { answer, indexNowKeyResponse } from "../apps/web/lib/edge-cache";
+import { techProductJsonLd } from "../apps/web/lib/tech/seo";
+import type { Product } from "../packages/tech-engine/src/types";
 import {
   diffManifest,
   isEligiblePublicUrl,
@@ -96,5 +99,82 @@ describe("IndexNow manifest diff & submission", () => {
       async () => new Response("Not found", { status: 404 }),
     );
     expect(miss.status).toBe(404);
+  });
+});
+
+describe("Conditional Tech Product JSON-LD", () => {
+  const sampleProduct: Product = {
+    slug: "canon-eos-r100",
+    name: "Canon EOS R100",
+    brand: "Canon",
+    category: "cameras",
+    specs: {},
+    scores: { overall: 78 },
+    sources: [],
+    complete: 85,
+    checked: 1735430400000,
+  };
+
+  it("emits WebPage instead of Product for specs-only pages (even with spec scores)", () => {
+    const ld = techProductJsonLd({ product: sampleProduct });
+    expect(ld["@type"]).toBe("WebPage");
+    expect(ld).not.toHaveProperty("offers");
+    expect(ld).not.toHaveProperty("aggregateRating");
+  });
+
+  it("emits Product only when a genuine Offer, AggregateOffer, Review, or AggregateRating is present", () => {
+    const withOffer = techProductJsonLd({
+      product: sampleProduct,
+      offers: [
+        {
+          price: 479,
+          currency: "USD",
+          url: "https://example.com/r100",
+          seller: "Example Store",
+        },
+      ],
+    });
+    expect(withOffer["@type"]).toBe("Product");
+    expect((withOffer as { offers?: { price: number } }).offers?.price).toBe(
+      479,
+    );
+
+    const withAgg = techProductJsonLd({
+      product: sampleProduct,
+      aggregateOffer: {
+        lowPrice: 449,
+        highPrice: 499,
+        currency: "USD",
+        offerCount: 3,
+      },
+    });
+    expect(withAgg["@type"]).toBe("Product");
+    expect(
+      (withAgg as { offers?: { "@type": string } }).offers?.["@type"],
+    ).toBe("AggregateOffer");
+
+    const withRating = techProductJsonLd({
+      product: sampleProduct,
+      aggregateRating: { ratingValue: 4.5, ratingCount: 12 },
+    });
+    expect(withRating["@type"]).toBe("Product");
+
+    const invalidOffer = techProductJsonLd({
+      product: sampleProduct,
+      offers: [{ price: -1, currency: "", url: "" }],
+    });
+    expect(invalidOffer["@type"]).toBe("WebPage");
+  });
+});
+
+describe("No concatenated href+label React keys in RSC components", () => {
+  it("avoids link.href + link.label keys that emit pseudo-paths in __next_f", () => {
+    for (const file of [
+      "apps/web/components/site-footer.tsx",
+      "apps/web/components/developer/doc-page.tsx",
+    ]) {
+      const src = readFileSync(file, "utf8");
+      expect(src).not.toMatch(/key=\{link\.href\s*\+\s*link\.label\}/);
+    }
   });
 });
