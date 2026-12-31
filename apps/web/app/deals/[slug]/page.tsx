@@ -45,13 +45,24 @@ const load = cache(
       : null) ?? notFound(),
 );
 
+function trimTitle(text: string, max = 58) {
+  if (text.length <= max) return text;
+  const cut = text.slice(0, max);
+  const space = cut.lastIndexOf(" ");
+  return (space > 24 ? cut.slice(0, space) : cut).trim();
+}
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { deal: d } = await load((await params).slug);
-  const title =
-    d.seo_title ??
-    (d.title.toLowerCase().includes(d.merchant.toLowerCase())
-      ? d.title
-      : `${d.title} at ${d.merchant}`);
+  const baseTitle = d.seo_title ?? d.title;
+  const withMerchant =
+    !d.seo_title && !d.title.toLowerCase().includes(d.merchant.toLowerCase())
+      ? `${d.title} at ${d.merchant}`
+      : baseTitle;
+  const title = trimTitle(
+    withMerchant.length <= 58 ? withMerchant : baseTitle,
+    58,
+  );
   const description =
     d.seo_description ?? `${headline(d)}. ${d.summary}`.slice(0, 300);
   const image = d.image ? `/deals-api/img/${d.id}` : undefined;
