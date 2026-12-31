@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { ArrowUpRight, ChevronDown } from "lucide-react";
 import { CodeBlock } from "@/components/ui/code-block";
 
 type Endpoint = { id: string; name: string; description: string };
@@ -38,19 +37,45 @@ function ToolEndpoint({ tool }: { tool: Endpoint }) {
             {tool.name} · {tool.description}
           </span>
         </div>
-        <ChevronDown size={18} aria-hidden="true" />
+        <svg
+          width={18}
+          height={18}
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth={2}
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          aria-hidden="true"
+        >
+          <use href="#dev-chevron" />
+        </svg>
       </summary>
       <div className="dev-access-body">
         <div className="row" style={{ marginTop: 14 }}>
           <Link
             href={`/developers/tools/${tool.id}`}
+            prefetch={false}
             className="button button-secondary button-small"
           >
             Full contract
-            <ArrowUpRight size={14} aria-hidden="true" />
+            <svg
+              width={14}
+              height={14}
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth={2}
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <use href="#dev-arrow" />
+            </svg>
           </Link>
           <Link
             href="/developers/playground"
+            prefetch={false}
             className="button button-ghost button-small"
           >
             Open playground
@@ -100,6 +125,15 @@ function ToolEndpoint({ tool }: { tool: Endpoint }) {
 export function ToolEndpoints({ tools }: { tools: Endpoint[] }) {
   return (
     <div className="stack-sm">
+      <svg style={{ display: "none" }} aria-hidden="true" width={0} height={0}>
+        <symbol id="dev-chevron" viewBox="0 0 24 24">
+          <path d="m6 9 6 6 6-6" />
+        </symbol>
+        <symbol id="dev-arrow" viewBox="0 0 24 24">
+          <path d="M7 7h10v10" />
+          <path d="M7 17 17 7" />
+        </symbol>
+      </svg>
       {tools.map((tool) => (
         <ToolEndpoint key={tool.id} tool={tool} />
       ))}
