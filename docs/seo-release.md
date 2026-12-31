@@ -1,58 +1,64 @@
 # ZappyKit Technical SEO Release & Handoff
 
-Date: 2026-12-29  
+Date: 2026-12-31  
 Target Origin: `https://zappykit.com`  
 Games Origin: `https://utilora-play-games.thufailahamed627.workers.dev`  
 Branch: `feat/utilora-web`
 
-## 1. Summary of Implemented Changes
+## 1. Root Causes Discovered & Changes Implemented
 
-- **Production build & origin configuration** (`apps/web/wrangler.json`, `apps/web/lib/seo.ts`, `apps/web/app/layout.tsx`, `apps/web/app/robots.ts`, `apps/web/lib/sitemap-data.ts`):
-  - Added `"NEXT_PUBLIC_GAMES_ORIGIN": "https://utilora-play-games.thufailahamed627.workers.dev"` to `apps/web/wrangler.json` (`env.production.vars`), preserving all existing bindings (`API_SERVICE`, `DESIGN_LIBRARY`, `HOME_LIBRARY`, `NEXT_INC_CACHE_R2_BUCKET`, `NEXT_INC_CACHE_R2_PREFIX`, `AI_ASSISTANT_RATE_LIMIT`, `AI_SEARCH_RATE_LIMIT`, `WATCH_DB`, `NEXT_PUBLIC_API_URL`, `UTILORA_API_URL`, `NEXT_PUBLIC_CF_WEB_ANALYTICS_TOKEN`, `NEXT_PUBLIC_ADSENSE_CLIENT`).
-  - Centralized `siteOrigin()` so `NODE_ENV === "production"` defaults to `https://zappykit.com` when `NEXT_PUBLIC_SITE_URL` is unset (preserving `http://localhost:3000` in dev/test).
-- **Sitemaps & `<lastmod>`** (`apps/web/lib/sitemap-data.ts`, `scripts/seo-inventory-check.mjs`):
-  - Added `lastModified` / `<lastmod>` output in `renderUrlset()` and `renderSitemapIndex()`.
-  - Added offline validator `scripts/seo-inventory-check.mjs` checking XML, 50,000-URL / 50 MB limits, uniqueness, and optional `--gsc <csv>` comparison.
-- **`/developers/tools` HTML payload reduction & metadata** (`apps/web/components/developer/developer-tools-grid.tsx`, `apps/web/components/developer/custom-pages.tsx`, `apps/web/lib/developer-content.ts`):
-  - Extracted `DeveloperToolsGrid` (`"use client"`, `prefetch={false}`) receiving minimal card fields, cutting decoded HTML from `3,002,701` bytes (`948` `__next_f` chunks) to `1,524,285` bytes (`14` `__next_f` chunks, **-49.2%**) while keeping all `935` `<a href="/developers/tools/...">` links and identical UI.
-  - Replaced stale `"Twelve validated tool contracts..."` metadata lead in `apps/web/lib/developer-content.ts`.
-- **Structured data** (`apps/web/lib/seo.ts`):
-  - Added `inLanguage: "en"` and `offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }` to `WebApplication` in `toolJsonLd()` (only emitted for free web tool pages, not paid API/developer contract pages) and `inLanguage: "en"` to `collectionPageJsonLd()`.
-- **IndexNow `/<key>.txt` & release workflow** (`apps/web/lib/edge-cache.ts`, `scripts/indexnow-submit.mjs`):
-  - Added `indexNowKeyResponse()` in `apps/web/lib/edge-cache.ts`: serves HTTP `200` `text/plain; charset=utf-8` with exact `key` at `/<key>.txt` when `env.INDEXNOW_KEY` is configured (`[a-zA-Z0-9-]{8,128}`), while unknown keys fall through to `404`.
-  - Updated `scripts/indexnow-submit.mjs`: manual CLI only (not scheduled or wired into middleware/builds), `INDEXNOW_ENABLED=false` default gate, `SITE_URL=https://zappykit.com`, `diffManifest()` (baseline creation on first run + `>30%` shrink guard unless `--force`), `isEligiblePublicUrl()`, and `submitBatch()` (500-URL batches, 10s timeout, backoff on 429/5xx, `--failed-out` retention).
+1. **Product Snippets JSON-LD (`apps/web/lib/tech/seo.ts`, `apps/web/app/tech/products/[slug]/page.tsx`):**
+   - **Root cause:** `ProductPage` unconditionally emitted `@type: "Product"` without `offers`, `review`, or `aggregateRating` (because `PricePanel` loads regional offers client-side and `p.scores` are spec/benchmark scores).
+   - **Fix:** Added `techProductJsonLd()`, emitting `@type: "Product"` **only** when at least one valid qualifying property (`Offer`, `AggregateOffer`, `Review`, or `AggregateRating`) is present on the server; specs-only `/tech/products/*` pages emit `@type: "WebPage"` while preserving `BreadcrumbList`, canonicals, `index, follow`, and sitemaps.
+2. **62 of 74 GSC 404s with duplicated path+label (`apps/web/components/site-footer.tsx`, `apps/web/components/developer/doc-page.tsx`):**
+   - **Root cause:** `SiteFooter` (`<li key={link.href + link.label}>`) and `DeveloperDocView` (`<Link key={link.href + link.label}>`) used concatenated `href + label` as React keys, which Next.js serialized into `__next_f` RSC flight payloads as strings starting with `/` (e.g. `"/calculatorsCalculators"`, `"/contactContact"`, `"/pdfPDF"`, `"/developers/quickstartQuickstart"`). Googlebot's script/string URL extractor crawled those pseudo-paths as 404s. The remaining 12/74 404s (`/$`, `/api/v1/tools`, `/path/to/product`, etc.) are non-link code-example literals in docs.
+   - **Fix:** Changed keys to `${group.title}:${index}:${link.label}` and `doc-link:${index}:${link.label}` (no leading `/`) and added a regression test in `tests/seo-audit.test.ts`.
+3. **Shortened HTML `<title>`s (< 70 chars) (`apps/web/app/deals/[slug]/page.tsx`, `apps/web/app/design/[category]/[id]/page.tsx`):**
+   - Avoids appending `at <merchant>` when over `58` chars (with word-boundary trimming) and strips leading `YYYY-MM-DD[-HH-MM-SS]` prefixes on long design titles.
+4. **Large HTML & SSR Discoverability (`apps/web/components/developer/tool-endpoints.tsx`, `apps/web/components/developer/developer-tools-grid.tsx`):**
+   - `/developers/api-reference`: Kept `.dev-access-body` **always rendered in SSR HTML** (all `847` contract `<a href="/developers/tools/...">` links + `/developers/playground` links remain crawlable without clicking) while deduplicating repeated Lucide `<svg>` icons via `<symbol id="dev-chevron">` and `<symbol id="dev-arrow">` sprites.
+   - `/developers/tools`: Extracted `DeveloperToolsGrid` (`"use client"`, `prefetch={false}`) preserving all `935` contract links.
 
-## 2. Verification Matrix
+## 2. GSC 1,749-URL Audit Summary
 
-| Check                                                                                      | Status                                       | Observed Evidence                                                                                                                                                                                                                                      |
-| ------------------------------------------------------------------------------------------ | -------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Live vs local static sitemap reconciliation (`ZappyKit-Live-Sitemaps-2026-12-29.json`)     | **PASS**                                     | `9,405` local = `9,405` live across all 26 static sitemaps (`0` diffs; `core.xml` `563` = `563` with all `230` `/play/*` URLs restored)                                                                                                                |
-| `next build --webpack` (`NEXT_PUBLIC_SITE_URL` + `NEXT_PUBLIC_GAMES_ORIGIN`)               | **PASS**                                     | `12,727` static pages generated cleanly                                                                                                                                                                                                                |
-| Offline sitemap inventory (`scripts/seo-inventory-check.mjs`)                              | **PASS**                                     | `26` static maps, `9,405` unique `https://zappykit.com` URLs, `0` dupes, `0` errors, `<lastmod>` present                                                                                                                                               |
-| `/play/2048` & `/play/snake` game iframes                                                  | **PASS**                                     | `https://utilora-play-games.thufailahamed627.workers.dev/2048/index.html` and `.../wavde/snake/index.html`                                                                                                                                             |
-| `/developers/tools` payload, links & layout                                                | **PASS**                                     | `1,524,285` bytes (-49.2%), `935` links, `0` console/hydration errors, `0` overflow at `390`, `768`, `1440` px                                                                                                                                         |
-| `/calculators/proportion`                                                                  | **PASS**                                     | Canonical `https://zappykit.com/calculators/proportion`, `3/4 = 15/x` solves `20`                                                                                                                                                                      |
-| `/pdf/merge` & `e2e/phase3.spec.ts`                                                        | **PASS**                                     | HTTP `200`, canonical `https://zappykit.com/pdf/merge`; `23/23` active PDF E2E tests passed                                                                                                                                                            |
-| `/templates` reachability & dialog                                                         | **PASS**                                     | `0` raw/rendered `/templates/` links on page 1 (first 48 are `communityTemplates` modal previews without `/templates/[id]` routes; `90` `designs` follow pagination); dialog opens & closes on `Escape`; all `90` direct URLs valid in `templates.xml` |
-| `/sitemaps/deals.xml` (against local fixture `deals-api`)                                  | **PASS**                                     | HTTP `200`, valid XML containing fixture deal URL                                                                                                                                                                                                      |
-| `/sitemaps/tech/pages.xml`, `cpus.xml` & `404`                                             | **PASS**                                     | HTTP `200` on tech sitemaps; `404` on `/this-route-does-not-exist-404`                                                                                                                                                                                 |
-| IndexNow `/<key>.txt` & unit tests (`tests/seo-audit.test.ts`, `tests/edge-cache.test.ts`) | **PASS**                                     | `11/11` passed: dummy key `200 text/plain; charset=utf-8`, unknown key `404`, mocked `202`, diff guards                                                                                                                                                |
-| Typecheck, ESLint & Prettier                                                               | **PASS**                                     | `pnpm --filter @utilora/web typecheck`, `eslint`, and `prettier --check` passed                                                                                                                                                                        |
-| `pnpm --filter @utilora/web build:worker` (`opennextjs-cloudflare build`)                  | **PASS**                                     | Completed with Windows Developer Mode: `.open-next/worker.js`, `.open-next/assets`, and `.open-next/cache` generated (`12,727` static pages)                                                                                                           |
-| Local `wrangler dev --local` Worker preview                                                | **NOT TESTED (Windows OpenNext limitation)** | `workerd` booted but OpenNext `handler.mjs` hit Windows path bug `Dynamic require of "/.next/server/middleware-manifest.json" is not supported`; `next start` + `edge-cache.ts` unit tests passed                                                      |
-| `/deals` & `/sitemaps/deals.xml` (complete `Home` fixture)                                 | **PASS**                                     | Both returned HTTP `200` against local fixture `deals-api`; `deals.xml` included fixture deal URL                                                                                                                                                      |
+- **Intentional `noindex, follow` exclusions (preserved):**
+  - `390` `/home/materials/*` pages: `isHomeIndexable(item)` (`apps/web/app/home/[category]/[id]/page.tsx`) excludes non-curated PBR material cards to avoid thin/duplicate indexation.
+  - `200` `/opensource/repo/*` pages: `apps/web/app/opensource/[[...parts]]/page.tsx` indexes only `guide(r)` curated setup guides (`index: !!g || page === "home"`).
+  - `48` `/tech/compare/*` pages: `worthIndexing(list)` (`apps/web/app/tech/compare/[slug]/page.tsx`) excludes 3-way / low-value combinations while keeping approved 2-product comparisons indexable.
+  - `283` `/opensource/explore?q=...`, `71` `/tech/embed*`, `/tech/saved`, `/tech/search`, `/deals/saved`, `/deals/alerts`, `/developers/playground`, `/workspace/*`: intentionally excluded.
+- **134 Crawled — currently not indexed:**
+  - `45` matched the Dec 31 sitemap (`10` `/tech/products/*`, `10` `/home/furniture/*`, `8` `/agents/tools/*`, etc.) — all return `200`, self-canonical, no `noindex`. Removing invalid `Product` JSON-LD addresses the Product snippet issue on the 10 tech products; furniture/agent pages have valid markup and await Google's quality/crawl-budget evaluation.
+  - `32` HTTPS `/tech/products/*` outside sitemaps (`fujitsu-fi-8270`, `avision-ad3100wn`, `ricoh-p3810c`, etc.): intentionally omitted by `sitemapRows(rows, 60)` in `apps/web/lib/tech/links.ts` (requires photo, benchmark, or top-60 score) while staying `200` and `index, follow` via internal links.
+- **Remaining issues / editorial backlog:**
+  - `/design/icons` (`1,205,481` bytes, `463` inline SVG data-URI `<img>` tags): left visually unchanged; reducing below `1` MB requires an optional prebuilt SVG sprite sheet in R2.
+  - `35` `/deals-api/img/*` blocked by `robots.txt` (`/deals-api/` disallow): if Google requires crawlable deal thumbnails for `Offer` rich results, serve public deal images from a non-disallowed path in a future change.
 
-## 3. Environment Variables Separation
+## 3. Before / After Measurements & Test Results
 
-- **Next.js Build Environment:** `NEXT_PUBLIC_SITE_URL="https://zappykit.com"`, `NEXT_PUBLIC_GAMES_ORIGIN="https://utilora-play-games.thufailahamed627.workers.dev"`, `NEXT_PUBLIC_BUILD_DATE` (optional).
-- **Cloudflare Worker Runtime (`apps/web/wrangler.json` / Secrets):** `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GAMES_ORIGIN`, `NEXT_PUBLIC_API_URL`, `UTILORA_API_URL`, `NEXT_PUBLIC_CF_WEB_ANALYTICS_TOKEN`, `NEXT_PUBLIC_ADSENSE_CLIENT`, `NEXT_INC_CACHE_R2_PREFIX`, `UTILORA_NOINDEX` (`"true"` on staging only), `INDEXNOW_KEY` (Worker secret, optional).
-- **IndexNow CLI / CI Release Job:** `INDEXNOW_KEY`, `INDEXNOW_ENABLED` (`"false"` by default), `SITE_URL="https://zappykit.com"`; baseline stored via `--prev-manifest <path>` (e.g. `.data/indexnow-manifest.json` or CI artifact).
+| Metric / Check                                                | Before                                 | After                                                                                                            | Status                           |
+| ------------------------------------------------------------- | -------------------------------------- | ---------------------------------------------------------------------------------------------------------------- | -------------------------------- |
+| `/` `__next_f` duplicated `href+label` paths                  | Present (`62` 404s in GSC)             | `0` found (`dupPathsFound: []`)                                                                                  | **PASS**                         |
+| `/developers/api-reference` decoded HTML                      | `1,226,263` bytes (`1,714` SVGs)       | `1,084,658` bytes (`847` SSR contract links, `848` `<details>`)                                                  | **PASS**                         |
+| `/developers/tools` decoded HTML                              | `3,002,701` bytes (`948` `__next_f`)   | `1,524,285` bytes (`935` links, `14` `__next_f`)                                                                 | **PASS**                         |
+| 8 + 6 `/tech/products/*` JSON-LD                              | `@type: "Product"` (no offers/ratings) | `@type: "WebPage"` (`200`, no `noindex`)                                                                         | **PASS**                         |
+| 4 shortened `<title>`s (< 70 chars)                           | `> 70` chars                           | `45`, `69`, `55`, `45` chars                                                                                     | **PASS**                         |
+| Sitemap inventory (`seo-inventory-check.mjs`)                 | —                                      | `26` static maps, `9,405` unique URLs (`230` `/play/*`), `0` errors                                              | **PASS**                         |
+| Vitest (`seo-audit`, `edge-cache`, `ai-crawlers`, `tool-seo`) | —                                      | `32/32` passed                                                                                                   | **PASS**                         |
+| `pnpm --filter @utilora/web typecheck` & `eslint`             | —                                      | Passed                                                                                                           | **PASS**                         |
+| `pnpm --filter @utilora/web build:worker`                     | —                                      | `next build --webpack` (`12,727` pages) passed; OpenNext `writeStandaloneDirectory` hit sandbox `EPERM: symlink` | **NOT TESTED (sandbox symlink)** |
 
-## 4. Owner Deployment, Verification & Rollback Commands (PowerShell)
+## 4. Deployment Readiness & Developer Deploy Instructions
 
-**1. Build & deploy Worker (populates R2 incremental cache `utilora-page-cache`):**
+**Recommendation:** **GO** after running `build:worker` in a symlink-enabled environment (Linux CI, WSL2, or Administrator PowerShell) and verifying the uploaded preview before promoting to production.
+
+**Deploy from GitHub (Linux / WSL2 / Admin PowerShell):**
 
 ```powershell
+git clone https://github.com/Thufailahamed/utilora.git
+cd utilora
+git checkout feat/utilora-web
+pnpm install --frozen-lockfile
+
 $env:npm_config_manage_package_manager_versions="false"
 $env:NEXT_PUBLIC_SITE_URL="https://zappykit.com"
 $env:NEXT_PUBLIC_GAMES_ORIGIN="https://utilora-play-games.thufailahamed627.workers.dev"
@@ -61,39 +67,15 @@ $env:UTILORA_API_URL="https://utilora-api-production.thufailahamed627.workers.de
 $env:NEXT_PUBLIC_CF_WEB_ANALYTICS_TOKEN="25690797ce2c4b36835a1c953d6c3e17"
 $env:NEXT_PUBLIC_ADSENSE_CLIENT="ca-pub-6701356322329716"
 $env:INDEXNOW_ENABLED="false"
+
+# 1. Build Worker + R2 cache bundle
 pnpm --filter @utilora/web build:worker
+
+# 2. Upload preview / staging version first (populates R2 cache) and verify before promoting
+pnpm --filter @utilora/web exec opennextjs-cloudflare deploy --env staging
+
+# 3. Promote / deploy to production once preview is verified
 pnpm --filter @utilora/web exec opennextjs-cloudflare deploy --env production
 ```
 
-_(Note: `apps/web/workers/page-cache.ts` uses read-only R2 incremental cache `utilora-page-cache` keyed by build ID. Do NOT skip `opennextjs-cloudflare deploy` with `OPEN_NEXT_DEPLOY="true"` + `wrangler deploy` on a fresh build, because `wrangler deploy` alone does not upload `.open-next/cache` to R2.)_
-
-**2. Post-deployment production verification:**
-
-```powershell
-curl.exe -sI https://zappykit.com/sitemap.xml
-curl.exe -sI https://zappykit.com/sitemaps/core.xml
-curl.exe -sI https://zappykit.com/sitemaps/deals.xml
-curl.exe -sI https://zappykit.com/deals
-curl.exe -sI https://zappykit.com/play/2048
-curl.exe -sI https://zappykit.com/calculators/proportion
-```
-
-**3. IndexNow baseline, dry run & single-URL submission (only after deploy + owner approval):**
-
-```powershell
-$env:INDEXNOW_KEY="<your-8-to-128-char-key>"
-$env:INDEXNOW_ENABLED="false"
-$env:SITE_URL="https://zappykit.com"
-node scripts/indexnow-submit.mjs --url /calculators/proportion --dry-run
-# After setting INDEXNOW_KEY as a Worker secret and verifying https://zappykit.com/<key>.txt returns 200:
-$env:INDEXNOW_ENABLED="true"
-node scripts/indexnow-submit.mjs --url /calculators/proportion --submit
-```
-
-**4. Rollback:**
-
-```powershell
-git revert <release-commit>
-```
-
-Then re-run step 1 (`build:worker` + `wrangler deploy --env production`).
+**Rollback:** `git revert <release-commit>` then re-run `build:worker` + `opennextjs-cloudflare deploy --env production` (or roll back the Worker version in Cloudflare Dashboard).
