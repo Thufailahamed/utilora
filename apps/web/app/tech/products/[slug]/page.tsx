@@ -11,7 +11,6 @@ import {
   sourceById,
   specGroups,
   techCategory,
-  type Product,
 } from "@utilora/tech-engine";
 import { JsonLd } from "@/components/seo/json-ld";
 import { ProductArt } from "@/components/tech/art";
@@ -24,7 +23,7 @@ import { PricePanel } from "@/components/tech/price-panel";
 import { Seen } from "@/components/tech/recent";
 import { Breadcrumbs } from "@/components/ui/primitives";
 import { ShareButton } from "@/components/ui/share-button";
-import { absoluteUrl, breadcrumbJsonLd } from "@/lib/seo";
+import { breadcrumbJsonLd } from "@/lib/seo";
 import {
   benchmarks,
   brands,
@@ -43,7 +42,7 @@ import {
   toneOf,
   valuesOf,
 } from "@/lib/tech/links";
-import { techMeta } from "@/lib/tech/seo";
+import { techMeta, techProductJsonLd } from "@/lib/tech/seo";
 import { similar } from "@/lib/tech/similar";
 import { Photo } from "@/components/tech/look";
 import { exampleFor } from "@/lib/tech/examples";
@@ -131,7 +130,7 @@ export default async function ProductPage({ params }: Props) {
             { label: c.name, href: `/tech/${c.slug}` },
             { label: p.name, href: productPath(p.slug) },
           ]),
-          productJsonLd(p),
+          techProductJsonLd({ product: p }),
         ]}
       />
       <Seen item={item} />
@@ -483,23 +482,4 @@ export default async function ProductPage({ params }: Props) {
       </div>
     </article>
   );
-}
-function productJsonLd(p: Product) {
-  const c = techCategory(p.category)!;
-  return {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    name: p.name,
-    category: c.name,
-    url: absoluteUrl(productPath(p.slug)),
-    brand: { "@type": "Brand", name: p.brand },
-    ...(p.mpn?.[0] && { mpn: p.mpn[0] }),
-    ...(p.photo && { image: absoluteUrl(photoPath(p.slug)) }),
-    additionalProperty: c.specs.flatMap((s) => {
-      const text = formatValue(s, factValue(p.specs[s.key]));
-      return text
-        ? [{ "@type": "PropertyValue", name: s.label, value: text }]
-        : [];
-    }),
-  };
 }
